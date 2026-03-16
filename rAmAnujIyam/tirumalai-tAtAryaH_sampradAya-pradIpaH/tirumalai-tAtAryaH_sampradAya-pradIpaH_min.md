@@ -4,7 +4,7 @@ author = "तिरुमलै-तातार्यः"
 +++
 
 
-Source: [TW](https://archive.org/details/Vaishvadeva/sampradAya-pradIpaH_DTSwamy/page/n1/mode/2up)
+Source: [TW](https://archive.org/details/Vaishvadeva/sampradAya-pradIpaH_DTSwamy/page/n1/mode/2up)[^lnk_1]
 
 ।। श्रीः ।।  
 सम्प्रदाय-प्रदीपः ॥ 
@@ -42,7 +42,7 @@ Source: [TW](https://archive.org/details/Vaishvadeva/sampradAya-pradIpaH_DTSwamy
 
 [[1]]
 
-# ०१ विवेक-काण्डः
+# +०१ विवेक-काण्डः
 
 ## ०१ उपोद्घात-परिच्छेदः
 
@@ -92,7 +92,7 @@ Source: [TW](https://archive.org/details/Vaishvadeva/sampradAya-pradIpaH_DTSwamy
 श्री-देशिकस्य काले औपनिषदस्य अस्मत्-पूर्वाचार्य-प्रतिष्ठापितस्य श्रीमद्-विशिष्टाद्वैत-सिद्धान्तस्येव दिव्य-प्रबन्धानां प्रामाण्यस्य तेषां भगवन्-मन्दिरेषु उपयोगस्य च आक्षेप-कारिणः अतिसंरम्भिणः प्रबला दुर्वादिन आसन् । तान् सर्वान् वाद-गोष्ठीषु विजित्य तत्-प्रामाण्यं तेषां भगवन्-मन्दिरेषु पारायणाद्य्-औचित्यं च देशिकः सुस्थिरं स्थापयामास । तद् इदं श्री-शत-दूषणी-व्याख्यानस्य चण्ड-मारुतस्य कर्त्रा श्री-महाचार्येण स्व-कृतौ श्रीमद्-वेदान्त-देशिक-वैभव-प्रकाशिकायाम् --
 
 > कार्या न भाषाकृति-गीतिर् अत्र  
-[^१_४]तत्-कल्पकार्चाश् च न पूजनीयाः।  
+[#१_४]तत्-कल्पकार्चाश् च न पूजनीयाः।  
 इत्य् उक्त-पक्षं नृ-पतेः समक्षं 
 यः प्राक्षिपत् तं गुरुवर्यम् ईडे॥79॥  
 जित्वा तु तान् भूप-समक्षतः श्री-  रङ्गेश्वरस्याध्ययनोत्सवादीन्।  
@@ -101,7 +101,7 @@ Source: [TW](https://archive.org/details/Vaishvadeva/sampradAya-pradIpaH_DTSwamy
 
 इति प्रत्यपादि। एवं दिव्य-प्रबन्ध-प्रामाण्यादिकम् असहमानानां प्रतिवादिनां प्रशमने एकतः स्थिते, योग्येभ्यः शिष्येभ्यः प्रवचनवत् द्रमिडोपनिषत्-सारः, द्रमिडोपनिषत्-तात्पर्य-रत्ना-वलिः, निगम-परिमलः, मुनि-वाहन-नभोगः, मधुर-कवि-हृदयं, इत्य् एषां ग्रन्थानां निर्माणेनापि दिव्य-सूरि-श्री-सूक्ति-रक्षां श्री-देशिकः अकरोत्। तत्र निगम-परिमलः (लुप्तः) चतुः-सप्तति-सहस्र-ग्रन्थात्मा श्री-कुरुकेश्वर-कृतायाः षट्-सहस्रधा व्याख्यान-रूपः। इदम् उक्त्तं वैभव-प्रकाशिकायां महाचार्येण -- 
 
-[^१_४]: तत्-कल्पकानां भाषा-प्रबन्ध-रूप-दिव्य-प्रबन्ध-कृतां शठकोपादीनाम् अर्चाः प्रतिमाः ।
+[#१_४]: तत्-कल्पकानां भाषा-प्रबन्ध-रूप-दिव्य-प्रबन्ध-कृतां शठकोपादीनाम् अर्चाः प्रतिमाः ।
 
 [[4]]
 
@@ -510,13 +510,13 @@ Source: [TW](https://archive.org/details/Vaishvadeva/sampradAya-pradIpaH_DTSwamy
 
 एतेन संस्कृत-वेदान्तम् उपेक्ष्य ये दिव्य-प्रबन्ध-मात्र-निरता भवन्ति तेषां निबन्धनानि भगवद्-भाष्य-कारादि-सिद्धान्त-विरुद्धार्थ-शत-दन्तुराणि भवन्तीति दिव्य-प्रबन्धाधिकारो ऽपि मन्द एवेति सूचितं भवति । 
 
-11-12 अत्र, निर्दिष्ट-पूर्वे 'रामानुज-दया-पात्र-पद्य-तत्त्व-निरूपणे' अ-प्रकम्प्यतया स्थापितं भूतार्थं प्रतिपादयामः । अयं अष्टादश-सहस्त्री-कारो महा-पर-काल-स्वामी 1655[^१_३१] वर्षे अवतीर्णः 1676 प्रभृति 1737 पर्यन्तं आस्थानम् अलञ्चकार । सः स्व-व्याख्याने प्रतिशतकम् अन्ते 
+11-12 अत्र, निर्दिष्ट-पूर्वे 'रामानुज-दया-पात्र-पद्य-तत्त्व-निरूपणे' अ-प्रकम्प्यतया स्थापितं भूतार्थं प्रतिपादयामः । अयं अष्टादश-सहस्त्री-कारो महा-पर-काल-स्वामी 1655[#१_३१] वर्षे अवतीर्णः 1676 प्रभृति 1737 पर्यन्तं आस्थानम् अलञ्चकार । सः स्व-व्याख्याने प्रतिशतकम् अन्ते 
 
 > मुनि-वाहन--मुनि-करुणालब्ध--द्रविड-श्रुत्य्-अर्थ-निष्ठा-गरिष्ठ-चन्द्राद्रि-वेङ्कट-देशिक-करुणैक-भाजनेन पर-काल-यतिना
 
 इति स्वाचार्यं चन्द्राद्रि-वेङ्कट-देशिकं निर्दिशति । स वेङ्कट-देशिकः रामानुज-दया-पात्र-श्लोक-व्याख्याता । 
 
-[^१_३१]: अत्र वर्ष-सङ्ख्या सर्वा क्रैस्तु-शकीया । 
+[#१_३१]: अत्र वर्ष-सङ्ख्या सर्वा क्रैस्तु-शकीया । 
 
 [[31]]
 
@@ -526,7 +526,10 @@ Source: [TW](https://archive.org/details/Vaishvadeva/sampradAya-pradIpaH_DTSwamy
 
 इत्य् अयम् अर्थो ज्ञापितः । एवं अष्टादश-सहस्री-कारात् प्राचीन-बहुभिर् व्याख्यातत्वात् इदं पद्यं तेन स्वामिना कृतम् इति वादः केवलं मिथ्या पर-लोकाद् अ-बिभ्यताम् एव शोभत इति मन्तव्यम् ।
 
-अन्यद् अपि अत्यन्तावधेयं तत्र निदर्शितम् । कण्ठीरव--नर-सिंह--राज-वोडयार् नाम कश्चन महा-राजः मैसूर्-राज्ये 1704 प्रभृति 1714 पर्यन्तं शासनम् अमकरोत् । तस्मिन् समये मेल-कोट इत्य् अधुना ऽभिधीयमाने यदु-गिरि-क्षेत्रे तनियन्-पद्य-पाठ-विषये कला-द्वयावलम्बिनां विवादो ऽजायत । तत्र स महा-राजः स्व-निर्णयं (1709) विरोधि-वत्सरे एवं घोषयामास --
+अन्यद् अपि अत्यन्तावधेयं तत्र निदर्शितम् । कण्ठीरव--नर-सिंह--राज-वोडयार् नाम कश्चन महा-राजः मैसूर्-राज्ये 1704 प्रभृति 1714 पर्यन्तं शासनम् अमकरोत् । +++(अपरश्च समाननामा १६३८तः १६५९-यावत्।)+++ तस्मिन् समये मेल-कोट इत्य् अधुना ऽभिधीयमाने यदु-गिरि-क्षेत्रे तनियन्-पद्य-पाठ-विषये कला-द्वयावलम्बिनां विवादो ऽजायत । तत्र स महा-राजः स्व-निर्णयं (~~1709~~ १६४९) विरोधि-वत्सरे एवं घोषयामास --
+
+**विश्वास-टिप्पनी**—
+वस्तुतस् तु १६४९ इति वर्षं समीचीनम्। विस्तारो [ऽन्यत्र](https://vishvAsa.github.io/purANam_vaiShNavam/history/yadu-giriH_melukoTe/records/)[^lnk_2]। 
 
 > विरोधि-वत्सर-ज्येष्ठ-कृष्ण-त्रयोदश्यां श्रीमद्-यदु-गिरि--क्षेत्र-स्थाय चामय्याय विलेख्य प्रेषितम् इदं निरूपम् । यथा यदु-गिरि-सन्निधौ तथा इतर-सन्निधिष्व् अपि प्रबन्धानुसन्धान-समये राज-वोडेय-प्रभोर् आरभ्य अस्मत्-पितृ-पाद-दिन-पर्यन्तं 'रामानुज-दया-पात्रम्' इति तनियन्-श्लोकः अनुसन्धानेन यथा ऽनुवृत्तः तथा इदानीम् अपि तयैव रीत्या 'रामानुज-दया-पात्रम्' इत्य्-आदि-तनियन्-श्लोकः अनुसन्धानेनानुवर्तनीयः । अस्य निरूपस्य मातृकां गणक-कोशे लेखयित्वा रामानुजाचार्य-सन्निधाव् इदम् आसञ्जनीयम् । 
 श्रीः (राज-मुद्रा) 
@@ -1156,18 +1159,18 @@ Source: [TW](https://archive.org/details/Vaishvadeva/sampradAya-pradIpaH_DTSwamy
 इति, तेन देशिक-विग्रहे ऽपि स एव पुण्ड्र आसिद् इति सिद्धम् एवेति, वड-कला-पुरुषैस् तद् विपर्यासः कृत इति, तदानीं कलहो ऽभवद् इति, अद्य वड-कला-पुण्ड्र-धारणेन अनुभूत-पूर्व-सर्व-बहु-मान-हानिर् अभूद् इति च लिखति । अत्र बुद्धिमद्भिः पर्यालोचनीयम् । देशिकालये स्वाधीने सत्य् एव हि वड-कला-जनैः पुण्ड्रादि-विपर्ययः कर्तुं शक्यः । तेन तत्र देशिक-विग्रह-स्थापन-कालात् प्रभृति वड-कला एव तन्-निर्वाह-कारिण आसन्न् इति स्वयम् अयम् अभ्युपगच्छति । तथा च "भगवद्-आलयेषु देशिक विग्रहानुभव-विमुखाः" इत्य् अस्याः प्रतिज्ञायाः साक्षाद् विपर्यय-साधक एव हेतुर् उपन्यस्तो भवति ।
 
 [[72]]
-
+## पुण्ड्रम्
 अथ पुण्ड्र-कथां पश्येम । बहिः पुण्ड्रान्तर-दर्शनेन को ऽर्थो ऽनुमीयते । आक्रमण-शीलाः तेन्-कलाः बहिर् देशावधि-विक्रियाम् उत्पाद्य अन्तर् गन्तुम् अन्-इच्छन्तो वा कथम् अप्य् अ-शक्ता वा अन्तः स्थितं तथैवामुञ्चन् इत्य् एतद् अनुमीयते । अत्र तत्त्वं जिज्ञासमानानां स-विधे इदं विनिवेदयामः । श्री-रङ्गे भगवतो रङ्ग-नाथस्य आराधन-कारिणो ऽर्चकाः अनादेः कालात् वड-कला एव । अद्यापि ते तथैव वर्तन्ते । आदौ भगवतः श्री-वेङ्कटाद्रीश्वरस्येव कला-द्वय-साधारणं कञ्चिद् ऊर्ध्व-पुण्ड्रं समार्पयन् । ततः परं १८९४ वर्षे तम् अपनीय बलिष्ठाः तेन्-कलाः स्वकीयं शूल-पुण्ड्रं धारयन्ति स्म । तत्र उत्तमाधिकरण-पर्यन्तं व्यवहारे प्रवृत्ते नवीन-पुण्ड्रापनयनम् आदिष्टम् आसीत् । तथा ऽपि वड-कलानां सात्त्विकत्वात् इतरेषाम् अत्यभिनिविष्टत्वाच् च तैः कृतो विपर्यासो ऽनुवर्तते ।
 
 अथ तत्रैव श्री-रङ्गे भगवद्-आलयान्तर्गते कस्मिंश्चिद् आलये श्री-शठ-कोप-सूरिः श्री-पर-काल-सूरिः मधुर-कवि-सूरिः इत्य् एषां त्रयाणां विग्रहाः सन्ति । तत्र आद्यस्य उत्सव-विग्रहे अधो दर्शिताकारः पुण्ड्रः ललाटे दृश्यते । 
 
-![](images/pundrah01.png)
+![](images/pundrah_shrIrangam.png)
 
 स न गर्त-रूपः अपि तु ललाट-तलाद् उद्गतः उत्सेधात्मा । एवं तत्रैव अन्तर्गतालयान्तर-स्थे भगवद्-रामानुज-विग्रहे ललाटे एवम् आकारः पुण्ड्रः।
 
 [[73]]
 
-![](images/pundrah02.png)
+![](images/pundrah_shrIrangam_rAmAnujaH.png)
 
 उभाव् इमौ पुण्ड्रौ व्यवहार-विशेषे श्री-रङ्ग-डिस्ट्रिक्ट्-मुन्सीप्-कोर्ट्-अधिकरणिकेन 1-2-1908 दिने स्वयम् आगत्य प्रतिकृति-ग्रहणेन प्रकटिताकारौ । एवं प्राचीने वड-कला-पुण्ड्रे अन्-अपनेयतया स्थिते ऽपि अद्य तत्रोभयत्र तद्-उपरि घन-मृत्तिक-लेपेन शूल-पुण्ड्रम् एव धारयन्ति । इदम् अलं तेषाम् आक्रमण-शीलतां सत्यापयितुम् । तस्माद् देशिक-दिव्य-मङ्गल-विग्रह-स्थ एव चिरन्तनः पुण्ड्रः । स बहु निर्बन्धे ऽपि देशिक-भक्तैः कथम् अपि रक्ष्यत इति ।
 
@@ -1186,7 +1189,15 @@ Source: [TW](https://archive.org/details/Vaishvadeva/sampradAya-pradIpaH_DTSwamy
 
 देशिकस्य लोकोत्तर-महिमा-सहतया अवस्था-द्वय-कल्पनादि-मुखेन पात्र-पद्यापलाप-परिवादादि-मुखेन च कुल-परम्परया ये तस्मै द्रोहम् आचरन्ति तैर् आदृतः पुण्ड्रो न देशिकेन धृतो भवितुम् अर्हतीति तु सुखेनात्र निश्चयः कर्तुं शक्यः, कार्यश् च ।
 
-47 अद्य मुखे ध्रियमाणस्य तेन्-कला-पुण्ड्रस्य अत्यर्वाचीनत्वात् पर-काल-सूरि-काल एव सत्त्वं न कश्चन श्रद्धास्यति । अभिनिविष्टैर् बलिष्ठैः साहसिकैः यत् किम् अपि कर्तुं शक्यत इति न स्तम्भेषु गाध-महा-पुण्ड्र-दर्शनम् अपि तत्-प्राचीनत्व-प्रत्यायनायालम् । श्री-रङ्ग-देवालय-स्थ--श्री-शठ-कोप-सूरि-भाष्य-कारादि-विग्रह-दर्शनेन प्राचीन-पुण्ड्र-तत्त्वे निर्णिते सर्वम् अन्यत् तद्-अनुरोधेन निर्णेयम् । 
+47  
+अद्य मुखे ध्रियमाणस्य तेन्-कला-पुण्ड्रस्य अत्यर्वाचीनत्वात्  
+पर-काल-सूरि-काल एव सत्त्वं  
+न कश्चन श्रद्धास्यति ।  
+अभिनिविष्टैर् बलिष्ठैः साहसिकैः  
+यत् किम् अपि कर्तुं शक्यत इति  
+न स्तम्भेषु गाध-महा-पुण्ड्र-दर्शनम् अपि तत्-प्राचीनत्व-प्रत्यायनायालम् ।  
+
+श्री-रङ्ग-देवालय-स्थ--श्री-शठ-कोप-सूरि-भाष्य-कारादि-विग्रह-दर्शनेन प्राचीन-पुण्ड्र-तत्त्वे निर्णिते सर्वम् अन्यत् तद्-अनुरोधेन निर्णेयम् । 
 
 ![](images/rAmAnuja.png)
 
@@ -1258,7 +1269,7 @@ Source: [TW](https://archive.org/details/Vaishvadeva/sampradAya-pradIpaH_DTSwamy
 
 इत्य् एव पुण्ड्राकारः स्यात् ।
 
-![](images/pundrah03.png)
+![](images/pundraH-tenkalai.png)
 
 न तु एवम् इति । अत्र प्रतिविधानेच्छया "कुण्डली-कृत--सर्प-स्थ--हरि-पाद-द्वयाकृतिम्" इति कल्पनान्तरं कुर्वन्ति । दीप-शिखाद्य्-आकारान्तरस्य न खलु आधार-निर्देशो ऽस्ति । तेन अत्र परं यद् विशेषतस् तन् निर्देशः क्रियते तद् अपरं नवीन-पुण्ड्र-सृष्टि-प्रयासस्य लिङ्गम् । अत्राप्य् अ-सामर्थ्यम् एव कल्पकस्य दृश्यते । सर्पस्य कुण्डली-करण-मात्रं ह्य् उच्यते । तत्र फणोद्धारः कथं प्रदर्श्यते । अ-विस्तृत-फणस्य शिरसो ऽपि कुण्डल-सङ्गितया अ-पृथग् उपलम्भ एव सम्पाद्यः ।
 
@@ -1296,7 +1307,7 @@ Source: [TW](https://archive.org/details/Vaishvadeva/sampradAya-pradIpaH_DTSwamy
 
 इति भगवद्-वचनं श्रूयते । सर्पाणां शिरसि यद् वर्तते तत् हरि-पद-रूपं लाञ्छनम् इति अनादेः कालाद् व्यवहृतम् आसीद् इति निस्संशयम् इतो जानीमः । तद्-आकारश् चेत्थम् -- 
 
-![](images/pundrah04.png)
+![](images/pundrah_vaDakalai.png)
 
 तस्मात् हरि-पादाकृतिम् इति पुण्ड्राकारे उपदिश्यमाने एक-पादाकार एव आधार-रहितः पुण्ड्रस्य आकारो ऽभिमत इति प्राज्ञैर् अवगन्तव्यम् ।
 
@@ -2275,3 +2286,90 @@ Source: [TW](https://archive.org/details/Vaishvadeva/sampradAya-pradIpaH_DTSwamy
 
 3 कृष्ण-राज-वोडयार् । राजा शासनम् १७१४ - १७३२ 
 अयं महा-राजः तिरुपति-क्षेत्र-वासिनं बृहत्-पर-काल-स्वामिनं मैसूर् -राज्यम् आनाय्य आश्रयति स्म । 
+
+# Appendix - +Dyugangā द्युगङ्गा
+
+## Goals ध्येयानि
+Dyugangā is a work group dedicated to the promotion of ever-victorious Hindu ideals and arts. It's current focus is in presenting important texts for easy study. Long term goal (https://rebrand.ly/dg-archive) is to save texts to last for millennia into the coming post-electronic/ industrial age.
+
+The texts may be presented as 
+
+- audio files (eg: [MahAbhArata audio book project](https://sanskrit.github.io/groups/dyuganga/projects/audio/mbh-audio/)[^lnk_3]), 
+- as web pages (eg. [Apastamba-gRhya-sUtra](https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-TIkAH/)[^lnk_4], [Apastamba-dharma-sUtra](https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/sarva-prastutiH/)[^lnk_5], [EkAgnikANDa commentary](https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarva-prastutiH/)[^lnk_6], [manu-smRti](https://vishvasa.github.io/kalpAntaram/smRtiH/manuH/sarva-prastutiH/05/)[^lnk_7], [raghuvaMsha](https://vishvasa.github.io/kAvyam/laxyam/padyam/kAlidAsaH/raghuvaMsham/sarva-prastutiH/01/)[^lnk_8], more [kalpa-texts](https://sanskrit.github.io/groups/dyuganga//projects/text/proofreading/kalpa-texts/)[^lnk_9], [tattva-texts](https://sanskrit.github.io/groups/dyuganga//projects/text/proofreading/tattva-texts/)[^lnk_10], [universal subhAShita DB](https://subhashita.github.io/saMskRtam/padyam/random/)[^lnk_11]), 
+- as dictionaries (eg: [stardict](https://sanskrit-coders.github.io/dictionaries/offline/stardict)[^lnk_12])
+- ebooks distributed on various platforms - (eg: [vishvasa.github.io/book-pub](https://vishvasa.github.io/book-pub)[^lnk_13], amazon, google play - [SVK](https://play.google.com/store/books/series?id=EeyGHAAAABCW8M)[^lnk_14] [SVT](https://play.google.com/store/books/series?id=deyGHAAAABDy8M)[^lnk_15] [का](https://play.google.com/store/books/series?id=EuyGHAAAABCV8M)[^lnk_16]). Formats include md, pdf (A4, A5), epub, azw3, html, etc. 
+
+We distribute these for free, and under a CC BY 4.0 license. (Platforms may levy their fees.) You may subscribe to mail-streams for past and future announcements ([dg](https://groups.google.com/g/dyuganga)[^lnk_17], [hv](https://groups.google.com/g/hindu-vidya/)[^lnk_18], [san](https://groups.google.com/g/samskrita)[^lnk_19]). 
+
+The choice of material heavily depends on the special interests of its current lead (vedas, kalpa, purANa-s).
+
+### संस्कृतानुवादः
+द्युगङ्गा नाम कार्यसंस्था - अजेयानां भारतीयपुरुषार्थपरिकल्पनानाञ्च, हिन्दुककलानाञ्च प्रसारणाय वर्तते।  
+तदीयस् स्थूलोद्देशोऽधुना प्रमुखग्रन्थानाम् अध्ययनसौकर्याय प्रस्तुतिः। ततो ग्रन्थ-सङ्कलन-केन्द्रम् इति वक्तुम् अलम्। दूरोद्देशस् तु (https://rebrand.ly/dg-archive) आधुनिक-शिला-तैल-युगात् परम् अपि सहस्राधिक-वर्षाणि यावद् ग्रन्थ-रक्षा।
+
+ग्रन्थानाम् प्रस्तुतिर् ध्वनिसञ्चिकाभिस् स्यात् (यथा [महाभारतपारायणप्रसारणे](https://sanskrit.github.io/groups/dyuganga/projects/audio/mbh-audio/)[^lnk_20]), जाल-क्षेत्र-पृष्ठैर् वा (यथा [विश्वासस्य मन्त्रटिप्पनीषु](https://vishvasa.github.io/vedAH_sAma/paravastu-saama/devaH/agniH/mahAvaishvAnara-vratam/)[^lnk_21], [एकाग्निकाण्डटीका](https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarva-prastutiH/1_01a/)[^lnk_22]), शब्द-कोशैर् वाऽपि ([stardict](https://sanskrit-coders.github.io/dictionaries/offline/stardict)[^lnk_23])। इमे ऽस्मत्-पक्षतो मुक्त-रीत्या प्रसार्यन्ते। सद्यश्च ग्रन्थाः संस्थाग्रण्या रुचिविशेषम् अनुसृत्य चिताः - वेदाः, इतिहास-पुराणानि, कल्प-वेदाङ्ग-ग्रन्थाश् चेति।
+
+### Contribution, contact
+अस्मत्-सम्पर्कः - @gmail - vishvas.vasuki, ९५९१२ ६८५०६ (http://rebrand.ly/dyuganga)। Serious volunteering, donations and sponsorship are welcome  - they help offset operating costs (eg. worker payments, book distribution) and plan further projects. Project-specific sponsorship opportunities are occasionally advertised on our social media accounts and on certain mailing lists.
+
+## वन्दनीय-वन्दना
+(अनेनोद्यमेन नैषां महतां साक्षात् सम्बन्ध ऊह्यः ।)
+
+<div class="js_include" includetitle="false" newlevelforh1="5" unfilled="" url="/rAmAnujIyam/vyakti-shlokAdi/paLHaveri-laxmI-nRsiMhaH.md"> 
+
+इञ्जिमेडु-यति-सिंह-**रक्षितो**  
+राजगोप--बुध-गोप-**चारितः**।  
+सिंह-लक्ष्म-नर-नाम-भाग् **बभौ**  
+दिव्य-सूक्ति-वन-मार्ग-**नायकः**॥
+
+यद्-आचार-स्वभावाभ्यां  
+"ज्ञेयम् अस्त्य् अत्र वैष्णवे"।  
+इति निष्कर्ष-जिज्ञासे,  
+**नौमि** तं श्री-नृसिंहकम्॥
+</div>
+
+[^lnk_1]: https://archive.org/details/Vaishvadeva/sampradAya-pradIpaH_DTSwamy/page/n1/mode/2up
+
+[^lnk_2]: https://vishvAsa.github.io/purANam_vaiShNavam/history/yadu-giriH_melukoTe/records/
+
+[^lnk_3]: https://sanskrit.github.io/groups/dyuganga/projects/audio/mbh-audio/
+
+[^lnk_4]: https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-TIkAH/
+
+[^lnk_5]: https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/sarva-prastutiH/
+
+[^lnk_6]: https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarva-prastutiH/
+
+[^lnk_7]: https://vishvasa.github.io/kalpAntaram/smRtiH/manuH/sarva-prastutiH/05/
+
+[^lnk_8]: https://vishvasa.github.io/kAvyam/laxyam/padyam/kAlidAsaH/raghuvaMsham/sarva-prastutiH/01/
+
+[^lnk_9]: https://sanskrit.github.io/groups/dyuganga//projects/text/proofreading/kalpa-texts/
+
+[^lnk_10]: https://sanskrit.github.io/groups/dyuganga//projects/text/proofreading/tattva-texts/
+
+[^lnk_11]: https://subhashita.github.io/saMskRtam/padyam/random/
+
+[^lnk_12]: https://sanskrit-coders.github.io/dictionaries/offline/stardict
+
+[^lnk_13]: https://vishvasa.github.io/book-pub
+
+[^lnk_14]: https://play.google.com/store/books/series?id=EeyGHAAAABCW8M
+
+[^lnk_15]: https://play.google.com/store/books/series?id=deyGHAAAABDy8M
+
+[^lnk_16]: https://play.google.com/store/books/series?id=EuyGHAAAABCV8M
+
+[^lnk_17]: https://groups.google.com/g/dyuganga
+
+[^lnk_18]: https://groups.google.com/g/hindu-vidya/
+
+[^lnk_19]: https://groups.google.com/g/samskrita
+
+[^lnk_20]: https://sanskrit.github.io/groups/dyuganga/projects/audio/mbh-audio/
+
+[^lnk_21]: https://vishvasa.github.io/vedAH_sAma/paravastu-saama/devaH/agniH/mahAvaishvAnara-vratam/
+
+[^lnk_22]: https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarva-prastutiH/1_01a/
+
+[^lnk_23]: https://sanskrit-coders.github.io/dictionaries/offline/stardict
