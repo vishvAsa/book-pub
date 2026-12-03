@@ -12,6 +12,7 @@ import urllib.parse
 
 MANIFEST_FILE = Path("books_manifest.json")
 MAIN_SITE_URL = "https://vishvasa.github.io/"
+BOOK_PUB_BASE_URL = "https://vishvasa.github.io/book-pub/"
 
 COMMON_CSS = """
   :root {
@@ -365,6 +366,24 @@ def write_root_tree_index(manifest: dict[str, dict]) -> None:
   Path("index.html").write_text(page, encoding="utf-8")
 
 
+def write_sitemap_and_robots(dirs: list[str]) -> None:
+  urls = [BOOK_PUB_BASE_URL] + [
+    f"{BOOK_PUB_BASE_URL}{urllib.parse.quote(d, safe='/')}/" for d in dirs if d
+  ]
+  lines = [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+  ]
+  for url in urls:
+    lines.append(f"  <url><loc>{html.escape(url)}</loc></url>")
+  lines.append("</urlset>\n")
+  Path("sitemap.xml").write_text("\n".join(lines), encoding="utf-8")
+  Path("robots.txt").write_text(
+    f"User-agent: *\nAllow: /\nSitemap: {BOOK_PUB_BASE_URL}sitemap.xml\n",
+    encoding="utf-8",
+  )
+
+
 def build_manifest_indices(manifest: dict[str, dict]) -> None:
   dir_files: dict[str, list[tuple[str, dict]]] = defaultdict(list)
   dir_subdirs: dict[str, set[str]] = defaultdict(set)
@@ -383,6 +402,7 @@ def build_manifest_indices(manifest: dict[str, dict]) -> None:
 
   # Subdirectories keep clean per-folder index.html pages so direct folder URLs keep working.
   all_dirs = (set(dir_files.keys()) | set(dir_subdirs.keys())) - {""}
+  write_sitemap_and_robots(sorted(all_dirs))
   for d in sorted(all_dirs):
     dir_path = Path(d)
     dir_path.mkdir(parents=True, exist_ok=True)
