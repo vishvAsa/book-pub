@@ -1363,87 +1363,171 @@
   },
   "vedAH_yajuH/ApastambaH/ekAgnikANDam-en/ekAgnikANDam-en.epub": {
     "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam-en__ekAgnikANDam-en.epub",
-    "size": 1436662,
-    "sha256": "29620fa100c6d91096c27f86d08909c29d5764a5a9a2bc0853e164034a83fab9",
+    "size": 1436660,
+    "sha256": "ce5d3b45b71a9f56c1e8ac4f4337701c5c24f35e31c3648141f66a436850306c",
     "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam-en__ekAgnikANDam-en.epub"
   },
   "vedAH_yajuH/ApastambaH/ekAgnikANDam-en/ekAgnikANDam-en_a4.pdf": {
     "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam-en__ekAgnikANDam-en_a4.pdf",
-    "size": 2845597,
-    "sha256": "ee644ecb52ef782aec071d9d463fa4aa65eff6c4d66df2112fff5bdbed9fd574",
+    "size": 2845304,
+    "sha256": "75a9c32a7ccf0ebc51abb2e74e9a797943dd8d9835ff284471df4ffd81dd85d8",
     "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam-en__ekAgnikANDam-en_a4.pdf"
   },
   "vedAH_yajuH/ApastambaH/ekAgnikANDam-en/ekAgnikANDam-en_a4_online.pdf": {
     "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam-en__ekAgnikANDam-en_a4_online.pdf",
-    "size": 3080118,
-    "sha256": "f2faa8271aaf5cb532a63fc9c34a410bfe1cdf229635cd84859bf195df8c272e",
+    "size": 3079497,
+    "sha256": "dae0c41728bb3a19e7a5a3aa06e1e59036a356d3b0582732aa79242afa69210a",
     "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam-en__ekAgnikANDam-en_a4_online.pdf"
   },
   "vedAH_yajuH/ApastambaH/ekAgnikANDam-en/ekAgnikANDam-en_a5.pdf": {
     "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam-en__ekAgnikANDam-en_a5.pdf",
-    "size": 3344134,
-    "sha256": "23d815d96581706f672e73ceb9fa7e326c8d5459fcf7e03cf2452556a5ffd45b",
+    "size": 3343387,
+    "sha256": "7bce3e076ed50c68935015c4c66f42da8d214451de781d7274fe7b65b949941c",
     "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam-en__ekAgnikANDam-en_a5.pdf"
   },
   "vedAH_yajuH/ApastambaH/ekAgnikANDam-en/ekAgnikANDam-en_min.epub": {
     "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam-en__ekAgnikANDam-en_min.epub",
-    "size": 206332,
-    "sha256": "30696322feb955b0816ae4517c750a4c07c50e6ace27493b6d0bb2c5614d4296",
+    "size": 206560,
+    "sha256": "cae5dfa178246b2a7ff6a68f9eff23f58c7a2d8c2160133c28f141079e9ca3f4",
     "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam-en__ekAgnikANDam-en_min.epub"
   },
   "vedAH_yajuH/ApastambaH/ekAgnikANDam-en/ekAgnikANDam-en_min_notoc.epub": {
     "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam-en__ekAgnikANDam-en_min_notoc.epub",
-    "size": 206302,
-    "sha256": "a2d71c92b0a4f2eefd95ec2e1a7673b3ec5c24670cb8374ab969b1c1d4218924",
+    "size": 206529,
+    "sha256": "8bbcd287ba71983868ccdf63c309a4b58c030c95caf524213aab0a94791dc06a",
     "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam-en__ekAgnikANDam-en_min_notoc.epub"
   },
   "vedAH_yajuH/ApastambaH/ekAgnikANDam-en/ekAgnikANDam-en_min_notoc_2cols.epub": {
     "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam-en__ekAgnikANDam-en_min_notoc_2cols.epub",
-    "size": 206300,
-    "sha256": "fedc918dc1e549edd13cfdcb75168d39acfde9915534ef42be262a2baa061104",
+    "size": 206532,
+    "sha256": "4a95b00c5cd00a6ee132d221838af2d124a0185efe7b65f1609e7d272abd4d0f",
     "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam-en__ekAgnikANDam-en_min_notoc_2cols.epub"
   },
   "vedAH_yajuH/ApastambaH/ekAgnikANDam-en/iso/ekAgnikANDam-en.epub": {
     "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam-en__iso__ekAgnikANDam-en.epub",
-    "size": 1293517,
-    "sha256": "8e21c5d6f0ffeb0e2d9f82f72547fc8181666aba8406ca87ae342f547f28ead4",
+    "size": 1293516,
+    "sha256": "96f82ffb28401059bcf0143d3631914d5e3570127cf2421345420ee2e0f52298",
     "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam-en__iso__ekAgnikANDam-en.epub"
   },
   "vedAH_yajuH/ApastambaH/ekAgnikANDam-en/iso/ekAgnikANDam-en_a4.pdf": {
     "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam-en__iso__ekAgnikANDam-en_a4.pdf",
-    "size": 2209936,
-    "sha256": "8710f97a669acad1fa8d4de10bd61847778ef160e0639f7458774941874443ed",
+    "size": 1994436,
+    "sha256": "17e257969ea84dd035a9bea653dff9958ea83f5a9f2c2d333651e773ae47066b",
     "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam-en__iso__ekAgnikANDam-en_a4.pdf"
   },
   "vedAH_yajuH/ApastambaH/ekAgnikANDam-en/iso/ekAgnikANDam-en_a4_online.pdf": {
     "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam-en__iso__ekAgnikANDam-en_a4_online.pdf",
-    "size": 2438517,
-    "sha256": "23b9fe32bb1a1dae553e5c28da2015fff4e55c94e770126f6236c9ec3ba2bd67",
+    "size": 2222898,
+    "sha256": "085119ccfe419992f6eb226f4ab01e56f43f664478ed2726d5a31c086c156573",
     "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam-en__iso__ekAgnikANDam-en_a4_online.pdf"
   },
   "vedAH_yajuH/ApastambaH/ekAgnikANDam-en/iso/ekAgnikANDam-en_a5.pdf": {
     "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam-en__iso__ekAgnikANDam-en_a5.pdf",
-    "size": 2731126,
-    "sha256": "31fc1f5b9053227d42090fc1c676d315a0e1bd2dec29af1c55fe67ac68924795",
+    "size": 2501217,
+    "sha256": "ed04fc72e574716e14b4763fb69e4ccf01e0565d1f0f2def675d747db0ec9425",
     "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam-en__iso__ekAgnikANDam-en_a5.pdf"
   },
   "vedAH_yajuH/ApastambaH/ekAgnikANDam-en/iso/ekAgnikANDam-en_min.epub": {
     "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam-en__iso__ekAgnikANDam-en_min.epub",
-    "size": 190161,
-    "sha256": "1a632c14fbef74602995fc5e52a1812785ee3fc46495ac02ca416a8962fe3e5e",
+    "size": 190448,
+    "sha256": "bab1331e8d3e51e8769b985a759ba5cb47172f6229628a86d6e9cd03ce2f6873",
     "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam-en__iso__ekAgnikANDam-en_min.epub"
   },
   "vedAH_yajuH/ApastambaH/ekAgnikANDam-en/iso/ekAgnikANDam-en_min_notoc.epub": {
     "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam-en__iso__ekAgnikANDam-en_min_notoc.epub",
-    "size": 190129,
-    "sha256": "82bfd19c8d8ede9548e8a78a50e1db8ea7caf511a0c780d5f80abecfb54bc294",
+    "size": 190412,
+    "sha256": "30dfb5dd71de3350ae6e16b6fc91d5441aaaac3a275cd7263f9c67b69d3ccc41",
     "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam-en__iso__ekAgnikANDam-en_min_notoc.epub"
   },
   "vedAH_yajuH/ApastambaH/ekAgnikANDam-en/iso/ekAgnikANDam-en_min_notoc_2cols.epub": {
     "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam-en__iso__ekAgnikANDam-en_min_notoc_2cols.epub",
-    "size": 190132,
-    "sha256": "9d66f9ec36259087aeef452a73dd6325e7bbbfa6f0c0dd7731c491c8c2b30c91",
+    "size": 190414,
+    "sha256": "bb3a5514bfac536bf2aee751686577fee1474bccbbbf302e43e4d861dd57028c",
     "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam-en__iso__ekAgnikANDam-en_min_notoc_2cols.epub"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam/ekAgnikANDam.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam__ekAgnikANDam.epub",
+    "size": 1436631,
+    "sha256": "c91a6f8c8b02fbd25807c2b06d8d812697ee14b5220194352e017983ad617d0f",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam__ekAgnikANDam.epub"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam/ekAgnikANDam_a4.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam__ekAgnikANDam_a4.pdf",
+    "size": 2164312,
+    "sha256": "30e17ba28b4959ae1b558b8e935febab8b9f979141c5e591b39b3bc3f2d73414",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam__ekAgnikANDam_a4.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam/ekAgnikANDam_a4_online.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam__ekAgnikANDam_a4_online.pdf",
+    "size": 2284910,
+    "sha256": "1c96f989fc04cd0fac6aabd361127bbb6b6af83283e7e7510c76041907d7316e",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam__ekAgnikANDam_a4_online.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam/ekAgnikANDam_a5.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam__ekAgnikANDam_a5.pdf",
+    "size": 2395524,
+    "sha256": "92130a7c793814ce23ce6d869dc59c74b6485a87e1b8c9d27796474a0932d69b",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam__ekAgnikANDam_a5.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam/ekAgnikANDam_min.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam__ekAgnikANDam_min.epub",
+    "size": 133116,
+    "sha256": "7a0c863b167b1c908625e9b4aff03f06f7db03da98e2f5819911c18c98cde107",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam__ekAgnikANDam_min.epub"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam/ekAgnikANDam_min_notoc.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam__ekAgnikANDam_min_notoc.epub",
+    "size": 133093,
+    "sha256": "609c394789d00e2ff6df6d4dbb72ac199d6cb88ad65cad37da6175db79182342",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam__ekAgnikANDam_min_notoc.epub"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam/ekAgnikANDam_min_notoc_2cols.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam__ekAgnikANDam_min_notoc_2cols.epub",
+    "size": 133090,
+    "sha256": "f39871d845181131669868269998dcd9d36ce2ffbcad4a003fc225372d0a1f25",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam__ekAgnikANDam_min_notoc_2cols.epub"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam/iso/ekAgnikANDam.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam__iso__ekAgnikANDam.epub",
+    "size": 1293488,
+    "sha256": "de68b5435f555751de45a2f0826d2f4dc65e230166c5a73cdd4cdb0cc43783a2",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam__iso__ekAgnikANDam.epub"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam/iso/ekAgnikANDam_a4.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam__iso__ekAgnikANDam_a4.pdf",
+    "size": 1492225,
+    "sha256": "f12619e9e71a541b12e5c300ec15d843b5fc3ecd4c63ea1178032c63b2d58636",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam__iso__ekAgnikANDam_a4.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam/iso/ekAgnikANDam_a4_online.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam__iso__ekAgnikANDam_a4_online.pdf",
+    "size": 1587264,
+    "sha256": "457d01822fc4cc8d0b5c0bd3f03a5130f1a54870b452c7922a1ad90619b886fa",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam__iso__ekAgnikANDam_a4_online.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam/iso/ekAgnikANDam_a5.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam__iso__ekAgnikANDam_a5.pdf",
+    "size": 1726991,
+    "sha256": "f885da9fd5381815f857c6773a5e9247a05b9d87bca580026d8e8505538b2884",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam__iso__ekAgnikANDam_a5.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam/iso/ekAgnikANDam_min.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam__iso__ekAgnikANDam_min.epub",
+    "size": 120634,
+    "sha256": "837fc9a9b41f24360fc2ed4135e6192cdd75f86ab2c85b954c63678953537e11",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam__iso__ekAgnikANDam_min.epub"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam/iso/ekAgnikANDam_min_notoc.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam__iso__ekAgnikANDam_min_notoc.epub",
+    "size": 120605,
+    "sha256": "c398c3d16e45fe1c57c05dc2635a498d52466cc26b0e6a243ae5e16d8bc44849",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam__iso__ekAgnikANDam_min_notoc.epub"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam/iso/ekAgnikANDam_min_notoc_2cols.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam__iso__ekAgnikANDam_min_notoc_2cols.epub",
+    "size": 120602,
+    "sha256": "1169ca64fd54daade35bcc4f48a0f907278b5f4ada9a7ee1f708fd559927a3ed",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam__iso__ekAgnikANDam_min_notoc_2cols.epub"
   },
   "vedAH_yajuH/ApastambaH/gRhyam-en/gRhyam-en.azw3": {
     "asset_name": "vedAH_yajuH__ApastambaH__gRhyam-en__gRhyam-en.azw3",
