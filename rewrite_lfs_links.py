@@ -1,47 +1,116 @@
-import os
-import re
+#!/usr/bin/env python3
+"""Generate/update directory index.html pages with GitHub Release links from books_manifest.json."""
+
+from __future__ import annotations
+
+from collections import defaultdict
+import html
+import json
 from pathlib import Path
+import re
+import urllib.parse
 
-# Get environment variables provided by GitHub Actions
-repo = os.getenv('GITHUB_REPOSITORY', 'vishvasa/book-pub')
-branch = os.getenv('GITHUB_REF_NAME', 'master')
+MANIFEST_FILE = Path("books_manifest.json")
+SKIP_DIRS = {".git", ".github", "__pycache__", "build_github"}
 
-# Define base URLs
-PREVIEW_BASE = f"https://github.com/{repo}/blob/{branch}"
-DIRECT_BASE = f"https://media.githubusercontent.com/media/{repo}/{branch}"
 
-# Regex to find: <a href="./filename.pdf">filename.pdf</a>
-# Group 1: the filename/path. Group 2: the display text.
-LINK_PATTERN = re.compile(r'<a href="\./([^" ]*\.pdf)">([^<]*)</a>')
+def format_size(num_bytes: int) -> str:
+  for unit in ("B", "KB", "MB", "GB"):
+    if num_bytes < 1024 or unit == "GB":
+      return f"{num_bytes:.1f} {unit}" if unit != "B" else f"{num_bytes} B"
+    num_bytes /= 1024
+  return f"{num_bytes:.1f} GB"
 
-def process_file(file_path):
-  # Calculate the folder path relative to the root
-  # e.g., if file is './vedAH/index.html', dir_prefix is 'vedAH/'
-  relative_dir = file_path.parent.relative_to('.')
-  dir_prefix = "" if str(relative_dir) == "." else f"{relative_dir}/"
 
-  print(f"Processing: {file_path} (Prefix: {dir_prefix})")
+def render_entry_html(filename: str, entry: dict) -> str:
+  esc_name = html.escape(filename)
+  dl_url = html.escape(entry["download_url"])
+  size_str = format_size(int(entry.get("size", 0)))
+  if filename.lower().endswith(".pdf"):
+    viewer_url = html.escape(
+      f"https://docs.google.com/viewer?url={urllib.parse.quote(entry['download_url'], safe='')}"
+    )
+    return (
+      f'<li>{esc_name} ({size_str}): '
+      f'[<a href="{viewer_url}">Preview</a>] '
+      f'[<a href="{dl_url}">Download</a>]</li>'
+    )
+  return f'<li>{esc_name} ({size_str}): [<a href="{dl_url}">Download</a>]</li>'
 
-  with open(file_path, 'r', encoding='utf-8') as f:
-    content = f.read()
 
-  def replace_link(match):
-    file_name = match.group(1)
-    display_text = match.group(2)
+def build_manifest_indices(manifest: dict[str, dict]) -> None:
+  dir_files: dict[str, list[tuple[str, dict]]] = defaultdict(list)
+  dir_subdirs: dict[str, set[str]] = defaultdict(set)
 
-    preview_url = f"{PREVIEW_BASE}/{dir_prefix}{file_name}"
-    download_url = f"{DIRECT_BASE}/{dir_prefix}{file_name}"
+  for rel_path, entry in sorted(manifest.items()):
+    parts = rel_path.split("/")
+    parent = "/".join(parts[:-1])
+    dir_files[parent].append((parts[-1], entry))
+    for i in range(len(parts) - 1):
+      anc = "/".join(parts[:i])
+      child = parts[i]
+      dir_subdirs[anc].add(child)
 
-    return (f'{display_text}: '
-            f'[<a href="{preview_url}">Preview</a>] '
-            f'[<a href="{download_url}">Download</a>]')
+  all_dirs = set(dir_files.keys()) | set(dir_subdirs.keys())
+  for d in sorted(all_dirs):
+    dir_path = Path(".") if d == "" else Path(d)
+    dir_path.mkdir(parents=True, exist_ok=True)
+    index_path = dir_path / "index.html"
 
-  new_content = LINK_PATTERN.sub(replace_link, content)
+    subdirs = sorted(dir_subdirs.get(d, set()))
+    files = sorted(dir_files.get(d, []), key=lambda x: x[0])
 
-  with open(file_path, 'w', encoding='utf-8') as f:
-    f.write(new_content)
+    # Collect existing non-ebook links from gacts/directory-listing if index.html already exists.
+    existing_other_items: list[str] = []
+    if index_path.exists():
+      raw = index_path.read_text(encoding="utf-8", errors="replace")
+      for m in re.finditer(r'<a href="\./([^"]+)">([^<]+)</a>', raw):
+        href, text = m.group(1), m.group(2)
+        if href.endswith("/") or href == "../":
+          continue
+        if href == "books_manifest.json" or href.endswith(".py"):
+          continue
+        if any(href == fn for fn, _ in files):
+          continue
+        existing_other_items.append(
+          f'<li><a href="./{html.escape(href)}">{html.escape(text)}</a></li>'
+        )
+
+    title = "/" if d == "" else f"/{d}/"
+    items_html: list[str] = []
+    if d != "":
+      items_html.append('<li><a href="../">../</a></li>')
+    for sd in subdirs:
+      items_html.append(
+        f'<li><a href="./{html.escape(sd)}/">{html.escape(sd)}/</a></li>'
+      )
+    for fn, entry in files:
+      items_html.append(render_entry_html(fn, entry))
+    items_html.extend(existing_other_items)
+
+    page = (
+      "<!DOCTYPE html>\n"
+      "<html>\n<head>\n"
+      '  <meta charset="utf-8">\n'
+      f"  <title>book-pub {html.escape(title)}</title>\n"
+      "  <style>body{font-family:sans-serif;max-width:960px;margin:2rem auto;padding:0 1rem;line-height:1.6}li{margin:.25rem 0}</style>\n"
+      "</head>\n<body>\n"
+      f"  <h1>book-pub: {html.escape(title)}</h1>\n"
+      "  <ul>\n"
+      + "\n".join(f"    {item}" for item in items_html)
+      + "\n  </ul>\n</body>\n</html>\n"
+    )
+    index_path.write_text(page, encoding="utf-8")
+
+
+def main() -> None:
+  if not MANIFEST_FILE.exists():
+    print("No books_manifest.json found; nothing to rewrite.")
+    return
+  manifest = json.loads(MANIFEST_FILE.read_text(encoding="utf-8"))
+  build_manifest_indices(manifest)
+  print(f"Generated release index pages for {len(manifest)} manifest entries.")
+
 
 if __name__ == "__main__":
-  # Recursively find all index.html files
-  for path in Path('.').rglob('index.html'):
-    process_file(path)
+  main()

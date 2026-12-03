@@ -12,29 +12,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with:
-          lfs: false
-          # Avoid this error - This repository exceeded its LFS budget. The account responsible for the budget should increase it to restore access.
-
-#      - name: Pull Git LFS files
-#        run: git lfs pull
-      - name: Disable Git LFS
-        run: rm .gitattributes
 
       - uses: gacts/directory-listing@v1
         with:
           target: ./
-          # target: .
-          # ignore: |
-          #   build/**
-          #   **/index.html
-          #   node_modules/**,**/*.log
-          # show-hidden: true
-          # overwrite: true
-      - name: Run Python Link Rewriter
-        env:
-          GITHUB_REPOSITORY: ${{ github.repository }}
-          GITHUB_REF_NAME: ${{ github.ref_name }}
+
+      - name: Generate Release Index Links
         run: python rewrite_lfs_links.py
 
       - uses: peaceiris/actions-gh-pages@v4
