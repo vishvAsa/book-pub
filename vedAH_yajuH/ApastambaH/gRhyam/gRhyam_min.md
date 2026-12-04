@@ -4,22 +4,20 @@ author = "ApastambaH"
 +++
 
 
-मूलम् [अत्र](https://archive.org/details/APASTHAMBAGRUHYASUTRAMSUDARSHANAHARADATHA/APASTHAMBA%20GRUHYASUTRAM%20%28SUDARSHANA%2CHARADATHA%29?view=theater#page/n5/mode/2up)[^lnk_1] ।
+मूलम् [अत्र](https://archive.org/details/APASTHAMBAGRUHYASUTRAMSUDARSHANAHARADATHA/APASTHAMBA%20GRUHYASUTRAM%20%28SUDARSHANA%2CHARADATHA%29?view=theater#page/n5/mode/2up) [#lnk_1] ।
 # ०१ सामान्यपरिभाषाः
 
 ## ०१ ०१ अथ कर्माण्य्
 
+**वि॰प्र॰ - ०१.०१**—
 अथ कर्माण्य् आचाराद् यानि गृह्यन्ते।
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+1. [#1]  Now (follow) the ceremonies (the knowledge of) which is derived from practice (and not from the Śruti).
 
-1. [f1]  Now (follow) the ceremonies (the knowledge of) which is derived from practice (and not from the Śruti).
+- #1 :   1, 1-11. The Paribhāṣās for the Pākayajñas.
 
-[f1]:  1, 1-11. The Paribhāṣās for the Pākayajñas.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 नमो रुद्राय यद्गृह्यमापस्तम्बेन निर्मितम् ।
 क्रियते हरदत्तेन तस्य वृत्तिरनाकुला ॥
 द्विप्रकाराणि कर्माणि–श्रुतिलक्षणानि आचारलक्षणानि च ।
@@ -29,10 +27,8 @@ author = "ApastambaH"
 तेन उदगयनादिनियमः -"सर्वत्र स्वयं प्रज्वलितेऽग्नाव्"(आप.गृ.८-५.) इत्येवमादीनि च गार्ह्येष्वेव कर्मसु भवन्ति, न श्रौतेषु ।
 अत्राथशब्देन श्रौतोपदेशानन्तरं स्मार्तोपदेशं करिष्यामीति वदन् तदपेक्षामस्य दर्शयति ।
 तत्र याः परिभाषाः "स त्रयाणां वर्णानां"(आप.परि १-२.) "मन्त्रान्तैः कर्मादीन् सन्निपातयेत्"(आप.परि.२-१.)"रौद्र, राक्षस"(आप.परि. २-९.) "तदिदं सर्वप्रायश्चित्त"मित्येवमाद्यास्ता इहापि भवन्ति (इदंकार्याणि) ॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 यो वर्णैरिज्यते नित्यैः कर्मभिश्चोदितैर्निजैः ।
 तेभ्योऽ(१) पवर्गदो यश्च तं नमाम्यद्वयं हरिम्(२) ॥१॥
 आपस्तम्बमुनिं वन्दे मन्दधीहितकाम्यया ।
@@ -73,28 +69,21 @@ author = "ApastambaH"
 एतच्च(३) समानोपदेशातिदेशयोरभावात् ॥
 केचित् — कर्माणीत्येतद्गृह्ये वक्ष्यमाणान्यस्मच्चरणार्थान्येव, न  तु धर्मशब्दाधिकृतधर्मशास्त्रोक्तवत्सर्वार्थानि ।
 तथा श्रौतानन्तरं गार्ह्याधिकारः श्रौतोक्तसार्वत्रिकधर्मामामिह प्राप्त्यर्थ इति ॥
-</details>
-
-अथ कर्माण्य् आचाराद् यानि गृह्यन्ते।
 
 ## ०१ ०२ उदगयन-पूर्वपक्षाहः-पुण्याहेषु
 
+**वि॰प्र॰ - ०१.०२**—
 उदगयन-पूर्वपक्षाहः-पुण्याहेषु कार्याणि।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 2. They should be performed during the northern course of the sun, on days of the first fortnight (of the month), on auspicious days,
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 उदगयनादिविधानं दक्षिणायनादिप्रतिषेधार्थम् ।
 समुच्चयश् चोदगयनादीनां न विकल्पः ।
 **पुण्याहाः** देवनक्षत्राणि ज्योतिश्शास्त्रे प्रसिद्धानि यमनक्षत्राणि च तद्-विहितानि ।
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 उदगयनादयः प्रसिद्धाः ।
 पुण्याहास् त्व् अह्नो नवधा विभक्तस्यायुजो भागाः–प्रातस्सङ्गव(१) मध्याह्नापराह्णसांयशब्दवाच्याः पुण्यनक्षत्रापरपर्यायाः पञ्च ।
 "समानस्याह्नः पञ्च पुण्यानि नक्षत्राणि" (तै. ब्रा.१-५-३) 'मित्रस्य सङ्गवः ।
@@ -118,96 +107,70 @@ author = "ApastambaH"
 तथा अपरपक्षेऽप्यापञ्चम्याः ज्योतिश्-शास्त्राद् एव शिष्टाः कर्माणि आचरन्ति। तथैव ज्योतिश्-शास्त्राद् अन्न-प्राशन(३)-गृहनिर्माण-प्रवेशान् रात्राव् अप्याचरन्ति । तथैव यदा पुण्याहाः ज्यौतिषोक्त-दोषोपहताः तदा अश्लीलेष्व् अपि  तदुक्त-गुण-युक्तेषु(४) अविगानेन कर्माण्य् आचरन्ति ।
 
 ज्योतिश्शास्त्रम् अपि (१) वेदाङ्गत्वाद् अगृह्यमाण-कारणत्वात्, शिष्ट-परिगृहीतत्वाच् च कल्पसूत्रादिवद् आदरणीयम् एव । निर्णये तु शिष्टाः प्रमाणं सर्वत्र ॥
-</details>
-
-उदगयन-पूर्वपक्षाहः-पुण्याहेषु कार्याणि।
 
 ## ०१ ०३ यज्ञोपवीतिना कार्याणि
 
+**वि॰प्र॰ - ०१.०३**—
 +++(देवकर्मसु)+++ यज्ञोपवीतिना ।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 3. With the sacrificial cord suspended over (the sacrificer's) left shoulder.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 कार्याणि इत्यनुवर्तते ॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 कार्याणीति सम्बन्धः ।
 ननु यज्ञोपवीतं पाकयज्ञेषु "प्रागपवर्गाणि" (आप. प.२-५. ) इत्यादिना सिद्धम् ।
 विवाहादिहोमेषु जपादिषु च "होमे जप्यकर्मणि" (आप. ध. १-१-१५.) इत्यादिना ।
 अतोऽत्रैतद्विधिर्व्यर्थः ।
 सत्यम्; यत्राप्राप्ति(२)र्हेमन्तप्रत्यवरोहणादिषु तत्रायं विधिस्सार्थ एव ॥
-</details>
-
-यज्ञोपवीतिना।
 
 ## ०१ ०४ प्रदक्षिणम् प्रदक्षिणम्
 
+**वि॰प्र॰ - ०१.०४**—
 प्रदक्षिणम्।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 4. (The rites should be performed) from left to right.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 प्रदक्षिणं च तानि कर्तव्यानि दक्षिणं पाणिं प्रतिगतं प्रदक्षिणम् ।
 उदाहरणं परिस्तरणादि ।
 ननु–तदिदमुभयमविधेयं, पूर्वमेव श्रौतेषु विहितत्वात् "दैवानी"ति (आप. प. २-१५) तत्रोच्यते, इह मानुषेषु जातकर्मादिष्वप्येतयोः प्रवृत्तिरिष्यते(३)तदर्थमयमारम्भः ।
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 कार्याणीत्येव सम्बन्धः ।
 इदं तु प्रादक्षिण्यं पाकयज्ञेषु तत्कोटिषु च विवाहादिषु परिभाषासिद्धमपि(४)
 तद्व्यतिरिक्तगार्ह्यार्थं विधीयते ।
 "तथापवर्गः" (आप.गृ.१–६.) इति चेत्थमेव ॥
-</details>
-
-प्रदक्षिणम्।
 
 ## ०१ ०५ पुरस्तादुदग्वोपक्रमः अनियमे
 
+**वि॰प्र॰ - ०१.०५**—
 +++(देवकर्मसु)+++ पुरस्तादुदग्वोपक्रमः
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 5. The beginning should be made on the east side or on the north side,
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अनियमे नियमार्थमिदं वचनम् ।
 दक्षिणतः पश्चाद्वोपक्रामो माभूदिति ।
 परिस्तरणाद्येवोदाहरणम् ॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 कार्य इति शेषः ।
 अयं तु सर्वेष्वपि यज्ञायज्ञरूपगार्ह्येष्वप्राप्तत्वाद्विधीयते ॥
-</details>
-
-पुरस्तादुदग्वोपक्रमः।
 
 ## ०१ ०६ तथाऽपवर्गः तेषामपवर्गोऽपि
 
+**वि॰प्र॰ - ०१.०६**—
 तथाऽपवर्गः।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 6. And also the end.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 तेषामपवर्गोऽपि तथा प्रत्येतव्यः ।
 पुरस्तादुदग्वेत्यर्थः ।
 अपवर्गः परिसमाप्तिः ।
@@ -219,95 +182,67 @@ author = "ApastambaH"
 अतो विप्रतिषेधे अपवर्गबलीयस्त्वं यथा स्यादित्ययमारम्भः ।
 अन्यथा प्रदक्षिणपरिभाषया सामान्यपरिभाषा बाध्यते किञ्चिद्दैवानि कर्माणीति तत्र विशेषितम् ।
 अत्र मानुषेषु कर्मादिष्वपि प्राप्त्यर्थोऽपवर्गनियमः ॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 पुरस्तादुदग्वा क्रियापरिसमाप्तिः कार्येत्यर्थः ।
 ननु– "पुरस्तादुदग्वोपक्रमः" इति विधेरेव समन्तपरिषेकादावर्थसिद्धत्वान्नारब्धव्यं तथापवर्गः, इति ।
 न; अनारभ्यमाणेऽस्मिन् सूत्रे प्राचीलेखोत्पवनादेरुदीचीलेखा(१) कुटीकरणादेश्चापवर्गः प्रत्यक् दक्षिणा च स्यात् ।
 अतस्तद्बाधनायेदमारब्धव्यमेव ।
 केचित्—प्राचीनानां लेखानामुदगुपक्रमः, उदीचीनां च प्रागपवर्गः, अग्निपरिस्तरणवदुभयविध्यसम्भवात्(२) इति ॥
-</details>
-
-तथाऽपवर्गः।
 
 ## ०१ ०७ अपरपक्षे पित्र्याणि
 
+**वि॰प्र॰ - ०१.०७**—
 अपरपक्षे पित्र्याणि।
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+7. [#2]  Ceremonies belonging to the Fathers (are performed) in the second fortnight (of the month),
 
-7. [f2]  Ceremonies belonging to the Fathers (are performed) in the second fortnight (of the month),
+- #2 :   7-10. Comp. 7 with 2, 8 with 3, 9 with 4, 10 with 6.
 
-[f2]:  7-10. Comp. 7 with 2, 8 with 3, 9 with 4, 10 with 6.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 +++(सम्पादकटिप्पनी - इदम् सूत्रम् दशमे व्याख्यातम्।)+++
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 +++(सम्पादकटिप्पनी - इदम् सूत्रम् दशमे व्याख्यातम्।)+++
-</details>
-
-अपरपक्षे पित्र्याणि।
 
 ## ०१ ०८ प्राचीनावीतिना
 
+**वि॰प्र॰ - ०१.०८**—
 +++(पित्र्येषु)+++ प्राचीनावीतिना ८
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 8. With the sacrificial cord suspended over the right shoulder,
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 +++(सम्पादकटिप्पनी - इदम् सूत्रम् दशमे व्याख्यातम्।)+++
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 +++(सम्पादकटिप्पनी - इदम् सूत्रम् दशमे व्याख्यातम्।)+++
-</details>
-
-प्राचीनावीतिना।
 
 ## ०१ ०९ प्रसव्यम्
 
+**वि॰प्र॰ - ०१.०९**—
 +++(पित्र्येषु)+++ प्रसव्यम् ९
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 9. From right to left,
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 +++(सम्पादकटिप्पनी - इदम् सूत्रम् दशमे व्याख्यातम्।)+++
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 +++(सम्पादकटिप्पनी - इदम् सूत्रम् दशमे व्याख्यातम्।)+++
-</details>
-
-प्रसव्यम्।
 
 ## ०१ १० दक्षिणतोऽपवर्गः
 
+**वि॰प्र॰ - ०१.१०**—
 दक्षिणतोऽपवर्गः।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 10. Ending in the south.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 पितृदैवत्यकर्माण्यपरपक्षे कार्याणि ।
 "मासिश्राद्धस्यापरपक्षे"(आप.गृ. २१.१.) "या माध्याः पौर्णमास्या उपरिष्टाद्व्यष्टकेति" (आप. गृ.२१-१०.) तत्रापरपक्ष उपदिष्टः ।
 इदं तु नियमनं यानि गयाश्राद्धादीनि देशविशेषेण पात्रविशेषेण काम्यान्युपदिष्टानि अस्माभिश्च परिगृहीतानिपार्वणे क्रान्तादीनीत्यत्र तेष्वपरपक्षप्राप्त्यर्थं च।
@@ -323,10 +258,8 @@ author = "ApastambaH"
 **अपर आह–** "तस्मादभ्याताना वैश्वदेवा"(तै.सं.३-४-५. ) इति दर्शनात् "पितरः पितामहा" इत्यस्यापि पित्र्यत्वादेव प्राचीनावीतस्याप्रसङ्गः इति ।
 तथा "अपरपक्षे पित्र्याणी"त्यस्मिन्नधिकारे (१)अभिहितं प्राचीनावीतमविशेषेण पित्र्ये कर्मणि साङ्गे प्रवर्तते ।
 तेन पित्र्ये आज्यभागान्ते कर्मणि जयादौ च प्राचीनावीतमेव भवति ॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 कार्याणीत्येव ।
 अयं च विधिस्स्वतन्त्रपित्र्योद्देशेन ।
 (२)अङ्गानां तु सहप्रयोज्यानां मुख्यकालत्वेन कालविध्यपेक्षाऽभावात् ।
@@ -397,21 +330,16 @@ author = "ApastambaH"
 अपाकयज्ञनित्यषोडशश्राद्धाद्यर्थो विधिः ॥१०॥
 
 "प्राचीनावीतिना प्रसव्यं दक्षिणतोऽपवर्ग" इति पूर्वसूत्रेण सम्बन्धः ।
-</details>
-
-दक्षिणतोऽपवर्गः।
 
 ## ०१ ११ निमित्तावेक्षाणि नैमित्तिकानि
 
+**वि॰प्र॰ - ०१.११**—
 निमित्तावेक्षाणि नैमित्तिकानि।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 11. Ceremonies occasioned by special occurrences (are performed) according as their occasions demand.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **निमित्तानि** - यानि **नैमित्तिकानि** कर्माणि, तानि निमित्तम् अवेक्ष्य तद् अनन्तरम् एव कर्तव्यानि, न तत्र +उदगयनाद्य्-अपेक्षा ।
 
 "अगारस्थूणाविरोहण" (आप.गृ. २३-९.) इत्य् उदाहरणानि ।  
@@ -419,55 +347,54 @@ author = "ApastambaH"
 
 गृहप्रवेशनं नैमित्तिकमिति केचित् ।  
 नेत्यन्ये ॥११॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **नैमित्तिकान्य्** आग्रयणातिथ्य-सीमन्तादीनि **निमित्तावेक्षाणि** ।  
 **निमित्तानि** व्रीहि-पाकादीन्य् एवानुष्ठाने ऽवेक्षन्ते नोदग्-अयनादीनीत्य् अर्थः ।  
 अत्रापि सम्भवतः पूर्व-पक्षादेर् नापवादः ॥११॥
-</details>
-
-निमित्तावेक्षाणि नैमित्तिकानि।
 
 # ०२ अग्निमुखनिरूपणम्
 
 ## ०१ १२ अग्निमिध्वा
 
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०१.१२" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/01_12_agnimidhvA.md">
+**वि॰प्र॰ - ०१.१२ …{Loading}…**—
 परिस्तरणम् - +++(क्रमो ऽन्यत्रोक्तः।)+++ अग्निमिध्वा प्रागग्रैर्दर्भैरग्निं परिस्तृणाति १२
 
-<details open=><summary>Oldenberg</summary>
+</div>
 
-12. [f3]  Having set the fire in a blaze, he strews eastward-pointed Darbha grass around it,
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/01_12_agnimidhvA.md">
+**Oldenberg**—
+12. [#3]  Having set the fire in a blaze, he strews eastward-pointed Darbha grass around it,
 
-[f3]:  12 seq. Description of the regular form of a Pākayajña.
-</details>
+- #3 :   12 seq. Description of the regular form of a Pākayajña.
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 +++(सम्पादकटिप्पनी - इदं सूत्रम् अग्रिमे व्याख्यातम् ।)+++
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 एवं प्रयोगानुबन्धं कालादिकम् उक्त्त्वा, इदानीं सर्व-गार्ह्य-प्रधान-होमानां साधारण-तन्त्र-नामानं प्राच्योदीच्याङ्ग-समुदायं प्रयोज्य-भेदम् आह– "अग्निमिध्वा"इत्यादि" मन्त्र सन्नामः" (आप.गृ.२–८. ) इत्यन्तेन ।
 
 +++(सम्पादकटिप्पनी - इदं सूत्रम् अग्रिमे व्याख्यातम् ।)+++
-</details>
 
-अग्निमिध्वा प्रागग्रैर्दर्भैरग्निं परिस्तृणाति।
+</div>
+
+<div class="js_include collapsed" newlevelforh1="4" title="मूलम्" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/mUlam/02_agnimukhanirUpaNam/01_12_agnimidhvA.md">
+</div>
 
 ## ०१ १३ प्रागुदगग्रैर्वा उक्ताः
 
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०१.१३" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/01_13_prAgudagagrairvA_uktAH.md">
+**वि॰प्र॰ - ०१.१३ …{Loading}…**—
 प्रागुदगग्रैर्वा।
 
-<details open=><summary>Oldenberg</summary>
+</div>
 
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/01_13_prAgudagagrairvA_uktAH.md">
+**Oldenberg**—
 13. Or eastward-pointed and northward-pointed (grass);
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 उक्ताः पाकयज्ञपरिभाषाः अथ तेषां साधारणतन्त्रं वक्ष्यते– अग्निमिध्वेति ।
 तदग्नेरुपसमाधानमित्युच्यते ।
 एतच्च कर्माङ्गम् ।
@@ -482,10 +409,8 @@ author = "ApastambaH"
 प्रागुदगग्रैर्वा ।
 अथ वा न सर्वतः प्रागग्रैरेव परिस्तरणं किं तर्हि प्रागग्ररुदगग्रैश्च ।
 तत्रोदगग्राः पश्चात्पुरस्ताच्च ॥९॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अत्र च अग्निपदार्थविशेषप्रतिपत्त्यर्थं स्मार्तेष्वग्निर्निरूप्यते ।
 तत्र याज्ञवल्क्यवचनम् ।
 कर्म स्मार्तं विवहाग्नौ कुर्वीत प्रत्यहं गृही ।
@@ -533,74 +458,84 @@ author = "ApastambaH"
 तेन उत्तरेण पूर्वेण वा निहितमुदकं बहिरेव भवति ॥
 
 केचित्–अतन्त्रकेष्वपि कर्मस्वग्निः परिस्तीर्य एवेति नियमार्थमिति ॥१३॥
-</details>
 
-प्रागुदगग्रैर्वा।
+</div>
+
+<div class="js_include collapsed" newlevelforh1="4" title="मूलम्" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/mUlam/02_agnimukhanirUpaNam/01_13_prAgudagagrairvA_uktAH.md">
+</div>
 
 ## ०१ १४ दक्षिणाग्रैः पित्र्येषु
 
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०१.१४" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/01_14_daxiNAgraiH_pitryeShu.md">
+**वि॰प्र॰ - ०१.१४ …{Loading}…**—
 दक्षिणाग्रैः पित्र्येषु।
 
-<details open=><summary>Oldenberg</summary>
+</div>
 
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/01_14_daxiNAgraiH_pitryeShu.md">
+**Oldenberg**—
 14. Southward-pointed at sacrifices to the Fathers,
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 +++(सम्पादकटिप्पनी - इदं सूत्रम् अग्रिमे व्याख्यातम् ।)+++
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 +++(सम्पादकटिप्पनी - इदं सूत्रम् अग्रिमे व्याख्यातम् ।)+++
-</details>
 
-दक्षिणाग्रैः पित्र्येषु।
+</div>
+
+<div class="js_include collapsed" newlevelforh1="4" title="मूलम्" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/mUlam/02_agnimukhanirUpaNam/01_14_daxiNAgraiH_pitryeShu.md">
+</div>
 
 ## ०१ १५ दक्षिणाप्रागग्रैर्वा तत्र
 
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०१.१५" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/01_15_daxiNAprAgagrairvA_tatra.md">
+**वि॰प्र॰ - ०१.१५ …{Loading}…**—
 दक्षिणाप्रागग्रैर्वा।
 
-<details open=><summary>Oldenberg</summary>
+</div>
 
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/01_15_daxiNAprAgagrairvA_tatra.md">
+**Oldenberg**—
 15. Or southward-pointed and eastward-pointed.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 तत्र दक्षिणाग्राः पश्चात् पुरस्ताच्च ॥१५॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 पित्र्येषु मासिश्राद्धादिषु कर्मसु सर्वासु दिक्षु दक्षिणाग्रैः परिस्तृणाति ॥ १४ ॥
 यद्वा दक्षिणाग्रैः प्रागग्रैश्च दर्भैः ।
 पश्चात्पुरस्ताच्च दक्षिणाग्रैः, उत्तरतो दक्षिणतश्च प्रागग्रैः ।
 उत्तरानुत्तरान् दक्षिणांश्चाधरान् कुर्यात् ।
 तथा प्रागुपक्रम्य प्रसव्यं परिस्तृणाति ॥१५॥
-</details>
 
-दक्षिणाप्रागग्रैर्वा।
+</div>
+
+<div class="js_include collapsed" newlevelforh1="4" title="मूलम्" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/mUlam/02_agnimukhanirUpaNam/01_15_daxiNAprAgagrairvA_tatra.md">
+</div>
 
 ## ०१ १६ उत्तरेणाग्निन्
 
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०१.१६" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/01_16_uttareNAgnin.md">
+**वि॰प्र॰ - ०१.१६ …{Loading}…**—
 उत्तरेणाग्निं दर्भान् संस्तीर्य तेष्व् एनम् उत्तरया +++("आगन्त्रा समगन्मही"त्येतया)+++ ऽवस्थाप्य  
 
 +++(उत्तरेणाग्निं दर्भेषु अवस्थापनमन्त्रः)+++  
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/01_AgantrA_samaganmahi.md">
+**०१ आगन्त्रा समगन्महि**—
+आग॒न्त्रा᳓ +++(छात्रेण)+++ **स᳓म᳜गन्महि**  
+प्र᳓ सु᳜ मृ॒त्युं᳓ **यु᳜योतन**+++(←यौतिः पृथग्भावे)+++ ।  
+अ᳓रि᳜ष्टा॒स् **स᳓ञ्च᳜रेमहि** स्व॒स्ति᳓,  
++++(ब्रह्मचर्यं)+++ **चरताद्** इ॒ह᳓ स्व॒स्त्य् आ᳓ गृ॒हे᳓भ्यः᳜+++(→आगृहस्थाश्रमम्)+++ ।+++(५)+++  
 
-आ॒ग॒न्त्रा +++(छात्रेण)+++ **सम॑गन्महि॒**  
-प्र सु॑ मृ॒त्युं **यु॑योतन**+++(←यौतिः पृथग्भावे)+++ ।  
-अरि॑ष्टा॒स् **सञ्च॑रेमहि** स्व॒स्ति,  
-+++(ब्रह्मचर्यं)+++ **च॑रताद्** इ॒ह स्व॒स्त्य् आ गृ॒हेभ्यः॑+++(→आगृहस्थाश्रमम्)+++ ।+++(५)+++  
+</div>
+</div>
 
-<details open=><summary>Oldenberg</summary>
-
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/01_16_uttareNAgnin.md">
+**Oldenberg**—
 16. To the north of the fire he strews Darbha grass and (on that) he places the vessels (required for sacrifice) upside-down, two by two, if referring to ceremonies directed to the gods,
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 परिस्तरणानन्तरं अग्नेरुत्तरतः पात्रप्रयोगार्थं दर्भान् प्रागग्रान् संस्तृणाति ।
 प्रथितं स्तरणम् ।
 **प्रयुनक्ति** सादयति ।
@@ -617,10 +552,8 @@ author = "ApastambaH"
 अधिकारात्त्वग्निप्रतिपत्तावेव ।
 तदप्युभयं प्रतिपत्तव्यं स्यात्
 अधिकारादेव ॥१६॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अग्नेरुत्तरतोऽदूरेण दर्भान् संस्तृणाति ।
 एते च प्रागग्राः, बौधायनगृह्यात् ।
 प्रथितं च स्तरणं, समुपसर्गात् ।
@@ -635,89 +568,85 @@ author = "ApastambaH"
 ननु–उत्तरत्र "मनुष्यसंयुक्तानि" "पितृसंयुक्तानि" इति विशेषणेनैव सिद्धत्वात् "देवसंयुक्तानि" इति व्यर्थम् ।
 न; दैवानि हि कर्माणि द्विविधानि-पुरुषार्थरूपाणि मनुष्यसंस्कारकाणि च ।
 तत्रोभयत्रापि देवपात्राणां दध्यादीनां द्वन्द्वतासिद्ध्यर्थत्वात् ॥१६॥
-</details>
 
-उत्तरेणाग्निं दर्भान्त्संस्तीर्य द्वन्द्वं न्यञ्चि पात्राणि प्रयुनक्ति देवसंयुक्तानि।
+</div>
+
+<div class="js_include collapsed" newlevelforh1="4" title="मूलम्" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/mUlam/02_agnimukhanirUpaNam/01_16_uttareNAgnin.md">
+</div>
 
 ## ०१ १७ सकृदेव मनुष्यसंयुक्तानि
 
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०१.१७" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/01_17_sakRdeva_manuShyasaMyuktAni.md">
+**वि॰प्र॰ - ०१.१७ …{Loading}…**—
 सकृदेव मनुष्यसंयुक्तानि।
 
-<details open=><summary>Oldenberg</summary>
+</div>
 
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/01_17_sakRdeva_manuShyasaMyuktAni.md">
+**Oldenberg**—
 17. All at once, if to men,
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 तत्र मनुष्यसंस्कारकर्मार्थेषु केषुचित् पात्रेष्वपवादमाह–
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 यानि मनुष्यसंयुक्तानि पात्राणि तानि सकृदेव प्रयुनक्ति, न द्वन्द्वम् ।
 मनुष्यकर्माणि विवाहादीनि ।
 एवकारः क्रियाभ्यावृत्तिप्रतिषेधार्थः ।
 पात्रबाहुल्यात् द्वाभ्यां बाहुभ्यां सादनाशक्तावप्युपायेन सकृदेव सादनमिति ।
 केचित् मेखलादीनामेव मनुष्यसंयुक्तानां सकृत् प्रयोगमिच्छन्ति, न होमार्थानाम् ।
 वयं तु मनुष्यसंयुक्तानि मनुष्यकर्मसंयुक्तानीत्यवोचाम ॥१७॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **मनुष्यसंयुक्तानि** मनुष्यद्वारा संयुक्तानि अश्मवासोमेखलादीनि सकृदेव क्रियाभ्यावृत्तिपरिहारेण प्रयुनक्ति, पात्रबहुत्वेऽप्युपायेन ।
 केचित्–मनुष्यसंस्कारकर्मसु दर्व्यादीन्यपि सकृदेवेति ॥१७॥
-</details>
 
-सकृदेव मनुष्यसंयुक्तानि।
+</div>
+
+<div class="js_include collapsed" newlevelforh1="4" title="मूलम्" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/mUlam/02_agnimukhanirUpaNam/01_17_sakRdeva_manuShyasaMyuktAni.md">
+</div>
 
 ## ०१ १८ एकैकशः पितृसंयुक्तानि
 
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०१.१८" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/01_18_ekaikashaH_pitRsaMyuktAni.md">
+**वि॰प्र॰ - ०१.१८ …{Loading}…**—
 एकैकशः पितृसंयुक्तानि।
 
-<details open=><summary>Oldenberg</summary>
+</div>
 
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/01_18_ekaikashaH_pitRsaMyuktAni.md">
+**Oldenberg**—
 18. One by one, if to the Fathers.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 यानिपितृकर्मसंयुक्तानि तान्येकैकशः प्रयुनक्ति एकमेकमित्यर्थः ॥१८॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 पितृकर्मार्थानि दर्व्यादीनि स्वधापात्रादीनि च एकमेकं प्रयुनक्ति ॥१८॥
-</details>
 
-एकैकशः पितृसंयुक्तानि।
+</div>
+
+<div class="js_include collapsed" newlevelforh1="4" title="मूलम्" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/mUlam/02_agnimukhanirUpaNam/01_18_ekaikashaH_pitRsaMyuktAni.md">
+</div>
 
 ## ०१ १९ पवित्रयोस्सँस्कार आयामतः
 
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०१.१९" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/01_19_pavitrayossa.NskAra_AyAmataH.md">
+**वि॰प्र॰ - ०१.१९ …{Loading}…**—
 (पवित्रसृष्टिः -) 
 
 पवित्रयोस् संस्कारः, आयामतः +++(=दीर्घ्यतः [प्रादेशमात्रं])+++ परीमाणम्,  
-… इति दर्शपूर्णमासवत्तूष्णीम्।  
+… इति दर्शपूर्णमासवत्तूष्णीम्।
 
-<details open=><summary>विश्वास-टिप्पनी</summary>
+</div>
 
-> तयोर् आयामतो यत्परिमाणं दीर्घप्रमाणं प्रादेशमात्रौ।[आप.श्रौ.१११९.] 
-> समावप्रच्छिन्नाग्रौ दर्भौ प्रादेशमात्रौ पवित्रे कुरुते, तृणं काष्ठं वान्तर्धाय छिनत्ति, न नखेन।
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/01_19_pavitrayossa.NskAra_AyAmataH.md">
+**Oldenberg**—
+19. [#4]  The preparation of the (blades used as) 'purifiers,' the measure of their length, the preparation of the Prokṣaṇī water, and the sprinkling of the vessels are the same here as at the sacrifices of the new and full moon, (but are performed) in silence.
 
-ततोऽप उपस्पृशेत् - "रौद्रराक्षस" इति परिशिष्टवचनात्। ततस्तयोर्मूलाद् आरभ्याऽग्राद् अद्भिर्मार्जनम् ।
+- #4 :   Comp. Śrauta-sūtra I, 11, 6 seqq.
 
-आज्यसंस्काराय प्रोक्षणीसंस्काराय प्रणीताप्रणयनाय च प्रयुज्यते।
-</details>
-
-<details open=><summary>Oldenberg</summary>
-
-19. [f4]  The preparation of the (blades used as) 'purifiers,' the measure of their length, the preparation of the Prokṣaṇī water, and the sprinkling of the vessels are the same here as at the sacrifices of the new and full moon, (but are performed) in silence.
-
-[f4]:  Comp. Śrauta-sūtra I, 11, 6 seqq.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 पवित्रयोस्संस्कारः तृणं काष्ठं वेत्येवमादिः ।
 तयोरायामतो यत् परिमाणं दीर्घप्रमाणं प्रादेशमात्रा (आप.श्रौ.१-११-९.) वित्येतत् ।
 प्रोक्षणीसंस्कारः "पवित्रान्तर्हितायामाग्निहोत्रहवण्याम्" (आप.श्रौ.१-११-९.) इत्यादि ।
@@ -733,10 +662,8 @@ author = "ApastambaH"
 आयामग्रहणमायामपरिमाणस्य च पवित्रयोर्नियमोऽयं वा स्मार्तेन संख्यापरीमाणं दार्शपूर्णमासिकमेवेध्मस्य भवति ।
 तेनात्राविद्यमानेष्वनूयाजेषु न एकविंशतिदारुरिध्मो भवति ।
 उपहोमास्त्वनूयाजार्थे भवन्ति ॥१९॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 पवित्रयोस्संस्कारो दर्शपूर्ममासाभ्यां तुल्यं मन्त्रवर्ज कार्यः ।
 समावप्रच्छिन्नाग्रौ दर्भौ प्रादेशमात्रौ पवित्रे कुरुते, तृणं काष्ठं वान्तर्धाय छिनत्ति, न नखेन ।
 ततो.प उपस्पृशेत् ।
@@ -758,24 +685,36 @@ author = "ApastambaH"
 उदगग्राभ्यां पवित्राभ्यां अन्तर्हितायां वेकङ्कत्यां स्रुच्यप आनीय ताभ्यां त्रिरुत्पूय प्रोक्षेत् ।
 पात्रपेरोक्षणमपि तद्वत्तूष्णीम् ।
 उत्तानानि पात्राणि कृत्वेध्मं च विस्रस्य ताभिस्सपवित्रेण पाणिना त्रिः प्रोक्षेत् ॥१९॥
-</details>
 
-पवित्रयोस्सँस्कार आयामतः परीमाणं प्रोक्षणीसँस्कारः पात्रप्रोक्ष इति दर्शपूर्णमासवत्तूष्णीम्।
+**विश्वास-टिप्पनी**—
+> तयोर् आयामतो यत्परिमाणं दीर्घप्रमाणं प्रादेशमात्रौ।[आप.श्रौ.१११९.] 
+> समावप्रच्छिन्नाग्रौ दर्भौ प्रादेशमात्रौ पवित्रे कुरुते, तृणं काष्ठं वान्तर्धाय छिनत्ति, न नखेन।
+
+ततोऽप उपस्पृशेत् - "रौद्रराक्षस" इति परिशिष्टवचनात्। ततस्तयोर्मूलाद् आरभ्याऽग्राद् अद्भिर्मार्जनम् ।
+
+आज्यसंस्काराय प्रोक्षणीसंस्काराय प्रणीताप्रणयनाय च प्रयुज्यते।
+
+</div>
+
+<div class="js_include collapsed" newlevelforh1="4" title="मूलम्" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/mUlam/02_agnimukhanirUpaNam/01_19_pavitrayossa.NskAra_AyAmataH.md">
+</div>
 
 ## ०१ २० अपरेणाग्निम् पवित्रान्तर्हिते
 
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०१.२०" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/01_20_apareNAgnim_pavitrAntarhite.md">
+**वि॰प्र॰ - ०१.२० …{Loading}…**—
 अपरेणाग्निं पवित्रान्तर्हिते पात्रेऽप आनीयोदगग्राभ्यां पवित्राभ्यां त्रिर् उत्पूय,  
 समं प्राणैर् हृत्वोत्तरेणाग्निं दर्भेषु सादयित्वा, दर्भैः प्रच्छाद्य २०
 
-<details open=><summary>Oldenberg</summary>
+</div>
 
-20. [f5]  To the west of the fire he pours water into a vessel over which he has laid (two grass blades called) purifiers, purifies (the water) three times with two northward-pointed purifiers, holds it on a level with his nose and mouth, places it to the north of the fire on Darbha grass, and covers it with Darbha grass.
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/01_20_apareNAgnim_pavitrAntarhite.md">
+**Oldenberg**—
+20. [#5]  To the west of the fire he pours water into a vessel over which he has laid (two grass blades called) purifiers, purifies (the water) three times with two northward-pointed purifiers, holds it on a level with his nose and mouth, places it to the north of the fire on Darbha grass, and covers it with Darbha grass.
 
-[f5]:  This is the Praṇītā water.
-</details>
+- #5 :   This is the Praṇītā water.
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 पात्रप्रोक्षणानन्तरमपरेणाग्निं प्रणीतायां पवित्रं निधाय तस्मिन्नुदगग्रे पवित्रे अन्तर्धायाप आनीय्य पवित्राभ्यां उदगग्राभ्यां त्रिरुत्पुनाति प्रागपवर्गम् ।
 अग्निग्रहणं पात्राधिकारात् ।
 अङ्गुष्ठोपकनीष्ठोभ्यामुत्तानाभ्यां पाणिभ्यामिति कल्पान्तरे दृष्टो विशेषः ।
@@ -785,10 +724,8 @@ author = "ApastambaH"
 अग्निग्रहणं पात्रैर्व्यवधानं मा भूदिति ।
 सादयित्वा दर्भैः प्रच्छादयति ।
 सर्वञ्चैतत् पवित्रहस्तः करोति ॥२०॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अग्नेरदूरेण पश्चात् पवित्रान्तर्हिते कस्मिंश्चित् पात्रेऽप आनीयोदगग्राभ्यां पवित्राभ्यां त्रिरुत्पुनाति ।
 अत्र प्रकृतयोरपि पवित्रयोः पुनर्ग्रहणात् पाण्योः प्रागग्रत्वमाचारसिद्धं "आङ्गुष्ठोपकनिष्ठिकाभ्यामुत्तानाभ्यां पाणिभ्याम्" (आश्व.गृ.१-३-३.) इत्याश्वलायनोक्तं च ज्ञापितम् ।
 ततस्ता अपस्समं प्राणैर्हृत्वा प्राणस्थानाभ्यां मुखनासिकाभ्यां सममुदूधृत्य उत्तरेणाग्निं पुनस्तीर्णेषु दर्भेषु सादयति, "दर्भेषु" इति वचनात् ।
@@ -796,31 +733,33 @@ author = "ApastambaH"
 ततो दर्भैः प्रच्छादयेत् ।
 अत्र "अपरेणाग्निम्" इत्यग्निग्रहणं पात्राणामपरेण मा भूदिति ।
 "उत्तरेणाग्निम्" इति तु पात्रव्यवधाननिवृत्त्यर्तम् ॥२०॥
-</details>
 
-अपरेणाग्निं पवित्रान्तर्हिते पात्रेऽप आनीयोदगग्राभ्यां पवित्राभ्यां त्रिरुत्पूय समं प्राणैर्हृत्वोत्तरेणाग्निं दर्भेषु सादयित्वा दर्भैः प्रच्छाद्य।
+</div>
+
+<div class="js_include collapsed" newlevelforh1="4" title="मूलम्" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/mUlam/02_agnimukhanirUpaNam/01_20_apareNAgnim_pavitrAntarhite.md">
+</div>
 
 ## ०१ २१ ब्राह्मणन् दक्षिणतो
 
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०१.२१" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/01_21_brAhmaNan_daxiNato.md">
+**वि॰प्र॰ - ०१.२१ …{Loading}…**—
 ब्रह्म-वरणम् - ब्राह्मणं दक्षिणतो दर्भेषु निषाद्य २१
 
-<details open=><summary>Oldenberg</summary>
+</div>
 
-21. [f6]  On the south side he causes a Brāhmaṇa to sit down on Darbha grass.
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/01_21_brAhmaNan_daxiNato.md">
+**Oldenberg**—
+21. [#6]  On the south side he causes a Brāhmaṇa to sit down on Darbha grass.
 
-[f6]:  The Brahman.
-</details>
+- #6 :   The Brahman.
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 प्रकृतत्वादग्नेः दक्षिणतः ।
 तत्रापरेणाग्निं दक्षिणातिक्रम्य तूष्णीं तृणं निरस्योपवेशनमिच्छन्ति । अग्रेणाग्निं परीत्यान्ये ।
 "हौत्रब्रह्मत्वे स्वं कुर्वन् ब्रह्मासनमुपविश्य चि(छ)त्रमुत्तरासङ्गं कमण्डलुं वा तत्र कृत्वाथान्यत् कुर्याद्(खा० सू०१-१-२६.) इति कल्पान्तरम् ।
 कृताकृतमाज्यहोमेषु परिस्तरणम् । तथाज्यभागौ वा ब्रह्मा चेदा(त्या)श्वलायनः ॥२१॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अग्निमिध्वेति प्रकृतत्वातग्नेर्दक्षिणतो दर्भेषु कंचिद्ब्राह्मणमुपवेशयेत् ।
 न तु दर्शपूर्ममासवद्ब्रह्माणं, समानविधानवचनानाम्
 चोदनालिङ्गानि विनात्र तदीयस्य ब्रह्मणः प्राप्त्यभावात्, "ब्राह्मणं दक्षिणतो दर्भेषु निषाद्य" इति कृत्स्नविधानाच्च । तेनात्र ब्रह्मधर्माः वरणतृणनिरसनादयो न कर्तव्याः ।
@@ -831,21 +770,25 @@ author = "ApastambaH"
 सम्भवतां धर्माणां प्राप्तौ मन्त्राणामपि प्राप्तिर्दुर्वारा ।
 
 "ब्राह्मणं दक्षिणतो निषाद्य" इत्यत्रानुक्तानां मन्त्रादीनां परिसंख्येयं चेति वदतां चोक्तरीत्या स्वार्थपरत्वे सम्भवति दोषत्रत्रययुक्तपरिसंख्याश्रयणं निर्हेतुकम् ॥२१॥
-</details>
 
-ब्राह्मणं दक्षिणतो दर्भेषु निषाद्य।
+</div>
+
+<div class="js_include collapsed" newlevelforh1="4" title="मूलम्" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/mUlam/02_agnimukhanirUpaNam/01_21_brAhmaNan_daxiNato.md">
+</div>
 
 ## ०१ २२ आज्यं विलाप्यापरेणाग्निम्
 
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०१.२२" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/01_22_AjyaM_vilApyApareNAgnim.md">
+**वि॰प्र॰ - ०१.२२ …{Loading}…**—
 आज्य-संस्कारः - आज्यं विलाप्य, अपरेणाग्निं पवित्रान्तर्हितायाम् आज्यस्थाल्याम् आज्यं निरुप्य, उदीचोऽङ्गारान्निरूह्य, तेष्वधिश्रित्य, ज्वलताऽवद्युत्य, द्वे दर्भाग्रे प्रत्यस्य +++(अनेन वज्रनिभाभ्यां रक्षोनाशः)+++, त्रिः पर्यग्नि कृत्वा +++(अनेन देवेभ्यः प्रतिजानति द्रव्यम्)+++, उदगुद्वास्याङ्गारान् प्रत्यूह्य, उदगग्राभ्यां पवित्राभ्यां पुनराहारं त्रिरुत्पूय +++(अनेन शोधनम्)+++, पवित्रे अनुप्रहृत्य २२
 
-<details open=><summary>Oldenberg</summary>
+</div>
 
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/01_22_AjyaM_vilApyApareNAgnim.md">
+**Oldenberg**—
 22. He melts the Ājya, pours it, to the west of the fire, into the Ājya-pot, over which he has laid two purifiers, draws coals (out of the sacrificial fire) towards the mirth, puts (the Ājya) on them, throws light on it by means of a burning (grass-blade), throws two Darbha points into it, moves a firebrand round it three times, takes it from the fire towards the north, sweeps the coals back (into the fire), purifies (the Ājya) three times with two northward-pointed purifiers, moving them backward and forward, and throws the purifiers into the fire.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथाज्यसंस्कार तत्र विलापनमाज्यस्य यस्मिन्कस्मिंश्चिदग्नौ भवति उत्तरत्राज्यग्रहणात् ।
 **निर्वापः** आनयनम् ।
 पुनराज्यग्रहणमनाघारेऽपि कर्मणि संस्कारः आज्यस्य यथा स्यात् ।
@@ -867,10 +810,8 @@ author = "ApastambaH"
 "विस्रस्याद्भिस्संस्पृश्ये"ति कल्पान्तरात् ॥
 
 इति श्रीहरदत्तविरचितायां गृह्यसूत्रवृत्तावनाकुलायां प्रथमः खण्डः ॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 यद्यपि "सर्पिराज्यं प्रतीयात्" (आप.प.१-२५.) इति परिभाषासिद्धं विलापनं, तथापि विलीनमप्याज्यं होमार्थेऽग्नौ कर्मार्थं पुनर्विलापयेत् ।
 ततोऽग्नेः पश्चात् स्थापितायां पवित्रान्तर्हितायामाज्यस्थाल्यां तदाज्यमानयेत् ।
 "आज्यं विलाप्य" इति प्रकृतेऽपि पुनराज्यग्रहणमाज्यस्यैव निर्वापादयः न पुनः "दध्न एवाञ्जलिना जुहोति"(आप.गृ.२२-१०.) इत्यत्र(२) पशुप्रभवस्य होमद्रव्यत्वेऽपि यदीयतदीयन्यायाद्दध्नो भवेयुरित्येवमर्थम् ॥
@@ -893,21 +834,25 @@ author = "ApastambaH"
 
 इति श्रीसुदर्शनाचार्यकृते गृह्यतात्पर्यदर्शने प्रथमः खण्डः
 इत्यापस्तम्बीये गृह्यप्रश्ने प्रथमः खण्डः ॥
-</details>
 
-आज्यं विलाप्यापरेणाग्निं पवित्रान्तर्हितायामाज्यस्थाल्यामाज्यं निरुप्योदीचोऽङ्गारान्निरूह्य तेष्वधिश्रित्य ज्वलताऽवद्युत्य द्वे दर्भाग्रे प्रत्यस्य त्रिः पर्यग्नि कृत्वोदगुद्वास्याङ्गारान् प्रत्यूह्योदगग्राभ्यां पवित्राभ्यां पुनराहारं त्रिरुत्पूय पवित्रे अनुप्रहृत्य॥२२॥
+</div>
+
+<div class="js_include collapsed" newlevelforh1="4" title="मूलम्" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/mUlam/02_agnimukhanirUpaNam/01_22_AjyaM_vilApyApareNAgnim.md">
+</div>
 
 ## ०२ ०१ येन जुहोति
 
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०२.०१" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/02_01_yena_juhoti.md">
+**वि॰प्र॰ - ०२.०१ …{Loading}…**—
 दर्वी-संस्कारः - येन जुहोति, तदग्नौ प्रतितप्य, दर्भैः संमृज्य, पुनः प्रतितप्य, प्रोक्ष्य, निधाय, दर्भान् अद्भिस्संस्पृश्याग्नौ प्रहरति १
 
-<details open=><summary>Oldenberg</summary>
+</div>
 
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/02_01_yena_juhoti.md">
+**Oldenberg**—
 1. He warms at the fire the implement with which he sacrifices, wipes it off with Darbha blades, warms it again, sprinkles it (with water), puts it down, touches the Darbha blades with water, and throws them into the fire.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 संमार्जनं सुग्वत् ।
 **प्रतितपनं** न्यग्भूतस्य तपनम् ।
 अग्निग्रहणमनर्थकम् , अन्यत्र प्रतितपनस्यासम्भवात् ।
@@ -929,10 +874,8 @@ author = "ApastambaH"
 विवाहसर्पयज्ञादिषु ज्ञापकात् सिद्धम् ।
 यदयमौपकार्ये पार्वणवदिति यत्नं करोति तत् ज्ञापयति–अञ्जलिहोमा अधर्मग्राहकाः यावदुक्तधर्माण इति ।
 तेन सादनादि त्रयमञ्जलेर्न भवति ॥१॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 येन पात्रेण दर्व्या स्रुवेणाञ्जलिना वा जुहोति तदग्नौ प्रतितप्येत्यादि व्यक्तार्थम् ।
 दर्व्याश्च होमपात्रत्वं "दर्व्यामाधायाज्येनाभ्यानायन्" (आप.गृ.१२-९.) इत्यन्यपरे वाक्ये सिद्धवद्दर्शनात्, आचाराच्च ।
 बोधायनेन तु "निर्ऋतिगृहीता दर्वी" इति
@@ -953,23 +896,27 @@ author = "ApastambaH"
 "मध्यमेनान्तमेन वा पलाशपर्णेन" (आप.गृ.२२-४.) इत्याद्यतन्त्रकेऽपि कर्मणि आग्निहोत्रिके च विधौ होमार्थपात्रस्यापि संस्कारो यथा स्यादित्येवमर्थम् ।
 अञ्जलेस्त्वपूपहोमे अवदानप्राप्त्यर्थेन "पार्वणवत्"(आप.गृ.२२-१.) इति य यत्नेनाञ्जलिहोमा अपूर्वा यावदुक्तधर्माण इति
 ज्ञापनान्न संस्कार इति ॥१॥
-</details>
 
-येन जुहोति तदग्नौ प्रतितप्य दर्भैः सम्मृज्य पुनः प्रतितप्य प्रोक्ष्य निधाय दर्भानद्भिस्संस्पृश्याग्नौ प्रहरति।
+</div>
+
+<div class="js_include collapsed" newlevelforh1="4" title="मूलम्" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/mUlam/02_agnimukhanirUpaNam/02_01_yena_juhoti.md">
+</div>
 
 ## ०२ ०२ शम्याः परिध्यर्थे
 
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०२.०२" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/02_02_shamyAH_paridhyarthe.md">
+**वि॰प्र॰ - ०२.०२ …{Loading}…**—
 शम्याः+++(=युगकीलाः)+++ परिध्यर्थे विवाह+उपनयन-समावर्तन-सीमन्त-चौल-गोदान-प्रायश्चित्तेषु २ +++(अथ परिधीन् परिदधाति। तत आघारसमिधौ।)+++
 
-<details open=><summary>Oldenberg</summary>
+</div>
 
-2. [f1]  As paridhis (or pieces of wood laid round the fire) yoke-pins are used at the marriage, the Upanayana, the Samāvartana, the parting of the (wife's) hair, the tonsure of the child's hair, the cutting of the beard, and at expiatory ceremonies.
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/02_02_shamyAH_paridhyarthe.md">
+**Oldenberg**—
+2. [#1]  As paridhis (or pieces of wood laid round the fire) yoke-pins are used at the marriage, the Upanayana, the Samāvartana, the parting of the (wife's) hair, the tonsure of the child's hair, the cutting of the beard, and at expiatory ceremonies.
 
-[f1]:  2, 2. On the paridhi woods, comp. chiefly Hillebrandt, Neu-und Vollmondsopfer, 66 seq.
-</details>
+- #1 :   2, 2. On the paridhi woods, comp. chiefly Hillebrandt, Neu-und Vollmondsopfer, 66 seq.
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ परिधीन् परिदधाति ।
 दर्शपूर्णमासवत्सर्वं तूष्णीं तत आधारसमिधौ ।
 कुत एतत्? प्रसिद्धवदभ्यानुज्ञानाच्छम्याः परिध्यर्थ इति **परिध्यर्थे** परिधिकार्य इत्यर्थ ।
@@ -982,10 +929,8 @@ author = "ApastambaH"
 ज्ञापकार्थन्तु, एतत् ज्ञापयति– विवाहादिष्विह संकीर्तितेष्वेव शम्याः, न तैरतिदिष्टेषु इति ।
 तेन सीमन्तादतिदिष्टे पुंसवने परिधय एव ।
 पार्वणादिषु च पक्वहोमेषु तथा "एवमत ऊर्ध्वम्" इति वैवाहिकेन स्थालीपाकादिति दर्शनात् प्रसङ्गः ॥  २ ॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 विवाहादिषु कर्मसु **परिध्यर्थे** परिधीनां कार्ये परिधीनां स्थान इति यावत्, **शम्याः** युगकीलका भवन्ति ।
 ताश्च पलाशादीनामन्यतमेन कॢप्ताः परिधिस्थौल्यायामाः, तत्स्थानापन्नत्वात् ।
 युक्तं चैतत्, यस्मादेवविधविषये वार्तिककारपादैरुक्तम्—
@@ -997,29 +942,48 @@ author = "ApastambaH"
 प्रायश्चित्तं च "अगारस्थूणाविरोहणे" (आप.गृ.२३-९.) इत्यादिना विहितम् ।
 अत्र च "पलाशकार्ष्मय" (आप.श्रौ.१-५-८.) इत्यादिसूत्रोक्तगुणयुक्तांस्त्रीन् परिधीन् संस्पृष्टान् ।
 "परिधीन् परिदधाति" (तै.ब्रा.३-३-७.) इत्यादि विधानात् तूष्णीं परिदध्यादिति सूत्रकारस्याभिप्राय, "शम्याः परिध्यर्थे" इति सिद्धवत् परिधीनङ्गीकृत्य तत्स्थाने शम्याविधानात्, आचाराच्च ॥२॥
-</details>
 
-शम्याः परिध्यर्थे विवाहोपनयनसमावर्तनसीमन्तचौलगोदानप्रायश्चित्तेषु।
+</div>
+
+<div class="js_include collapsed" newlevelforh1="4" title="मूलम्" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/mUlam/02_agnimukhanirUpaNam/02_02_shamyAH_paridhyarthe.md">
+</div>
 
 ## ०२ ०३ अग्निम्
 
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०२.०३" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/02_03_agnim.md">
+**वि॰प्र॰ - ०२.०३ …{Loading}…**—
 परिषेचनम् - अग्निं परिषिञ्चत्य् - अदितेऽनुमन्यस्वेति दक्षिणतः प्राचीनम्, अनुमते ऽमुमन्यस्वेति पश्चादुदीचीनं, सरस्वतेऽनुमन्यस्वेत्युत्तरतः प्राचीनं, देव सवितः प्रसुवेति समन्तम् ३  
 
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/01_adite-nu_manyasva.md">
+**०१ अदितेऽनु मन्यस्व**—
 अदि॒तेऽनु॑ मन्यस्व। +++(इति दक्षिणतः, प्राचीनम्)+++
 
+</div>
+
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/02_anumate-nu_manyasva.md">
+**०२ अनुमतेऽनु मन्यस्व**—
 अनु॑म॒ते+++(=ऊनचन्द्रे पूर्णमासि)+++ ऽनु॑ मन्यस्व। +++(इति पश्चिमाद् उदीचीनम्)+++
 
-सर॑स्-वते+++(छान्दसो गुणः)+++ ऽनु॑ मन्यस्व। +++(इति उत्तरतः प्राचीनम्)+++
+</div>
 
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/03_saras-vate-nu_manyasva.md">
+**०३ सरस्-वतेऽनु मन्यस्व**—
+स᳓र᳜स्-व॒ते᳓+++(→छान्दसो गुणः)+++ ऽनु मन्यस्व। +++(इति उत्तरतः प्राचीनम्)+++
+
+</div>
+
+<div class="js_include bg-light-yellow" includetitle="false" newlevelforh1="4" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/1_01a/04_deva_savitaH.md">
+**०४ देव सवितः**—
 देव॑ सवितः॒ प्रसु॑व। +++(इति प्रागारम्भं प्रदक्षिणं)+++
 
-<details open=><summary>Oldenberg</summary>
+</div>
+</div>
 
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/02_03_agnim.md">
+**Oldenberg**—
 3. He sprinkles water round the fire, on the south side from west to east with (the words), 'Aditi, give thy consent!' on the west side from south to north with 'Anumati, give thy consent!' on the north side from west to east with 'Sarasvatī [sic], give thy consent!' all around with 'God Sāvitrī, give thy impulse!'
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 परिषेचनमुदकेन पर्युक्षणम् ।
 अग्निग्रहणं परिध्यधिकाराद् बहिः परिधिर्माभूदिति ।
 प्राचीनमुदीचीनमित्युच्यते प्रागुदग्वा(ग्चा) यतं परिषेचनकर्म यथा स्यादिति ।
@@ -1029,10 +993,8 @@ author = "ApastambaH"
 छन्दोगानामेव त्वयं मन्त्रादिः ।
 **समन्तं** सम इत्यर्थः ।
 तत्र पुरस्तादुपक्रम्य प्रदक्षिणं सर्वत्र प्रतिमन्त्रमुदकदानम् ॥३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अग्निमेवोदकेन परिषिञ्चति न परिध्याद्यङ्गमपि ।
 तद्विधिमाह– **अदितेऽनुमन्यस्वेत्यादिना ।
 प्राचीनं** प्रागायतम् ।
@@ -1046,46 +1008,52 @@ author = "ApastambaH"
 यथाग्नौ "एतेनैव त्रैष्टुभेन छन्दसाऽहरिष्टकामुपदधे" इति ।
 सन्नामशब्दश्चात्र गौणः ।
 अत एवैते मन्त्राः वैश्वदेवकाण्डमुपाकृत्य प्रागुत्सर्जनादध्येतव्याः, ब्रह्मयज्ञपारायणयोश्च ॥३॥
-</details>
 
-अग्निं परिषिञ्चत्यदितेऽनुमन्यस्वेति दक्षिणतः प्राचीनमनुमतेऽमुमन्यस्वेति पश्चादुदीचीनं सरस्वतेऽनुमन्यस्वेत्युत्तरतः प्राचीनं देव सवितः प्रसुवेति समन्तम्।
+</div>
+
+<div class="js_include collapsed" newlevelforh1="4" title="मूलम्" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/mUlam/02_agnimukhanirUpaNam/02_03_agnim.md">
+</div>
 
 ## ०२ ०४ पैतृकेषु समन्तमेव
 
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०२.०४" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/02_04_paitRkeShu_samantameva.md">
+**वि॰प्र॰ - ०२.०४ …{Loading}…**—
 पैतृकेषु समन्तमेव तूष्णीम्।
 
-<details open=><summary>Oldenberg</summary>
+</div>
 
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/02_04_paitRkeShu_samantameva.md">
+**Oldenberg**—
 4. At ceremonies belonging to the Fathers (water is sprinkled) only all round (the fire), silently.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अक्रियमाण एवकारे समन्तपरिषेचने मन्त्रप्रतिषेधार्थमेतत् स्यात् ।
 एवकारात्तु दक्षिणतः प्राचीनमित्यादे त्रयस्य निवृत्तिः ॥४॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 पैतृकेषु कर्मसु समन्तमेव परिषिञ्चति, न दक्षिणतः प्राचीनम्' इत्यादि ।
 तच्च तूष्णीम् ॥४॥
-</details>
 
-पैतृकेषु समन्तमेव तूष्णीम्।
+</div>
+
+<div class="js_include collapsed" newlevelforh1="4" title="मूलम्" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/mUlam/02_agnimukhanirUpaNam/02_04_paitRkeShu_samantameva.md">
+</div>
 
 ## ०२ ०५ इध्ममाधायाघारावाघारयति
 
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०२.०५" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/02_05_idhmamAdhAyAghArAvAghArayati.md">
+**वि॰प्र॰ - ०२.०५ …{Loading}…**—
 इध्मः, आघारः - इध्ममाधाय +++(एकविंशतिदारुमिध्मम् [आप.१५.६])+++, आघाराव् +++(आघारनामकौ होमौ द्वौ)+++ आघारयति +++(= दीर्घधारया जुहोति)+++ दर्शपूर्णमासवत्तृष्णीम् ५ +++(उत्तरं परिधिसन्धिमन्ववहृत्य... दक्षिणाप्राञ्चं ऋजुं सन्ततं ज्योतिष्मत्याघारमाघारयन् सर्वाणीध्मकाष्ठानि संस्पर्शयक्ति [आप.श्रौ.२१२७]। दक्षिणं परिधिसन्धिमन्ववहृत्य प्राञ्चमुदञ्चम्ऽ[आप.श्रौ.२१४१] ऋजू प्राञ्चौ होतव्यौ तिर्यञ्चौ वा व्यतिषक्तावव्यातिषक्तौ वाऽ[आप.श्रौ.२१२८]। गार्ह्यपरिभाषामनुसृत्य प्रागपवर्गाभ्यामुदगपवर्गाभ्यां वा दीर्घधाराभ्यां जुहोति, न तु कोणदिगपवर्गाभ्याम् इति तु केचित्।)+++ +++(यत्तूष्णीम् तत्प्राजापत्यम् । (तै.ब्रा.२१४)+++ दर्शपूर्णमासवत्प्रथमस्य प्रजापतिः, द्वितीयस्येन्द्र इति केचित्। )
 
-<details open=><summary>Oldenberg</summary>
+</div>
 
-5. [f2]  Having put a piece of wood on the fire, he offers the two Āghāra oblations as at the sacrifices of the new and full moon, silently.
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/02_05_idhmamAdhAyAghArAvAghArayati.md">
+**Oldenberg**—
+5. [#2]  Having put a piece of wood on the fire, he offers the two Āghāra oblations as at the sacrifices of the new and full moon, silently.
 
-[f2]:  The Śrauta rules on the two Āghāras are given Śrauta-sūtra II, 12, 7; 14, 1.
-</details>
+- #2 :   The Śrauta rules on the two Āghāras are given Śrauta-sūtra II, 12, 7; 14, 1.
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 इध्म इति समुदायस्योपदेशात् पञ्चदशदारुमिध्मं सकृदेवादधाति ।
 "अभिघार्ये"ति कल्पान्तरं दर्शपूर्णमासवदित्त्युत्तरं परिधिसन्धिमन्ववहृत्य दक्षिणं परिधिसन्धिमन्ववहृत्येत्येवमादिना विधाने तूष्णीमिति मन्त्रोच्चारणप्रतिषेधः ।
 तेन "प्रजापतिं मनसा ध्याय"न्नित्येतदपि न भवति ।
@@ -1095,10 +1063,8 @@ author = "ApastambaH"
 आसीन एव चेतरमप्याघारं जुहोति ।
 न चाभिप्राणिति ।
 अत्र प्रमाणमुपरिष्टाद्वक्ष्यामः ॥४॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 इध्ममग्नावादधाति ।
 स च खादिरः पालाशो वा पञ्चदशसङ्ख्याकोऽर्थलक्षणस्थौल्यायामः, इध्मनामधेयात्, श्रौते दर्शनाच्च ।
 युगपच्चाधानम्, "इध्मम्" इत्येकवचनेन समुदायस्य विवक्षितत्वात् ।
@@ -1138,23 +1104,27 @@ author = "ApastambaH"
 तस्मिन् पक्षे परिधिनिधानानन्तरम्; श्रौते तथा दृष्टत्वात् ।
 अनूयाजसमित् अनुयाजाभावादेव निवृत्ता ।
 तेनेध्मसन्नहनं परिधिभिस्सहाष्टादशधा, विंशतिधा वा, न पुनरेकविंशतिधा ॥५॥
-</details>
 
-इध्ममाधायाघारावाघारयति दर्शपूर्णमासवत्तूष्णीम्।
+</div>
+
+<div class="js_include collapsed" newlevelforh1="4" title="मूलम्" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/mUlam/02_agnimukhanirUpaNam/02_05_idhmamAdhAyAghArAvAghArayati.md">
+</div>
 
 ## ०२ ०६ अथाज्यभागौ जुहोत्यग्नये
 
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०२.०६" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/02_06_athAjyabhAgau_juhotyagnaye.md">
+**वि॰प्र॰ - ०२.०६ …{Loading}…**—
 आज्यभागौ - अथाज्यभागौ जुहोत्य् अग्नये स्वाहेत्युत्तरार्धपूर्वार्धे, सोमाय स्वाहेति दक्षिणार्धपूर्वार्धे, समं पूर्वेण +++(=आघारहोमसममात्रा ऽऽज्य)+++ ६
 
-<details open=><summary>Oldenberg</summary>
+</div>
 
-6. [f3]  Then he offers the two Ājyabhāga oblations, over the easterly part of the northerly part (of the fire) with (the words), 'To Agni Svāhā!' over the easterly part of the southerly part (another oblation) exactly like the preceding one, with (the words), 'To Soma Svāhā!'
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/02_06_athAjyabhAgau_juhotyagnaye.md">
+**Oldenberg**—
+6. [#3]  Then he offers the two Ājyabhāga oblations, over the easterly part of the northerly part (of the fire) with (the words), 'To Agni Svāhā!' over the easterly part of the southerly part (another oblation) exactly like the preceding one, with (the words), 'To Soma Svāhā!'
 
-[f3]:  Comp. Śrauta-sūtra II, 18, 5; Hillebrandt, loc. cit., p. 106, note 3.
-</details>
+- #3 :   Comp. Śrauta-sūtra II, 18, 5; Hillebrandt, loc. cit., p. 106, note 3.
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अग्नेरुत्तरभाग उत्तरार्धः, पूर्वभागः पूर्वाधः तयोरन्तरालं **उत्तरार्धपूर्वार्धः** ।
 सममिति देशतः ।
 समं तौ होतव्यौ न विषमावित्यर्थः ।
@@ -1168,20 +1138,22 @@ author = "ApastambaH"
 तेन यदुक्तमुत्तरस्मिन्नप्याघारे स्थानाभिप्राणने न भवत इति तदुपपन्नं भवति ।
 **आज्यभागाव्**इतिहोमयोस्संज्ञा ।
 प्रयोजनमग्नेरुपसमाधानाद्याज्यभागान्त इत्येवमादयः ॥६॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अथ आघारानन्तरं अर्थकृत्यमप्यकृत्वाऽऽज्यभागनामकावपूर्वौ होमौ जुहोति ।
 तत्र प्रथममग्नये स्वाहेति मन्त्रेणाग्नेर् **उत्तरार्धपूर्वार्धे,** प्रागुदीच्यामित्यर्थः ।
 द्वितीयं सोमाय स्वाहेति **दक्षिणार्धपूर्वोर्धे**, दक्षिणपूर्वस्यामित्यर्थः ।
 **समं पूर्वेण** आघारसम्भेदमवधिं कृत्वाऽक्ष्णया रज्वा यावत्यन्तरे पूर्वो हुतः तावत्यन्तर एवोत्तरं जुहोति, न पुनस्सन्निकृष्टं विप्रकृष्टं वा ॥६॥
-</details>
 
-अथाज्यभागौ जुहोत्यग्नये स्वाहेत्युत्तरार्धपूर्वार्धे सोमाय स्वाहेति दक्षिणार्धपूर्वार्धे समं पूर्वेण।
+</div>
+
+<div class="js_include collapsed" newlevelforh1="4" title="मूलम्" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/mUlam/02_agnimukhanirUpaNam/02_06_athAjyabhAgau_juhotyagnaye.md">
+</div>
 
 ## ०२ ०७ यथोपदेशम् प्रधानाहुतीर्हुत्वा
 
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०२.०७" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/02_07_yathopadesham_pradhAnAhutIrhutvA.md">
+**वि॰प्र॰ - ०२.०७ …{Loading}…**—
 यथोपदेशं प्रधानाहुतीर् हुत्वा,  
 +++(उपहोमाः -)+++  
 जयाभ्यातानान्,  
@@ -1190,31 +1162,28 @@ author = "ApastambaH"
 व्याहृतीर् विहृताः,  
 सौविष्टकृतीम् इत्य् उपजुहोति - 
 
-<details open><summary>मूल-प्रस्तुतिः</summary>
+<div class="js_include" includetitle="false" newlevelforh1="6" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/paddhatiH/mantrAdi/yad_asya_karmaNaH.md">
+**Yad asya karmaNaH**—
+**वि॰प्र॰**—
+य᳓द् अ᳜स्य॒ क᳓र्म॒णो᳓ ऽत्य᳓री᳜रिचं  
+य᳓द् वा॒ न्यू᳙नम् इ॒हा᳓क᳜रम् ।  
+अ॒ग्नि᳓ष् ट᳓त् स्वि᳜ष्ट॒कृ᳓द् वि॒द्वा᳓न्त्  
+स᳓र्वँ॒ स्वि᳙ष्टँ॒ सु᳓हु᳜तं करोतु  
+स्वा᳓हा᳜ ।
 
-यद् अ॑स्य॒ कर्म॒णो ऽत्यरी॑रिचं॒  
-यद् वा॒ न्यू॑नम् इ॒हाक॑रम् ।  
-अ॒ग्निष् टत् स्वि॑ष्ट॒कृद् वि॒द्वान्थ्  
-सर्वँ॒ स्वि॑ष्टँ॒ सुहु॑तं करोतु॒  
-स्वाहा॑ ।
-</details>
+</div>
 
-+इति ७  
++इति ७
 
-<details open=><summary>विश्वास-टिप्पनी</summary>
+</div>
 
-एतदेवानुयाज्यम् इति केचित्। कपर्दिकारिकायान्तु स्थालीपाकादिषु नैकेषु कर्मसु न विद्यतेऽयम्भागः। तथैवाधुनिकाचारे केषाञ्चित्।
-</details>
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/02_07_yathopadesham_pradhAnAhutIrhutvA.md">
+**Oldenberg**—
+7. [#4]  Having offered the chief oblations (belonging to each sacrifice) according to prescription, he adds the following oblations, viz. the Jaya, Abhyātāna, Rāṣṭrabhṛt oblations, the oblation to Prajāpati, the Vyāhṛtis one by one, the oblation to (Agni) Sviṣṭakṛt with (the following formula), 'What I have done too much in this ceremony, or what I have done here too little, all that may Agni Sviṣṭakṛt, he who knows, make well sacrificed and well offered. Svāhā!'
 
-<details open=><summary>Oldenberg</summary>
+- #4 :   On the Jaya, Abhyātāna, Rāṣṭrabhṛt formulas, comp. Pāraskara I, 5, 7 seq.; Hiraṇyakeśin I, I, 3, 7 seq.; Taitt. Saṃhitā III, 4, 4-7. The last formula occurs also in Āśvalāyana I, 10, 23; Hiraṇyakeśin I, I, 3, 6, &c.
 
-7. [f4]  Having offered the chief oblations (belonging to each sacrifice) according to prescription, he adds the following oblations, viz. the Jaya, Abhyātāna, Rāṣṭrabhṛt oblations, the oblation to Prajāpati, the Vyāhṛtis one by one, the oblation to (Agni) Sviṣṭakṛt with (the following formula), 'What I have done too much in this ceremony, or what I have done here too little, all that may Agni Sviṣṭakṛt, he who knows, make well sacrificed and well offered. Svāhā!'
-
-[f4]:  On the Jaya, Abhyātāna, Rāṣṭrabhṛt formulas, comp. Pāraskara I, 5, 7 seq.; Hiraṇyakeśin I, I, 3, 7 seq.; Taitt. Saṃhitā III, 4, 4-7. The last formula occurs also in Āśvalāyana I, 10, 23; Hiraṇyakeśin I, I, 3, 6, &c.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **यथोपदेशमिति** ।
 यस्मिन् यस्मिन् कर्मणि याः प्रधानाहुतय इत्युपदिश्यन्ते, यथा "अन्वारब्धायामुत्तरा आहुतीर्" (आप.गृ.१-२)इति तास्ता इत्यर्थः ।
 **जयाः** "चित्तञ्च चित्तिश्च" (तै.सं.३-४-४.) इत्येवमादयः ।
@@ -1245,10 +1214,8 @@ author = "ApastambaH"
 तेनेशानयज्ञे परिषेचनान्ते बलिहरणं भवति ।
 श्राद्धे वानुपदेशनं स्थालीपाके च बर्हिरनुप्रहरणं सौविष्टकृतीमित्युच्यते स्विष्टकृद्देवतेति ज्ञापनार्थम् ।
 तेनाज्यहोमस्विष्टकृत् पक्वहोमेषु भवति ॥७॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 यथोपदेशं येन हविरादिना विवाहादिषु प्रधानाहुतय उपदिष्टास्तेन तेन विधानेन ता हुत्वा ।
 **जयाः** चित्तं च स्वाहा(तै.सं. ३-४-४.) इति त्रयोदश ।
 अग्निर्भूतानामधिपतिस्समावत्वस्मिन्निति ( तै.सं .३-४-५.) सानुषङ्गा **अभ्याताना** अष्टादश। ऋताविति (तै.सं. ३-४-७.) **राष्ट्रभृतो** द्वाविंशतिः ।
@@ -1288,23 +1255,30 @@ author = "ApastambaH"
 मासिश्राद्धे च "पार्वणेन" (आप. गृ. २२-१.) इत्यतिदेशात् ।
 आज्यहोमेषु जयाद्यनन्तरं श्रौतवत् तूष्णीं परिधीनग्नौ प्रहृत्य तान् दर्वीसंस्रावेणाभिजुहोति ; परिधितत्संस्काराणां श्रौतवदभ्यनुज्ञानस्योक्तत्वात्, कृतकार्याणां प्रतिपत्त्यपेक्षत्वात् आचाराच्च ।
 शम्याश्चेत्, अस्मिन् काले अपोह्याः ; "अथ शम्या अपोह्य" (बौ.गृ. १-४-३७.) इति बोधायनवचनात्, आचाराच्च ॥७॥
-</details>
 
-यथोपदेशं प्रधानाहुतीर्हुत्वा जयाभ्यातानान्राष्ट्रभृतः प्राजापत्यां व्याहृतीर्विहृताः सौविष्टकृतीमित्युपजुहोति– यदस्य कर्मणोऽत्यरीरिचं यद्वा न्यूनमिहाकरम् । अग्निष्टत्स्विष्टकृद्विद्वान्त्सर्वँ स्विष्टं सुहुतं करोतु स्वाहेति।
+**विश्वास-टिप्पनी**—
+एतदेवानुयाज्यम् इति केचित्। कपर्दिकारिकायान्तु स्थालीपाकादिषु नैकेषु कर्मसु न विद्यतेऽयम्भागः। तथैवाधुनिकाचारे केषाञ्चित्।
+
+</div>
+
+<div class="js_include collapsed" newlevelforh1="4" title="मूलम्" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/mUlam/02_agnimukhanirUpaNam/02_07_yathopadesham_pradhAnAhutIrhutvA.md">
+</div>
 
 ## ०२ ०८ पूर्ववत् परिषेचनमन्वमँस्थाः
 
-अग्नेरुत्तरं परिषेचनम् - पूर्ववत्परिषेचनमन्वमंस्थाः प्रासावीरिति मन्त्रसन्नामः ॥ +++(अत्र श्रौतवत्प्रणीता विमुञ्चति तूष्णीम् - कृतकार्याणामासां प्रतिपत्त्यपेक्षत्वात्। ब्राह्मणश्च यथाशक्ति दानमानादिना सत्कृतो गच्छेत् ॥)+++  
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०२.०८" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/02_08_pUrvavat_pariShechanamanvama.NsthAH.md">
+**वि॰प्र॰ - ०२.०८ …{Loading}…**—
+अग्नेरुत्तरं परिषेचनम् - पूर्ववत्परिषेचनमन्वमंस्थाः प्रासावीरिति मन्त्रसन्नामः ॥ +++(अत्र श्रौतवत्प्रणीता विमुञ्चति तूष्णीम् - कृतकार्याणामासां प्रतिपत्त्यपेक्षत्वात्। ब्राह्मणश्च यथाशक्ति दानमानादिना सत्कृतो गच्छेत् ॥)+++
 
-<details open=><summary>Oldenberg</summary>
+</div>
 
-8. [f5]  The sprinkling (of water) round (the fire is repeated) as above; the Mantras are altered so as to say, 'Thou hast given thy consent,' 'Thou hast given thy impulse.'
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/02_08_pUrvavat_pariShechanamanvama.NsthAH.md">
+**Oldenberg**—
+8. [#5]  The sprinkling (of water) round (the fire is repeated) as above; the Mantras are altered so as to say, 'Thou hast given thy consent,' 'Thou hast given thy impulse.'
 
-[f5]:  Comp. above, Sūtra 3.
-</details>
+- #5 :   Comp. above, Sūtra 3.
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **पूर्ववदिति** ।
 पैतृकेषु समन्तमेव तूष्णीम् ।
 अन्यत्र मन्त्रवन्ति चत्वारि परिषेचनानि ॥७॥
@@ -1318,10 +1292,8 @@ author = "ApastambaH"
 ब्रह्मा च कर्मान्ते यथेतं प्रतिनिष्क्रामति ।
 मन्त्रसन्नाम इति मन्त्रग्रहणं मन्त्राणामयमूहविधिर्यथा स्यात्, अन्यथाग्नेरपि सन्नामस्सम्भाव्येत ।
 सन्नामशब्दस्यान्यत्रापि दर्शनात्, यथा–सन्नमयत्यनुमार्ष्टि वेति ॥९॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अग्नि**परिषेचनं पूर्ववत्** ।
 अयं तु विशेषः, अदितेऽनुमन्यस्वेत्यादिषु त्रिषु अनुमन्यस्वेत्यस्य स्थाने "अन्वमंस्थाः" इति , देवसवितरित्यत्र "प्रसुव" इत्यस्य स्थाने "प्रासावीः" इति ।
 अत्र श्रौतवत् प्रणीता विमुञ्चति तूष्णीम्; कृतकार्याणामासां प्रतिपत्त्यपेक्षत्वात्, प्रणीताभ्यो दिशोऽभ्युपनीय" (बौ.गृ.१-४-३८.) इति बोधायनवचनात्, आचाराच्च ।
@@ -1344,28 +1316,30 @@ author = "ApastambaH"
 केचित्– कल्पान्तरविहितेषु अपार्वणातिदेशेषु आज्यहोमेषु तन्त्रार्थिषु "कूश्माण्डैर्जुहुयाद् घृतम्" इत्यादिष्वस्य तन्त्रस्य प्राप्त्यर्थं यथोपदेशमिति सामान्यविधानम् ।
 अत्रत्येषु तु विवाहादिषु येष्वेव पुनर्विधानं तत्रैव, नान्यत्र पण्यहोमादिष्विति नियमार्थं तत्र तत्र तन्त्रविधानम् ।
 पित्र्येषु तु "एकैकशः पितृसंयुक्तानि" (आप.गृ.१-१८.) इत्यादिविशेषविधानात् तन्त्रसिद्धिरिति ॥८॥
-</details>
 
-पूर्ववत् परिषेचनमन्वमँस्थाः प्रासावीरिति मन्त्रसन्नामः ।
+</div>
+
+<div class="js_include collapsed" newlevelforh1="4" title="मूलम्" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/mUlam/02_agnimukhanirUpaNam/02_08_pUrvavat_pariShechanamanvama.NsthAH.md">
+</div>
 
 ## ०२ ०९ लौकिकानाम् पाकयज्ञशब्दः
 
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०२.०९" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/02_09_laukikAnAm_pAkayajnashabdaH.md">
+**वि॰प्र॰ - ०२.०९ …{Loading}…**—
 लौकिकानां पाकयज्ञशब्दः ॥  
 +++(लोकशब्देन शिष्टा उच्यन्ते ।  
 केचित् - पाकयज्ञ इति विवाहादीनां संज्ञा विधीयते । पाकशब्दोऽल्पवचनः, यथाक्षिप्रं यजेत पाको देव (आप.गृ.२०१५) इति ।  पाकगुणको यज्ञः पाकयज्ञ इति निर्वचने आज्यहोमेषु संज्ञा न स्यात् । )+++  +++(अपरे -  सप्तानां औपासनहोमादीनां&lt;पाकयज्ञशब्दः> संज्ञात्वेन प्रसिद्धः, नतु श्रौतानां विवाहादीनां च, तत्र लोकानामप्रयोगात् । )+++
 
-<details open=><summary>Oldenberg</summary>
+</div>
 
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/02_09_laukikAnAm_pAkayajnashabdaH.md">
+**Oldenberg**—
 9. The designation 'Pākayajña' is used of ceremonies connected with worldly life.
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 एवं सर्वगार्ह्यहोमानां साधारणं स्मार्तं विधिमुक्त्वा, इदानीं पाकयज्ञेषु वैकल्पिकं श्रौतं विधिमाह–
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 लोके भवा **लौकिकाः** लोकस्मृतिलक्षणा इत्यर्थः ।
 लोकशब्देन शिष्टा उच्यन्ते ।
 पाकयज्ञ इति विवाहादीनां संज्ञा विधीयते ।
@@ -1373,10 +1347,8 @@ author = "ApastambaH"
 पाकगुणको यज्ञः पाकयज्ञ इति निर्वचने आज्यहोमेषु संज्ञा न स्यात् ।
 तत्संज्ञाप्रयोजनं "यज्ञं वायख्यास्यामः"(आप.प.१-१.) इत्यत्र एतेषामन्तर्भावः ।
 "निऋतिं पाकयज्ञेन यजेते"त्यत्र च धर्मप्राप्तिः ॥१०॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 लोकयन्ति वेदैर्वेदार्थानिति लोकाः त्रैविद्यवृद्धाः शिष्टाः द्विजन्मानः ।
 तैर्लोकैराचर्यन्ते यानि कर्मणि तानि **लौकिकानि**, तेषां मध्ये सप्तानां औपासनहोमादीनां **पाकयज्ञशब्दः** संज्ञात्वेन प्रसिद्धः, न तु श्रौतानां विवाहादीनां च, तत्र लोकानामप्रयोगात् ।
 यदि लोकप्रयोगादेवैषां पाकयज्ञनामता प्रसिद्धैव, तर्हि "पाकयज्ञेषु ब्राह्मणावेक्षो विधिः" इत्येतावतालम्, किमर्थं "लौकिकानां पाकयज्ञशब्दः, इति ? उच्यते– पाकेन पक्वेन चरुणा साध्यो यज्ञः पाकयज्ञः इत्येवं व्युत्पन्नसंज्ञानुवादात् नान्तरीयकावगतश् चरुरेवाग्निहोत्रकविधौ हविः, न पुनर्विध्यन्तरवदाज्यादिकमपीति नियमज्ञापनार्थम् ।
@@ -1384,48 +1356,54 @@ author = "ApastambaH"
 न त्वाग्निहोत्रिकं हविरिह भवति, अग्निहोत्रधर्मप्रापकप्रमाणाभावात् ।
 "द्विर्जुहोति" (आप.गृ.२-११.) इत्येवमादयः पुनः पञ्च पदार्थाः वचनबलाद् भवन्ति ।
 देवतास्तु तत्तन्मन्त्रप्रतिपाद्या एव ॥१०॥
-</details>
 
-लौकिकानां पाकयज्ञशब्दः।
+</div>
+
+<div class="js_include collapsed" newlevelforh1="4" title="मूलम्" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/mUlam/02_agnimukhanirUpaNam/02_09_laukikAnAm_pAkayajnashabdaH.md">
+</div>
 
 ## ०२ १० तत्र ब्राह्मणावेक्षो
 
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०२.१०" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/02_10_tatra_brAhmaNAvexo.md">
+**वि॰प्र॰ - ०२.१० …{Loading}…**—
 तत्र ब्राह्मणावेक्षो विधिः। 
 
 +++(वैकल्पिकः।)+++ १० +++(अत्र न दर्शपूर्णमासप्रकृतिः। अग्निहोत्रप्रकृतिः।)+++
 
-<details open=><summary>Oldenberg</summary>
+</div>
 
-10. [f6]  There the ritual based on the Brāhmaṇa (holds good),
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/02_10_tatra_brAhmaNAvexo.md">
+**Oldenberg**—
+10. [#6]  There the ritual based on the Brāhmaṇa (holds good),
 
-[f6]:  According to Haradatta, this Sūtra would imply that wheresoever the ritual described in the preceding Sūtras holds good, p. 255 another ritual based on the Brāhmaṇa, and more especially on the treatment of the Agnihotra in the Brāhmaṇa, may be used in its stead.
-</details>
+- #6 :   According to Haradatta, this Sūtra would imply that wheresoever the ritual described in the preceding Sūtras holds good, p. 255 another ritual based on the Brāhmaṇa, and more especially on the treatment of the Agnihotra in the Brāhmaṇa, may be used in its stead.
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 +++(सम्पादकटिप्पनी - सूत्रमिदम् अग्रिमे व्याख्यातम् ।)+++
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 +++(सम्पादकटिप्पनी - सूत्रमिदम् अग्रिमे व्याख्यातम् ।)+++
-</details>
 
-तत्र ब्राह्मणावेक्षो विधिः।
+</div>
+
+<div class="js_include collapsed" newlevelforh1="4" title="मूलम्" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/mUlam/02_agnimukhanirUpaNam/02_10_tatra_brAhmaNAvexo.md">
+</div>
 
 ## ०२ ११ द्विर्जुहोति द्विर्निमार्ष्टि
 
+<div class="js_include" newlevelforh1="3" title="विश्वास-प्रस्तुतिः - ०२.११" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/02_agnimukhanirUpaNam/02_11_dvirjuhoti_dvirnimArShTi.md">
+**वि॰प्र॰ - ०२.११ …{Loading}…**—
 द्विर्जुहोति +++(=अग्निहोत्राहुत्योरुभयोर्धमः पाकयज्ञेषु प्रधानाहुतिं स्विष्टकृतं चाधिकृत्य विहितः)+++ द्विर्निमार्ष्टि +++(=अग्निहोत्रवल्लेपनिमार्जनम्)+++  द्विः प्राश्नात्य् +++(=अङ्गुलिप्राशनम्, ततः प्रक्षालनम् )+++ उत्सृत्याचामति +++(= यत्तत्रतृतीयं प्राशनं बर्हिषोपयम्योदङ्ङावृत्योत्सृप्याचामतीति तच्चोदितम्)+++ निर्लेढीति +++(=द्विःस्रुचं निर्लेह्य)+++ ११
 
-<details open=><summary>Oldenberg</summary>
+</div>
 
-11. [f7]  (To which the words allude), 'He sacrifices twice; he wipes off (his hand) twice; he partakes twice (of the sacrificial food); having gone away he sips (out of the Sruc) and licks off (the Sruc).'
+<div class="js_include collapsed" newlevelforh1="4" title="सर्वाष् टीकाः" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/sarvASh_TIkAH/02_agnimukhanirUpaNam/02_11_dvirjuhoti_dvirnimArShTi.md">
+**Oldenberg**—
+11. [#7]  (To which the words allude), 'He sacrifices twice; he wipes off (his hand) twice; he partakes twice (of the sacrificial food); having gone away he sips (out of the Sruc) and licks off (the Sruc).'
 
-[f7]:  Comp. Taitt. Brāhmaṇa II, 1, 4, 5; Śatapatha Brāhmaṇa II, 3, 1, 18. 21. - At the Agnihotra the sacrificer, having wiped off the Sruc with his hand, wipes off the hand on the Barhis or on the earth (Āpast.-Śraut. VI, 10, 11; 11, 4; Kātyāyana IV, 14, 20). As to the following acts alluded to in this Sūtra, comp. Āpastamba VI, 11, 4. 5; 12, 2.
-</details>
+- #7 :   Comp. Taitt. Brāhmaṇa II, 1, 4, 5; Śatapatha Brāhmaṇa II, 3, 1, 18. 21. - At the Agnihotra the sacrificer, having wiped off the Sruc with his hand, wipes off the hand on the Barhis or on the earth (Āpast.-Śraut. VI, 10, 11; 11, 4; Kātyāyana IV, 14, 20). As to the following acts alluded to in this Sūtra, comp. Āpastamba VI, 11, 4. 5; 12, 2.
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 तत्र तेषु पाकयज्ञेष्वपरो विधिर्ब्रह्मणावेक्ष इत्याचक्षते ।
 ब्राह्मणमात्मनि प्रमाणत्वेनावेक्षत इति **ब्राह्मणावेक्षः** ब्राह्मणदृष्ट इत्यर्थः ।
 विधिः प्रयोगः, यः प्रागुक्त आघारवान् दर्शपूर्णमासप्रकृतिः ।
@@ -1440,6 +1418,8 @@ author = "ApastambaH"
 यावता च विधानेन होमादिसंसिद्धिस्तावदमन्त्रवदग्निहोत्रादेव प्रत्येतव्यम् ।
 तद्यथा–स्रुवेणोन्नयनं, पालाशीसमिदाहुतिधारणार्था, चतुर्गृहीतं पञ्चगृहीतं इति ।
 
+<div class="js_include" includetitle="false" newlevelforh1="6" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/paddhatiH/haradattaH/paaka-yajjna-agnihotra-riitiH">
+**पाकयज्ञेष्वग्निहोत्राधारितो विधिः**—
 तत्र प्रयोगः–
 
 - अग्निमिध्वा, परिसमूह्य, परिस्तीर्य, पर्युक्ष्य,
@@ -1458,13 +1438,13 @@ author = "ApastambaH"
 - तत उपवीती स्रुचं सादयित्वा
 - अङ्गुलिप्राशनादि-निर्लेपनान्तम् अग्निहोत्रवत् ।
 - ततो दर्भैः सुक्-प्रक्षालनं,
-- ततः परिसमूहन-पर्युक्षणे ।  
+- ततः परिसमूहन-पर्युक्षणे ।
+
+</div>  
 
 एतदाग्निहोत्रिकं नाम तन्त्रं सर्वपाकयज्ञेषु आघारवता तन्त्रेण सह विकल्प्यते ॥११॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 तत्र तेषु पाकयज्ञेषु मध्ये पार्वणादिषु पञ्चसु ब्राह्मणावेक्षो विधिर् भवति । यो विधिः प्रत्यक्षमेव ब्राह्मणमवेक्षते, नाग्निम् इद्ध्वेत्यादिवल् लोकाचारानुमेयम्, सोऽप्येषु विकल्पेन भवतीत्यर्थः । नानयोर् विध्योर् मिथः संसर्गः । नापि स्मार्तस्यानेन बाधः । प्रत्यक्षब्राह्मणस्यापि स्मृत्यनुवादे कल्पसूत्राधिकरणन्यायेन स्मृतितुल्यप्रमाणत्वात् । अत एव "सर्वं पाप्मानं तरति, तरति ब्रह्महत्यां योऽश्वमेधेन यजते" (तै.सं.५-३-१२.) इति श्रुत्या "यजेत वाश्वमेधेन" ( मनु.११-७५.) इति मनुस्मृत्यनुवादेन च अश्वमेधद्वादशवार्षिकयोर्विकल्पः ।
 
 बौधायनीये च व्यक्तोऽयमर्थः । तत्रोदाहरन्ति–
@@ -1485,6 +1465,8 @@ author = "ApastambaH"
 केचित्– यावन्तः प्रधानहोमास्तावन्ति चतुर्गृहीतानि स्रुचि सहावदाय होममन्त्रान् सर्वाननुद्रुत्य सकृदेव जुह्वति ।
 द्विर्निमार्ष्टीत्यादि व्यक्तार्थम् ॥
 
+<div class="js_include" includetitle="false" newlevelforh1="6" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/paddhatiH/sudarshana-sUriH/paaka-yajjna-agnihotra-riitiH">
+**पाकयज्ञेष्वग्निहोत्राधारितो विधिः**—
 प्रयोगस् तु  -
 
 न परिस्तरणदर्वीसंस्कारोपस्तरणादीनि, अत्रानुपदेशात्। चरुपाकस्त्वर्थाद्विद्यत एव।
@@ -1501,34 +1483,34 @@ author = "ApastambaH"
 - उत्सृप्य दर्व्या हविश्शेषं सर्वं भक्षयित्वा
 - तां निर्लेह्य
 - आचम्य
-- तां दर्भैरद्भिः प्रक्षालयेदिति।  
+- तां दर्भैरद्भिः प्रक्षालयेदिति।
+
+</div>  
 
 ननु – वैश्वदेवौपासनहोमयोः कस्मान् नायं विधिः ? उच्यते ।
 तत्र "उभयतः परिषेचनम्" (आप.गृ.७-२२.) इति एककार्ययोः द्वयोरपि विध्योः परिसङ्ख्यानात् अत एव बर्हिर्लेपप्रतिपत्त्योरभावाच्च ॥
 केचित्तु– पाकयज्ञ इत्यत्र पाकशब्दस्याल्पवाचकत्वात् विवाहादयोऽपि सोमाद्यपेक्षया पाकयज्ञा इति तेष्वप्ययं विधिरिति ।
 तन्न ; तेषां मनुष्यसंस्कारार्थत्वेन अप्राधान्यात् प्रधानवाचियज्ञशब्दवाच्यत्वानुपपत्तेः ॥११॥
-</details>
 
-द्विर्जुहोति द्विर्निमार्ष्टि द्विः प्राश्नात्युत्सृत्याचामति निर्लेढीति।
+</div>
+
+<div class="js_include collapsed" newlevelforh1="4" title="मूलम्" unfilled="" url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/mUlam/02_agnimukhanirUpaNam/02_11_dvirjuhoti_dvirnimArShTi.md">
+</div>
 
 # ०३ वैवाहिकविषयाः
 
 ## ०२ १२ सर्व-ऋतवो विवाहस्य
 
+**वि॰प्र॰ - ०२.१२**—
 सर्वऋतवो +++(=मासाः)+++ विवाहस्य शैशिरौ मासौ +++(= माघफाल्गुनौ)+++ परिहाप्योत्तमं च नैदाघम् +++(= आषाढः)+++ १२  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 12. All seasons are fit for marriage with the exception of the two months of the śiśira season, and of the last summer month.
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 एकाग्निविधिकाण्डे विवाह-मन्त्राणां पूर्वमाम्नानात् विवाहम् एव पूर्वं व्याख्यास्यन् तस्योदगयनादि-नियमापवादेन कालमाह—
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ विवाह-विधिः प्राग् उपनयनात् ।
 
 शिशिरं परिहाप्येति वक्तव्ये शैशिरौ मासाव् इत्य् उच्यते - "उत्तमञ्च नैदाघम्" इत्यत्र मास-प्रतिपत्त्य्-अर्थम् । अन्यथा दिवसोऽपि प्रतीयेत ।
@@ -1536,10 +1518,8 @@ author = "ApastambaH"
 सर्वर्तुविधानं उदगयनापवादः । पूर्व-पक्षादयस् तु परिभाषाप्राप्ताः विवाहेऽवस्थिता एव यथोपनयने वसन्तादि-विधान इति केचित् । 
 
 अन्ये तु पूर्वपक्षादेर् अप्य् अपवादं मन्यन्ते ।+++(5)+++ तेषाम् अपरपक्षे रात्रौ च न निषिध्यते विवाहः ॥१२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **सर्वे षड् ऋतवः** प्रत्येकं मास-द्वय-रूपाः विवाहस्य कालाः । द्वादशापि मासाः सापर-पक्षादिकाः कार्त्स्न्येन काला इत्य् अर्थः । 
 
 ऋतव इत्यनेन लक्षणया मासा एव विधित्सिताः। नर्तव इति कुतोऽवगम्यते ? उच्यते– शैशिरौ मासाविति मासपर्युदासात् । अन्यथा विधि-पर्युदासयोर् एक-विषयत्वात् लघुत्वाच् च शिशिरं परिहाप्येति ब्रूयात् ।
@@ -1547,100 +1527,74 @@ author = "ApastambaH"
 प्रयोजनं तु विवाहस्य पूर्व-पक्षादि-नियमाभावः । यत्र पुनर् उपनयनादाव् एवं-विध-हेत्व्-अभावाद् ऋतोर् एव विधित्सा, तत्र द्व्य्-अवदान-द्वारा पुरोडाशस्य याग-साधनत्व-वत् सामान्य-विध्य्-अवरुद्ध-पूर्व-पक्षादि-द्वारेणापि ऋतोः कर्म-साधनत्वासिद्धेः पूर्व-पक्षादिर् नियत एव ।
 
 शिशिरस्यर्तोः यौ द्वौ मासौ माघ-फाल्गुनौ, निदाघस्य ग्रीष्मस्य यश् चोत्तमो ऽन्त्य आषाढः, तानेतांस् त्रीन् मासान् **परिहाप्य** वर्जयित्वा । अत्रोत्तमम् इति तमप्-प्रत्ययात् यस् सौरतोऽन्त्यो नैदाघः, यश् चाधिकमासतो द्वितीय आषाढः ताव् अपि पर्युदस्तौ ॥१२॥
-</details>
-
-सर्व-ऋतवो विवाहस्य शैशिरौ मासौ परिहाप्योत्तमं च नैदाघम्।
 
 ## ०२ १३ सर्वाणि पुण्योक्तानि
 
+**वि॰प्र॰ - ०२.१३**—
 +++(अनेन पूर्वपक्षादिनियमाभावः।)+++ सर्वाणि पुण्योक्तानि नक्षत्राणि +++(सर्वापवादत्वात्पुण्याहविधानार्थमिदम् । तथा च रात्र्यपरपक्षयोः विवाहपिरतिषेधः ।)+++१३
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 13. All Nakṣatras which are stated to be pure, (are fit for marriage);
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 सर्वर्तुविधानस्य सर्वापवादत्वात् पुण्याहविधानार्थमिदम् ।
 तथा च रात्र्यपरपक्षयोः विवाहप्रतिषेधः ।
 एवमप्युक्तग्रहणमनर्थकं तत् क्रियते मुहूर्तपरिग्रहार्थं–यानि पुण्यानि नक्षत्राणि यानि पुण्योक्तानि मुहूर्तानि तानि सर्वाणि विवाहस्य यथा स्युरिति ।
 तत्र नक्षत्राणि ज्योतिश्शास्त्रादवगन्तव्यानि ।
 प्रातस्सङ्गवो मध्यन्दिनोऽपराह्णस्सायमित्येते मुहूर्ताः ॥१३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 यानि ज्यौतिषे पुण्योक्तानि शुभफलप्रदत्वेनोक्तानि नक्षत्राणि ।
 नक्षत्रग्रहणस्य प्रदर्शनार्थत्वात् तिथ्यादीन्यपि ।
 तत्र पुण्योक्तानि सर्वाण्यत्रोपसंहर्तव्यानि ॥१३॥
-</details>
-
-सर्वाणि पुण्योक्तानि नक्षत्राणि।
 
 ## ०२ १४ तथा मङ्गलानि
 
+**वि॰प्र॰ - ०२.१४**—
 तथा मङ्गलानि १४ 
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 14. And all auspicious performances.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 "ब्राह्मणान् भोजयित्वाशिषो वाचयित्वे"त्येवमादीनि स्वशास्त्रप्रसिद्धानि ।
 मङ्गलानि स्नातोऽहतवासा गन्धानुलिप्तः, स्रग्वी भुक्तवानित्येवमादीनि नापितकर्माङ्कुरार्पणादीनि लोकप्रसिद्धानि ।
 तान्येतानि सर्वाणि प्रत्येतव्यानि ॥१४॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 शङ्खदुन्दुभिवीणातूणववादित्रसम्प्रवादनानि कुलस्त्रीगीतानि केशश्मश्र्वादिप्रकल्पनाहतधौताच्छिद्रविचित्रवासोधारणगन्धानुलेपनसुगन्धस्रग् धारणापदातिगमनच्छत्रध्वजादीनि शिष्टाचारप्रसिद्धानि मङ्गलानि विवाहे उपसंहर्तव्यानि ॥१४॥
-</details>
-
-तथा मङ्गलानि।
 
 ## ०२ १५ आवृतश्चास्त्रीभ्यः प्रतीयेरन्
 
+**वि॰प्र॰ - ०२.१५**—
 +++("ब्राह्मणान् भोजयित्वाशिषोवाचयित्वे"त्येवमादीनि स्वशास्त्रप्रसिद्धानि । मङ्गलानि स्नातोऽहतवासा गन्धानुलिप्त, स्रग्वी भुक्तवानित्येवमादीनि नापितकर्माङ्कुरार्पणादीनि लोकप्रसिद्धानि ।)+++ आवृतश्च +++(=प्रसिद्धाः)+++ +आस्त्रीभ्यः प्रतीयेरन् १५  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 15. And one should learn from women what ceremonies (are required by custom).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 मन्त्ररहिताः क्रियाः **आवृत** इत्युच्यन्ते ।
 यस्मिन् जनपदे ग्रामे कुले वा या आवृतः प्रसिद्धाः तास्तथैव व्यवस्थिताः यथा प्रतीयेरन्न सर्वत्रैवमर्थम् ॥१५॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **आवृतः** क्रियाः वैवाहिक्यः अविशेषात् समन्त्रका अमन्त्रकाश्च ।
 तास्सर्वा आस्त्रीभ्यः सर्ववर्णेभ्यस्सकाशादवगम्य प्रतीयेरन् कुर्वीरन् विवोढारः ।
 तत्र समन्त्रका ग्रहपूजाङ्कुरारोपणप्रतिसरबन्धाद्या आचारसिद्धाः ।
 अमन्त्रकाः नाकबलियक्षबलीन्द्राणीपूजादयः ।
 ताश्च यथाजनपदं यथावर्णं यथाकुलं यथास्त्रीपुंसं व्यवस्थिता एव ।
 न तु सर्वास्सर्वत्र समुच्चिताः ॥१५॥
-</details>
-
-आवृतश्चास्त्रीभ्यः प्रतीयेरन्।
 
 ## ०२ १६ इन्वकाभिः प्रसृज्यन्ते
 
+**वि॰प्र॰ - ०२.१६**—
 इन्वकाभिः +++(=मृगशिरसि)+++ प्रसृज्यन्ते +++(कन्यार्थं प्रेष्यन्ते)+++ ते वराः प्रतिनन्दिताः १६  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+16. [#8]  Under the Invakās (Nakṣatra), (the wooers who go to the girl's father) are sent out: such wooers are welcome.
 
-16. [f8]  Under the Invakās (Nakṣatra), (the wooers who go to the girl's father) are sent out: such wooers are welcome.
+- #8 :   On the Nakṣatra Invakās, comp. Section 3, Sūtra 4. This Sūtra forms a Śloka-hemistich, on which Haradatta observes, 'This verse has not been made by the Sūtrakāra.'
 
-[f8]:  On the Nakṣatra Invakās, comp. Section 3, Sūtra 4. This Sūtra forms a Śloka-hemistich, on which Haradatta observes, 'This verse has not been made by the Sūtrakāra.'
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 नक्षत्रप्रशंसार्था गाथा विवाहप्रकरणे वरप्रसङ्गार्थमुदाहृता ।
 यदि वराः कन्याया वरयितारः कन्या वरणार्थं इन्वकाभिः प्रसृज्यन्ते ॥  १६ ॥
 
@@ -1650,80 +1604,59 @@ author = "ApastambaH"
 "इन्वकाशब्दो मृगशिरसी"ति स्वयमेव व्याख्यास्यति ।
 तस्मात् ज्ञायते– स्मृत्यन्तरप्रसिद्धा लौकिक्येवेयं गाथा, न सूत्रकारस्य कृतिरिति ॥१७॥
 ________________________
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **इन्काभिः** मृगशिरसि "नक्षत्रे च लुपि" (पा.२-३-४५. ) इति सप्तम्यर्थे तृतीया ।
 ये **वराः** वरयितारो मृगशिरसि प्रसृज्यन्ते कन्यावरणार्थं प्रेष्यन्ते, ते दुहितृमद्भिः **प्रतिवन्दिताः** प्रकर्षेण पूजिताः, सिद्धार्था भवन्तीत्यर्थः ॥१६॥
 इति श्रीसुदर्शनाचार्यकृते गृह्यतात्पर्यदर्शने द्वितीयः खण्डः ॥
-</details>
-
-इन्वकाभिः प्रसृज्यन्ते ते वराः प्रतिनन्दिताः।
 
 ## ०३ ०१ मघाभिर्गावो गृह्यन्ते
 
+**वि॰प्र॰ - ०३.०१**—
 मघाभिर्गावो गृह्यन्ते +++(दानार्थम्)+++१  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+1. [#1]  Under the Maghās (Nakṣatra) cows are provided;
 
-1. [f1]  Under the Maghās (Nakṣatra) cows are provided;
+- #1 :   3, 1, 2. Comp. Ṛg-veda X, 85, 13; Atharva-veda XIV, i, 13; Kauśika-sūtra 75; Rāmāyaṇa I, 71, 24; 72, 13; Weber, Die vedischen Nachrichten von den Naxatra, II, 364 seq. These parallel passages most decidedly show that in Sūtra 2 we ought to read vyuhyate, not vyūhyate.
 
-[f1]:  3, 1, 2. Comp. Ṛg-veda X, 85, 13; Atharva-veda XIV, i, 13; Kauśika-sūtra 75; Rāmāyaṇa I, 71, 24; 72, 13; Weber, Die vedischen Nachrichten von den Naxatra, II, 364 seq. These parallel passages most decidedly show that in Sūtra 2 we ought to read vyuhyate, not vyūhyate.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 यदि मघाभिः गावः क्रयादिना गृह्यन्ते ताश्च गावः प्रतिनन्दिता भवन्ति ।
 तस्मात् गोपरिग्रहे मघाः प्रशस्ताः ॥१॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 "आर्षे दुहितृमते मिथनौ गावौ देयौ" (आप.ध. २-११-१८.) इति वचनादार्षे विवाहे वरैर्दीयमाना गावो दुहितृमद्भिर्मघासु गृह्यन्ते ।
 एतदुक्तं भवति– आर्ष विवाहं मघास्वेव कुर्यात्, न ब्राह्मादिवत् नक्षत्रान्तरेऽपीति ॥१॥
-</details>
-
-मघाभिर्गावो गृह्यन्ते।
 
 ## ०३ ०२ फल्गुनीभ्यां व्यूह्यते
 
+**वि॰प्र॰ - ०३.०२**—
 फल्गुनीभ्यां व्यूह्यते +++(= सेनाया इति केचित्, विवाहविशेषेषु कन्याया इत्यपरे)+++ २
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 2. Under the Phalgunī (Nakṣatra) marriage is celebrated.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 यदि फल्गुनीभ्यां व्यूह्यते सेना युद्धकाले सा च प्रतिनन्दिता भवति ।
 तस्मात् सेनाव्यूहे प्रशस्ते फल्गुन्यौ ।
 अविशेषात् पूर्वे उत्तरे च ।
 सर्वत्र "नक्षत्रे च लुपी"(पा.सू.२-३-४५.)त्यधिकरणे तृतीया ॥२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अत्र च वधूः फल्गुन्योरेव **व्यूह्यते** नीयते स्वगृहात्, न तु "तां ततः" (आप.गृ.५-११.) इति वचनात् ब्राह्मादिवत्तदानीमेव ॥
 केचित्– "इन्वकाभिर्" इत्यादि "फल्गुनीभ्यां व्यूह्यते" इत्यन्तमुत्तरत्रेन्वकाशब्दस्य व्याख्यानात् शाखान्तरीया गाथेति कल्पयन्तः, मघासु गवां क्रयादिना स्वीकारः, सेनायाश्च युद्धे व्यूहः, अविशेषात् पूर्वयोरुत्तरयोर्वा फल्गुन्योरिति प्रकृतानुपयोगितया व्याचक्षते ॥२॥
-</details>
-
-फल्गुनीभ्यां व्यूह्यते।
 
 ## ०३ ०३ याङ् कामयेत
 
+**वि॰प्र॰ - ०३.०३**—
 यां कामयेत दुहितरं प्रिया स्यादिति, तां निष्ट्यायां दद्यात् प्रियैव भवति, नैव तु पुनरागच्छतीति ब्राह्मणवेक्षो विधिः ३
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+3. [#2]  A daughter whom he wishes to be dear (to her husband), a father should give in marriage under the Niṣṭyā (Nakṣatra); thus she becomes dear (to her husband); she does not return (to her father's) house: this is an observance based on a Brāhmaṇa.
 
-3. [f2]  A daughter whom he wishes to be dear (to her husband), a father should give in marriage under the Niṣṭyā (Nakṣatra); thus she becomes dear (to her husband); she does not return (to her father's) house: this is an observance based on a Brāhmaṇa.
+- #2 :   Comp. Taittirīya Brāhmaṇa I, 5, 2, 3.
 
-[f2]:  Comp. Taittirīya Brāhmaṇa I, 5, 2, 3.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **यां** दुहितरं पिता प्रियां **कामयेत** भर्तुरियं **प्रियास्यादिति तां निष्ठायां** नक्षत्रे दद्यात् ।
 एवं दत्ता सा भवत्येव तस्य **प्रिया** ।
 अयं चापरोऽस्य नक्षत्रस्य गुणः सा पितृगृहात् पुनरर्थिनी नागच्छति ।
@@ -1731,157 +1664,111 @@ ________________________
 अन्ये तु निन्दामिमां मन्यन्ते ।
 ब्रह्मणावेक्षो विधिरिति वचनात् अन्येऽपि स्मृत्यपेक्षा नक्षत्रविधयो भवन्ति ।
 अन्यथा पुंसवने तिष्यवत् विवाहे इदमेव नक्षत्रं स्यात् ॥३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 इयं भर्तुः **प्रिय स्यादिति यां दुहितरं** पिता कामयेत तां **निष्ट्यायां** स्वातौ वराय दद्यात् ।
 सा तस्य **प्रियैव भवति ।
 नेव तु** नैव च रोगदारिद्र्यादिना पीड्यमाना अर्थिनी पुनः पितृगृहमागच्छति ; स्वगृह एव तस्यास्सर्वे अर्थास्सम्पद्यन्त इति ब्राह्मणावेक्षो विधिः ।
 अत्रापि पूर्ववत् स्मार्तपुण्योक्तनक्षत्रैर्विकल्पः ॥३॥
-</details>
-
-यां कामयेत दुहितरं प्रिया स्यादिति तां निष्ट्यायां दद्यात् प्रियैव भवति नेव तु पुनरागच्छतीति ब्राह्मणावेक्षो विधिः।
 
 ## ०३ ०४ इन्वकाशब्दो मृगशिरसि
 
+**वि॰प्र॰ - ०३.०४**—
 इन्वकाशब्दो मृगशिरसि ४
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+4. [#3]  The word Invakās means Mṛgaśiras; the word Niṣṭyā means Svāti.
 
-4. [f3]  The word Invakās means Mṛgaśiras; the word Niṣṭyā means Svāti.
+- #3 :   Comp. Sūtra 3, and above, Section 2, Sūtra 16.
 
-[f3]:  Comp. Sūtra 3, and above, Section 2, Sūtra 16.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 +++(सम्पादकटिप्पनी- इदं सूत्रम् अग्रिमे व्याख्यातम्।)+++
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 +++(सम्पादकटिप्पनी- इदं सूत्रम् अग्रिमे व्याख्यातम्।)+++
-</details>
-
-इन्वकाशब्दो मृगशिरसि।
 
 ## ०३ ०५ निष्ट्याशब्दस्स्वातौ छन्दसि
 
+**वि॰प्र॰ - ०३.०५**—
 निष्ट्याशब्दस्स्वातौ।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 4. the word Niṣṭyā means Svāti.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 छन्दसि प्रयुक्तत्वादेतयोरर्थकथनम् ॥४॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 एते सूत्रे व्यक्तार्थे ॥४-५॥
-</details>
-
-निष्ट्याशब्दस्स्वातौ।
 
 ## ०३ ०६ विवाहे गौः
 
+**वि॰प्र॰ - ०३.०६**—
 विवाहे +++(=विवाहस्थाने)+++ गौः ६
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+5. [#4]  At the wedding one cow;
 
-5. [f4]  At the wedding one cow;
+- #4 :   5-8. Comp. Śāṅkhāyana-Gṛhya I, 12, 10. It is clear that with the first cow the bride's father has to receive the bridegroom. The 'house' mentioned in Sūtra 6 seems to be the house of the newly-married couple. In the expression 'whom he reveres,' 'he,' according to the commentaries, is the bridegroom.
 
-[f4]:  5-8. Comp. Śāṅkhāyana-Gṛhya I, 12, 10. It is clear that with the first cow the bride's father has to receive the bridegroom. The 'house' mentioned in Sūtra 6 seems to be the house of the newly-married couple. In the expression 'whom he reveres,' 'he,' according to the commentaries, is the bridegroom.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 विवाहस्थाने गौरालब्धव्या दुहितृमता ॥५॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 विवाहस्थाने गौस्सन्निधाप्या ॥६॥
-</details>
-
-विवाहे गौः।
 
 ## ०३ ०७ गृहेषु गौः
 
+**वि॰प्र॰ - ०३.०७**—
 गृहेषु +++(=शालायां)+++ गौः ७  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 6. In the house one cow:
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 गृहेषु च गौरालब्धव्या तेनैव दुहितृमता ।
 तयौर्विनियोगः ॥६॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 तथा गृहेषु शालायां अन्या गौस्सन्निधाप्या ॥७॥
-</details>
-
-गृहेषु गौः।
 
 ## ०३ ०८ तया वरमतिथिवदर्हयेत्
 
+**वि॰प्र॰ - ०३.०८**—
 तया वरमतिथिवदर्हयेत् ८
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 7. With the (first cow) he should prepare an Argha reception for the bridegroom as for a guest,
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 किमर्थमित्यत आह–
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 या विवाहे गौः तया वरमतिथिवत् पूजयेत् ।
 अतिथिवदिति वचनात् मधुपर्केण च ।
 "गोमधुपर्कार्हो वेदाध्याय" (आप.ध. २-८-५.) इति वचनात् ॥७॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **तया** विवाहस्थाने सन्निधापितया गवा, न त्वनन्तरोक्तया, **वरमतिथिवत् ** अतिथिं यथा तथा **अर्हयेत्** पूजयेत् ।
 **तया** हविरुत्पत्तिद्वारेणोत्सर्गद्वारेण वा अङ्गभूतया युक्तेन मधुपर्केण वरमेवदाध्यायिनमपि पूजयेदित्यर्थः ॥८॥
-</details>
-
-तया वरमतिथिवदर्हयेत्।
 
 ## ०३ ०९ योऽस्यापचितस्तमितरया
 
+**वि॰प्र॰ - ०३.०९**—
 योऽस्यापचितस्तमितरया ९  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 8. With the other (the bridegroom [?] should do so) for a person whom he reveres.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **योऽस्य** वरस्या**पचितः** पूज्यः तेन सहागत आचार्यस्तम् **इतरया** गृहेषु या गौरालभ्यते तया ।
 किमिवेत्यपोक्षायां **अतिथिवदर्हयेद्** इत्येव ।
 विवाहे वराय तत्सहायेभ्यश्चान्यस्मिन्नग्नौ पृथगन्नसंस्कारो भवति ।
 वपाहोमश्च तत्रैव ।
 अपचिताय तत्सहायेभ्यश्च गृहेषु पृथगन्नसंस्कारः ।
 गोश्च वपाश्रपणं होमश्चौपासन एवेत्यनुष्ठानप्रकारः ॥८॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **योऽस्य** वरस्य पित्राचार्यत्वादिना सम्बन्धी, लोके **चापचितो** विद्याभिजनादिसम्पत्त्या ।
 यद्वा वरस्यापचितः पूज्यः ।
 **तमितरया** गृहेषु सन्निधापितया अतिथिवदर्हयेदिति सम्बन्धः ।
@@ -1890,31 +1777,24 @@ ________________________
 प्रत्युत "अतिथिः पितरो विवाहश्च" (आप.गृ.३-१०.) इति विवाहसम्बन्धमेवाह ।
 ननु–वरं चापचितं चातिथिवदर्हयेदिति वक्तव्ये "विवाहे गौः" इत्यादि किमर्थम्? उच्यते– उभयोः पूजयोर्भिन्नदेशत्वेन भिन्नतन्त्रत्वज्ञापनार्थम् ;  इतरथा सम्भवतां तन्त्रता स्यात् ।
 "सर्वेभ्यो वैकामविभवत्वात्" इति कल्पान्तरे सर्वेभ्यः ऋत्विग्भ्यो विकल्पेन गवैकत्वदर्शनादिहापि वरापचितयोर्विकल्पेन प्रसक्तं गवैकत्वं माभूदिति प्रतिषेधार्थं च ॥९॥
-</details>
-
-योऽस्यापचितस्तमितरया।
 
 ## ०३ १० एतावद्गोरालम्भस्थानमतिथिः
 
+**वि॰प्र॰ - ०३.१०**—
 एतावद्गोरालम्भनम् - अतिथिः पितरो विवाहश्च १०  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 9. These are the occasions for killing a cow: (the arrival of) a guest, (the Aṣṭakā sacrifice offered to) the Fathers, and marriage.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 एतेष्वेव त्रिषु स्थानेषु गोरालम्भः नान्यत्र पाकयज्ञेषु ।
 अतिथिशब्देनातिथ्यकर्म व्यपदिश्यते "यत्रास्मा अपचितिं कुर्वन्ति" (आप.गृ.१२.३.) इत्येवमादि ।
 पितृशब्देनाष्टका कर्म "श्वोभूते दर्भेण गाम्"(आप.गृ.२२-३) इत्यादि ।
 विवाहशब्देनानन्तरोक्तस्य ग्रहणम् ।
 कल्पान्तरेष्वीशानयज्ञादावपि गोरालम्भ आम्नातः, तत्प्रतिषेधार्थो नियमः ।
 एवं ब्रुवता कल्पान्तरे दृष्टा अन्ये विशेषा अभ्यनुज्ञाता भवन्ति ॥९॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **अतिथिः** वेदाध्याय्यागतः **पितरः** अष्टकाकर्म, **विवाहश्चेति,** यदेतत्त्त्रयं एतावत् गवालम्भाङ्गकर्मनिमित्तम् ।
 एतदुक्तं भवति–
 यथाऽतिथिः पितरश्च गवालम्भाङ्गकर्मनिमित्तभूताः एवं विवाहोऽप्यस्मादेव वचनाद्विशेषणान्तरनिरपेक्षा इति ।
@@ -1923,55 +1803,41 @@ ________________________
 वेदाध्यायिभ्यां तु तत्सहित इति ॥
 केचित्– एतत्त्त्रयमेवास्माकं गोरालम्भस्थानम्, न पुनरन्येषामिव विकल्पेनापीशानबलिश्शूलगवापरनामा ।
 एवं वदन्नस्माकमपि कल्पान्तरोक्तानपि विशेषान् विकल्पेनानुजानातीति ॥१०॥
-</details>
-
-एतावद्गोरालम्भस्थानमतिथिः पितरो विवाहश्च।
 
 ## ०३ ११ सुप्तां रुन्दन्तीम्
 
+**वि॰प्र॰ - ०३.११**—
 +++(वरे प्राप्ते)+++  
 सुप्तां रुन्दन्तीं निष्क्रान्तां  
 वरणे परिवर्जयेत् ११  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+10. [#5]  Let (the wooer) avoid in his wooing a girl that sleeps, or cries, or has left home.
 
-10. [f5]  Let (the wooer) avoid in his wooing a girl that sleeps, or cries, or has left home.
+- #5 :   This Sūtra forms a half-śloka.
 
-[f5]:  This Sūtra forms a half-śloka.
-</details>
-
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 अथ विवाहे वर्जनीयाः कन्या आह–
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 वरेषु वरणार्थं प्राप्तेषु या कन्या स्वपिति रोदिति निष्क्रामति वा गृहात्, तस्या वरणं न कर्त्तव्यम् ।
 अशुभलिङ्गान्येतानीति ।
 परिशब्दोऽत्यन्तप्रतिषेधार्थः मनश्चक्षुषोर्निबन्धे सत्यपीति ॥११॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 या वरेषु वरणार्थं प्राप्तेषु स्वपिति, या रोदिति, या वा गृहान्निष्क्रामति, ता एता **वरणे परिवर्जयेत्** अत्यन्तं वर्जयेत्, ऋद्धौ ज्योतिषादिभिर्ज्ञातायामपि ; यतस्स्वापादीनामत्रानृद्धिलिङ्गत्वं प्रबलत्वं च विवक्षितम् ॥११॥
-</details>
-
-सुप्तां रुन्दन्तीं निष्क्रान्तां वरणे परिवर्जयेत्।
 
 ## ०३ १२ दत्ताङ् गुप्ताम्
 
+**वि॰प्र॰ - ०३.१२**—
 दत्तां गुप्तां +++(=अदर्शिता)+++ द्योताम् +++(=पिङ्गाक्षी, बभ्रुकेशी वा, विषमदृष्टिर्वा)+++ ऋषभां +++(=ऋषभस्येव शरीरं गतिः शीलं वा यस्यास्सा)+++ शरभां +++(=  शीर्णदीप्तिः, सर्वनीललोम्नी वा, अरूपा वा, केचित्दर्शनीया)+++ विनतां +++(=कुब्जां)+++ विकटां +++(विस्तीर्ण-जङ्घां)+++ मुण्डां मण्डूषिकां +++(=वामनाङ्गा, दग्धाङ्गा वा ।)+++ साङ्कारिकां रातां +++(=रतिशीलां)+++ पालीं +++(=वत्सादीनां पालयित्रीं)+++ मित्रां +++(=बहुमित्रां)+++ स्वनुजां +++(=केचित्वरजन्मसंवत्सर एव पश्चाज्जातेति।)+++ वर्षकारीं +++(=स्वेदशीलामिति केचित्। वराद्वर्षेणाधिका ।)+++ च वर्जयेत् १२  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+11. [#6]  And let him avoid one who has been given (to another), and who is guarded (by her relations), and one who looks wicked (?), or who is a most excellent one (?), or (who is like the fabulous deer) śarabha (?), a hunch-back, a girl of monstrous appearance, a bald-headed girl, a girl whose skin is like a frog's (?), a girl who has gone over to another family (?), a girl given to sensual pleasures (?), or a herdess, or one who has too many friends, or who has a fine younger sister, or one whose age is too near to that of the bridegroom (?).
 
-11. [f6]  And let him avoid one who has been given (to another), and who is guarded (by her relations), and one who looks wicked (?), or who is a most excellent one (?), or (who is like the fabulous deer) śarabha (?), a hunch-back, a girl of monstrous appearance, a bald-headed girl, a girl whose skin is like a frog's (?), a girl who has gone over to another family (?), a girl given to sensual pleasures (?), or a herdess, or one who has too many friends, or who has a fine younger sister, or one whose age is too near to that of the bridegroom (?).
+- #6 :   Most expressions in this Sūtra are quite doubtful, and their translation rests on the explanations of the commentators (see pp. 44, 45 of Dr. Winternitz's edition), which are evidently for the most part only guesses.
 
-[f6]:  Most expressions in this Sūtra are quite doubtful, and their translation rests on the explanations of the commentators (see pp. 44, 45 of Dr. Winternitz's edition), which are evidently for the most part only guesses.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **दता**वाचान्यस्मै दत्ता ।
 **गुप्ता** प्रयत्नेन रक्ष्यमाणा ।
 **दुश्शीला** वा सा भवति अशुभलक्षणा वा ।
@@ -1994,10 +1860,8 @@ ________________________
 वर्जयेदित्युच्यते वरणे परिवर्जयेदित्यस्यानुवर्तनं माभूदिति ।
 तेन येषु वरणं नास्ति ब्राह्मादिषु विवाहेषु तेष्वप्यासां प्रतिषेधः ।
 किञ्च तदनुवृक्तावत्यन्तप्रतिषेधप्रसङ्गः ॥१२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 दत्ताद्याःपञ्चदश कन्या वर्जयेत् ।
 **दत्ता**अन्यस्मै वाचा प्रतिश्रुता, उदकपूर्व वा प्रतिपादिता ।
 **गुप्ता**अदर्शनार्थ कञ्चुकादिभिरावृता, प्रयत्नसंरक्ष्यमाणा वा दौश्शील्यादिशङ्कया ।
@@ -2020,53 +1884,39 @@ ________________________
 **वर्षकारी** वराद्वर्षेणाधिका ।
 यात्यन्तं स्रवति सा वा ।
 **परिवर्जयेदि**त्यनुशङ्गे सत्यपि वर्जयेदिति पुनर्वचनं ब्राह्मादिषु सर्वेषु विवाहेष्वासां प्रतिषेधार्थम्; सति गत्यन्तरे ऋद्धावपि परीक्षितायां दत्तेततरासामनिषेधार्थं वा ॥१२॥
-</details>
-
-दत्तां गुप्तां द्योतामृषभां शरभां विनतां विकटां मुण्डां मण्डूषिकां साङ्कारिकां रातां पालीं मित्रां स्वनुजां वर्षकारीं च वर्जयेत्।
 
 ## ०३ १३ नक्षत्रनामा नदीनामा
 
+**वि॰प्र॰ - ०३.१३**—
 नक्षत्र-नामा नदी-नामा वृक्ष-नामा च गर्हिताः १३
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+12. [#7]  Girls who have the name of a Nakṣatra, or of a river, or of a tree, are objectionable.
 
-12. [f7]  Girls who have the name of a Nakṣatra, or of a river, or of a tree, are objectionable.
+- #7 :   12, 13. These Sūtras would require only slight alterations to make a śloka.
 
-[f7]:  12, 13. These Sūtras would require only slight alterations to make a śloka.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 +++(सम्पादकटिप्पनी- इदं सूत्रम् अग्रिमे व्याख्यातम् ।)+++
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 +++(सम्पादकटिप्पनी- इदं सूत्रम् अग्रिमे व्याख्यातम् ।)+++
-</details>
-
-नक्षत्रनामा नदीनामा वृक्षनामाच गर्हिताः।
 
 ## ०३ १४ सर्वाश्च रेफलकारोपान्ता
 
+**वि॰प्र॰ - ०३.१४**—
 रेफ-लकारोपान्ता +++(=गौरी शालीत्याद्या)+++ वरणे परिवर्जयेत् १४
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 13. And all girls in whose names the last letter but one is r or l, one should avoid in wooing.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 नक्षत्रं नाम यासां ता तथा **नक्षत्रनामाः, नदीनामाः वृक्षनामाश्च** रोहिणी गङ्गा करेजेत्यादयः ।
 ताश्च विवाहे **गर्हिताः ।** तथा
 **सर्वाश्च रेफलकारोपान्त्याः** एवं भूतं नाम इत्यर्थः ।
 करा काला सुवेलेत्यादयः ।
 ताः **वरणे परिवर्जयेत्** वरणमप्यासां न कर्तव्यमित्यर्थः ॥१४॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 नक्षत्रस्य नामेव नाम यासां **नक्षत्रनामाः ।** एकस्य नामशब्दस्य लेपः, उष्ट्रमुखादिवत् ।
 एवमिखादिवत् विग्रहः रोहिणी चित्रेत्येवमादयो नक्षत्रनामाः ।
 गङ्गेत्यादयो **नदीनामाः** ।
@@ -2080,42 +1930,30 @@ ________________________
 इदं त्विहवक्तव्यमसत्यपि गत्यन्तरे व्यक्तेऽप्यृद्धिलिङ्गे सगोत्रादीनां सर्वथा निषेध एव ।
 गौर्यादीनां तु न तथा गुप्तादीनामिवेति ॥
 केचित्– नक्षत्रनामेत्यादिकेयं शास्त्रान्तरगीता गाथा, तस्याः पादपूरणानि "सर्वा वरणे परिवर्जयेद्" इति पदानीति परिकल्पयन्तो, यस्मान्नक्षत्रादिनामा रेफलकारोपान्ताश्च गर्हिताः तस्मात्तास्सर्वो वरणे परिवर्जयेदिति व्याचक्षते ॥१४॥
-</details>
-
-सर्वाश्च रेफलकारोपान्ता वरणे परिवर्जयेत्।
 
 ## ०३ १५ शक्तिविषये द्रव्याणि
 
+**वि॰प्र॰ - ०३.१५**—
 कन्या-परीक्षा - शक्तिविषये द्रव्याणि प्रतिच्छन्नान्युपनिधाय ब्रूयादुपस्पृशेति १५  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 14. If possible, he should place (the following) objects hidden before the girl, and should say to her, 'Touch (one of these things).'
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 +++(सम्पादकटिप्पनी- इदं सूत्रम् अग्रिमे व्याख्यातम् ।)+++
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 +++(सम्पादकटिप्पनी- इदं सूत्रम् अग्रिमे व्याख्यातम् ।)+++
-</details>
-
-शक्तिविषये द्रव्याणि प्रतिच्छन्नान्युपनिधाय ब्रूयादुपस्पृशेति।
 
 ## ०३ १६ नाना बीजानि
 
+**वि॰प्र॰ - ०३.१६**—
 नाना बीजानि संसृष्टानि, वेद्याः पांसून्, क्षेत्राल्लोष्टं, शकृच्, छ्मशानलोष्टमिति १६ 
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 15. (The objects are), different kinds of seeds mixed together, loose earth from (the kind of sacrificial altar called) vedi, an earth-clod from a field, cow-dung, and an earth-clod from a cemetery.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 "लक्षणसम्पन्नामुपयच्छेत" इति वक्ष्यति ।
 तत्र लक्षणानामज्ञातत्वात् तत्परीक्षणोपाय उपदिश्यते ।
 न चायं नित्यो विधिः; "शक्तिविषय" इति वचनात् ।
@@ -2125,10 +1963,8 @@ ________________________
 कानि पुनस्तानि द्रव्याणि? नानाबीजानि संसृष्टानि व्रीहियवादीनि ।
 वेद्याः पांसूनाहृतान्, सस्यसम्पन्नात् क्षेत्रादाहृतं लोष्टं, शकृत् गोमयं, श्मशानादाहृतं लोष्टमित्येतानि ।
 बीजानां द्रव्यत्वाव्यभिचारेऽपि द्रव्याणीत्युच्यते–शास्त्रान्तरे दृष्टानामन्येषामपि द्रव्याणामिह विकल्पेन प्राप्त्यर्थं तद्यथा– अविदासिनो हृदात्सर्वसम्पन्ना देवनात् कितवी इरिणादधन्येति (आश्व. गृ. १-५-६.) ॥१६॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 शक्तिस्सामर्थ्यम् ।
 **विषयो**ऽवकाशः ।
 अस्यामृद्धिपरीक्षायां वरतत्पक्षिणां सामर्थ्यस्यावकाशे सम्भवति, यदि कन्या च तदीयाश्चेमां परीक्षामभ्युपगच्छेयुरित्यर्थः ।
@@ -2140,153 +1976,112 @@ ________________________
 **वेद्याः** सौमिक्याः आहृतान् पांसून् ।
 **क्षेत्रात्** सस्यसम्पन्नादाहृतं लोष्टम् ।
 अविशिष्टे प्रसिद्धे ॥१६॥
-</details>
-
-नाना बीजानि संसृष्टानि वेद्याः पाँसून् क्षेत्राल्लोष्टँ शकृच्छ्मशानलोष्टमिति।
 
 ## ०३ १७ पूर्वेषामुपस्पर्शने
 
+**वि॰प्र॰ - ०३.१७**—
 पूर्वेषामुपस्पर्शने यथालिङ्गमृद्धिः १७
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+16. [#8]  If she touches one of the former (objects, this portends) prosperity as characterized (by the nature of what she has touched).
 
-16. [f8]  If she touches one of the former (objects, this portends) prosperity as characterized (by the nature of what she has touched).
+- #8 :   The seeds mean offspring, and so on.
 
-[f8]:  The seeds mean offspring, and so on.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 +++(सम्पादकटिप्पनी- इदं सूत्रम् अग्रिमे व्याख्यातम् ।)+++
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 +++(सम्पादकटिप्पनी- इदं सूत्रम् अग्रिमे व्याख्यातम् ।)+++
-</details>
-
-पूर्वेषामुपस्पर्शने यथालिङ्गमृद्धिः।
 
 ## ०३ १८ उत्तमम् परिचक्षते
 
+**वि॰प्र॰ - ०३.१८**—
 उत्तमं परिचक्षते १८
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 17. The last is regarded as objectionable.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 तत्र बीजस्पर्शने प्रजाभिस्समृद्धिः ।
 वेदिपुरीषे यज्ञैः, क्षेत्रलोष्टे धनधान्यैः, गोमये पशुभिः, श्मशानलोष्टे मरणमिति यथालिङ्गार्थः ।
 **उत्तमम्** अन्त्यं द्रव्यं **परिचक्षते** गर्हन्ते वर्जयन्तीत्यर्थः ॥१८॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **पूर्वेषां** चतुर्णामुपस्पर्शने **यथालिङिगमृद्धिः ।**
 नानाबीजानामुपस्पर्शने प्रजानां समृद्धिः ।
 वेद्याः पांसूनां यज्ञानां, क्षेत्राल्लोष्टस्य सस्यानां, शकृतश्च पशूनामिति ।
 ऋद्धिनिश्चयाद्विवाहकर्तव्यतानिश्चय इत्यर्थः ॥१७॥
 **उत्तमं** श्मशानलोष्टं **परिचक्षते** गर्हन्ते शिष्टाः, जायापत्योरन्यतरस्य वा मरणलिङ्गत्वादिति ॥१८॥
-</details>
-
-उत्तमं परिचक्षते।
 
 ## ०३ १९ बन्धुशीललक्षणसम्पन्नामरोगामुपयच्छेत 
 
+**वि॰प्र॰ - ०३.१९**—
 बन्धुशीललक्षणसम्पन्नामरोगामुपयच्छेत १९ 
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 18. Let him marry a girl of good family and character, with auspicious characteristics, and of good health.
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 उद्वाह्यामाह–
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 उक्ता वर्जनीयाः कन्याः ।
 अथ ग्राह्या उच्यन्ते ।
 बन्धुशब्देन कुलमुच्यते ।
 यदुक्तमाश्वलायनेन "कुलमग्रे परिक्षेत ये मातृतः पितृतश्चेति यथोक्तं पुरस्ताद्" (आश्व. गृ. १-५-१०.) इति ।
 **शीलसम्पन्ना** आर्यशीला ।
 **लक्षणसम्पन्ना** स्त्रीलक्षणैरुपेता रोगराहिता क्षयापस्मारादिरहिता ॥१९॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अत्र **सम्पन्नाम्** इति प्रत्येकं सम्बध्यते ।
 **बन्धुसम्पन्नां** प्रशस्ताभिजनाम् ।
 **शीलसम्पन्नाम्** आस्तिक्यादिगुणान्विताम् । **लक्षणसम्पन्नां** गूढगुल्फत्वादिस्त्रीलक्षणयुक्ताम् ।
 **अरोगां** क्षयापस्मारकुष्ठाद्यचिकित्स्यरोगरहिताम् ।
 उपयच्छेत उद्वहेत् ॥१९॥
-</details>
-
-बन्धुशीललक्षणसम्पन्नामरोगामुपयच्छेत ।
 
 ## ०३ २० बन्धुशीललक्षणसम्पन्नश्रुतवानरोग
 
+**वि॰प्र॰ - ०३.२०**—
 (वर-चयनम् -) बन्धुशील-लक्षण-सम्पन्नश् श्रुतवान् अरोग इति वरसम्पत् २०
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 19. Good family, a good character, auspicious characteristics, learning, and good health: these are the accomplishments of a bridegroom.
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 अथ वरगुणानाह–
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **श्रुतवान्** श्रुताध्ययनसम्पन्नः ।
 वरसम्पत् वरगुणाः ।
 एवंगुणाय कन्यका देयेत्यर्थः ॥१६॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **बन्धुशीललक्षणसम्पन्न** इति पूर्ववद्व्याख्यानम् ।
 **श्रुतवान्** श्रुताध्ययनसम्पन्नः ; अविदुषश्चोदितकर्मानधिकारात्, धर्माद्यर्थत्वाच्च विवाहस्य ।
 **अरोग** इति पूर्ववत्; तस्याप्यसमर्थत्वेनानधिकारात् ।
 एवंभूता वरसम्पत् ।
 एवङ्गुणाय वराय कन्या देयेत्यर्थः ॥२०॥
-</details>
-
-बन्धुशीललक्षणसम्पन्नश्रुतवानरोग इति वरसम्पत् ।
 
 ## ०३ २१ यस्याम्
 
+**वि॰प्र॰ - ०३.२१**—
 यस्यां मनश्-चक्षुषोर् निबन्धस् तस्याम् ऋद्धिर् नेतरद् आद्रियेतेत्य् एके २१
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 20. A wife who is pleasing to his mind and his eyes, will bring happiness to him; let him pay no attention to the other things: such is the opinion of some.
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 अथर्द्धिनिश्चये एकीयं मतमाह–
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **यस्यां** कन्यायां वरस्य **मनसश्चक्षुषश्च** निबन्धः तृप्तिर् उत्पद्यते **तस्याम् ऋद्धिर्** ध्रुवा, **नेतरत्** न दत्तादि-गुण-दोषाद्य्-अनुदर्शनम् आदरणीयम् इत्य् **एके** शिष्टा ब्रुवते ।
 
 अत्र पक्षे सर्व-गुण-सम्पन्नायाम् अपि यस्यां  
 मनश्चक्षुषी न निबध्येते सा वर्जनीया ।  
 
 शास्त्र-निषिद्धास् तत्रापि पक्षे वर्ज्या एव, यथा ऽस-वर्णा स-गोत्रेति ॥२१॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **यस्यां** कन्यायां वरस्य **मनश्-चक्षुषोर् निबन्धः** नितरां बन्धनं,  
 यस्याम् आसक्त्यतिशयेन मनश्चक्षुषी निबद्धे अव तिष्ठत इत्यर्थः ।  
 **तस्यां** जायायां सत्यां धर्मादीनां समृद्धिः, **नेतरत्** गुणदोषानुदर्शनम् **आद्रियेत** इत्येके ब्रूवते ।  
@@ -2305,23 +2100,18 @@ ________________________
 प्रथमे पटलेऽकारि यथाभाष्यं यथामति ॥
 इति श्रीसुदर्शनाचार्यकृते गृह्यतात्पर्यदर्शने तृतीयः खण्डः ॥
 समाप्तश्च प्रथमः पटलः
-</details>
-
-यस्यां मनश्चक्षुषोर्निबन्धस्तस्यामृद्धिर्नेतरदाद्रियेतेत्येके ।
 
 # ०४ विवाहप्रकरणम्
 
 ## ०४ ०१ सुहृदस्समवेतान् मन्त्रवतो
 
+**वि॰प्र॰ - ०४.०१**—
 सुहृदस् समवेतान् मन्त्रवतो ऽवरान् +++(वरः)+++ प्रहिणुयात् १
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 1. Let him send out as his wooers friends who have assembled, who are versed in the Mantras.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ कन्यावरणविधिः ।
 इन्वकाभिः प्रसृज्यन्त इत्युक्तम् ।
 तस्मिन्नन्यस्मिन् वा पुण्यनक्षत्रे ब्राह्मणान् भोजयित्वाशिषो वाचयित्वा, **सुहृदः**
@@ -2329,10 +2119,8 @@ ________________________
 यद्यप्येवंविधे कार्ये सुहृदामेव सम्भावना तथापि सुहृद इत्युच्यते मन्त्रवतामसम्भवे सुहृत्वमात्रपरिग्रहार्थम् ।
 मन्त्रवत इति ब्राह्मणानामेव ग्रहणम् ।
 तेन क्षत्रियवैश्ययोरपि ब्राह्मणा एव वराः ॥१॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 पूर्वत्र "इन्वकाभिः प्रसृज्यन्ते" (आप.गृ. २-१६.) इति विवाहोपयोगिनो वरप्रेषणस्य कालोऽभिहितः ।
 इदानीं तस्य विधिमाह—
 **सुहृदः** आत्मनो मित्राणि ।
@@ -2342,43 +2130,36 @@ ________________________
 **वरान्** वरयितॄन् ।
 वरः **प्रहिणुयात्** प्रेषयेत् ।
 एते युग्मा ब्राह्मणाश्चेति केचित् ॥१॥
-</details>
-
-सुहृदस्समवेतान् मन्त्रवतो वरान् प्रहिणुयात् ।
 
 ## ०४ ०२ तानादितो द्वाभ्यामभिमन्त्रयेत
 
+**वि॰प्र॰ - ०४.०२**—
 तानादितो द्वाभ्यामभिमन्त्रयेत २ +++("कृतप्राणायामोऽवरान् प्रेषयिष्ये" इति सङ्कल्प्य, "प्रसुग्मन्ते"ति द्वाभ्यां वरानभिमन्त्र्य, "यूयममुष्मात्कुलात्मह्यं कन्यां वृणीध्वम्" इति प्रेषयेत् । ततस्ते दुहितृमतो गृहं गत्वा, कन्यां दत्तसगोत्रत्वादिदोषरहितां बन्ध्वादिगुणसम्पन्नां च यत्नतोऽवधार्य, दुहितृमन्तं पित्रीदिकं "गौतमगोत्राय विष्णुशर्मणे वराय भवदीयां कन्यां प्रजासहत्वकर्मभ्यो वृणीमहे"इति ब्रूयुः । ततस्स पित्रादिर् "दास्यामी"ति प्रतिब्रूयात् । ततस्ते प्रत्येत्य, "सिद्धार्ता वय"मिति वरायावेदयेयुः । एतच्च वरप्रेषणाद्यासुरार्षयोरेव, नान्येषु अर्थलोपात् ।)+++
 
 +++(हे सुहृदः)+++  
 
-प्र॒सु॒ग्मन्ता॑+++(=प्रकर्षेण सुष्ठु गन्तारः)+++ धि॒यसा॒नस्य॑+++(=ध्यायमानस्य)+++ स॒क्षणि॑+++(=समाने क्षणे)+++  
-व॒रेभि॑र्+++(=श्रेष्ठैः [पथिभिः])+++ व॒राँ+++(=वरयितव्यान् [कन्यायाः पित्रादीन्])+++ अ॒भि षु॒ प्रसी॑दत+++(=प्रगच्छत)+++ ।  
-अ॒स्माक॒म्+++(=कन्याया मम च, अस्मदो द्वयोश्च इति बहुवचनम्)+++ इन्द्र॑ उ॒भयं॑ जुजोषति॒  
-यत् +++(यज्ञेषु)+++ सौ॒म्यस्यान्ध॑सो॒ बुबो॑धति ।  
+प्र᳓ सु᳓ ग्म᳓न्ता᳜+++(हरदत्तः "प्रसुग्मन्ता = प्रकर्षेण सुष्ठु गन्तारः")+++ धियसा॒न᳓स्य᳜+++(=ध्यायमानस्य)+++ स॒क्ष᳓णि᳜+++(=समाने क्षणे)+++  
+व॒रे᳓भि᳜र्+++(=श्रेष्ठैः [पथिभिः])+++ व॒राँ᳓+++(=वरयितव्यान् [कन्यायाः पित्रादीन्])+++ अ॒भि᳓ षु॒ प्र᳓सी᳜दत+++(=प्रगच्छत)+++ ।  
+अ॒स्मा᳓क᳜म्+++(=कन्याया मम च, अस्मदो द्वयोश्च इति बहुवचनम्)+++ इ᳓न्द्र᳜ उ॒भ᳓यं᳜ जुजोषति  
+य᳓त् +++(यज्ञेषु)+++ सौ॒म्य᳓स्या᳓न्ध᳜सो॒ बु᳓बो᳜धति ।  
 
-अनृक्षरा᳓+++(=कंटकशर्करादिरहिताः)+++ ऋज᳓वस् सन्तु प᳓न्था  
-ये᳓भिस् स᳓खायो य᳓न्ति नो वरेय᳓म्+++(=वरणीयं [कन्यायाः पित्रादिकं प्रति])+++ ।  
-स᳓म् अर्यमा᳓ सं᳓ भ᳓गो नो+++(=आवाम्, अस्मदो द्वयोश्च इति बहुवचनम्)+++ निनीयात्  
-स᳓ञ् जास्पत्यँ᳓+++(=जायापतिभावः)+++ सुय᳓मम् अस्तु देवाः ।+++(र५)+++  
+अनृक्ष॒रा᳓+++(=कंटकशर्करादिरहिताः)+++ ऋ॒ज᳓व᳜स् सन्तु॒ प᳓न्था᳜  
+ये᳓भि॒स् स᳓खा᳜यो॒ य᳓न्ति᳜ नो वरे॒य᳓म्+++(=वरणीयं [कन्यायाः पित्रादिकं प्रति])+++ ।  
+स᳓म् अ᳜र्य॒मा᳓ सं᳓ भ᳓गो᳜ नो+++(=आवाम्, अस्मदो द्वयोश्च इति बहुवचनम्)+++ निनीयात्  
+स᳓ञ् जा᳜स्प॒त्यँ᳓+++(=जायापतिभावः)+++ सु॒य᳓म᳜म् अस्तु देवाः ।+++(र५)+++  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 2. He should recite over them the first two verses (Mantrap. I, 1, 1. 2).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 गच्छतस्तान् वराननन्तरमाम्नातस्य मन्त्रसमाम्नायस्यादितो द्वाभ्यां ऋग्भ्यां प्रसुग्मन्तेत्येताभ्यां अभिमन्त्रयेत ।
 अभिलक्ष्य मन्त्रोच्चारणमभिमन्त्रणम् ।
 ततस्ते कन्याकुलं गत्वा–एवंगोत्रायामुष्मै सहत्वकर्मभ्यो युष्मदीयां कन्यां वृणीमह–इति ब्रूयुः ।
 ततस्ते प्रतिब्रूयुः–शोभनं तथा दास्याम–इति ।
 तत्र ब्राह्मे विवाहे दैवे चार्थलोपात् वरणलोपः कल्पान्तरदर्शनाच्च–नात्र वरान् प्रहिणुयादिति ।
 तथा गान्धर्वराक्षसयोश्च ॥२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **तान्** प्रस्थितान् ।
 मन्त्रसमाम्नायस्य **आदितः** "प्रसुग्मन्ता" इति द्वाभ्यां ऋग्भ्यां **अभिमन्त्रयेत** ।
 अभिमन्त्रणं अभिमुख्येन मन्त्रस्योच्चारणम् ।
@@ -2397,31 +2178,24 @@ ________________________
 गान्धर्वराक्षसयोस्तु न प्रतिपादनम्, दातृव्यापारानपेक्षत्वात् ।
 ततस्तां वरः प्रतिगृह्य विवाहस्थाने "यत्र क्वचाग्निम्" (आप. ध.२-१-१३.) इत्यादिविधिनाग्निं प्रतिष्ठाप्य, तत्रैव यस्यां शालायां कन्याऽऽस्ते तां गत्वा मधुपर्कं प्रतिगृह्णाति यथार्हं यथाविधि ।
 एवमेव वरापचितोऽपि ॥२॥
-</details>
-
-तानादितो द्वाभ्यामभिमन्त्रयेत ।
 
 ## ०४ ०३ स्वयन् दृष्ट्वा
 
+**वि॰प्र॰ - ०४.०३**—
 स्वयं दृष्ट्वा +++(दृष्ट्वैव चक्षुषी उपसंहरति)+++ तृतीयां +++(=अभ्रातृघ्नीमित्येताम्)+++ जपेत् ३  
 
-अभ्रा॑तृघ्नीं॒ वरु॒णा-  
-ऽप॑तिघ्नीं बृहस्पते ।  
-इन्द्राऽपु॑त्रघ्नीं ल॒क्ष्म्य॑न्,  
-ताम् अ॒स्यै स॑वितस् सुव ।+++(र५)+++  
+अ᳓भ्रा᳜तृ-घ्नीं वरु॒णा᳓-  
+ऽपतिघ्नीं बृहस्पते ।  
+इ᳓न्द्रा᳓ऽपु᳜त्रघ्नीं ल॒क्ष्म्य᳙न्,  
+ता᳓म् अ॒स्यै᳓ स᳜वितस् **सुव** ।+++(र५)+++  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 3. When he himself has seen (the bride), let him murmur the third (verse; M. I, 1, 3).
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 अनन्तरं वरः किं कुर्यादित्यत्राह—
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 ततो विवाहे निश्चिते पूर्वेद्युर्नान्दीश्राद्धं कृत्वा परेद्युर्ब्राह्मणान् भोजयित्वाशिषो वाचयित्वा वरो वधूकुलं गच्छति ।
 तस्मै कूर्चदानादि भोजनान्तं मधुपर्कं दत्वा कन्यां प्रतिपादयति–तुभ्यमिमां प्रजासहत्वकर्मभ्यः प्रतिपादयामीति ।
 ततस्तां वरः स्वयं दृष्ट्वा तृतीयामृचं जपेत्
@@ -2430,10 +2204,8 @@ ________________________
 स्वयं ग्रहणात्तु कन्यां दृष्ट्वेत्यर्थो भवति ।
 तत्र ब्राह्मे विवाह उदकपूर्व प्रतिपादनम् ।
 गान्धर्वराक्षसयोस्तु नैव प्रतिपादनम् ॥३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 वरः **स्वयं** कन्यां दृष्ट्वा  
 "अभ्रातृघ्नीम्" इति **तृतीयां** ऋचं **जपेत्** ।
 दृष्ट्वैव चक्षुषी उपसंहरति ।
@@ -2450,54 +2222,43 @@ ________________________
 
 इति ।
 स्वयं दृष्ट्वेत्यादि च सर्वविवाहानाम् अविकृतम् ॥३॥
-</details>
-
-स्वयं दृष्ट्वा तृतीयां जपेत्।
 
 ## ०४ ०४ चतुर्थ्या समीक्षेत
 
+**वि॰प्र॰ - ०४.०४**—
 चतुर्थ्या +++(=अघोरचक्षुरित्येषा)+++ समीक्षेत ४   
 
-अघो॑र-चक्षु॒र् अप॑तिघ्न्य् एधि  
-शि॒वा प॒तिभ्य॑स् सु॒मना॑स् सु॒वर्चाः॑ ।  
-जी॒व॒सूर् दे॒वका॑मा स्यो॒ना+++(=प्रशस्ता)+++  
-शन्नो॑ भव द्वि॒पदे॒ शञ्चतु॑ष्पदे ।+++(र५)+++
+अ᳓घो᳜र-चक्षु॒र् अ᳓प᳜तिघ्न्य् एधि  
+शि॒वा᳓ प᳓ति᳜भ्यस् सु॒म᳓ना᳜स् सु॒व᳓र्चाः᳜ ।  
+जीव॒सू᳓र् दे॒व᳓-का᳜मा स्यो॒ना᳓+++(=प्रशस्ता)+++  
+श᳓न् नो᳜ भव द्वि॒-प᳓दे॒ श᳓ञ्-च᳓तु᳜ष्पदे ।+++(र५)+++
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 4. With the fourth (M. I, 1, 4) let him behold her.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अवयवश ईक्षणं **समीक्षणम्** ।
 अघोरचक्षुरित्येषा चतुर्थीम् ॥४॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 "अघोरचक्षुः" इत्यनया समीक्षेत ।
 वध्वा दृष्टौ स्वदृष्टिं निपातयति, अघोरचक्षुरपतिघ्न्येधीति मन्त्रलिङ्गात् ।
 केचित्–समीक्षेत अवयवशो निरीक्षेतेति ।
 अत्र वरो वधूश्च दर्भेष्वासीनौ दर्भान् धारयमाणौ कृतप्राणायामौ सङ्कल्पयेते –आवाभ्यां कर्माणि कर्तव्यानि, प्रजाश्चोत्पादयितव्याः–इति ॥४॥
-</details>
-
-चतुर्थ्या समीक्षेत ।
 
 ## ०४ ०५ अङ्गुष्ठेनोपमध्यमया चाङ्गुल्या
 
+**वि॰प्र॰ - ०४.०५**—
 अङ्गुष्ठेनोपमध्यमया चाङ्गुल्या दर्भं संगृह्योत्तरेण यजुषा +++(=इदमहमित्यनेन)+++ तस्या भ्रुवोरन्तरँ संमृज्य, प्रतीचीनं +++(प्रत्यग्गतम् उपर्युपरि शिरो )+++ निरस्येत् ५  
 
 +++(अङ्गुष्ठेनोपमध्यमया चाङ्गुल्या दर्भं संगृह्योत्तरेण यजुषा भ्रुवोरन्तरं संमृज्य प्रतीचीनं निरस्येत्।)+++  
-इ॒दम् अ॒हय्ँ या त्वयि॑ पति॒घ्न्य् अ॑ल॒क्ष्मिस्, तां निर्दि॑शामि ।+++(र५)+++  
+इ॒द᳓म् अ॒हय्ँ᳓  
+या᳓ त्व᳓यि᳜ पति॒घ्न्य् अ᳓ल᳜क्ष्मिस्, तां᳓ नि᳓र्दि᳜शामि ।+++(र५)+++  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 5. Let him seize with his thumb and fourth finger a Darbha blade, and let him wipe (therewith) the interstice between her eye-brows with the next Yajus (M. I, 1, 5), and let him throw it away towards the west.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 मध्यमासमीपे वर्तत इत्युपमध्यमा तयाङ्गुल्या अनामिकयेत्यर्थः ।
 **भ्रुवोरन्तरं** मध्यम् **उत्तरेण यजुषा** इदमहमित्यनेन ।
 संमार्जनमन्त्रोऽयं न निरसनमन्त्रः ।
@@ -2505,63 +2266,49 @@ ________________________
 उपर्युपरि शिरो निरस्येत् ।
 तत उदकोपस्पर्शनं अङ्गुष्ठसाहचर्यादुपमध्यमयेति विशेषणादेव सिद्धे अङ्गुल्येति विशेष्यनिर्देशो विस्पष्टार्थम् ।
 यजुषेति विशेषणं उत्तरेणेति दिग्वाचिताशङ्का मा भूदिति ॥५॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **उपमध्यमा** उपकनिष्ठिका, न तु प्रदेशिनी, तस्या विस्रंसिकेति व्यपदेशात् ।
 **उत्तरेण यजुषा** "इदमहं या त्वयि" इत्यनेन ।
 शेषं व्यक्तम् ।
 दर्भं निरस्याप उपस्पृशेत् ॥५॥
-</details>
-
-अङ्गुष्ठेनोपमध्यमया चाङ्गुल्या दर्भ ँ संगृह्योत्तरेण यजुषा तस्या भ्रुवोरन्तरँ सम्मृज्य प्रतीचीनं निरस्येत्।
 
 ## ०४ ०६ प्राप्ते निमित्त
 
+**वि॰प्र॰ - ०४.०६**—
 प्राप्ते निमित्त +++(=वध्वा स्वबन्धूनां च रोदनं)+++ उत्तरां जपेत् +++("जीवारुदन्ती")+++ ६ +++(निमित्तावृत्तौ मन्त्र आवर्तते ।)+++  
 
 +++(कन्याया एव रोदन इत्याश्वलायनः । यथाह - जीवां रुदन्तीति रुदत्याम् इति ।)+++  
-+++(हर्षस्थाने)+++ जी॒वाँ रु॑दन्ति॒ वि+++(नि)+++म॑यन्ते अद्ध्व॒रे  
-दी॒र्घाम् अनु॒ +++(भाव)+++प्रसि॑तिं+++(=बन्धं)+++ दीधियु॒र्+++(=ध्यायन्तु)+++ नरः॑+++(बहुवचनम्)+++ ।  
-वा॒मं पि॒तृभ्यो॒ य इ॒दँ स॑मेरि॒रे+++(=प्रवर्तयन्ति)+++  
-मयः॒+++(=सुखदं)+++ पति॑भ्यो॒, जन॑यः+++(=जन्याः [वध्वाः])+++ परि॒ष्वजे॑ ।  
++++(हर्षस्थाने)+++ जी॒वाँ᳓ रु᳜दन्ति॒ वि᳓+++(नि)+++मयन्ते अद्ध्व॒रे᳓  
+दी॒र्घा᳓म् अ᳓नु᳜ +++(भाव)+++प्र᳓सि᳜तिं+++(=बन्धं)+++ दीधियुर्+++(=ध्यायन्तु)+++ न᳓रः᳜+++(बहुवचनम्)+++ ।  
+वा॒मं᳓ पि॒तृ᳓भ्यो॒ य᳓ इ॒दँ᳓ स᳜मेरि॒रे᳓+++(=प्रवर्तयन्ति)+++  
+म᳓यः᳜+++(=सुखदं)+++ प᳓ति᳜भ्यो, ज᳓न᳜यः+++(=जन्याः [वध्वाः])+++ परि॒ष्व᳓जे᳜ ।  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 6. If an omen occurs (such as the bride's or her relations’ weeping), let him murmur the next (verse; M. I, 1, 6).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 वध्वा स्वबन्धूनां च रोदनं **निमित्तं** जीवा ँ रुदन्तीति लिङ्गात् ।
 उत्तरामृचं "जीवा ँ रुदन्ती"त्येताम्, सर्वत्र समावेशनान्ते विवाहकर्मण्यस्मिन्निमित्तेऽयं जपो भवति ।
 निमित्तावृत्तौ मन्त्र आवर्तते ॥६॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 जीवाँ रुदन्ती"ति मन्त्रलिङ्गानुरूपे निमित्ते प्राप्ते मात्रादिभिः कन्यकया वा अन्योन्यवियोगचिन्तया रोदने कृते इमामृचं जपेत् ॥६॥
-</details>
-
-प्राप्ते निमित्त उत्तरां जपेत् ।
 
 ## ०४ ०७ युग्मान् समवेतान्
 
+**वि॰प्र॰ - ०४.०७**—
 युग्मान् समवेतान् मन्त्रवत उत्तरया +++(=व्युक्षत्क्रूर…)+++ ऽद्भ्यः +++(स्नानार्थजलाहरणार्थं)+++ प्रहिणुयात् ॥  
 
-व्यु॑क्षत्+++(=अपगच्छेत्)+++ +++(यदपां)+++ क्रू॒रम्,  
-उद॑च॒न्त्व्+++(=उद्गच्छन्तु)+++ आप॒,  
-आऽस्यै ब्रा॑ह्म॒णास् स्नप॑नँ हरन्तु ।  
-अ-वी॑र-घ्नी॒र्+++(!)+++ उद् अ॑च॒न्त्व् आपः॑ ।  
+व्यु᳙क्षत्+++(=अपगच्छेत्)+++ +++(यदपां)+++ क्रू॒र᳓म्,  
+उ᳓द᳜चन्त्व्+++(=उद्गच्छन्तु)+++ आ᳓प᳜,  
+आ᳓ऽस्यै᳓ ब्रा᳜ह्म॒णा᳓स् स्न᳓प᳜नँ हरन्तु ।  
+अ᳓-वी᳜र-घ्नीर्+++(!)+++ उ᳓द् अ᳜च॒न्त्व् आ᳓पः᳜ ।  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 7. With the next (verse; M. I, 1, 7) let him send an even number of persons who have assembled there, and who are versed in the Mantras, to fetch water.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 वधूस्नापनार्थानामपामाहरणं **उत्तरयर्चा** "व्युक्षत्क्रूरम्" इत्येतया ।
 मन्त्रवतः श्रुतवतः **प्रहिणुयात्** प्रस्थापयेत् ।
 "तथा मङ्गलानी"त्येव सिद्धे युग्मवचनं पञ्चभिर्मन्त्रैः स्नापनं वक्ष्यति, तत्र प्रतिमन्त्रं स्नापनावृत्तिः ।
@@ -2573,108 +2320,95 @@ ________________________
 यदा त्वष्टौ तदा प्रतिमन्त्रं पञ्चभिस्तूष्णीमितरैः ।
 समवेतवचनमुदकाहरणे सह प्रवृत्त्यर्थम् ।
 मन्त्रवत इति ब्राह्मणानां ग्रहणम्, "आस्यै ब्राह्मणा" इति मन्त्रे दर्शनात् ॥७॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **युग्मान्** समसङ्ख्याकान् ।
 **समवेतान्मन्त्रवत** इति पूर्ववत् ।
 **उत्तरया** "व्युक्षत्क्रूरम्" इत्येतया प्रैषत्वादुच्चैः प्रयुक्तयाद्भ्यः ** प्रहिणुयात्** वधूस्नापनार्था अप आहर्तुं प्रेषयेत् ।
 एते च ब्राह्मणा एव, "आस्यै ब्राह्मणा" इति मन्त्रलिङ्गात् ।
 ते च ब्राह्मणा यास्वप्सु पुरुषाः स्नानादिषु पूर्वं न मृताः ताभ्यस्तृणावकाद्यपनीयाप आनन्यन्ति ; "अवीरघ्नीः" इति मन्त्रलिङ्गात् ॥७॥
-</details>
-
-युग्मान् समवेतान् मन्त्रवत उत्तरयाऽद्भ्यः प्रहिणुयात् ।
 
 ## ०४ ०८ उत्तरेण यजुषा
 
+**वि॰प्र॰ - ०४.०८**—
 उत्तरेण यजुषा +++(=अर्यम्णो अग्निं)+++ तस्याश्शिरसि दर्भेण्वं +++(=दर्भैः परिकल्पितमिण्वं निगलाकृतिं परिमण्डलाकारम् रोमककिरीटम् इव)+++ निधाय,  
 
-अ॒र्य॒म्णो +++(प्रसादात्)+++ अ॒ग्निं परि॑यन्तु क्षि॒प्रं  
-प्रती॑क्षन्ताँ॒ श्वश्र्वो॑ दे॒वरा॑श् च ।  
+अर्य॒म्णो᳓ +++(प्रसादात्)+++ अ॒ग्निं᳓ प᳓रि᳜यन्तु क्षि॒प्रं᳓  
+प्र᳓ती᳜क्षन्ताँ श्व॒श्र्वो᳙ दे॒व᳓रा᳜श् च ।  
 
 तस्मिन्नुत्तरया +++(=खेऽनस)+++ दक्षिणं युगच्छिद्रं प्रतिष्ठाप्य,  
 
 +++(तस्मिन्निण्वे दक्षिणं युगच्छिद्रं प्रतिष्ठापयति )+++  
-खे+++(=छिन्द्रावकाशे)+++ ऽनसः॒+++(=शकटस्य)+++, खे रथः॒+++(थस्य)+++, खे युग॑स्य +++(शोधक्य अपो निस्सार्य प्रसन्न)+++ शचीपते ।  
+खे᳓+++(=छिन्द्रावकाशे)+++ ऽनसः+++(=शकटस्य)+++, खे᳓ र᳓थः᳜+++(थस्य)+++, खे᳓ यु॒ग᳓स्य᳜ +++(शोधक्य अपो निस्सार्य प्रसन्न)+++ शचीपते ।  
 +++(श्वित्रिणीं नद्यां मज्जतीं सोमं दन्तपिष्टम् अर्पयन्तीं)+++  
-अ॒पा॒लाम् इ॑न्द्र॒ त्रिः पू॒र्त्व्य्॑+++(=पूत्वा)+++ अकर॒त् सूर्य॑वर्चसम् ।+++(र५)+++  
+अपा॒ला᳓म् इ᳜न्द्र॒ त्रिः᳓ पू॒र्त्व्य्᳙+++(=पूत्वा)+++ अकर॒त् सू᳓र्य᳜-वर्चसम् ।+++(र५)+++  
 
 छिद्रे सुवर्णमुत्तरया +++(=शं ते हिरण्यम्)+++ ऽन्तर्धाय,  
 
 +++(युगच्छिद्रे सुवर्णनिधानम् - )+++  
-शन् ते॒ +++(छिद्रे निधीयमानं)+++ हिर॑ण्यँ॒ शम् उ॑ स॒न्त्व् आप॒श्  
-शन् ते॑ मे॒धी+++(=खलेवाली, खले धान्यपेषणस्थाने वाल्यन्ते वृषा इति - अत्र युगः)+++ भ॑वतु॒, शय्ँ यु॒गस्य॒ तृद्म॑+++(=छिद्रम्)+++ ।  
-शन् त॒ आप॑श् श॒त-प॑वित्रा भव॒न्त्व्  
-अथा॒ पत्या॑ त॒न्वँ॑ सँसृ॑जस्व ।। (1)
+श᳓न् ते᳜ +++(छिद्रे निधीयमानं)+++ हि᳓र᳜ण्यँ॒ श᳓म् उ᳜ स॒न्त्व् आ᳓प᳜श्  
+श᳓न् ते᳜ मे॒धी᳓+++(=खलेवाली, खले धान्यपेषणस्थाने वाल्यन्ते वृषा इति - अत्र युगः)+++ भवतु, शय्ँ᳓ यु॒ग᳓स्य॒ तृ᳓द्म᳜+++(=छिद्रम्)+++ ।  
+श᳓न् त॒ आ᳓प᳜श् श॒त᳓-प᳜वित्रा भवन्त्व्  
+अ᳓था॒ प᳓त्या᳜ त॒न्वँ᳙ सँ᳓सृ᳜जस्व ।। (1)
 
-###### स्नानम्  
+**स्नानम्**
 उत्तराभिः पञ्चभिस् +++(=हिरण्यवर्णा)+++ स्नापयित्वा,  
 
-हिर॑ण्य-वर्णा॒श् शुच॑यः पाव॒काः  
-प्रच॑क्रमुर् ‌हि॒त्वा ऽव॒द्यम् आपः॑ ।  
-श॒तं प॒वित्रा॒ वित॑ता॒ ह्य् आ॑सु॒ +++(अप्सु)+++  
-ताभि॑ष् ट्वा दे॒वस् स॑वि॒ता पु॑नातु ।+++(र५)+++ 
+हि᳓र᳜ण्य-वर्णा॒श् शु᳓च᳜यः पाव॒काः᳓  
+प्र᳓च᳜क्रमुर् ‌हि॒त्वा᳓ ऽव॒द्य᳓म् आ᳓पः᳜ ।  
+श॒तं᳓ प॒वि᳓त्रा॒ वि᳓त᳜ता॒ ह्य् आ᳙सु +++(अप्सु)+++  
+ता᳓भि᳜ष् ट्वा दे॒व᳓स् स᳜वि॒ता᳓ पु᳜नातु ।+++(र५)+++ 
 
-हिर॑ण्य-वर्णा॒श् शुच॑यः पाव॒का  
-यासु॑ जा॒तः क॒श्यपो॒ यास्व् अ॒ग्निः ।  
-या अ॒ग्निं गर्भं॑ दधि॒रे सु॒वर्णा॒स्  
-तास् त॒ आप॒श् शँ स्यो॒ना +++(=सुखा)+++ भ॑वन्तु ।+++(५)+++ 
+हि᳓र᳜ण्य-वर्णा॒श् शु᳓च᳜यः पाव॒का᳓  
+या᳓सु᳜ जा॒तः᳓ क॒श्य᳓पो॒ या᳓स्व् अ॒ग्निः᳓ ।  
+या᳓ अ॒ग्निं᳓ ग᳓र्भं᳜ दधि॒रे᳓ सु॒व᳓र्णा᳜स्  
+ता᳓स् त॒ आ᳓प॒श् शँ᳓ स्यो॒ना᳓ +++(=सुखा)+++ भवन्तु ।+++(५)+++ 
 
-यासाँ॒ राजा॒ वरु॑णो॒ **याति॒** मद्ध्ये॑  
-सत्यानृ॒ते **अ॑व॒पश्य॒ञ्** जना॑नाम् ।  
-या अ॒ग्निं गर्भं॑ **दधि॒रे** सु॒वर्णा॒स्  
-तास् त॒ आप॒श् शँ स्यो॒ना **भ॑वन्तु** ।+++(५)+++ 
+या᳓साँ॒ रा᳓जा॒ व᳓रु᳜णो॒ **या᳓ति॒** म᳓द्ध्ये᳜  
+सत्यानृ॒ते᳓ **अ᳜व॒प᳓श्य॒ञ्** ज᳓ना᳜नाम् ।  
+या᳓ अ॒ग्निं᳓ ग᳓र्भं᳜ **दधि॒रे᳓** सु॒व᳓र्णा᳜स्  
+ता᳓स् त॒ आ᳓प॒श् शँ᳓ स्यो॒ना᳓ **भ᳜वन्तु** ।+++(५)+++ 
 
-यासां॑ दे॒वा दि॒वि कृ॒ण्वन्ति॑ भ॒क्षं या अ॒न्तरि॑क्षे बहु॒धा भ॑वन्ति।  
-या अ॒ग्निं गर्भं॑ दधि॒रे सु॒वर्णा॒स्ता न॒ आपः॒ शं स्यो॒ना भ॑वन्तु ॥
+या᳓सां᳜ दे॒वा᳓ दि॒वि᳓ कृ॒ण्व᳓न्ति᳜ भ॒क्षं᳓  
+या᳓ अ॒न्त᳓रि᳜क्षे बहु॒धा᳓ नि᳓वि᳜ष्टाः।  
+या᳓ अ॒ग्निं᳓ ग᳓र्भं᳜ दधि॒रे᳓ सु॒व᳓र्णा᳜स्  
+ता᳓ न॒ आ᳓पः॒ शं᳓ स्यो॒ना᳓ भ᳜वन्तु ॥
 
-शि॒वेन॑ +++(यजमान!)+++ त्वा॒ चक्षु॑षा पश्यन्त्व् +++(हे)+++ आपश्!  
-शि॒वया॑ त॒न्वा+उ॒प॒स्पृ॒श॒न्तु॒ त्वच॑न् ते ।  
-घृ॒त॒श्-चुत॒श्+++(=दुहन्त्यः)+++ शुच॑यो॒ याः पा॑व॒कास्  
-तास् त॒ आप॒श् शँ स्यो॒ना भ॑वन्तु ।+++(५)+++
+शि॒वे᳓न᳜ +++(यजमान!)+++ त्वा॒ च᳓क्षु᳜षा पश्यन्त्व् +++(हे)+++ आ᳓प᳜श्!  
+शि॒व᳓या᳜ त॒न्वा᳓+उ᳓प᳜स्पृशन्तु॒ त्व᳓च᳜न् ते ।  
+घृत॒श्-चु᳓त᳜श्+++(=दुहन्त्यः)+++ शु᳓च᳜यो॒ याः᳓ पा᳜व॒का᳓स्  
+ता᳓स् त॒ आ᳓प॒श् शँ᳓ स्यो॒ना᳓ भ᳜वन्तु ।+++(५)+++
 
-<details open=><summary>विश्वास-टिप्पनी</summary>
-
-अथर्ववेदे - "शि॒वेन॑। मा॒। चक्षु॑षा। प॒श्य॒त॒। आ॒पः॒। शि॒वया॑। त॒न्वा। उप॑। स्पृ॒श॒त॒। त्वच॑म्। मे॒। " त्वत्कारप्रयोगम् अत्र घटयितुं तर्हि कठिनम् एव।  
-My guess is that some ancient ritualist copied over the AtharvaNa mantra and modified it without fixing the svara appropriately, leaving later commentators to either ignore the svara-error or multi-sambodhana error.
-</details>
-
-###### अहतस्य वाससः परिधानम्  
+**अहतस्य वाससः परिधानम्**
 उत्तरया +++(=परि त्वा गिर्वणो गिरः)+++ ऽहतेन वाससाच्छाद्य,  
 
-प᳓रि त्वा गिर्-वणो+++(=सम्भक्तः)+++  
-गि᳓र इमा᳓ भवन्तु विश्व᳓तः ।  
-वृद्धा᳓युम्+++(=वृद्धगम्)+++ अ᳓नु वृ᳓द्धयो,  
-+++(त्वया)+++ जु᳓ष्टा भवन्तु जु᳓ष्टयः ।+++(र४)+++
+प᳓रि᳜ त्वा गिर्-वणो+++(=सम्भक्तः)+++  
+गि᳓र᳜ इ॒मा᳓ भ᳜वन्तु वि॒श्व᳓तः᳜ ।  
+वृ॒द्धा᳓यु᳜म्+++(=वृद्धगम्)+++ अ᳓नु॒ वृ᳓द्ध᳜यो,  
++++(त्वया)+++ जु᳓ष्टा᳜ भवन्तु॒ जु᳓ष्ट᳜यः ।+++(र४)+++
 
-##### योक्त्रबन्धनम्  
+**योक्त्रबन्धनम्**
 उत्तरया +++(=आशासाना सौमनसम्)+++ योक्त्रेण सन्नह्यति ८  
 
-आ॒शासा॑ना सौमन॒सं  
-प्र॒जां सौभा॑ग्यं तनूम्।  
-अ॒ग्नेर् अनु॑व्रता भू॒त्वा +++(तिष्ठति/ तिष्ठामि)+++,  
-+++(तां)+++ सं न॑ह्ये सुकृ॒ताय॒ कम् +++(=सुखम् [यथा])+++।
+आ॒शा᳓सा᳜ना सौमन॒सं᳓  
+प्र॒जां᳓ सौ᳓भा᳜ग्यं त॒नू᳓म्।  
+अ॒ग्ने᳓र् अ᳓नु᳜व्रता भू॒त्वा᳓ +++(तिष्ठति/ तिष्ठामि)+++,  
++++(तां)+++ सं᳓ न᳜ह्ये सुकृ॒ता᳓य॒ क᳓म् +++(=सुखम् [यथा])+++।
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+8. [#1]  With the next Yajus (M. I, 1, 8) he places a round piece of Darbha net-work on her head; on that, with the next (verse; M. I, 1, 9) he places a right yoke-hole; on this hole he lays with the next (verse; M. I, 1, 10), a piece of gold, and washes her with the next five verses (M. I, 2, 1-5), (so that the water runs over that gold and through the yoke-hole); with the next (verse; M. I, 2, 6) he causes her to dress in a fresh garment, and with the next (M. I, 2, 7) he girds her with a rope.
 
-8. [f1]  With the next Yajus (M. I, 1, 8) he places a round piece of Darbha net-work on her head; on that, with the next (verse; M. I, 1, 9) he places a right yoke-hole; on this hole he lays with the next (verse; M. I, 1, 10), a piece of gold, and washes her with the next five verses (M. I, 2, 1-5), (so that the water runs over that gold and through the yoke-hole); with the next (verse; M. I, 2, 6) he causes her to dress in a fresh garment, and with the next (M. I, 2, 7) he girds her with a rope.
+- #1 :   4, 8. As to the last sentence of this Sūtra, comp. the statements collected by Hillebrandt, Neu- and Vollmondsopfer, p. 59.
 
-[f1]:  4, 8. As to the last sentence of this Sūtra, comp. the statements collected by Hillebrandt, Neu- and Vollmondsopfer, p. 59.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 ततस्तैरप्स्वाहृतासु **तस्या** वध्वाश्शिरसि **दर्भेण्वं** दर्भैः परिकल्पितं मण्डलं **उत्तरेण यजुषा** "अर्यम्णो अग्निम्" इत्यनेन **निधाय तस्मिन्नि**ण्वे उत्तरया "खेऽनस" इत्यनया दक्षिणं युगच्छिद्रं दक्षिणस्या युगधुरो बाह्यच्छिद्रं **प्रति**ष्ठाप्य तस्मिन् **छिद्रे सुवर्णमुत्तरय**र्चा "शं ते हिरण्यम्" इत्येतया **अन्तर्धाय** ताभिरद्भिस्ताम् **उत्तराभिः पञ्चभिः** "हिरण्यवर्णा" इत्येताभिः प्रतिमन्त्रं स्नापयति ।
 कथं पुनच्छिद्रस्यान्तर्धानेन स्नापनं संभवति । तथान्तर्धानं कुरुते यथोदकमवस्रवति ।
 ततस्तामुत्तरयर्च्चा "परि त्वा गिर्वणो गिर" इत्येतयाऽहतेन वाससाऽऽच्छादयति ।
 स्वयमेव मन्त्रमुक्त्वा परिधापयति आच्छाद्याचमय्य उत्तरयर्चा आशासानेत्येतया योक्त्रेण सन्नह्यति ।
 ऊर्ध्वज्ञुमासीनाम् (आप.श्रौ.२-५-२.)
 इत्यादिदार्शपौर्णमासिको विशेष इहेष्यते ॥८॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **दर्भेण्वं**, दर्भैः परिकल्पितमिण्वं निगलाकृतिं परिमण्डलाकारमित्यर्थः ।
 **तदुत्तरेण यजुषा** "अर्यम्णो अग्निं" इत्यनेन **वध्वाश्शिरसि निधाय तस्मिन्न्** इण्वं **वर** उत्तरया **खेऽनस" इत्येतया **दक्षिणं युगछिद्रं**,  युगस्य दक्षिणं छिद्रं दक्षिणस्या धुरो बाह्यछिद्रं **प्रतिष्ठाप्य, छिद्रे सुवर्णमुत्तरया** "शं ते हिरण्यम्" इत्येतया **अन्तर्धाय, उत्तराभिः** "हिरण्यवर्णाश्शुचयः पावकाः प्रचक्रमुर्हित्वा" इत्यादिभिः **पञ्चभिः** ऋग्भिः स्नापयति ।
 एतच्च पञ्चानामन्ते सकृदेव, "वचनादेकं कर्म बहुमन्त्रम्" (आप.प.१-४७.) इत्युक्तत्वात् ।
@@ -2686,68 +2420,59 @@ My guess is that some ancient ritualist copied over the AtharvaNa mantra and mod
 अहतेन अनिवसितेन वाससा परिधाप्य, द्विराचमप्य, उत्तरया "आशासाना सौमनसम्" इत्येतया योक्त्रेण सन्नह्यति ।
 कृत्स्नविधानम् चेदम् ।
 केचित्–ऐष्टिकसन्नहनविधिप्रदर्शनार्थमिति ॥८॥
-</details>
 
-उत्तरेण यजुषा तस्याश्शिरसि दर्भेण्वं निधाय तस्मिन्नुत्तरया दक्षिणं युगच्छिद्रं प्रतिष्ठाप्य छिद्रे सुवर्णमुत्तरयान्तर्धायोत्तराभिः पञ्चभिस्स्नापयित्वोत्तरयाऽहतेन वाससाऽऽच्छाद्योत्तरया योक्त्रेण सन्नह्यति ।
+**विश्वास-टिप्पनी**—
+अथर्ववेदे - "शि॒वेन॑। मा॒। चक्षु॑षा। प॒श्य॒त॒। आ॒पः॒। शि॒वया॑। त॒न्वा। उप॑। स्पृ॒श॒त॒। त्वच॑म्। मे॒। " त्वत्कारप्रयोगम् अत्र घटयितुं तर्हि कठिनम् एव।  
+My guess is that some ancient ritualist copied over the AtharvaNa mantra and modified it without fixing the svara appropriately, leaving later commentators to either ignore the svara-error or multi-sambodhana error.
 
 ## ०४ ०९ अथैनामुत्तरया दक्षिणे
 
+**वि॰प्र॰ - ०४.०९**—
 अथैनामुत्तरया  +++(=पूषात्वेत)+++दक्षिणे हस्ते गृहीत्वाग्निमभ्यानीयापरेणाग्निमुदगग्रं कटमास्तीर्य तस्मिन्नुपविशत+++(ः)+++। उत्तरो वरः ॥  
 
-पूषा᳓ त्वा᳓+इतो᳓ नयतु ह᳓स्त-गृ᳓ह्या  
-ऽश्वि᳓नौ त्वा प्र᳓वहताँ र᳓थेन ।  
-+++(मदीयान्)+++ गृहा᳓न् गच्छ गृह᳓पत्नी  
-य᳓था᳓ ऽसो+++(=स्या)+++ वशि᳓नी त्वं᳓ विद᳓थम्+++(=यज्ञं)+++ आ᳓वदासि+++(=आवद)+++ ।। (2)
+पू॒षा᳓ त्वा᳓+इ॒तो᳓ न᳜यतु॒ ह᳓स्त॒-गृ᳓ह्या᳜  
+ऽश्वि᳓नौ᳜ त्वा॒ प्र᳓व᳜हताँ॒ र᳓थे᳜न ।  
++++(मदीयान्)+++ गृ॒हा᳓न् ग᳜च्छ गृ॒ह᳓प᳜त्नी  
+य᳓था᳓ ऽसो᳜+++(=स्या)+++ व॒शि᳓नी॒ त्वं᳓ वि॒द᳓थ᳜म्+++(=यज्ञं)+++ आ᳓व᳜दासि+++(=आवद)+++ ।। (2)
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 9. Then he takes hold of her with the next (verse; M. I, 2, 8) by her right hand, leads her to the fire, spreads a mat, west of the fire, so that the points of the blades in it are directed towards the north, and on this mat they both sit down, the bridegroom to the north.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ सन्नहनानन्तरं "यत्र क्वचाग्निम्" इत्यादिकल्पेनाग्निं प्रसाधयति ।
 मथित्वा श्रोत्रियागाराद्वाहृत्य ततो वधूमग्निमभ्यानयति ।
 उत्तरयर्चा "पूषा त्वेत" इत्येतया ।
 आनयनमन्त्रोऽयम् ।
 हस्तग्रहणं तु तूष्णीमेव ।
 उदगग्रवचनं दक्षिणाग्रनिवृत्त्यर्थम् ॥९॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **अथ**शब्द उक्तार्थः– अर्थकृत्यप्रतिषेधार्थ इति ।
 **एनां** वधूं **दक्षिणे हस्ते गृहीत्वा, उत्तरया** "पूषा त्वेतो नयतु" इत्येतया
 **अग्निमभ्यानीय** अग्न्यभिमुखमानयति; नयत्विति मन्त्रलिङ्गात् ।
 व्यवहितेऽपि नयने विनियोगात् **अपरेणाग्निम्** अग्नेरदूरेण पश्चाद् **उदगग्रं कटमास्तीर्य, तस्मिन्** कटे युगपद् **उपविशतः,** यथोत्तरो **वरो** दक्षिणा वधूः ॥९॥
-</details>
-
-अथैनामुत्तरया दक्षिणे हस्ते गृहीत्वाऽग्निमभ्यानीयापरेणाग्निमुदगग्रं कटमास्तीर्य तस्मिन्नुपविशत उत्तरो वरः।
 
 ## ०४ १० अग्नेर्
 
+**वि॰प्र॰ - ०४.१०**—
 अग्नेरुपसमाधानाद्याज्यभागान्ते +++(उत्थाय)+++ ऽथैनाम् +++(तृतीयस्यानुवाकस्य)+++ आदितो द्वाभ्याम् +++(=सोमः प्रथम)+++ अभिमन्त्रयेत ॥  
 
-सो᳓मः प्रथमो᳓ विविदे +++(लेभे)+++  
-गन्धर्वो᳓ विविद उ᳓त्तरः ।  
-तृती᳓यो अग्नि᳓ष् टे प᳓तिस्  
-तुरी᳓यस्ते मनुष्यजाः᳓ ।+++(र५)+++  
-
+सो᳓मः᳜ प्रथ॒मो᳓ वि᳜विदे +++(लेभे)+++  
+गन्ध॒र्वो᳓ वि᳜विद॒ उ᳓त्त᳜रः ।  
+तृ॒ती᳓यो᳜ अ॒ग्नि᳓ष् टे॒ प᳓ति᳜स्  
+तु॒री᳓य᳜स्ते मनुष्य॒जाः᳓ ।+++(र५)+++  
   
 +++(स्त्रीमनस् तादृशम् - आदाव् अन्नं, ततः कामकलाः, ततो हि धर्मः, ततः पतिः।)+++
 
-सो᳓मो ददद् गन्धर्वा᳓य  
-गन्धर्वो᳓ ददद् अग्न᳓ये  
-रयिं᳓ च पुत्रां᳓श् च अदाद्  
-अग्नि᳓र् म᳓ह्यम् अ᳓थो इमा᳓म्
+सो᳓मो᳜ ऽददद् गन्ध॒र्वा᳓य᳜  
+गन्ध॒र्वो᳓ ऽद᳜दद् अ॒ग्न᳓ये᳜  
+र॒यिं᳓ च᳜ पु॒त्रां᳓श् च᳜ अदाद्  
+अ॒ग्नि᳓र् म᳓ह्य॒म् अ᳓थो᳜ इ॒मा᳓म्
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 10. After the ceremonies have been performed from the putting of wood on the fire down to the Ājyabhāga oblations, he recites over her the first two (verses of the third Anuvāka).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथैवम् उपविश्याग्नेर् उपसमाधानादि कर्म प्रतिपद्यते । अग्निमिध्वा प्रागग्रैर् इत्यादि आज्यभागान्ते कर्मणि कृते अथानन्तरम् उपोत्थाय एनाम् आसीनां वधूं तृतीयस्यानुवाकस्यादितो द्वाभ्यामृग्भ्यां "सोमः प्रथम" इत्येताभ्याम् अभिमन्त्रयेत । "अग्नेर् उपसमाधानादि"-वचनं तन्त्रप्राप्त्यर्थम् । आज्यभागान्त-ग्रहणम् अभिमन्त्रणादेर् उत्तरस्य कर्मणः कालोपदेशार्थम् । अथशब्दोऽवस्थान्तरप्रदर्शनार्थः ।
 
 आज्यभागान्तम् आसीनः कृत्वा अथोत्थायाभिमन्त्रणादि प्रतिपद्यत इति ।
@@ -2756,30 +2481,23 @@ My guess is that some ancient ritualist copied over the AtharvaNa mantra and mod
 एनामित्युच्यते अग्नेरभिमन्त्रणं मा शङ्कीति ।
 उत्तराभ्यामिति वक्तव्ये आदितो द्वाभ्यां इत्युच्यते मन्त्रसमाम्नाये अनुवाकव्यवस्थाप्रदर्शनार्थम् ।
 तेन "शेषं समावेशने जपेद्" इत्यादावनुवाकशेषस्य ग्रहणम् ॥१०॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अयं तन्त्रोपदेशः क्रमार्थ इत्युक्तमेव ।
 यदि तु लाजहोमास्तन्त्रशून्या आगन्तुकाः, तदा स क्रमतन्त्रविधानार्थः ।
 अथेति पूर्ववत् ।
 केचित्—कल्पान्तरसिद्धोपोत्थानानन्तर्यप्रदर्शनार्थमिति ॥
 **एनां** वधूं वरः**आदित** अनुवाकस्य "सोमः प्रथमः" इत्यस्य "सोमः प्रथमः" इति **द्वाभ्यां** ऋग्भ्यामभिमन्त्रयेत ॥१०॥
-</details>
-
-अग्नेर् उपसमाधानाद्य्-आज्यभागान्ते ऽथैनाम् आदितो द्वाभ्याम् अभिमन्त्रयेत ।
 
 ## ०४ ११ अथास्यै दक्षिणेन
 
+**वि॰प्र॰ - ०४.११**—
 अथास्यै +++(=अस्याः)+++ दक्षिणेन नीचा +++(=न्यग्भूतेन)+++ हस्तेन दक्षिणमुत्तानं हस्तं गृह्णीयात्।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 11. Then he should take with his right hand, palm down, her right hand which she holds palm up.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ तथैवावस्थितः **अस्यै** अस्याः तथैवासीनाया दक्षिणमुत्तानं हस्तं गृह्णीयात् ।
 **दक्षिणेन नीचा** न्यक्भूतेन हस्तेन ।
 इदं पाणीग्रहणं नाम कर्म ।
@@ -2790,10 +2508,8 @@ My guess is that some ancient ritualist copied over the AtharvaNa mantra and mod
 एवं तर्हि नात्र दक्षिणहस्तो विधीयते ।
 किं तर्हि? न्यक्ताविधानार्थमनूद्यते–योऽयं दक्षिणो हस्तः सर्वकर्मसु प्रसिद्धः तेन नीचा पाणिग्रहणमिह कर्तव्यमिति ।
 अस्मादेव चानुवादात् सर्वत्र दक्षिणपाणिरिति सिद्धम् ॥११॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अनेन नित्यविधिना "सोऽभीवाङ्गुष्ठम्" इत्येतावन्मात्रस्य व्यवहितस्यापि सम्बन्धः ।
 इतरथा स इति न ब्रूयात् ।
 **अस्मै** अस्या वध्वाः ; षष्ठ्यर्थे चतुर्थी ।
@@ -2801,138 +2517,117 @@ My guess is that some ancient ritualist copied over the AtharvaNa mantra and mod
 **अभीवाङ्गुष्ठं** अभिरुपर्यर्थः ।
 इवेत्यवधारकः ।
 उपर्यङ्गुष्ठमेव गृह्णीयात् ॥११॥
-</details>
-
-अथास्यै दक्षिणेन नीचा हस्तेन दक्षिणमुत्तानँ हस्तं गृह्णीयात् ।
 
 ## ०४ १२ यदि कामयेत
 
+**वि॰प्र॰ - ०४.१२**—
 यदि कामयेत स्त्रीरेव जनयेयमित्यङ्गुलीरेव गृह्णीयात् ॥
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 12. If he wishes that only daughters may be born to him, he should seize only the fingers (without the thumb);
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 अथ काम्यं विधिद्वयमाह—
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अङ्गुलीरेव नाङ्गुष्ठं, नापि पाणितलम् ।
 पूर्वोक्तस्यैवायं कामसंयुक्तो विशेषविधिः ।
 तेनेहापि दक्षिणेन नीचा हस्तेनेत्येवमादयो विशेषा भवन्ति ॥१२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अङ्गुलीरेव नाङ्गुष्ठम् ।
 शेषं नित्यवत् ॥१२॥
-</details>
-
-यदि कामयेत स्त्रीरेव जनयेयमित्यङ्गुलीरेव गृह्णीयात् ।
 
 ## ०४ १३ यदि कामयेत
 
+**वि॰प्र॰ - ०४.१३**—
 यदि कामयेत पुंस एव जनयेयमित्यङ्गुष्ठमेव सोऽभीवाङ्गुष्ठमभीव लोमानि +++(=यथा वरस्याङ्गुष्ठलोमानि सर्वाण्येवोपरि भवन्ति तथा)+++ गृह्णाति ॥
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 13. If he wishes that only sons may be born to him, the thumb.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 गृह्णीयादित्यनुवर्तते ॥१३॥ ॥१४॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **अभीव लोमानि**, यथा वरस्याङ्गुष्ठलोमानि सर्वाण्येवोपरि भवन्ति तथा गृह्णाति ।
 शेषं नित्यवदेव ।
 अतो वध्वङ्गुष्ठमप्युत्तानम् ॥१३॥
-</details>
-
-यदि कामयेत पुंस एव जनयेयमित्यङ्गुष्ठमेव सोऽभीवाङ्गुष्ठमभीव लोमानि गृह्णाति ।
 
 ## ०४ १४ गृभ्णामि त
 
+**वि॰प्र॰ - ०४.१४**—
 गृभ्णामि त इत्येताभिश्चतसृभिः ॥  
 
-गृभ्णा᳓+++(ह्णा)+++मि ते सुप्रजास्त्वा᳓य ह᳓स्तं  
-म᳓या प᳓त्या जर᳓दष्टिर् य᳓था᳓ ऽसः ।  
-भ᳓गो अर्यमा᳓ सविता᳓ पु᳓रन्धिर् +++(=बहुप्रज्ञा बहुकर्मा वा)+++  
-म᳓ह्यन् त्वा ऽदुर् गा᳓र्हपत्याय+++(=गार्हस्थ्याय)+++ देवाः ।+++(र५)+++   
+गृ॒भ्णा᳓+++(ह्णा)+++मि ते सुप्रजा॒स्त्वा᳓य॒ ह᳓स्तं᳜  
+म᳓या॒ प᳓त्या᳜ ज॒र᳓द᳜ष्टि॒र् य᳓था᳓ ऽसः᳜ ।  
+भ᳓गो᳜ अर्य॒मा᳓ स᳜वि॒ता᳓ पु᳓र᳜न्धिर् +++(=बहुप्रज्ञा बहुकर्मा वा)+++  
+म᳓ह्य᳜न् त्वा ऽदु॒र् गा᳓र्ह᳜पत्याय+++(=गार्हस्थ्याय)+++ देवाः ।+++(र५)+++   
 
-ते +++(भगादयः)+++ ह॒ पूर्वे॒ जना॑सो॒  
-यत्र॑ +++(गार्हस्थ्ये)+++ पूर्व॒-वहो॑+++(=पूर्वविवाहकृतः)+++ हि॒ताः ।  
-मू॒र्द्ध॒न्वान्+++(=प्राधान्यवान् [अग्निः])+++ यत्र॑ सौभ्र॒वः +++(=सुभ्रुवा अदितेः पुत्रः)+++  
-पूर्वो॑ दे॒वेभ्य॒ आऽत॑पत् ।
+ते᳓ +++(भगादयः)+++ ह॒ पू᳓र्वे॒ ज᳓ना᳜सो  
+य᳓त्र᳜ +++(गार्हस्थ्ये)+++ पूर्व॒-व᳓हो᳜+++(=पूर्वविवाहकृतः)+++ **हि॒ताः᳓** ।  
+मूर्द्ध॒न्वा᳓न्+++(=प्राधान्यवान् [अग्निः])+++ य᳓त्र᳜ सौभ्र॒वः᳓ +++(=सुभ्रुवा अदितेः पुत्रः)+++  
+पू᳓र्वो᳜ दे॒वे᳓भ्य॒ **आ᳓ऽत᳜पत्** ।
 
-सर॑स्वति॒ प्रेदम् अ॑व॒  
-सुभ॑गे॒ वाजि॑नी+++(=अन्नक्रिया/स्तुति)+++वति ।  
-तां त्वा॒ विश्व॑स्य  
-भू॒तस्य॑ प्र॒-गाया॑मस्य् +++(“इदन्तो मसि”)+++ अग्र॒तः ।  
+स᳓र᳜स्वति॒ प्रे᳓द᳓म् **अ᳜व**  
+सु᳓भ᳜गे॒ वा᳓जि᳜नी+++(=अन्नक्रिया/स्तुति)+++वति ।  
+तां᳓ त्वा॒ वि᳓श्व᳜स्य भू॒त᳓स्य᳜  
+**प्र᳓-गा᳜यामस्य्** +++(“इदन्तो मसि”)+++ अग्र॒तः᳓ ।  
 
-य एति॑ प्र॒दिश॒स् सर्वा॒  
-दिशोऽनु॒ पव॑मानः ।  
-हिर॑ण्यहस्त ऐर॒म्मस्+++(=अग्निः)+++  
+य᳓ **ए᳓ति᳜** प्र॒दि᳓श॒स् स᳓र्वा᳜  
+दि᳓शो᳓ऽनु॒ प᳓व᳜मानः ।  
+हि᳓र᳜ण्य-हस्त ऐर॒म्म᳓स्+++(=अग्निः)+++  
 +++(इरा अन्नं तां मिमीते करोतीतीरंमः अग्निः)+++  
-स त्वा॒ मन्म॑नसं+++(!)+++ कृणोतु ।   
+स᳓ त्वा॒ म᳓न्म᳜नसं+++(!)+++ **कृणोतु** ।   
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 (14. He takes (her hand) so as just to touch her thumb and the little hairs (on her hand),)  
 15. With the four verses, 'I take thy hand' (Mantrap. I, 3, 3-6).
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 पूर्वोक्तस्य नित्यस्य काम्ययोश्च मन्त्रानाह–
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 यः माणिग्रहणे कामं नेच्छति स पाणिमभीवाङ्गुष्ठमभीव लोमानि गृह्णीयादित्येव ।
 अभिशब्द उपरिभावे ।
 इव शब्दः ईषदर्थे ।
 यथा लोमानि हस्तजातानि इषदभिस्पृष्टानि भवन्ति ।
 **अङ्गुष्ठञ्च** तथा गृह्णीयादित्यर्थः ।
 "लोमान्ते हस्तं साङ्गुष्ठमुभयकाम" (आश्व. गृ.१-७-५) इत्याश्वलायनः ॥१५॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 गृह्णातीति सम्बन्धः ।
 सर्वासामन्त एव ॥१४॥
-</details>
-
-गृभ्णामि त इत्येताभिश्चतसृभिः ।
 
 ## ०४ १५ अथैनामुत्तेरणाग्निन् दक्षिणेन
 
+**वि॰प्र॰ - ०४.१५**—
 अथैनामुत्तेरणाग्निं - दक्षिणेन पदा प्राचीमुदीचीं वा दिशमभि प्रक्रमयत्य् "एकमिष" इति ॥
 
-एक॑म् - इ॒षे+++(=अन्नाय)+++ विष्णु॒स्त्वाऽन्वे॑तु ।+++(५)+++  
-द्वे - ऊ॒र्जे+++(=बलाय)+++ विष्णु॒स्त्वाऽन्वे॑तु ।  
-त्रीणि॑ - व्र॒ताय॒ विष्णु॒स्त्वाऽन्वे॑तु ।  
-च॒त्वारि॒ - मायो॑+++(=सुख)+++भवाय॒ विष्णु॒स्त्वाऽन्वे॑तु ।  
-पञ्च॑ - प॒शुभ्यो॒ विष्णु॒स्त्वाऽन्वे॑तु ।  
-षड् - रा॒यस्पोषा॑य॒ विष्णु॒स्त्वाऽन्वे॑तु ।  
-स॒प्त - +++(यज्ञेषु)+++ स॒प्तभ्यो॒ होत्रा॑भ्यो॒ विष्णु॒स्त्वाऽन्वे॑तु ।  
+ए᳓क᳜मि॒षे᳓ वि᳓ष्णु॒स्त्वा᳓ऽन्वे᳜तु ।
+
+द्वे᳓ ऊ॒र्जे᳓ वि᳓ष्णु॒स्त्वा᳓ऽन्वे᳜तु ।
+
+त्री᳓णि᳜ व्र॒ता᳓य॒ वि᳓ष्णु॒स्त्वा᳓ऽन्वे᳜तु ।
+
+च॒त्वा᳓रि॒ मा᳓यो᳜भवाय॒ वि᳓ष्णु॒स्त्वा᳓ऽन्वे᳜तु ।
+
+प᳓ञ्च᳜ प॒शु᳓भ्यो॒ वि᳓ष्णु॒स्त्वा᳓ऽन्वे᳜तु ।
+
+ष᳓ड्रा॒य᳓स्पो᳓षा᳜य॒ वि᳓ष्णु॒स्त्वा᳓ऽन्वे᳜तु ।
+
+स॒प्त᳓ - +++(यज्ञेषु)+++ स॒प्त᳓भ्यो॒ हो᳓त्रा᳜भ्यो॒ वि᳓ष्णु॒स्  त्वा᳓ ऽन्वे᳜तु ।  
+
 +++(होता प्रशास्ता ब्राह्मणाच्छंसी पोता नेष्टाच्छावाक आग्नीध्र इत्येतास्सप्त होत्राः)+++  
-सखा॑यस् स॒प्तप॑दा अभूम ।  
-स॒ख्यन्ते॑ गमेयम् ।
+स᳓खा᳜यस् स॒प्त᳓प᳜दा अभूम ।  
+स॒ख्य᳓न्ते᳜ गमेयम् ।
 
-<details open=><summary>Oldenberg</summary>
++++(नायम् भागः २००३-तमे पुस्तके ऽस्ति। अध्येतव्यम्??)+++
 
+**Oldenberg**—
 16. He then makes her step forward with her right foot, to the north of the fire, in an easterly or northerly direction, with (the formula), 'One step for sap' (M. I, 3, 7).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथेदानीमेनां वधूमुत्त्थाप्योत्तरेणाग्निं यो देशस्तस्मात् प्रक्रम्य प्राचीं वा दिशमभि उदीचीं वा दक्षिणेन पदा सप्त पदानि प्रक्रामयति
 एकमिष इत्येतैर्मन्त्रैः ।
 प्राग्गतान्युदग्गतानि वा पदानि निधापयतीत्यर्थः ।
@@ -2946,156 +2641,148 @@ My guess is that some ancient ritualist copied over the AtharvaNa mantra and mod
 इतरथा प्रतिपदं मन्त्रसम्बन्धो न सिध्यति ।
 पदानाञ्च सप्तसंख्यानियमो "यथोत्तराभिस्तिसृभिः प्रदक्षिणम्" इत्यत्र तिसृणामन्ते परिक्रमणारम्भः तद्वदिहापि स्यात् ।
 "विष्णुस्त्वा न्वेत्वि"ति सर्वत्रानुषजन् जपति प्रथमोत्तमयोः पठितत्वात् ॥  १६ ॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अथाग्नेरदूरेणोत्तरत आरभ्यैनां **दक्षिणेन पदा** पादेन **प्राचीमुदीचीं वा दिशमभि** प्रागायतान्युदगायतानि वा सप्त पदानि प्रक्रमयति; "एकमिषे" इत्यादिभिस्सप्तभिः "विष्णुस्त्वान्वेतु" इत्यनुषक्तैः प्रतिमन्त्रम् ॥१५॥
-</details>
-
-अथैनामुत्तेरणाग्निं दक्षिणेन पदा प्राचीमुदीचीं वा दिशमभि प्रक्रमय"त्येकमिष" इति ।
 
 ## ०४ १६ सखेति सप्तमे
 
+**वि॰प्र॰ - ०४.१६**—
 सखेति सप्तमे पदे जपति ॥  
 
-सखा॑ +++(हे)+++ स॒प्तप॑दा भव॒।  
-सखा॑यौ स॒प्तप॑दा बभूव+++(=बभूविव)+++।  
-स॒ख्यन्ते॑ गमेयँ।  
-स॒ख्यात् ते॒ मा यो॑षँ+++(=पृथकृतो मा भूवं)+++।  
-स॒ख्यान् मे॒ मा यो॑ष्ठा॒स्,  
-सम॑याव॒, सङ्क॑ल्पावहै॒, सं प्रि॑यौ रोचि॒ष्णू+++(=दीप्यमानौ)+++ सु॑मन॒स्यमा॑नौ+++(=सुमनायमानौ)+++ ।  
-इष॒म् ऊर्ज॑म् अ॒भि सं॒वसा॑नौ॒  
-सन्नौ॒ मनाँ॑सि॒ सं व्र॒ता समु॑ चि॒त्तान्याक॑रम् ।  
+स᳓खा᳜ +++(हे)+++ स॒प्त᳓प᳜दा भव।  
+स᳓खा᳜यौ स॒प्त᳓प᳜दा बभूव+++(=बभूविव)+++।  
 
-सा +++(ऋक्)+++ त्वम् अ॒स्य् अमू॒+++(=साम)+++ ऽहम्, अमू॒हम् अ॑स्मि॒। +++(५)+++  
-+++(सैव नाम ऋगासीदमो नाम साम इति बह्वृचब्राह्मणदर्शनात् । बह्वृचानां तु अमोहम् इति एव पाठः ।)+++  
-सा त्वं द्यौर् अ॒हं पृ॑थि॒वी।  
-त्वँ रेतो॒ ऽहँ रे॑तो॒भृत्।  
-त्वं मनो॒ ऽहम॑स्मि॒ वाक्।  
-त्वँ सामा॒हम॒स्म्यृ॑क्।  
+स॒ख्य᳓न् ते᳜ गमेयम्।  
+स॒ख्या᳓त् ते॒ मा᳓ यो᳜षम्+++(=पृथकृतो मा भूवं)+++।  
+स॒ख्या᳓न् मे॒ मा᳓ यो᳜ष्ठाः।  
 
-त्वँ॒ सा माम् अनु॑व्रता भव।  
-पुँ॒से पु॒त्राय॒ वेत्त॑वै+++(=लाभाय)+++,  
-श्रि॒यै पु॒त्राय॒ वेत्त॑वा॒,  
-एहि॑ सूनृते+++(=प्रियवाग्वति)+++ ।। (3)
+स᳓म् अ᳜याव, स᳓ङ्क᳜ल्पावहै,  
+सं᳓ प्रि॒यौ᳓ रो᳜चि॒ष्णू᳓+++(=दीप्यमानौ)+++  
+सुमन॒स्य᳓मा᳜नौ+++(=सुमनायमानौ)+++ ।  
 
-<details open=><summary>Oldenberg</summary>
+इ᳓ष॒म् ऊ᳓र्ज᳜म् अ॒भि᳓ सं॒व᳓सा᳜नौ  
+स᳓न् नौ॒ म᳓नाँ᳜सि॒ सं᳓ व्र॒ता᳓  
+स᳓म् उ᳜ चि॒त्ता᳓न्य् आ᳓क᳜रम् ।  
 
++++(साम= आ+अमः।)+++  
+सा᳓ +++(ऋक्)+++ त्व᳓म् अ᳜स्य्  
+अ᳓मू᳜+++(→अमः=साम)+++ ऽह᳓म्,  
+अ᳓मू॒ऽह᳓म् अ᳜स्मि। +++(५)+++  
++++(बह्व्-ऋचानां तु अमोऽहम् इति एव पाठः ।)+++  
+
+सा᳓ त्वं᳓ द्यौ᳓र्, अ॒हं᳓ पृ᳜थि॒वी᳓।  
+त्वँ᳓ रे᳓तो᳜, ऽहँ᳓ रे᳜तो॒भृ᳓त्।  
+त्वं᳓ म᳓नो॒ ऽह᳓म् अ᳜स्मि॒ वा᳓क्।  
+त्वँ᳓ सा᳓मा॒ह᳓म॒स्म्य् ऋ᳙क्।  
+
+त्वँ᳓+++(~~त्वँ~~)+++ सा᳓ मा᳓म् अ᳓नु᳜व्रता भव।  
+पुँ॒से᳓ पु॒त्रा᳓य॒ वे᳓त्त᳜वै+++(=लाभाय)+++,  
+श्रि॒यै᳓ पु॒त्रा᳓य॒ वे᳓त्त᳜वा,  
+ए᳓हि᳜ सूनृते+++(=प्रियवाग्वति)+++ ।। (3)
+
+**Oldenberg**—
 17. At her seventh step he murmurs, 'Be a friend' (M. I, 3, 14).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 उक्तं सप्तपदानि प्रतिमन्त्रं प्रक्रमयतीति ।
 तत्र सप्तमे पदे निहिते पादमुपसंगृह्यैव "सखासप्तपदे"त्यारभ्य जपति होममन्त्रेभ्यः प्राक् ये मन्त्राः तानित्यर्थः ।
 तत्र कल्पान्तरे दृश्यते "सप्तमं पदमुपसंगृह्येति ॥१७॥
 प्राग्घोमादित्युच्यते जपपरिमाणार्थम् ॥१॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 स वरस् **सप्तमे पदे** निहिते "सखा सप्तदा" इत्यादि "सूनृते" इत्यन्तं जपति, चातुस्स्वर्येणैव ॥१६॥
 
 इति श्रीसुदर्शनाचार्यकृते गृह्यतात्पर्यदर्शने चतुर्थः खण्डः।
-</details>
-
-सखेति सप्तमे पदे जपति।
 
 ## ०५ ०१ प्राग्घोमात् प्रदक्षिणमग्निम्
 
+**वि॰प्र॰ - ०५.०१**—
 प्राग्घोमात् प्रदक्षिणमग्निं कृत्वा, यथास्थानम् उपविश्यान्वारब्धायाम् उत्तरा +++(१६)+++ आहुतीर् जुहोति - "सोमाय जनिविदे स्वाहे"त्येतैः प्रतिमन्त्रम् ॥  
 
-##### षोडश प्रधानाहुतिमन्त्राः
-###### मन्त्रः
+**षोडश प्रधानाहुतिमन्त्राः**
 
-सोमा॑य जनि॒+++(=जाया)+++विदे॒ स्वाहा॑ ।  
-ग॒न्ध॒र्वाय॑ जनि॒विदे॒ स्वाहा॑ ।  
-अ॒ग्नये॑ जनि॒विदे॒ स्वाहा॑ ।  
+सो᳓मा᳜य जनि+++(=जाया)+++वि᳓दे॒ स्वा᳓हा᳜ ।  
 
-क॒न्य॒ला+++(=कन्यैव, लशब्द उपजनः)+++ पि॒तृभ्यो॑ य॒ती+++(=गच्छन्ती)+++ प॑तिलो॒कम्  
-अव॑+++(उपसर्गः)+++ +++(कन्या)+++दी॒क्षाम् अ॑दास्थ॒+++(=अवक्षपितवती त्यक्तवती)+++ स्वाहा॑ ।  
-+++(दीङ् क्षये। तकारस्य थकारः छान्दसः)+++
+गन्ध॒र्वा᳓य᳜ जनि॒-वि᳓दे॒ स्वा᳓हा᳜ ।  
 
-प्रेतो मु॒ञ्चाति॒, नाऽमुत॑स्+++(=पतिलोकात्)+++  
-सुब॒द्धाम् अ॒मुत॑स् करत्+++(=कुरु)+++ ।  
-यथे॒यम् इ॑न्द्र मीढ्वस्+++(=वर्षक इन्द्र)+++  
-सुपु॒त्रा सु॒भगा ऽस॑ति+++(=स्यात्)+++ ।+++(र५)+++
+अ॒ग्न᳓ये᳜ जनि॒वि᳓दे॒ स्वा᳓हा᳜ ।  
 
-इ॒मान् त्वम् इ॑न्द्र मीढ्वस्+++(=वर्षक इन्द्र)+++  
-सुपु॒त्राँ सु॒भगां॑ कुरु ।  
-दशा॑ऽस्यां पु॒त्रान् आ धे॑हि॒  
-पति॑म् एकाद॒शं कृ॑धि ।+++(५)+++
+क॒न्य᳓ला᳜+++(=कन्यैव, लशब्द उपजनः)+++ पि॒तृ᳓भ्यो᳜ **य॒ती᳓**+++(=गच्छन्ती)+++  
+पतिलो॒क᳓म्  
+अ᳓व᳜+++(उपसर्गः)+++ +++(कन्या)+++दी॒क्षा᳓म् **अ᳜दास्थ**+++(=अवक्षपितवती त्यक्तवती ←दीङ् क्षये)+++ स्वा᳓हा᳜ ।  
 
-अ॒ग्निर् ऐ॑तु प्रथ॒मो दे॒वता॑नाँ॒  
-सो॑ऽस्यै प्र॒जां मु॑ञ्चतु मृत्युपा॒शात् ।  
-तद॒यँ राजा॒ वरु॒णो ऽनु॑मन्यतां॒  
-यथे॒यँ स्त्री पौत्र॑म् अ॒घन्+++(=पापजं व्यसनम्)+++ न रोदा॑त् ।+++(र५)+++
+प्रे᳓तो᳓ **मु॒ञ्चा᳓ति᳜**, +++(←चादिलोपे विभाषा)+++ ना᳓ऽमु᳓त᳜स्+++(=पतिलोकात्)+++  
+सुब॒द्धा᳓म् अ॒मु᳓त᳜स् **करत्**+++(=कुरु)+++ ।  
+य᳓थे॒य᳓म् इ᳜न्द्र मीढ्वस्+++(=वर्षक इन्द्र)+++  
+सुपु॒त्रा᳓ सु॒भ᳓गा᳜ ऽसति+++(=स्यात्)+++ ।+++(र५)+++
 
-इ॒माम् अ॒ग्निस् त्रा॑यतां॒ गार्ह॑पत्यः  
-प्र॒जाम् अ॑स्यै नयतु दी॒र्घम् आयुः॑ ।  
-अशू॑न्योपस्था॒+++(!)+++, जीव॑ताम् अस्तु मा॒ता  
-पौत्र॑मान॒न्दम् अ॒भि प्रबु॑द्ध्यताम् इ॒यम् ।+++(५)+++
+इ॒मा᳓न्त्व᳓म् इ᳜न्द्र मीढ्वस्+++(=वर्षक इन्द्र)+++  
+सुपु॒त्राँ᳓ सु॒भ᳓गां᳜ कुरु ।  
+द᳓शा᳜स्यां पु॒त्रा᳓ना᳓ धे᳜हि  
+प᳓ति᳜मेकाद॒शं᳓ कृ᳜धि । 
 
-मा ते॑ गृ॒हे नि॒शि +++(रोदन)+++घोष॒ उत्था॑द्  
-अ॒न्यत्र॒ त्वद्+++(=त्वत्तः)+++ रु॑द॒त्य॑स् सव्ँ वि॑शन्तु ।  
-मा त्वं वि॑के॒श्य् उर॒ आवधि॑ष्ठा+++(=आताडयेः)+++ जी॒वप॑त्नी  
-पतिलो॒के विरा॑ज॒ पश्य॑न्ती प्र॒जाँ सु॑मन॒स्यमा॑नाम् ।+++(५)+++
+अ॒ग्नि᳓र् ऐ᳓तु᳜ प्रथ॒मो᳓ दे॒व᳓ता᳜नाँ  
+सो᳙ऽस्यै प्र॒जां᳓ **मु᳜ञ्चतु** मृत्यु-पा॒शा᳓त् ।  
+त᳓द् अ॒यँ᳓ रा᳓जा॒ व᳓रु॒णो᳓ **ऽनु᳜मन्यतां**  
+य᳓थे॒यँ᳓ स्त्री᳓ पौ᳓त्र᳜म् अ॒घ᳓न्+++(=पापजं व्यसनम्)+++ न᳓ रो᳓दा᳜त् ।+++(र५)+++
 
-द्यौस्ते॑ पृ॒ष्ठँ र॑क्षतु  
-वा॒युर् ऊ॒रू  
-अ॒श्विनौ॑ च॒ स्तन॒न्  
-+++(स्तनं)+++ धय॑न्तँ+++(=चूसन्तम्)+++ सवि॒ताऽभि र॑क्षतु ।+++(५)+++  
-आ वास॑सः परि॒धाना॒द् +++(परि॑ त्वा गिर्-वणो॒ इत्यादिना)+++ बृह॒स्पति॒र्,  
-विश्वे॑ दे॒वा अ॒भिर॑क्षन्तु प॒श्चात् ।  
+इ॒मा᳓म् अ॒ग्नि᳓स् **त्रा᳜यतां॒** गा᳓र्ह᳜पत्यः  
+प्र॒जा᳓म् अ᳜स्यै **नयतु** दी॒र्घ᳓म् आ᳓युः᳜ ।  
+अ᳓शू᳜न्योपस्था+++(!)+++, जी᳓व᳜ताम् अस्तु मा॒ता᳓  
+पौ᳓त्र᳜म् आन॒न्द᳓म् अ॒भि᳓ **प्र᳓बु᳜द्ध्यताम्** इ॒य᳓म् ।+++(५)+++
 
-अ॒प्र॒ज॒स्तां पौ॑त्र मृ॒त्युं  
-पा॒प्मान॑म् उ॒त वा॒ ऽघम् ।  
-शी॒र्ष्णस् स्रज॑म् इवो॒न्मुच्य॑  
-द्वि॒षद्भ्यः॒ प्रति॑मुञ्चामि॒ पाश॑म् । +++(५)+++  
+**मा᳓** ते᳜ गृ॒हे᳓ नि॒शि᳓ +++(रोदन)+++घो᳓ष॒ **उ᳓त्था᳜द्**  
+अ॒न्य᳓त्र॒ त्व᳓द्+++(=त्वत्तः)+++ **रुद॒त्य᳙स् सव्ँ᳓ वि᳜शन्तु** ।  
+**मा᳓** त्वं᳓ वि᳜के॒श्य् उ᳓र॒ आ᳓ **व᳜धिष्ठा**+++(=आताडयेः)+++ जी॒व᳓प᳜त्नी  
+पति-लो॒के᳓ **वि᳓रा᳜ज, प᳓श्य᳜न्ती** प्र॒जाँ᳓ सु᳜मन॒स्य᳓मा᳜नाम् ।+++(५)+++
 
-इमं᳓ मे वरुण श्रुधी +++(=श्रुणु)+++  
-ह᳓वम्+++(=आह्वानम्)+++ अद्या᳓ च मृळय +++(=सुखय)+++।  
-त्वा᳓म् अवस्यु᳓र् आ᳓ चके +++(=अवदन्)+++॥  
+द्यौ᳓स् ते᳜ पृ॒ष्ठँ᳓ **र᳜क्षतु**, वा॒यु᳓र् ऊ॒रू᳓,  
+अ॒श्वि᳓नौ᳜ च॒ स्त᳓न᳜न्, +++(स्तनं)+++ ध᳓य᳜न्तँ+++(=चूसन्तम्)+++ सवि॒ता᳓ऽभि᳓ **र᳜क्षतु** ।+++(५)+++  
+आ᳓ वा᳓स᳜सः **परि॒धा᳓ना᳜द्** +++(प᳓रि त्वा गिर्-वणो इत्यादिना)+++ बृ᳓ह॒स्प᳓ति᳜र्,  
+वि᳓श्वे᳜ दे॒वा᳓ **अ॒भि᳓र᳜क्षन्तु** प॒श्चा᳓त् ।  
 
-त᳓त् त्वा **यामि** ब्र᳓ह्मणा **व᳓न्दमानस्**  
-त᳓द् **आ᳓ शास्ते** य᳓जमानो हवि᳓र्भिः ।  
-अ᳓हेळमानो +++(=अक्रुध्यन्)+++ वरुणेह᳓ **बोध्य्** उ᳓रुशंस  
-मा᳓ न आ᳓युः **प्र᳓ मोषीः** ॥
+अप्र॒ज᳓स्तां᳜ पौत्र-मृ॒त्युं᳓  
+पा॒प्मा᳓न᳜म् उ॒त᳓ वा॒ ऽघ᳓म् ।  
+शी॒र्ष्ण᳓स् स्र᳓ज᳜म् **इवो॒न्मु᳓च्य᳜**  
+द्वि॒ष᳓द्भ्यः॒ **प्र᳓ति᳜मुञ्चामि॒** पा᳓श᳜म् । +++(५)+++  
 
-###### १४ त्वन्नो अग्ने
+इ॒मं᳓ मे᳜ वरुण **श्रुधी** +++(=श्रुणु)+++  
+ह᳓व᳜म्+++(=आह्वानम्)+++ अ॒द्या᳓ च᳜ **मृळय** +++(=सुखय)+++।  
+त्वा᳓म् अ᳜व॒स्यु᳓र् आ᳓ **च᳜के** +++(=अवदन्)+++॥  
 
-त्व᳓न् नो अग्ने व᳓रुणस्य विद्वा᳓न्  
-देव᳓स्य हे᳓डो᳓+++(=क्रोधो )+++ ऽव यासिसीष्ठाः+++(=यक्षीष्ठाः)+++ ।  
-य᳓जिष्ठो +++(हविर्)+++व᳓ह्नितमश् शो᳓शुचानो+++(=देदीप्यमानः)+++  
-वि᳓श्वा द्वे᳓षाँसि प्र᳓ मुमुग्ध्य् अस्म᳓त् ।
+त᳓त् त्वा᳜ **यामि॒** ब्र᳓ह्म᳜णा॒ **व᳓न्द᳜मानस्**  
+त᳓द् **आ᳓ शा᳜स्ते॒** य᳓ज᳜मानो ह॒वि᳓र्भिः᳜ ।  
+अ᳓हे᳜ळमानो +++(=अक्रुध्यन्)+++ वरुणे॒ह᳓ **बो॒ध्य्** उ᳓रु᳜शंस  
+मा᳓ न॒ आ᳓युः॒ **प्र᳓ मो᳜षीः** ॥
+
+त्व᳓न् नो᳜ अग्ने॒ व᳓रु᳜णस्य वि॒द्वा᳓न्  
+दे॒व᳓स्य॒ हे᳓डो᳓+++(=क्रोधो )+++ ऽव यासिसीष्ठाः+++(=यक्षीष्ठाः)+++ ।  
+य᳓जि᳜ष्ठो +++(हविर्)+++व᳓ह्नि᳜तम॒श् शो᳓शु᳜चानो+++(=देदीप्यमानः)+++  
+वि᳓श्वा॒ द्वे᳓षाँ᳜सि॒ प्र᳓ मु᳜मुग्ध्य् अ॒स्म᳓त् ।
 
 +++(अग्नीवरुणाभ्याम् इदं न मम)+++
-
-स᳓ त्व᳓न् नो अग्ने ऽवमो᳓+++(=मूलभूतो)+++ **भव**+ऊती᳓+++(त्या)+++  
+स᳓ त्व᳓न् नो᳜ अग्ने ऽव॒मो᳓+++(=मूलभूतो)+++ **भव**+ऊ॒ती᳓+++(त्या)+++  
 +++(“अग्निरवमो देवतानां विष्णुः परमः” इति ब्राह्मणम्)+++  
-ने᳓दिष्ठो+++(=अन्तिकतमो)+++ अस्या᳓ उष᳓सो व्यु᳙ष्टौ+++(=व्युष्टायाम्)+++ ।  
-**अ᳓व यक्ष्व** नो व᳓रुणँ, **र᳓राणो**  
-**वीहि᳓**+++(=खाद)+++ मृडीकँ᳓+++(=सुखयितारं [हविः])+++ सुह᳓वो न **एधि** ।
+ने᳓दि᳜ष्ठो+++(=अन्तिकतमो)+++ अ॒स्या᳓ उ॒ष᳓सो॒ व्यु᳙ष्टौ+++(=व्युष्टायाम्)+++ ।  
+**अ᳓व᳜ यक्ष्व** नो॒ व᳓रु᳜णँ, **र᳓रा᳜णो**  
+**वी॒हि᳓**+++(=खाद)+++ मृडी॒कँ᳓+++(=सुखयितारं [हविः])+++ सु॒ह᳓वो᳜ न **एधि** ।
 
 +++(अग्नीवरुणाभ्याम् इदं न मम)+++
 
-त्वम् अ॑ग्ने अ॒या+++(=एतव्यः/ प्रत्येता)+++ **ऽस्य्**  
-अ॒या **सन्** मन॑सा **हि॒तः** ।  
-अ॒या **सन्** ह॒व्यम् **ऊ॑हिषे॒**  
-ऽया नो॑ **धेहि** भेष॒जम् ॥ (4)
+त्व᳓म् अ᳜ग्ने अ॒या᳓+++(=एतव्यः/ प्रत्येता)+++ **ऽस्य्**  
+अ॒या᳓ **स᳓न्** म᳓न᳜सा **हि॒तः᳓** ।  
+अ॒या᳓ **स᳓न्** ह॒व्य᳓म् **ऊ᳜हिषे**  
+ऽया᳓ नो᳜ **धेहि** भेष॒ज᳓म् ॥ (4)
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 1. Having before the sacrifice gone round the fire, so that their right sides are turned towards it,
 
-2. [f1]  They sit down in their former position, and while she takes hold of him, he offers the oblations (indicated by the) next (Mantras), with (the Mantras), 'To Soma, the acquirer of a wife, Svāhā!' (M. I, 4, I-16), one oblation with each Mantra.
+2. [#1]  They sit down in their former position, and while she takes hold of him, he offers the oblations (indicated by the) next (Mantras), with (the Mantras), 'To Soma, the acquirer of a wife, Svāhā!' (M. I, 4, I-16), one oblation with each Mantra.
 
-[f1]:  5, 2. See 4, 9.
-</details>
+- #1 :   5, 2. See 4, 9.
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 समाप्य जपमथाग्निं प्रदक्षिणं करोति तया सह प्रदक्षिणं परिक्रामतीत्यर्थः ।
 सर्वत्र दक्षिणे हस्ते गृहीत्वा परिक्रमणम् ।
 ततो यथास्थानमुपविशतः ।
@@ -3114,10 +2801,8 @@ My guess is that some ancient ritualist copied over the AtharvaNa mantra and mod
 एतैः प्रतिमन्त्रमित्येतत्तु पुरस्तादपकृष्यत इत्युक्तम् ।
 तत्रादितश्चत्वारो मन्त्राः स्वाहाकारान्ताः पठिताः ।
 ततो द्वादशर्चः, तास्वन्ते स्वाहाकारः जुहोतिचोदनः स्वाहाकारप्रदानः इति ॥२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 सखेति जपित्वा, **प्राग्घोमात्** होमात्प्राक् अग्निप्रदक्षिणमेव वध्वा सह कुर्यान्नान्यदर्थकृत्यमावश्यकमपि ; "प्राग्घोमाद्" इत्यधिकग्रहणात् ।
 ततो **यथास्थानं** "उत्तरो वरः इत्युक्तस्थानानतिक्रमेण, न त्वनियमेन, **उपविश्य** वध्वा**मन्वारब्धायामुत्तराः** उत्तरमन्त्रकरणिका
 **आहुतीर्**होमान् जुहोति ।
@@ -3137,71 +2822,52 @@ My guess is that some ancient ritualist copied over the AtharvaNa mantra and mod
 अन्यथा
 आधानपवमानेष्ट्यादिष्वयज्ञेषु "यज्ञोपवीती प्रदक्षिणम्" (आप.प.२-१५.) इत्यादयो न प्राप्नुयुः ।
 होमाधारस्तूपसमाहितोऽग्निस्स्थित एव ॥१॥
-</details>
-
-प्राग्घोमात् प्रदक्षिणमग्निं कृत्वा यथास्थानमुपविश्यान्वारब्धायामुत्तरा आहुतीर्जुहोति "सोमाय जनिविदे स्वाहे"त्येतैः प्रतिमन्त्रम् ।
 
 ## ०५ ०२ अथैनामुत्तरेणाग्निन् दक्षिणेन
 
+**वि॰प्र॰ - ०५.०२**—
 अथैनाम् उत्तरेणाग्निं दक्षिणेन पदा ऽश्मानम् आस्थापयत्य् आतिष्ठेति ॥  
 
-आति॑ष्ठे॒मम् अश्मा॑न॒म्  
-अश्मे॑व॒ त्वँ स्थि॒रा+++(रो पुंसि)+++ भ॑व ।  
-अ॒भिति॑ष्ठ पृतन्य॒तस्+++(=पृतनाकामान्)+++  
-सह॑स्व पृतनाय॒तः+++(=पृतनाकामान्)+++ ।+++(र५)+++  
+आ᳓ति᳜ष्ठे॒म᳓म् अ᳓श्मा᳜नम्  
+अ᳓श्मे᳜व॒ त्वँ᳓ स्थि॒रा᳓+++(रो पुंसि)+++ भव ।  
+अ॒भि᳓ति᳜ष्ठ पृतन्य॒त᳓स्+++(=पृतनाकामान्)+++  
+स᳓ह᳜स्व पृतनाय॒तः᳓+++(=पृतनाकामान्)+++ ।+++(र५)+++  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+3. [#2]  He then causes her, to the north of the fire, to tread with her right foot on a stone, with (the verse), 'Tread' (M. I, 5, 1).
 
-3. [f2]  He then causes her, to the north of the fire, to tread with her right foot on a stone, with (the verse), 'Tread' (M. I, 5, 1).
+- #2 :   See below, IV, 10, 9.
 
-[f2]:  See below, IV, 10, 9.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 पदप्रक्रणणं पदास्थापनम् **अश्मा** दृषत्पुत्रः ।
 स च प्रागेव पात्रैस्सह प्रतिष्ठापितो भवति ॥२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 व्यक्तार्थम् ॥२॥
-</details>
-
-अथैनामुत्तरेणाग्निं दक्षिणेन पदाऽश्मानमास्थापयत्यातिष्ठेति।
 
 ## ०५ ०३ अथास्या अञ्जलावुपस्तीर्य
 
+**वि॰प्र॰ - ०५.०३**—
 अथास्या अञ्जलावुपस्तीर्य, द्विर् लाजानोप्याभिघारयति। 
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 4. Having 'spread under' Ājya into her joined hands, he pours roasted grain twice (into them), and sprinkles Ājya over it.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 +++(सम्पादकटिप्पनी-  सूत्रमिदम् अग्रिमे व्याख्यातम्।)+++
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 +++(सम्पादकटिप्पनी-  सूत्रमिदम् अग्रिमे व्याख्यातम्।)+++
-</details>
-
-अथास्या अञ्जलावुपस्तीर्य द्विर्लाजानोप्याभिघारयति।
 
 ## ०५ ०४ तस्यास्सोदर्यो
 
+**वि॰प्र॰ - ०५.०४**—
 तस्यास्सोदर्यो लाजानावपतीत्येके।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 5. Some say that an uterine relation of hers pours the grain (into her hands).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथशब्दः स्थानसम्बन्धार्थः ।
 अथोत्थित एवास्याश्चोत्थिताया एवेति ।
 तेनावदानप्रभृत्युत्थानमेव भवति ।
@@ -3212,42 +2878,33 @@ My guess is that some ancient ritualist copied over the AtharvaNa mantra and mod
 अञ्जलेस्तु न सादनादि भवतीत्युक्तम् ॥३॥
 सोदर्यो लाजानावपतीति वचनात् उपस्तरणाभिघारणे वरस्यैव भवतः ।
 पक्षान्तरे तु तस्यैव सर्वम् ॥४॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 एते अपि सूत्रे व्यक्तार्थे ।
 आचाराल्लाजानां त्रिरावापो जमदग्नीनाम् ।
 लाजहोमाश्चापूर्वाः, "अस्या अञ्जलावुपस्तीर्य" इत्यादि कृत्स्नविधानात् पार्वणातिदेशाभावात् पाकयज्ञधर्माग्निमुखप्रत्यभिघारणस्विष्टकृल्लेपाञ्जनानामप्राप्तिरेव ॥
 केचित्–कृत्स्नविधानादेव साधारणतन्त्रस्य प्राप्त्यभावात् लाजकिंशुकहोमेषु तन्त्रमध्यस्थं येन जुहोतीत्याद्यञ्जलिसंस्कारमपि नेच्छन्ति ॥४॥
-</details>
-
-तस्यास्सोदर्यो लाजानावपतीत्येके।
 
 ## ०५ ०५ जुहोतीयन् नारीति
 
+**वि॰प्र॰ - ०५.०५**—
 +++(वर एव तस्याः पाणिना)+++ जुहोति "इयं नारी"ति ॥  
 
-इ॒यन् ना॒र्य् उप॑ब्रूते॒  
-कुल्पा॑न्य् +++(=लाजान्)+++ आवपन्ति॒का+++(=आवपन्ती)+++ ।  
-दी॒र्घा॒युर् अ॑स्तु मे॒ पति॒र्  
-जीवा॑तु+++(=जीव्यात्)+++ श॒रद॑श्श॒तम् ।+++(र५)+++  
+इ॒य᳓न् ना᳓र्य् उ᳓प᳜ब्रूते  
+कु᳓ल्पा᳜न्य् +++(=लाजान्)+++ आवपन्ति॒का᳓+++(=आवपन्ती)+++ ।  
+दी॒र्घा᳓यु᳜र् अस्तु मे॒ प᳓ति᳜र्  
+जी᳓वा᳜तु+++(=जीव्यात्)+++ श॒र᳓द᳜श् श॒त᳓म् ।+++(र५)+++  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+6. [#3]  He (?) sacrifices (that grain) with (the verse), 'This wife' (M. I, 5, 2).
 
-6. [f3]  He (?) sacrifices (that grain) with (the verse), 'This wife' (M. I, 5, 2).
+- #3 :   'The action of sacrificing belongs to the bridegroom; the hands of the wife represent the sacrificial vessel.' Haradatta. - 'It is the bridegroom who sacrifices the grain with the verse, "This wife."' Sudarśanārya.
 
-[f3]:  'The action of sacrificing belongs to the bridegroom; the hands of the wife represent the sacrificial vessel.' Haradatta. - 'It is the bridegroom who sacrifices the grain with the verse, "This wife."' Sudarśanārya.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 वरस्यैव जुहोतिक्रिया ।
 पात्रस्थानीयो वध्वञ्जलिः ॥५॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 वर एव "इयं नारी" इत्यनया ऋचाऽभिन्नेन वध्वञ्जलिना देवतीर्थेन लाजान् जुहोति ।
 न पार्श्वेन; उपदेशातिदेशयोरभावात् ।
 केचित्–"प्रदक्षिणमग्निं कृत्वा यथास्थानमुपविश्य" इत्येष विधिरुत्तरतो वरोऽभ्यन्तरतो वधूरित्येवंरूपयथास्थाननियमार्थो न युज्यते ।
@@ -3264,239 +2921,191 @@ My guess is that some ancient ritualist copied over the AtharvaNa mantra and mod
 तस्मात्
 न्यायतोऽभ्यन्तरीभावस्यानियमे विपर्यये वा प्राप्ते, उपवेशनानुवादेन यथास्थानमुत्तर एव वर इत्येतन्नियमार्थ एवायं विधिः। तेन लाजहोमा अप्यासीनेनैव होतव्याः ।
 तस्य"आसीनो दर्वीहोमान् जुहोति" (आप.प.३-१०.) इति सर्वदर्वीहोमानामविशेषेणास्माकं चोदितत्वात्, स्वसूत्रोक्तविषये बहुतराणामपि गृह्यान्तराणामनुपसंहार्यत्वाच्च ॥५॥
-</details>
-
-जुहोतीयं नारीति।
 
 ## ०५ ०६ उत्तराभिस्तिसृभिः
 
+**वि॰प्र॰ - ०५.०६**—
 उत्तराभिस्तसृभिः +++(=तुभ्यमाग्रे पर्यवहन्नित्यादिभिः)+++ प्रदक्षिणमग्निं कृत्वा ऽऽश्मानमास्थापयति यथा पुरस्तात् ॥ +++(यथा पुरस्तात्)+++  
 
-+++(सूर्या नाम सवितुर्दुहिता विवाहस्य अधिष्ठात्री देवता -  [सूर्यासूक्ते](../../../../../../../../../vedAH_Rk/static/shAkalam/saMhitA/vishvAsa-prastutiH/10/AdityaH/Rk/raibhy_AsId_anudeyI)[^lnk_2] दृश्या।)+++  
++++(सूर्या नाम सवितुर्दुहिता विवाहस्य अधिष्ठात्री देवता -  [सूर्यासूक्ते](https://vishvAsa.github.io/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/085_sUryA-sUktam/) [#lnk_2] दृश्या।)+++  
 
-तु᳓भ्यम् +++(अग्नये)+++ अ᳓ग्रे +++(गन्धर्वाः)+++  प᳓र्यवहन्त्  
-सूर्यां᳓ वहतु᳓ना सह᳓ ।  
-पु᳓नः प᳓तिभ्यो जायां᳓ दा᳓+++(ः)+++  
-अग्ने प्रज᳓या सह᳓ ।+++(र५)+++  
+तु᳓भ्य᳜म् +++(अग्नये)+++ अ᳓ग्रे᳜ +++(गन्धर्वाः)+++  प᳓र्य᳜वहन्त्  
+सू॒र्यां᳓ व᳜ह॒तु᳓ना᳜ स॒ह᳓ ।  
+पु᳓नः॒ प᳓ति᳜भ्यो जा॒यां᳓ दा᳓+++(ः)+++  
+अग्ने प्र॒ज᳓या᳜ स॒ह᳓ ।+++(र५)+++  
 
-पु᳓नः प᳓त्नीम् अग्नि᳓र् अदाद्  
-आ᳓युषा सह᳓ व᳓र्चसा ।  
-दीर्घायु᳓र् अस्या यः᳓ प᳓तिस्  
-स᳓ एतु शर᳓दश् शत᳓म् ॥+++(र५)+++  
+पु᳓नः॒ प᳓त्नी᳜म् अ॒ग्नि᳓र् अ᳜दाद्  
+आ᳓यु᳜षा स॒ह᳓ व᳓र्च᳜सा ।  
+दीर्घा॒यु᳓र् अ᳜स्या॒ यः᳓ प᳓ति᳜स्  
+स᳓ ए᳜तु श॒र᳓द᳜श् श॒त᳓म् ॥+++(र५)+++  
 
-वि᳓श्वा उत᳓ त्व᳓या वयं᳓  
-धा᳓रा उदन्या᳙+++(=उदक-सम्बन्धिनीः)+++ इव ।  
-अ᳓तिगाहेमहि द्वि᳓षः ।+++(५)+++ 
+वि᳓श्वा᳜ उ॒त᳓ त्व᳓या᳜ व॒यं᳓  
+धा᳓रा᳜ उद॒न्या᳙+++(=उदक-सम्बन्धिनीः)+++ इव ।  
+अ᳓ति᳜गाहेमहि॒ द्वि᳓षः᳜ ।+++(५)+++ 
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+7. [#4]  Having gone round the fire, with the right side turned towards it, with the next three (verses; M. I, 5, 3-5) he makes her tread on the stone as above (M. I, 5, 6).
 
-7. [f4]  Having gone round the fire, with the right side turned towards it, with the next three (verses; M. I, 5, 3-5) he makes her tread on the stone as above (M. I, 5, 6).
+- #4 :   See above, Sūtra 3.
 
-[f4]:  See above, Sūtra 3.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **उत्तराभिस्तिसृभिः** तुभ्यमग्रे पर्यवहन्नित्यादिभिः अग्निं प्रदक्षिणं करोति ।
 तां हस्ते गृहीत्वा तिसृणामन्ते परिक्रमणारम्भः
 "वचनादेकं कर्म बहुमन्त्रम्" इति ।
 उत्तराभिरिति बहुवचनेनैव त्रित्वपरिग्रहसिद्धे तिसृभिरिति वचनं तिसृभिरेकमेव परिक्रमणं यथा स्यात् प्रतिमन्त्रं क्रियाभ्यावृत्तिर्मा भूदिति ॥६॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 उत्तराभिः"तुभ्यमग्रे पर्यवहन्" इत्यादिभिस्तिसृभिः ।
 यथा पुरस्ताता तथा आतिष्ठेममित्यनया ॥६॥
-</details>
-
-उत्तराभिस्तिसृभिः प्रदक्षिणमग्निं कृत्वाऽश्मानमास्थापयति यथा पुरस्तात्।
 
 ## ०५ ०७ होमश्चोत्तरया यथा
 
+**वि॰प्र॰ - ०५.०७**—
 होमश्चोत्तरया +++(=अर्यमणं नु देवम्)+++ ॥  
 
-अ॒र्य॒मण॒न् नु+++(=क्षिप्रं)+++ दे॒वं क॒न्या॑+++(ः)+++  
-अ॒ग्निम् +++(च)+++ अयक्षत +++(पतिलाभाय)+++।  
-स इ॒मां दे॒वो अ॑द्ध्व॒रः+++(=अहिंसितः)+++ प्रेतो मु॒ञ्चाति॒ नाऽमुत॑स्+++(=पतिलोकात्)+++  
-सुब॒द्धाम् अ॒मुत॑स् करत्+++(=कुरु)+++ ।+++(५)+++
+अर्य॒म᳓ण॒न् नु᳓+++(=क्षिप्रं)+++ दे॒वं᳓  
+क॒न्या᳙+++(ः)+++ अ॒ग्नि᳓म् +++(च)+++ अयक्षत +++(पतिलाभाय, तथेयम् अपि)+++।  
+स᳓ इ॒मां᳓ दे॒वो᳓ अ᳜ध्व॒रः᳓+++(=अहिंसितः)+++  
+प्रे᳓तो᳓ +++(पितृकुलान्)+++ मु॒ञ्चा᳓ति᳜, ना᳓ऽमु᳓त᳜स्+++(=पतिलोकात्)+++  
+सुब॒द्धा᳓म् अ॒मु᳓त᳜स् करत्+++(=कुरु)+++ ।+++(५)+++
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 8. And the oblation (is performed) with the next (verse; M. I, 5, 7).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 यथा पुरस्तादिति वर्तते ।
 उत्तरया "अर्यमणं नु देवम्" इत्येतया ॥७॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 लाजहोमश्चोत्तरया "अर्यमणं नु देवम्" इत्येतया ॥७॥
-</details>
-
-होमश्चोत्तरया।
 
 ## ०५ ०८ पुनः परिक्रमणम्
 
+**वि॰प्र॰ - ०५.०८**—
 पुनः परिक्रमणम् ॥
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 9. (Then follow) again the circumambulation (M. I, 5, 8-10),
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 +++(सम्पादकटिप्पनी-  सूत्रमिदम् अग्रिमे व्याख्यातम्।)+++
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 +++(सम्पादकटिप्पनी-  सूत्रमिदम् अग्रिमे व्याख्यातम्।)+++
-</details>
-
-पुनः परिक्रमणम्।
 
 ## ०५ ०९ आस्थापनम् पुनरपि
 
+**वि॰प्र॰ - ०५.०९**—
 +++(अश्मन)+++ आस्थापनम् ॥  
 
-+++(सूर्या नाम सवितुर्दुहिता विवाहस्य अधिष्ठात्री देवता -  [सूर्यासूक्ते](../../../../../../../../../vedAH_Rk/static/shAkalam/saMhitA/vishvAsa-prastutiH/10/AdityaH/Rk/raibhy_AsId_anudeyI)[^lnk_3] दृश्या।)+++  
++++(सूर्या नाम सवितुर्दुहिता विवाहस्य अधिष्ठात्री देवता -  [सूर्यासूक्ते](https://vishvAsa.github.io/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/085_sUryA-sUktam/) [#lnk_3] दृश्या।)+++  
 
-तु᳓भ्यम् +++(अग्नये)+++ अ᳓ग्रे +++(गन्धर्वाः)+++  प᳓र्यवहन्त्  
-सूर्यां᳓ वहतु᳓ना सह᳓ ।  
-पु᳓नः प᳓तिभ्यो जायां᳓ दा᳓+++(ः)+++  
-अग्ने प्रज᳓या सह᳓ ।+++(र५)+++  
+तु᳓भ्य᳜म् +++(अग्नये)+++ अ᳓ग्रे᳜ +++(गन्धर्वाः)+++  प᳓र्य᳜वहन्त्  
+सू॒र्यां᳓ व᳜ह॒तु᳓ना᳜ स॒ह᳓ ।  
+पु᳓नः॒ प᳓ति᳜भ्यो जा॒यां᳓ दा᳓+++(ः)+++  
+अग्ने प्र॒ज᳓या᳜ स॒ह᳓ ।+++(र५)+++  
 
-पु᳓नः प᳓त्नीम् अग्नि᳓र् अदाद्  
-आ᳓युषा सह᳓ व᳓र्चसा ।  
-दीर्घायु᳓र् अस्या यः᳓ प᳓तिस्  
-स᳓ एतु शर᳓दश् शत᳓म् ॥+++(र५)+++  
+पु᳓नः॒ प᳓त्नी᳜म् अ॒ग्नि᳓र् अ᳜दाद्  
+आ᳓यु᳜षा स॒ह᳓ व᳓र्च᳜सा ।  
+दीर्घा॒यु᳓र् अ᳜स्या॒ यः᳓ प᳓ति᳜स्  
+स᳓ ए᳜तु श॒र᳓द᳜श् श॒त᳓म् ॥+++(र५)+++  
 
-वि᳓श्वा उत᳓ त्व᳓या वयं᳓  
-धा᳓रा उदन्या᳙+++(=उदक-सम्बन्धिनीः)+++ इव ।  
-अ᳓तिगाहेमहि द्वि᳓षः ।+++(५)+++ 
+वि᳓श्वा᳜ उ॒त᳓ त्व᳓या᳜ व॒यं᳓  
+धा᳓रा᳜ उद॒न्या᳙+++(=उदक-सम्बन्धिनीः)+++ इव ।  
+अ᳓ति᳜गाहेमहि॒ द्वि᳓षः᳜ ।+++(५)+++ 
 
-<details open=><summary>Oldenberg</summary>
+आ᳓ति᳜ष्ठे॒म᳓म् अ᳓श्मा᳜नम्  
+अ᳓श्मे᳜व॒ त्वँ᳓ स्थि॒रा᳓+++(रो पुंसि)+++ भव ।  
+अ॒भि᳓ति᳜ष्ठ पृतन्य॒त᳓स्+++(=पृतनाकामान्)+++  
+स᳓ह᳜स्व पृतनाय॒तः᳓+++(=पृतनाकामान्)+++ ।+++(र५)+++  
 
+**Oldenberg**—
 (again) the injunction to tread on the stone (I, 5, 11),
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 पुनरपि परिक्रमणमग्नेः कर्तव्यं आस्थापनञ्चाश्मनः ।
 पुनश्शब्दः क्रियाभ्यावृत्तिद्योतनार्थः ।
 तेनोत्तराभिस्तिसृभिरित्यादिर्भवति ॥९॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अग्निप्रदक्षिणम् ॥८॥
 आत्मनः ॥९॥
-</details>
-
-आस्थापनम्।
 
 ## ०५ १० होमश्चोत्तरया **उत्तरया**
 
+**वि॰प्र॰ - ०५.१०**—
 होमश्चोत्तरया +++(=त्वमर्यमा भवसि)+++॥  
 
-त्व᳓म् अर्यमा᳓ भवसि य᳓त् कनी᳓+++(न्या)+++नान्  
-ना᳓म स्वधा᳓+++(=अन्न)+++वत् स्व᳙र्यं+++(र्ग्यं)+++ बिभ᳓र्षि ।  
-अञ्ज᳓न्ति+++(=सिञ्चन्ति)+++ वृक्षँ᳓ सु᳓धितन्+++(=सुष्ठु निहितं)+++ न᳓ गो᳓भिर्+++(=गोविकारैराज्यादिभिः)+++  
-य᳓द्द᳓म्पती स᳓+++(मान)+++मनसा+++(सौ)+++ कृणो᳓षि ।  
+त्व᳓म् अ᳜र्य॒मा᳓ भ᳜वसि॒ य᳓त् क॒नी᳓+++(न्या)+++नान्  
+ना᳓म᳜ स्व॒धा᳓+++(=अन्न)+++व॒त् स्व᳙र्यं+++(र्ग्यं)+++ बि॒भ᳓र्षि᳜ ।  
+अ॒ञ्ज᳓न्ति᳜+++(=सिञ्चन्ति)+++ वृ॒क्षँ᳓ सु᳓धि᳜तन्+++(=सुष्ठु निहितं)+++ न᳓ गो᳓भि᳜र्+++(=गोविकारैराज्यादिभिः)+++  
+य᳓द्द᳓म्प᳜ती॒ स᳓+++(मान)+++मनसा+++(सौ)+++ कृ॒णो᳓षि᳜ ।  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 and (again) the oblation with the next (verse; I, 5, 12);
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **उत्तरया** "त्वमर्यमा" इत्येतया ऋचा ॥१०॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 "त्वमर्यमा भवसि" इत्येतया ॥१०॥
-</details>
-
-होमश्चोत्तरया।
 
 ## ०५ ११ पुनः परिक्रमणम्
 
+**वि॰प्र॰ - ०५.११**—
 पुनः परिक्रमणम् ॥  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 10. (Then) the circumambulation again (I, 5, 13-15).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 पुनश्शब्दः पूर्ववत् ॥११॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 "होमश्चोत्तरया" इत्यादिषु पञ्चसु सूत्रेषु "यथा पुरस्तात्" इत्यनुषङ्गः ।
 कार्यः कार्यमिति च यथालिङ्गं वाक्यशेषः ॥११॥
-</details>
-
-पुनः परिक्रमणम्।
 
 ## ०५ १२ जयादि प्रतिपद्यते
 
+**वि॰प्र॰ - ०५.१२**—
 जयादि प्रतिपद्यते ॥  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+11. [#5]  He enters upon the performance of the Jaya and following oblations.
 
-11. [f5]  He enters upon the performance of the Jaya and following oblations.
+- #5 :   11, 12. See Section 2, Sūtras 7. 8; Section 4, Sūtra 8.
 
-[f5]:  11, 12. See Section 2, Sūtras 7. 8; Section 4, Sūtra 8.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 पूर्वमग्नेरुपसमाधानादिवचनेन तन्त्रप्राप्तिर्दर्शिता ।
 इदं तु वचनं कोलोपदेशार्थं परिक्रमणादूर्ध्वं जयादयो यथा स्युरिति ।
 इतरथा जयादीनुपजुहोतीति वचनाल्लाजहोमानन्तरमुपहोमः स्यात् ततस्तृतीयं परिक्रमणम् ॥१२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 एतदुक्ताभिप्रायम्– यत्र वचनं तत्रैव जयादयो, नान्यत्र; अन्वारम्भश्चैषु नास्तीति ॥१२॥
-</details>
-
-जयादि प्रतिपद्यते।
 
 ## ०५ १३ परिषेचनान्तङ्
 
+**वि॰प्र॰ - ०५.१३**—
 +++(=प्र त्वा मुञ्चामीति)+++ योक्त्रं विमुच्य, तां ततः प्र वा वाहयेत् +++(=रथादिभिर्नयनं)+++, प्र वा हारयेत् +++(=मनुष्यवाह्येन शिबिकादिना नयनम्)+++ ॥
 
-प्र त्वा॑ मुञ्चामि॒ वरु॑णस्य॒ पाशा॒द् +++(योक्त्र-विमोकेन)+++  
-येन॒ त्वा ऽब॑द्ध्नात् सवि॒ता सु॒केतः॑+++(=सुप्रज्ञानो)+++ ।  
-धा॒तुश् च॒ योनौ॑ सुकृ॒तस्य॑ लो॒के  
+प्र᳓ त्वा᳜ मुञ्चामि॒ व᳓रु᳜णस्य॒ पा᳓शा᳜द् +++(योक्त्र-विमोकेन)+++  
+ये᳓न॒ त्वा᳓ ऽब᳜द्ध्नात् सवि॒ता᳓ सु॒के᳓तः᳜+++(=सुप्रज्ञानो)+++ ।  
+धा॒तु᳓श् च॒ यो᳓नौ᳜ सुकृ॒त᳓स्य᳜ लो॒के᳓  
 +++(सुकृतस्य लोको हि धातुर् योनिर् दम्पत्योः कृते।)+++  
-स्यो॒नन्+++(=सुखं)+++ ते॑ स॒ह पत्या॑ करोमि ।+++(र४)+++  
+स्यो॒न᳓न्+++(=सुखं)+++ ते स॒ह᳓ प᳓त्या᳜ करोमि ।+++(र४)+++  
 
-इ॒मं विष्या॑मि॒+++(=विस्रंसयामि)+++ वरु॑णस्य॒ पाशं॒  
-यम् अब॑द्ध्नीत सवि॒ता सु॒शेवः॑+++(=सुसुखः)+++ ।  
-धा॒तुश्च॒ योनौ॑ सुकृ॒तस्य॑ लो॒के  
+इ॒मं᳓ वि᳓ष्या᳜मि+++(=विस्रंसयामि)+++ व᳓रु᳜णस्य॒ पा᳓शं᳜  
+य᳓म् अ᳓ब᳜द्ध्नीत सवि॒ता᳓ सु॒शे᳓वः᳜+++(=सुसुखः)+++ ।  
+धा॒तु᳓श्च॒ यो᳓नौ᳜ सुकृ॒त᳓स्य᳜ लो॒के᳓  
 +++(सुकृतस्य लोको हि धातुर् योनिर् दम्पत्योः कृते।)+++  
-ऽरि॑ष्टां+++(=अविनाशिनीम्)+++ त्वा स॒ह पत्या॑ करोमि ।  
+ऽरिष्टां+++(=अविनाशिनीम्)+++ त्वा स॒ह᳓ प᳓त्या᳜ करोमि ।  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+12. [#6]  Having performed (the rites) down to the sprinkling (of water) round (the fire), and having untied the rope with the next two verses (I, 5, 16. 17), he should then make her depart (from her father's house in a vehicle), or should have her taken away.
 
-12. [f6]  Having performed (the rites) down to the sprinkling (of water) round (the fire), and having untied the rope with the next two verses (I, 5, 16. 17), he should then make her depart (from her father's house in a vehicle), or should have her taken away.
+- #6 :   12 seq. Comp. Hiraṇyakeśin I, 7, 22, 1 seq.
 
-[f6]:  12 seq. Comp. Hiraṇyakeśin I, 7, 22, 1 seq.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 परिषेचनान्तग्रहणं तन्त्रशेषोपलक्षणम् ।
 तेन प्रणीताविमोकस्याप्यन्ते योक्त्रविमोकः ।
 जयादि प्रतिपद्यत इत्येव सिद्धे परिषेचान्तग्रहणं तदनन्तरमेव योक्त्रविमोको यथा स्यात् प्रस्थानकाले मा भूदिति ।
@@ -3508,10 +3117,8 @@ and (again) the oblation with the next (verse; I, 5, 12);
 अन्यथा रथानयनस्येह प्रत्यक्षकल्पोपदेशादनुपदिष्टकल्पं मनुष्ययानमाग्निहोत्रिककल्पवत् सूचितं विज्ञायेत ।
 अतः
 उभयत्र वाशब्दः, तेन मनुष्यनयनेऽप्यारोहतीमुत्तराभिरुत्तरया शंत उत्तराभिरित्येवमादयो मन्त्राः सिद्धा भवन्ति ॥१३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **परिषेचनान्तं कृत्वा,** सामर्थ्यात्तन्त्रशेषं समाप्येत्यर्थः ।
 तेन शम्यापोहनप्रणीताविमोकब्राह्मणोद्वासनान्यपि करोति ।
 **उत्तराभ्यां"**  "प्र त्वा मुञ्चामि" इति द्वाभ्यां ऋग्भयाम् ।
@@ -3528,83 +3135,60 @@ and (again) the oblation with the next (verse; I, 5, 12);
 तत्रापि प्रतिप्रस्थाता दधिघर्मसंस्कर्ता, होमकर्ताऽध्वर्युः ततस्समानकर्तृत्वाभावः ।
 तथैवान्यत्राप्यश्वमेधे "दक्षिणापप्लाव्याहं च त्वं च वृत्रहन्निति ब्रह्म यजमानस्य हस्तं गृह्णाति" (आप. श्रौ.) इति ।
 तथैवात्र "स्मृतं च म इत्येतद्वाचयित्वा गुरवे वरं दत्वोदायुषेत्युत्थाप्य" (आप. गृ.११-१७.) इति ॥१३॥
-</details>
-
-परिषेचनान्तं कृत्वोत्तराभ्यां योक्त्रं विमुच्य तां ततः प्र वा वाहयेत् प्र वा हारयेत्।
 
 ## ०५ १४ समोप्यैतमग्निमनुहरन्ति एतम्
 
+**वि॰प्र॰ - ०५.१४**—
 +++(उखायाम् = पात्र-विशेषे)+++ समोप्यैतम् अग्निम् अनु-हरन्ति +++(- न पुरस्तात्)+++ ॥  
 
-<details open=><summary>विश्वास-टिप्पनी</summary>
-
-"औपासनस्य च गृह्यान्तरेण प्रयाणे विहितं समारोपणं स्यात्" इति सुदर्शनः। बौधायनो विदधाति समित्-समारोपणम्। गृहे ऽप्रयाणे ऽपि धारणाशक्तौ दृश्यते समारोपणम् आचारे।  
-"अनेन श्रौतवत् समारोपस्य प्रतिषेध" इति तु हरदत्तः। 
-</details>
-
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 13. Having put that fire (with which the marriage rites have been performed, into a vessel), they carry it behind (the newly-married couple).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **एतं** वैवाहिकमग्निम् उखायां **समोप्य**  
 दम्पत्योर् गच्छतोर् **अनु** पृष्ठतः **हरन्ति** तदीयाः पुरषाः ।  
 समोप्यवचनं श्रौतेष्व् अग्निषु दृष्टस्य समारोपणस्य प्रतिषेधार्थम् ।
 एवं प्रतिषेधं कुर्वन्न् एतद् दर्शयति–  
 अनुगतो मन्थ्य इत्य्-अत्र श्रौतवद् अवक्षाणेभ्यो मन्थनमिति ।
 **अनुशब्दः** पुरस्तान् नयनअनुशब्द्-दःप्रतिषेधार्थः ॥१४॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **एतं** विवाहाग्निं समोप्योखायाम्  
 **अनुहरन्ति** अव्यवायेन वध्वाः पश्चान् नयन्ति परिकर्मिणः ।  
 **एतम्** इति ग्रहणं विवाहाग्नेर् औपासनाख्यस्य संस्कार-शब्दाभिव्यङ्ग्यस्य प्रयाणेऽपि नित्यं प्रत्यक्ष-नयनार्थम् ।
 अगृह्यमाणे त्व् एतम् इत्य्-अस्मिन् अ-दृष्टार्थं सर्वार्थस्य लौकिकाग्नेर् अनुहरणं स्यात् ।
 औपासनस्य च गृह्यान्तरेण प्रयाणे विहितं समारोपणं स्यात् ॥१४॥
-</details>
 
-समोप्यैतमग्निमनुहरन्ति।
+**विश्वास-टिप्पनी**—
+"औपासनस्य च गृह्यान्तरेण प्रयाणे विहितं समारोपणं स्यात्" इति सुदर्शनः। बौधायनो विदधाति समित्-समारोपणम्। गृहे ऽप्रयाणे ऽपि धारणाशक्तौ दृश्यते समारोपणम् आचारे।  
+"अनेन श्रौतवत् समारोपस्य प्रतिषेध" इति तु हरदत्तः। 
 
 ## ०५ १५ नित्यः
 
+**वि॰प्र॰ - ०५.१५**—
 नित्यः ।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 14. It should be kept constantly.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 +++(सम्पादकटिप्पनी - इदं सूत्रम् अग्रिमे व्याख्यातम्।)+++
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 +++(सम्पादकटिप्पनी - इदं सूत्रम् अग्रिमे व्याख्यातम्।)+++
-</details>
-
-नित्यः।
 
 ## ०५ १६ धार्यः एष
 
+**वि॰प्र॰ - ०५.१६**—
 धार्यः ॥
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 15. If it goes out, (a new fire) should be kindled by attrition,
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 एष वैवाहिकोऽग्निर् **नित्यः** शाश्वतिको **धार्यः** पत्नी-सम्बन्धानां कर्मणाम् अर्थाय ॥१६॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 पाणि-ग्रहणाद् आरभ्य सर्वाचार-लक्षण-कर्मार्थम् अयम् अग्निर् नित्यः, यावज्-जीवं नोत्सृज्यते; "पाणिग्रहणादिर् अग्निस् तम् औपासनम् इत्य् आचक्षते, तस्मिन् गार्ह्याणि कर्माणि" ( हि. गृ.२६-१,२.) इति हिरण्यकेशि-वचनात् ।  
 अतः साङ्गे विवाहे समाप्तेऽपि "अपवृत्ते कर्मणि लौकिकस् सम्पद्यते" (आप.प. ४-२३) इति न भवति ॥१५॥
 
@@ -3617,59 +3201,43 @@ and (again) the oblation with the next (verse; I, 5, 12);
 एवं-विधेषु यद्य् अपि याज्ञिका विकल्पं नेच्छन्ति, तथापि विकल्पो ऽस्तीत्य् अत्र ज्ञापकं भवति ।+++(5)+++  
 "सवर्णापूर्व-शास्त्र-विहितायां यथर्तु गच्छतः पुत्रास्, तेषां कर्मभिस् सम्बन्धः" "दायेनाव्यतिक्रमश् चोभयोः"  "पूर्ववत्याम् असंस्कृतायां वर्णान्तरे च मैथुने दोषः" (आप.ध.२-१३-१,२,३.) इत्य् असवर्ण-दार-सङ्ग्रहणं प्रतिषिध्य स्वयम् एवाह सूत्रकारः– "स त्रयाणां वर्णानाम्"(आप.प.१-२.) इति ।
 त्रयाणाम् इत्य् एतस्य पदस्यार्थो भाष्यकारेण व्याख्यातः "तिस्रो हि तस्य भार्यास् स्मृत्य्-अन्तर-वचनाद् अप्रतिषिद्धाः, तस्य कथं सह ताभिर् अधिकारस् स्याद् इत्य् एवमर्था त्रिसङ्ख्या" इति । एतत् सूत्र-भाष्याभ्याम् असवर्ण-दार-सङ्ग्रहस् स्मृत्यन्तर-विहितो न सर्वथैव निषिद्ध इति गम्यते । तच् चान्येष्व् अप्य् एवं-विधेषु विकल्पस्य ज्ञापकम् एव ॥१६॥
-</details>
-
-धार्यः।
 
 ## ०५ १७ अनुगतो मन्थ्यः
 
+**वि॰प्र॰ - ०५.१७**—
 अनुगतो मन्थ्यः +++(प्राग्दग्धाङ्गारेभ्यः - साक्षाद्, भस्मनारणी-संस्पृश्य वा)+++ ॥
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 16. Or it should be fetched from the house of a Śrotriya.
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 अस्यौपासनस्योद्वातस्योत्पत्तिमाह–
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **अनुगतः** उद्-वातः मन्थ्यः मन्थनेनोत्पाद्यः ।  
 अस्मिन् पक्षे विवाहे ऽप्य् अस्य योनिर् एषैव ।  
 धारणं चारण्योर् विवाह-प्रभृति भवति ।
 
 तत्र विवाहे अरणीभ्यां मन्थनम्, अनुगते स्वेभ्य एवावक्षाणेभ्य+++(=प्राग्दग्धाङ्गारेभ्यः)+++ इत्युक्तम् ।+++(5)+++
 तदभावे भस्मना अरणी संस्पृश्य मन्थनम् ॥१७॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 यद्य् अयम् अग्निर् **अनुगतः** निर्वाणस् स्यात्, तदा **मन्थ्यः** तेभ्य एवावक्षणेभ्यो+++(=प्राग्दग्धाङ्गारेभ्यः)+++ ऽधिमन्थितव्यः ।
 यदि तानि न स्युर् असमर्थानि वा, तदास्या अरणी संस्पृश्य मन्थितव्यः ॥१७॥
-</details>
-
-अनुगतो मन्थ्यः।
 
 ## ०५ १८ श्रोत्रियागाराद्वाहार्यः
 
+**वि॰प्र॰ - ०५.१८**—
 श्रोत्रियागाराद् वा ऽऽहार्यः +++(पचनाग्निः)+++ ॥  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 17. Besides, if (the fire) goes out, one of them, either the wife or the husband, should fast.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 श्रुत-वृत्ताऽध्ययन-सम्पन्नो ब्राह्मणः **श्रोत्रियः** तस्य गृहे यः पचनाग्निः तस्माद्वाहार्यः ।
 अस्मिन् पक्षे विवाहेऽप्य् अस्य योनिर् एषैव ॥१८॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अथवाऽऽधीत-वेदस्य गृहाद् **आहार्यः** ।
 
 अयं च व्यवस्थितो विकल्पः ।+++(5)+++
@@ -3678,26 +3246,19 @@ and (again) the oblation with the next (verse; I, 5, 12);
 
 नष्टेऽपहृते वाग्नाव् इयम् एवोत्पत्तिः ।
 **अनुगत** इत्य् अस्य नष्टापहृतयोः प्रदर्शनार्थत्वात् ॥१८॥
-</details>
-
-श्रोत्रियागाराद्वाहार्यः।
 
 ## ०५ १९ उपवासश्चान्यतरस्य भार्यायाः
 
+**वि॰प्र॰ - ०५.१९**—
 उपवासश् चान्यतरस्य भार्यायाः पत्युर्वा ॥  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 18. Or he may sacrifice with the next (verse; M. I, 5, 18), and not fast.
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 प्रायश्चित्तमाह–
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अत्र व्यवहित-कल्पनया पदानां सम्बन्धः ।
 अग्नाव् अनुगते भार्यायाः पत्युश् च उभयोर् **उपवासो** भवति तयोर् **अन्यतरस्य** वेति ।
 च-शब्द उभयोरुपवाससमुच्चयार्थः ।
@@ -3715,10 +3276,8 @@ and (again) the oblation with the next (verse; I, 5, 12);
 अनुगते उभयोरुपवासोऽन्यतरस्य वेत्येव सिद्धे भार्यायाः पत्युश्चेति पृथङ्निर्देशः कथमस्याग्नेरत्यन्तं भार्यासंबन्धः प्रतिज्ञापितस्यादिति ।
 अत एव भार्यायाः पूर्वनिर्देशः तेन यस्मिन् कर्मणि भार्यायास्सहत्वं नास्ति यथोपाकरणसमापनयोस्तस्यैतस्मिन्नग्नावप्रवृत्तिः ।
 सपत्नीबाधनादौ च पत्त्युस्सहत्वाभावेऽपि भार्यासबन्धादेवास्मिन्नग्नौ प्रवृत्तिः ॥१९॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अन्यतरस्य कालस्य, अह्नो वा रात्रेर्वा सम्बन्धी उपवासः अनशनं भार्यायाः पत्युर्वा भवति ।
 चकारोग्न्युत्पत्तिप्रायश्चित्तयोस् समुच्चयार्थः ।
 यद्यहनि रात्रौ वा प्राग्भोजनादनुगतिस्तदा मथित्वाऽऽहृत्य वा "यत्र क्वचे"ति विधिनोपसमाधाय "यद्यविज्ञाता सर्वव्यापद्वा" इति
@@ -3731,27 +3290,22 @@ and (again) the oblation with the next (verse; I, 5, 12);
 अर्थादेव स्वामिनोरुभयोरप्युपवासो भविष्यति ॥
 केचित् "उपवासश्चान्यतरस्य भार्यायाः पत्युर्वानुगते" इति सूत्रं छित्वा व्यवहितान्वयकल्पनया व्याचक्षते– अनुगतेऽग्नौ भार्यायाः पत्युश्चोपवासोऽन्यतरस्य वेति ।
 अत्र प्रकृतेऽपि पुनरनुगत इति ग्रहणमधिकयत्नमन्तरेणैवंविधानां प्रासङ्गिकार्थता न स्यात्, किन्तु परमप्रकृतार्थतैवेति ज्ञापयितुमिति ॥१९॥
-</details>
-
-उपवासश्चान्यतरस्य भार्यायाः पत्युर्वा।
 
 ## ०५ २० अनुगतेऽपि वोत्तरया
 
+**वि॰प्र॰ - ०५.२०**—
 अनुगते ऽपि वोत्तरया +++(=अयाश्चाग्ने)+++ जुहुयान् नोपवसेत् +++(- प्रायश्चित्तं त्वत्राप्य् अस्त्य् एव)+++॥  
 
-अया᳓श्+++(=एतुम् योग्यः, गमनशीलो वा)+++ चाग्ने᳓ ऽस्य् अनभिशस्ती᳓श्च+++(=अनवद्यः)+++  
-सत्य᳓म् इ᳓त् त्व᳓म्+++(←स्वरः शोधितः)+++ अया᳓ असि ।  
-अ᳓यसा+++(←अय् + असुँन्)+++ म᳓नसा धृतो᳓  
-अय᳓सा+++(← इण् + असुँन्)+++ हव्य᳓म् ऊहिषे+++(=वहस्व)+++  
-अया᳓ नो धेहि भेषज᳓म् ।।+++(५)+++
+अ॒या᳓श्+++(=एतुम् योग्यः, गमनशीलो वा)+++ चाग्ने ऽस्य् अनभिश॒स्ती᳓श्च᳜+++(=अनवद्यः)+++  
+स॒त्य᳓म् इ᳓त् त्व᳓म्+++(←स्वरः शोधितः)+++ अ॒या᳓ अ᳜सि ।  
+अ᳓य᳜सा+++(←अय् + असुँन्)+++ म᳓न᳜सा धृ॒तो᳓  
+अ॒य᳓सा᳜+++(← इण् + असुँन्)+++ ह॒व्य᳓म् ऊ᳜हिषे+++(=वहस्व)+++  
+अ॒या᳓ नो᳜ धेहि भेष॒ज᳓म् ।।+++(५)+++
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 19. The next (verse; M. I, 6, 1) is for putting the chariot (on which the young couple is to depart), in position;
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 उत्तरयर्चा "अयाश्चाग्ने" इत्येतया जुहुयात् आहुतिम् एकाम् ।
 
 इयम् आहुतिस् +++(उपवास-)+++तन्त्र-वति न भवति ।
@@ -3762,65 +3316,51 @@ and (again) the oblation with the next (verse; I, 5, 12);
 तदिदं प्रायश्चित्तमप्यपहरणादिनाग्निनाशेऽपि द्रष्टव्यम् ।
 अस्यैवाग्नेर्बुद्धिपूर्वोत्सर्गे द्वादशाहादूर्ध्वं विच्छेदे च स्मृत्यन्तरे प्रायश्चित्तमुक्तम् ।
 तत्राप्यग्निसंकार एतावानेव ॥२०॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अपि वा अग्नाव् **अनुगते उत्तरया** "अयाश्चाग्ने" इत्येतयाऽऽज्यं जुहुयान् नोपवसेत् ।
 अनुगत इति पुनर्-वचनान् नष्टापहृतयोर् नायं विकल्पः, किन्तूपवास एव ।
 अपि वेत्यनेनैव उपवासपक्षे व्यावृत्ते, नोपवसेद् इत्य् आरम्भाद् उपवास-मात्रेणैवायं विकल्पः - प्रायश्चित्तं त्वत्राप्य् अस्त्य् एव +++(5)+++॥२०॥
-</details>
-
-अनुगतेऽपि वोत्तरया जुहुयान्नोपवसेत्।
 
 ## ०५ २१ उत्तरा रथस्योत्तम्भनी
 
+**वि॰प्र॰ - ०५.२१**—
 उत्तरा +++(=सत्येनोत्तभितेत्येषा )+++ रथस्योत्तम्भनी ॥   
 
-सत्ये᳓नो᳓त्तभिता भू᳓मिस्  
-सू᳓र्येणो᳓त्तभिता द्यौः᳓ ।  
-ऋते᳓नाऽऽदित्या᳓स् ति᳓ष्ठन्ति  
-दिवि᳓ सो᳓मो अ᳓धि श्रितः᳓ ।+++(५)+++  
+स॒त्ये᳓नो᳓त्त᳜भिता॒ भू᳓मि᳜स्  
+सू᳓र्ये॒णो᳓त्त᳜भिता॒ द्यौः᳓ ।  
+ऋ॒ते᳓ना᳜ऽऽदि॒त्या᳓स् ति᳓ष्ठ᳜न्ति  
+दि॒वि᳓ सो᳓मो॒ अ᳓धि᳜ श्रि॒तः᳓ ।+++(५)+++  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 20. With the next two (verses; M. I, 6, 2. 3), he puts the two animals to the chariot;
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ दम्पत्योः प्रस्थाने विशेषधर्मा उपदिश्यन्ते ।
 **उत्तरा** सत्येनोत्तभितेत्येषा ।
 **रथस्योत्तंभनी** अनयर्चा रथस्योत्तम्भनं कर्तव्यमित्यर्थः ।
 केन? वरेण, अधिकृतत्वात् ॥२१॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **उत्तरा** "सत्येनोत्तभिता" इत्येषा **रथस्योत्तम्भनी** उत्तम्भने करणमन्त्रः ॥२१॥
-</details>
-
-उत्तरा रथस्योत्तम्भनी।
 
 ## ०५ २२ वाहावुत्तराभ्यां युनक्ति
 
+**वि॰प्र॰ - ०५.२२**—
 वाहावुत्तराभ्यां +++(=युञ्जन्ति ब्रध्नं)+++ युनक्ति दक्षिणमग्रे ॥  
 
-युञ्ज᳓न्ति ब्रद्ध्न᳓म्+++(=महान्तम्)+++ अरुष᳓ञ्+++(=गन्तारं)+++  
-च᳓रन्तम् प᳓रि तस्थु᳓षः ।  
-+++(यावद्)+++ रो᳓चन्ते रोचना᳓ दिवि᳓ ।+++(र५)+++  
+यु॒ञ्ज᳓न्ति᳜ ब्र॒द्ध्न᳓म्+++(=महान्तम्)+++ अरु॒ष᳓ञ्+++(=गन्तारं)+++  
+च᳓र᳜न्त॒म् प᳓रि᳜ त॒स्थु᳓षः᳜ ।  
++++(यावद्)+++ रो᳓च᳜न्ते रोच॒ना᳓ दि॒वि᳓ ।+++(र५)+++  
 
-+++(रथादि)+++यो᳓गेयोगे तव᳓स्+++(=गति[वत्])+++तरव्ँ  
-वा᳓जेवाजे हवामहे ।  
-+++(वयं स्तोतृत्वेन)+++ स᳓खाय+++(ः)+++ इ᳓न्द्रम् ऊत᳓ये ।+++(५)+++
++++(रथादि)+++यो᳓गे᳜योगे त॒व᳓स्+++(=गति[वत्])+++तरव्ँ  
+वा᳓जे᳜वाजे हवामहे ।  
++++(वयं स्तोतृत्वेन)+++ स᳓खा᳜य+++(ः)+++ इ᳓न्द्र᳜म् ऊ॒त᳓ये᳜ ।+++(५)+++
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 21. First the right one.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 याभ्यामूह्यते रथः तौ **वाहौ** अश्वावनड्वाहौ वा ।
 **उत्तराभ्यां** "युञ्जन्ति ब्रध्नं, "योगे योगे, इत्येताभ्यां **युनक्ति** युगधुरोेराबध्नाति ।
 युञ्जन्तीति दक्षिणं, योगे योगे इत्युत्तरम् ।
@@ -3828,51 +3368,44 @@ and (again) the oblation with the next (verse; I, 5, 12);
 अर्थात् पश्चात् सव्यम् ।
 प्रत्यङ्मुखत्वे च न सिध्यति वचनम् ।
 अन्यत्र तथापवर्ग इत्येव सिद्धम् ॥२२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **उत्तराभ्यां** "युञ्जन्ति ब्रध्नं" "योगे योगे" इति द्वाभ्यां अश्वावनड्वाहौ वा युगधुरोराबध्नाति ।
 तयोश्च **दक्षिणं** वाहं पूर्वं **युनक्ति** ।
 द्वाभ्यां द्वाभ्यामेकैकं, नैकैकया ।
 अत्र च उत्तराभ्यामिति द्वन्द्वापवादेनैकशेषेण समभिव्याहृतयोजनक्रियापेक्षयेतरेतरयोगाभिहितयोर्द्वयोरपि मन्त्रयोस्सहितयोर्विनियोगात् "एकमन्त्राणि कर्माणि" (आप.प.१-४-१.) इत्यस्यापवादः ।
 नन्वेवं द्वितीयस्य मन्त्रस्यादृष्टार्थता स्यात्?
 सत्यम्– तथापि, द्वाभ्यां द्वाभ्यामेकैकमिति परमाप्तभाष्यकारवचनादेकैकवाहयोजने सहितमन्त्रद्वयाचारः कृत्स्नदेशकालकर्तृव्याप्त इत्यनुमीयते ॥ २२ ॥
-</details>
-
-वाहावुत्तराभ्यां युनक्ति दक्षिणमग्रे।
 
 ## ०५ २३ आरोहतीमुत्तराभिरभिमन्त्रयते अथ
 
+**वि॰प्र॰ - ०५.२३**—
 आरोहतीमुत्तराभिरभिमन्त्रयते +++(="सुकिंशुकमि"त्येवमादिभिः)+++ ॥  
 
-सु॒किँ॒शु॒क+++(पुष्प)+++ँ, +++(निर्माणेन)+++ श॑ल्म॒लिं, वि॒श्वरू॑पँ॒,  
-हिर॑ण्य-वर्णँ, सु॒वृतँ॑, सुच॒क्रम् +++(रथम्)+++।
-आरो॑ह वध्व् अ॒मृत॑स्य लो॒कँ +++(तत्सङ्केतत्वेन)+++  
-स्यो॒नं+++(=सुखं)+++ पत्ये॑ वह॒तुं+++(=स्त्रीधनं)+++ कृ॑णुष्व ।+++(४)+++  
+सुकिंशु॒कं᳓+++(पुष्पँ)+++ शल्म॒लिं᳓+++(निर्माणेन)+++ वि॒श्व᳓रू᳜पं  
+हि᳓र᳜ण्यवर्णं सु॒वृ᳓तं᳜ सुच॒क्र᳓म् +++(रथम्)+++।  
+आ᳓ रो᳜ह वध्व् अ॒मृ᳓त᳜स्य लो॒कं᳓ +++(तत्सङ्केतत्वेन)+++  
+स्यो॒नं᳓+++(=सुखं)+++ प᳓त्ये᳜ वह॒तुं᳓+++(=स्त्रीधनं)+++ कृणुष्व ।+++(४)+++  
 
-उदु॑त्त॒रम् आ॒रोह॑न्ती  
-व्य॒स्यन्ती॑ पृतन्य॒तः+++(=योद्धुकामान्)+++ ।  
-मू॒र्द्धानं॒ पत्यु॒र् आ रो॑ह  
-प्र॒जया॑ च वि॒राड् भ॑व ।+++(५)+++  
+उ᳓दु᳜त्त॒र᳓म् आ॒रो᳓ह᳜न्ती  
+व्य॒स्य᳓न्ती᳜ पृतन्य॒तः᳓+++(=योद्धुकामान्)+++ ।  
+मू॒र्धा᳓नं॒ प᳓त्यु॒र् आ᳓ रो᳜ह  
+प्र॒ज᳓या᳜ च वि॒रा᳓ड् भ᳜व ।+++(५)+++  
 
-सम्रा᳓ज्ञी श्व᳓शुरे भव  
-सम्रा᳓ज्ञी श्वश्रुवां᳓ भव ।  
-न᳓नान्दरि सम्रा᳓ज्ञी भव  
-सम्रा᳓ज्ञी अ᳓धि देवृ᳓षु ।+++(५)+++  
+स॒म्रा᳓ज्ञी॒ श्व᳓शु᳜रे भव  
+स॒म्रा᳓ज्ञी᳜ श्वश्रु॒वां᳓ भ᳜व ।  
+न᳓ना᳜न्दरि स॒म्रा᳓ज्ञी᳜ भव  
+स॒म्रा᳓ज्ञी॒ अ᳓धि᳜ दे॒वृ᳓षु᳜ ।+++(५)+++  
 
-स्नु॒षाणाँ॒ श्वशु॑राणां  
-प्र॒जाया॑श्च॒ धन॑स्य च ।  
-पती॑नाञ्च देवॄ॒णाञ्च॑  
-सजा॒तानां॑ वि॒राड् भ॑व ।+++(५)+++  
+स्नु॒षा᳓णाँ॒ श्व᳓शु᳜राणां  
+प्र॒जा᳓या᳜श् च॒ ध᳓न᳜स्य च ।  
+प᳓ती᳜नाञ् च देवॄ॒णा᳓ञ् च᳜  
+सजा॒ता᳓नां᳜ वि॒रा᳓ड् भ᳜व ।+++(५)+++  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 22. When she mounts (the chariot), he recites over her the next (verses; M. I, 6, 4-7).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ तं रथं युक्तमारोहति वधूः ।
 ताम् **आरोहतीम्** आरोहन्तीं उत्तराभिस्"सुकिंशुकम्" इत्येवमादिभिः अभिमन्त्रयते ।
 इह बहुवचननिर्देशात् त्रिप्रभृति अनियमप्रसङ्गे मन्त्रलिङ्गाच्चतसृभिरिति नियमः ।
@@ -3880,35 +3413,28 @@ and (again) the oblation with the next (verse; I, 5, 12);
 अश्वपुरुषादिषु च अभिमन्त्रणादयः दम्पतीधर्मा भवन्तीत्त्युक्तम् ।
 "सुचक्रम्" इति मन्त्रलिङ्गात् रथ एव मन्त्रा इत्येके ।
 वधूप्रतिपादनपरत्वात् मन्त्रस्य रथलिङ्गत्वमर्थवाद इत्यन्ये ॥२३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **रथमारोहतिम्** आरोहन्तीं वधूम् ।
 नुमभावश्छान्दसः ।
 "सुकिंशुकम्" इत्यादिभिश्चतसृभिर् **अभिमन्त्रयते** ।
 रथमेवारोहन्तीं नाश्वादिम्;  सुचक्रिमिति लिङ्गविरोधात् ।
 "उदुत्तरम्" इति वा तिसृभिरश्वादिकमारोहन्तीमभि मन्त्रयते ॥२३॥
-</details>
-
-आरोहतीमुत्तराभिरभिमन्त्रयते।
 
 ## ०५ २४ सूत्रे
 
+**वि॰प्र॰ - ०५.२४**—
 +++(द्वे)+++ सूत्रे वर्त्मनोर् +++(=चक्रयोर्)+++ व्यवस्तृणात्त्य् +++(=तिर्यक्स्तृणाति)+++ उत्तरया +++(= नीललोहित इत्येतया)+++ नीलं दक्षिणस्यां लोहितमुत्तरस्याम् ॥   
 
-नी॒ल॒लो॒हि॒ते +++(सूत्रे)+++ भ॑वतः  
-+++(एकतरेण?)+++ +++(कु)+++कृ॒त्या-स॒क्तिर् +++(दूरं)+++ व्य॑ज्यते ।  
-एध॑न्तेऽस्या ज्ञा॒तयः॒  
-+++(एकतरेण?)+++ पति॑र् ब॒न्धेषु॑ बद्ध्यते ।  
+नीललोहि॒ते᳓ +++(सूत्रे)+++ भवतः  
++++(एकतरेण?)+++ +++(कु)+++कृ॒त्या᳓ स॒क्ति᳓र् +++(दूरं)+++ व्य᳙ज्यते ।  
+ए᳓ध᳜न्तेऽस्या ज्ञा॒त᳓यः᳜  
++++(एकतरेण?)+++ प᳓ति᳜र् ब॒न्धे᳓षु᳜ बध्यते ।  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 23. With the next (verse; M. I, 6, 8), he spreads out two threads in the wheel-tracks (in which the chariot is to go), a dark-blue one in the right (track), a red one in the left.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 द्वे **सूत्रे** नीललोहिते रथस्य वर्त्मनोरुभयोर् भविष्यन्निर्देशोऽयं ययोर्वर्तिष्येते रथचक्रे तयोर्वत्मनोः ।
 वर्तिन्योरिति युक्तं पठितुम् ।
 तथा च दक्षिणस्यामुत्तरस्यामित्युत्तरत्र स्रीलिङ्गनिर्दशोऽवकल्पते ।
@@ -3921,81 +3447,66 @@ and (again) the oblation with the next (verse; I, 5, 12);
 अपर आह–देशभेदात् मन्त्राभ्यावृत्तिरिति ।
 अभियानं तु सान्नाय्यकुम्भीवत् द्रष्टव्यम्–अप्रस्रेसाय यज्ञस्योऽखे उपदधाम्यहमिति ।
 सूत्रव्यवस्तरणमश्वादिषु नास्ति रथसंबन्धात् ॥२६॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **वर्त्मनोः** वर्तन्योरित्यर्थपाठः ।
 नीलं दक्षिणस्यामिति स्त्रीलिङ्गनिर्देशात् ।
 रथस्य भाविन्योर्वर्तन्योः "नीललोहिते भवतः" इत्येतया द्वे **सूत्रे व्यवस्तृणाति** तिर्यक्स्तृणाति ।
 एतच्च युगपत्, नीललोहिते भवत इति
 द्विवचनलिङ्गात् ।
 तयोश्च सूत्रयोर् **दक्षिणस्यां** वर्तन्यां **नीलं** व्यवस्तृणाति, **उत्तरस्यां** च **लोहितम्** ॥२४॥
-</details>
-
-सूत्रे वर्त्मनोर्व्यवस्तृणात्युत्तरया नीलं दक्षिणस्यां लोहितमुत्तरस्याम् ।
 
 ## ०५ २५ ते उत्तराभिरभियाति
 
+**वि॰प्र॰ - ०५.२५**—
 ते ते उत्तराभिर् +++(= ये वध्वश्चन्द्रमित्येताभिः)+++ अभियाति +++(= उपरि गच्छति)+++ ॥  
 ___________
 +++(ते सूत्रे उत्तराभिरभियाति)+++  
+ये᳓ व॒द्ध्व᳓श् च॒न्द्रं᳓+++(=आह्लादकं)+++ वह॒तुं᳓+++(=स्त्रीधनं)+++  
+य᳓क्ष्मा॒ य᳓न्ति॒ ज᳓नाँ॒ अ᳓नु᳜ ।  
+पु᳓न॒स् ता᳓न् य॒ज्ञि᳓या᳜ दे॒वा᳓  
+न᳓य᳜न्तु॒ य᳓त॒ आ᳓ग᳜ताः ।+++(र४)+++  
 
-ये᳓ वद्ध्व᳓श् चन्द्रं᳓+++(=आह्लादकं)+++ वहतुं᳓+++(=स्त्रीधनं)+++  
-य᳓क्ष्मा य᳓न्ति ज᳓नाँ अ᳓नु ।  
-पु᳓नस् ता᳓न् यज्ञि᳓या देवा᳓  
-न᳓यन्तु य᳓त आ᳓गताः ।+++(र४)+++  
+मा᳓ वि᳜दन् परिप॒न्थि᳓नो᳜  
+य᳓ आ॒सी᳓द᳜न्ति॒ द᳓म्प᳜ती ।  
+सु॒गे᳓भि᳜र् दु॒र्ग᳓म् +++(तौ)+++ अ᳓ती᳜ताम्  
+अ᳓प᳜ द्रा+++(द्रव)+++न्त्व् अ᳓रा᳜तयः ।  
 
-मा᳓ विदन् परिपन्थि᳓नो  
-य᳓ आसी᳓दन्ति द᳓म्पती ।  
-सुगे᳓भिर् दुर्ग᳓म् +++(तौ)+++ अ᳓तीताम्  
-अ᳓प द्रा+++(द्रव)+++न्त्व् अ᳓रातयः ।  
+सु॒गं᳓ प᳓न्था᳜न॒म् आ᳓रु᳜क्ष+++(ह)+++म्  
+अ᳓रि᳜ष्टँ स्वस्ति॒-वा᳓ह᳜नम् ।  
+य᳓स्मि᳜न् वी॒रो᳓ न᳓ रि᳓ष्य᳜त्य्,  
+अ॒न्ये᳓षां᳜ वि॒न्द᳓ते॒ व᳓सु᳜ ॥ (6)
 
-सु॒गं पन्था॑न॒म् आरु॑क्ष॒+++(ह)+++म्  
-अरि॑ष्टँ स्वस्ति॒-वाह॑नम् ।  
-यस्मि॑न् वी॒रो न रिष्य॑त्य्,  
-अ॒न्येषां॑ वि॒न्दते॒ वसु॑ ॥ (6)
-
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 24. With the next (verses; M. I, 6, 9-11), he walks on these (threads).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **ते** सूत्रे **अभियाति** उपरियाति ।
 उत्तराभिस्तिसृभिः ऋग्भिः ये वध्वश्चन्द्रमित्येताभिः
 तत्र रथेन गच्छन्नुपरियाति ।
 मन्त्रास्त्वश्वादिगमनेऽपि वक्तव्याः गमनार्थत्वात्तेषां, नेत्यन्ये ।
 मन्त्रलिङ्गात् त्रित्वनियमः ।
 त्रयाणामन्ते गमनारम्भः ॥२५॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 "ये वध्वश्चन्द्रम्" इति तिसृभिर्व्यवस्तीर्णे सूत्रे **अभियाति** उपरिगच्छति ॥२५॥
-</details>
-
-ते उत्तराभिरभियाति।
 
 ## ०५ २६ तीर्थस्थाणुचतुष्पथव्यतिक्रमे
 
+**वि॰प्र॰ - ०५.२६**—
 तीर्थ-स्थाणु+++(=गवां कण्डूयनार्थ निखातः स्तम्भः)+++-चतुष्पथव्यतिक्रमे चोत्तरां +++(=ता मन्दसाना)+++ जपेत् ॥   
 
-##### तीर्थादिव्यतिक्रमे जपः  
+**तीर्थादिव्यतिक्रमे जपः**
 
-ता᳓+++(=तौ)+++ मन्दसाना᳓+++(=स्तूयमानौ)+++ म᳓नुषो दुरोण᳓+++(=गृहे)+++  
-**आ᳓ धत्तँ᳓** रयिं᳓ दश᳓-वीरं वचस्य᳓वे+++(=वचनवते)+++ ।  
-**कृतं᳓**+++(=कुरुतं)+++ तीर्थँ᳓ सु-प्रपाणँ᳓ **शुभस्-पती** +++(अश्विनौ)+++,  
-स्थाणुं᳓ पथेष्ठा᳓म् अ᳓प दुर्मतिँ᳓ **हतम्** ।  
+ता᳓+++(=तौ)+++ मन्दसा॒ना᳓+++(=स्तूयमानौ)+++ म᳓नु᳜षो दुरो॒ण᳓+++(=गृहे)+++ आ᳓  
+**ध॒त्तँ᳓** र॒यिं᳓ द॒श᳓-वी᳜रं वच॒स्य᳓वे᳜+++(=वचनवते)+++ ।  
+**कृ॒तं᳓**+++(=कुरुतं)+++ ती॒र्थँ᳓ सु᳜-प्रपा॒णँ᳓ **शु᳜भस्-पती** +++(अश्विनौ)+++,  
+स्था॒णुं᳓ प᳜थे॒ष्ठा᳓म् अ᳓प᳜ दुर्म॒तिँ᳓ **ह᳜तम्** ।  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 25. And when they pass by bathing-places, posts, or cross-roads, let him murmur the next (verse; M. I, 6, 12).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अतीत्य गमनमतिक्रमः अतिक्रम एव व्यतिक्रमः, विशब्दोऽनर्थकः, यथोपाय एवाभ्युपाय इति ।
 उत्तरामृचं जपेद्वरः तामन्दसानेत्येताम् ।
 निमित्तावृत्तौ जपस्यावृत्तिः ।
@@ -4003,10 +3514,8 @@ ___________
 इतरथा त्रयाणामतिक्रमसन्निपाते जपः कार्यस्स्यात् मन्त्रलिङ्गात् ।
 न च मन्त्रे तीर्थादयस्स्तूयन्ते ।
 किंतर्ह्यश्विनौ, तेनैकातिक्रमणे इतरयोः श्रवणं व्यर्थं स्यादिति न चोदनीयं, तत्त्पदोद्धारो वा शङ्कनीयः ॥२६॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **तीर्थं** पुण्यनद्यादि ।
 **स्थाणुर्गवां** कण्डूयनार्थं निखातः ।
 **चतुष्पथ;** प्रसिद्धः ।
@@ -4027,51 +3536,39 @@ ___________
 न्यायतस्तु जपमन्त्रो नार्थपरः अतो नात्र तीर्थादयोऽश्विनौ वा तात्पर्येणाभिधीयन्ते ।
 तस्मात् सूपपादः कृत्स्नाया एव जपः ।
 एष एव न्यायो नदीनां धन्वनां च व्यतिक्रमे ॥२६॥
-</details>
-
-तीर्थस्थाणुचतुष्पथव्यतिक्रमे चोत्तरां जपेत्।
 
 ## ०६ ०१ नावमुत्तरयाऽनुमन्त्रयते अथ
 
+**वि॰प्र॰ - ०६.०१**—
 नावम् उत्तरयानुमन्त्रयते +++(=अयं नो मह्याः पारं स्वस्ति)+++ ॥
 
-अ॒यन् नो॑ म॒ह्याः+++(=महत्याः [नद्याः])+++ पा॒रँ  
-स्व॒स्ति ने॑ष॒द् वन॒स्पतिः॑ ।  
-सीरा॑+++(=नदि!)+++ नस् सु॒तरा॑ भव  
-दीर्घायु॒त्वाय॒ वर्च॑से ।  
+अ॒य᳓न् नो᳜ म॒ह्याः᳓+++(=महत्याः [नद्याः])+++ पा॒रँ᳓  
+स्व॒स्ति᳓ **ने᳜ष॒द्** व᳓न॒स्प᳓तिः᳜ ।  
+सी᳓रा᳜+++(=नदि!)+++ नस् सु॒त᳓रा᳜ **भव**  
+दीर्घायु॒त्वा᳓य॒ व᳓र्च᳜से ।  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 1. The next (verse; M. I, 6, 13), he recites over a boat (with which they are going to cross a river).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ यदि पथि नावा तार्या नदी वापी वा स्यात्तत्र **नावम्** उत्तरयर्चा "अयं नो मह्याः पारं स्वस्ति" इत्येतया **अनुमन्त्रयते**
 अनुमन्त्रयेतेत्यर्थः ।
 पृष्ठतः स्थित्वा अनुवीक्ष्य मन्त्रोच्चारणमनुमन्त्रणम् ।
 कृतेऽनुमन्त्रणे वरो वधूश्च तामारोहतः ॥१॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 यदि पथि नदी नावा तरितव्या स्यात्, तदा वरः "अयं नो मह्याः पारम्" इत्येतया नावमनुमन्त्रयते ।
 ततस्तामुभावग्निना सहारोहतः ॥१॥
-</details>
-
-नावमुत्तरयाऽनुमन्त्रयते।
 
 ## ०६ ०२ न च
 
+**वि॰प्र॰ - ०६.०२**—
 न च नाव्यांस् +++(=तरयितॄन्)+++ तरती वधूः पश्येत् ॥   
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 2. And let the wife, when she is crossing, not see the crew.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 ये नावं नयन्ति (ते) नावि भवा नाव्याः कैवर्ताः तान् **तरती** तरन्ती तरणकाल इत्यर्थः ।
 स्त्रीलिङ्गनिर्देशादेव सिद्धे वधूग्रहणं दर्शनप्रतिषेधो वध्वा एव यथा स्यादिति ।
 तेन तीर्त्वोत्तरां जपेदिति वरस्यैव भवति ।
@@ -4080,73 +3577,59 @@ ___________
 वध्वास्त्वयं चापरो विशेष इति ।
 केचित् नावा तार्या आपो नाव्या इति व्याचक्षते ।
 तेषां पुंलिङ्गनिर्देशोऽनुपपन्नः ॥२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **नाव्यान्** नौनेतॄन् कैवर्तान् ।
 **तरतीति** छान्दसं रूपम् ।
 तरन्ती तरणकाले ।
 "लक्षणहेत्वोः क्रियायाः" (पा.सू. ३-२-१२६.) इति शत्रादेशः ।
 वधूर्न पश्येत् ।
 चकारात् वध्वास्तरणदर्शनप्रतिषेधश्च, वरस्य केवलं सह तरणमिति ज्ञापयति ॥२॥
-</details>
-
-न च नाव्यांस्तरती वधूः पश्येत् ।
 
 ## ०६ ०३ तीर्त्वोत्तराञ् जपेत्
 
+**वि॰प्र॰ - ०६.०३**—
 तीर्त्वोत्तरां +++(=अस्य पारः)+++ जपेत् ॥  
 
 +++(तीर्त्वा जपः)+++  
-अ॒स्य॒ +++(नद्यादेः)+++ पा॒रे +++(तीरे)+++ नि॑र्ऋ॒तस्य॑+++(=निस्तरितस्य)+++  
-जी॒वा **ज्योति॑र् अशीमहि** ।  
-म॒ह्या+++(=महत्यै)+++ इ॑न्द्रस् स्व॒स्तये॑ +++(ऽस्तु)+++।  
+अ॒स्य᳓ +++(नद्यादेः)+++ पा॒रे᳓ +++(तीरे)+++ निरृ॒त᳓स्य᳜+++(=निस्तरितस्य)+++  
+जी॒वा᳓ **ज्यो᳓ति᳜र् अशीमहि** ।  
+म॒ह्या᳓+++(=महत्यै)+++ इन्द्र+++(~~स्~~)+++ स्व॒स्त᳓ये᳜ +++(ऽस्तु)+++।  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 3. When they have crossed, let him murmur the next (verse; M. I, 6, 14).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **तीर्त्वा** पारं प्राप्य **उत्तराम्** ऋचं "अस्य पार" इत्येतां जपेद्वरः ।
 यदि नदी न भवति तदा या ओषधय इत्येतामपि जपेत् ।
 नदीनां धन्वनाञ्च व्यतिक्रमे इति वक्ष्यति ॥३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 पारं प्राप्य "अस्य पारे" इत्येतां वर एव जपेत् ॥३॥
-</details>
-
-तीर्त्वोत्तरां जपेत्।
 
 ## ०६ ०४ श्मशानादिव्यतिक्रमे भाण्डे
 
+**वि॰प्र॰ - ०६.०४**—
 श्मशानाधिव्यातिक्रमे भाण्डे रथे वा रिष्टे ऽग्नेरुपसमाधानाद्याज्यभागान्ते ऽन्वारब्धायाम् उत्तरा आहुतीर् +++(= "यदृतेचिद्" इत्याद्यास्सप्त)+++ हुत्वा जयादि प्रतिपद्यते, परिषेचनान्तं करोति ॥   
 
-यद् ऋ॒ते-चि॑द् अभि॒श्रि+++(श्लि)+++षः॑  
-पु॒रा ज॒र्तृ+++(तु)+++भ्य॑ आ॒तृदः॑+++(=दृढीकुर्वन्ति)+++ ।  
-सन्धा॑ता स॒न्धिं म॒घवा॑ पुरो॒वसु॒र्+++(=बहुधनः)+++,  
-निष्+++(=संस्)+++क॑र्ता॒ विहृ॑+++(~~ह्रु~~)+++तं॒+++(=विनष्टं)+++ पुनः॑ । +++(स्वाहा॑!)+++  
+य᳓द् ऋ॒ते᳓-चि᳜द् **अभि॒श्रि᳓+++(श्लि)+++षः**  
+पु॒रा᳓ ज॒र्तृ᳓+++(तु)+++भ्य **आ॒तृ᳓दः᳜**+++(=दृढीकुर्वन्ति)+++ ।  
+स᳓न्धा᳜ता स॒न्धिं᳓ म॒घ᳓वा᳜ पुरो॒व᳓सु᳜र्+++(=बहुधनः)+++,  
+**नि᳓ष्+++(=संस्)+++कर्ता॒ वि᳓हृ᳜+++(~~ह्रु~~)+++तं+++(=विनष्टं)+++** पु᳓नः᳜ । +++(स्वा᳓हा!)+++  
 
-इडा॑म्+++(=अन्नम्)+++ अग्ने पुरु॒दँसँ॑+++(=बहुदर्शनीयं)+++  
-स॒निङ् गोश् श॑श्वत्त॒मँ हव॑म् आनाय साध+++(य)+++ ।  
-स्यान् न॑स् सू॒+++(~~सु~~)+++नुस् तन॑यो+++(=पौत्रः)+++  
-वि॒जावा+++(विजनक)+++ ऽग्ने॒ सा ते॑ सुम॒तिर् भू॑त्व् अ॒स्मे+++(=स्मासु)+++ ।   
+इ᳓डा᳜म्+++(=अन्नम्)+++ अग्ने पुरु॒=दँ᳓सँ᳜+++(=बहुदर्शनीयं)+++  
+स॒नि᳓ङ् गो᳓श् श᳜श्वत्त॒मँ᳓ ह᳓व᳜म् **आनाय साध+++(य)+++** ।  
+स्या᳓न् न᳜स् सू+++(~~सु~~)+++नु᳓स् त᳓न᳜यो+++(=पौत्रः)+++वि॒जा᳓वा᳓+++(विजनक)+++  
+ऽग्ने॒ सा᳓ ते᳜ सुम॒ति᳓र् **भू᳜त्व्** अ॒स्मे᳓+++(=स्मासु)+++ ।   
 
-इमं᳓ मे वरुण श्रुधी +++(=श्रुणु)+++  
-ह᳓वम्+++(=आह्वानम्)+++ अद्या᳓ च मृळय +++(=सुखय)+++।  
-त्वा᳓म् अवस्यु᳓र् आ᳓ चके +++(=अवदन्)+++॥  
+इ॒मं᳓ मे᳜ वरुण **श्रुधी** +++(=श्रुणु)+++  
+ह᳓व᳜म्+++(=आह्वानम्)+++ अ॒द्या᳓ च᳜ **मृळय** +++(=सुखय)+++।  
+त्वा᳓म् अ᳜व॒स्यु᳓र् आ᳓ **च᳜के** +++(=अवदन्)+++॥  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 4. If they have to pass over a cemetery, or if any article (which they carry with them), or their chariot is damaged, the ceremonies from the putting of wood on the fire down to the Ājyabhāga oblations are performed, and while she takes hold of him, he offers the oblations (indicated by the) next (Mantras; M. I, 7, 1-7), then he enters upon the performance of the Jaya and following oblations, and performs (the rites) down to the sprinkling (of water) round (the fire).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 श्मशानभूमेरध्युपरि व्यतिक्रमे भाण्डे भाजनादौ रथे वा रिष्टे नष्टे रथ इति प्रदर्शनमन्येषु चैवंप्रकारेषु दुर्निमित्तेषु वक्ष्यमाणहोमः कार्यः ।
 तत्राग्नेरुपसमाधानादि तन्त्रं प्रतिपद्यते ।
 अधिशब्दप्रयोगाच्छ्मशानभूमेरुपरि गमन एवैतत् भवति ।
@@ -4163,43 +3646,36 @@ ___________
 यदिदमग्नेरुपसमाधानादि परिषेचनान्तं कर्म तदनन्तरं नैमित्तिकमुक्तं तत्करोति ।
 सकृदेव, न पुनः पुनरित्यर्थः ।
 अनन्तरोक्तानां निमित्तानां देशकालभेदेनावृत्तावपि सकृदोवान्तेऽयं होमो भवतीत्यर्थः ॥६॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **श्मशानाधिव्यतिक्रमे** श्मशानभूमेरुपरि व्यतिक्रमे, **भाण्डे** वधूभूषणादौ **रथे वा रिष्टे** नष्टे, अग्नेरुपसमाधानादि परिषेचनान्तं करोति ।
 केवलाज्यहविष्षु न वचनाभावे तन्त्रमित्युक्तमेव ।
 आज्यभागान्त इति त्वन्वारम्भकालविध्यर्थम् ।
 **उत्तराः** "यदृते चिदभिश्रिषः" इति सप्तकरणिका आहुतीः ।
 शेषं व्यक्तम् ॥४॥
-</details>
-
-श्मशानादिव्यतिक्रमे भाण्डे रथे वा रिष्टेऽग्नेरुपसमाधानाद्याज्यभागान्ते ऽन्वारब्धायामुत्तरा आहुतीर्हुत्वा जयादि प्रतिपद्यते परिषेचनान्तं करोति ।
 
 ## ०६ ०५ क्षीरिणामन्येषां वा
 
+**वि॰प्र॰ - ०६.०५**—
 +++("सकृदेव, न पुनः पुनरित्यर्थः" इति हरदत्तः।)+++ क्षीरिणाम् अन्येषां वा लक्ष्मण्यानां +++(= प्रसिद्धानां सीमावृक्षणामित्यर्थः)+++ वृक्षाणां नदीनां धन्वनां +++(=दीर्घाण्यरण्यानि येषु ग्राम्याः पशवो न निवसन्ति)+++ च व्यतिक्रम उत्तरे +++(="ये गन्धर्वाः" इति वृक्षाणां व्यतिक्रमे,"या ओषधयः" इति नदीनां धन्वनाम् ।)+++ यथालिङ्गं जपेत्॥  
 
-ये ग॑न्ध॒र्वा अ॑प्स॒रस॑श् च दे॒वीर्  
-ए॒षु वृ॒क्षेषु॑ वानस्प॒त्येष् आस॑ते ।  
-शि॒वास् ते अ॒स्यै व॒द्ध्वै॑ भवन्तु॒  
-मा हिँ॑सिषुर् वह॒तुम्+++(=स्त्रीधनम्)+++ ऊ॒ह्यमा॑नाम् ।  
+ये᳓ ग᳜न्ध॒र्वा᳓ अ᳜प्स॒र᳓स᳜श् च दे॒वी᳓र्  
+ए॒षु᳓ वृ॒क्षे᳓षु᳜ वानस्प॒त्ये᳓ष् **आ᳓स᳜ते** ।  
+शि॒वा᳓स् ते᳓ अ॒स्यै᳓ व॒द्ध्वै᳙ **भवन्तु**  
+**मा᳓ हिँ᳜सिषुर्** वह॒तु᳓म्+++(=स्त्रीधनम्)+++ ऊ॒ह्य᳓मा᳜नाम् ।  
   
 
-##### नद्याद्यतिक्रमे जपः
+**नद्याद्यतिक्रमे जपः**
 
-या ओष॑धयो॒ या न॒द्यो॑  
-यानि॒ धन्वा॑नि॒+++(=निर्जलस्थानानि)+++ ये वना॑ ।  
-ते त्वा॑ वधु प्र॒जाव॑तीं॒  
-प्र त्वे+++(=त्वां)+++ मु॑ञ्च॒न्त्व् अँह॑सः ।  
+या᳓ ओ᳓ष᳜धयो॒ या᳓ न॒द्यो᳙  
+या᳓नि᳜+++(~~यानि~~)+++ ध᳓न्वा᳜नि+++(=निर्जलस्थानानि)+++ ये᳓ व᳓ना᳜+++(ः)+++ ।  
+ते᳓ त्वा᳜ वधु प्र॒जा᳓व᳜तीं  
+प्र᳓ त्वे᳓+++(=त्वां)+++ **मुञ्च॒न्त्व्** अँ᳓ह᳜सः ।  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 5. If they pass by trees with milky sap or by other trees that serve as marks, by rivers or by deserts, he should murmur the next two (verses; M. I, 7, 8. 9), according to the characteristics in them (which refer to these different cases).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **क्षीरिणां** न्यग्रोधादीनामलक्ष्मण्यानाम्, अन्येषामपि **लक्षण्यानां** लक्षणयुक्तानां प्रसिद्धानां सीमावृक्षणामित्यर्थः ।
 लक्ष्मण्यानामित्यपि पाठे अयमेवार्थः ।
 **नदीनां** सोदकानां अनुदकानाञ्च ।
@@ -4208,38 +3684,31 @@ ___________
 यथालिङ्गवचनं उभयत्रोभे मा भूदिति ।
 नद्यतिक्रमेऽपि कृत्स्ना भवति ।
 तथा धन्वातिक्रमेऽपि ॥५॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **क्षीरिणः** क्षीरवन्तः प्लक्षन्यग्रोधादयः लक्ष्म चिह्नं तत्र भवाः **लक्ष्मण्याः** दुर्गा तिन्त्रिणिका सीमाकदम्बा इत्येवमादयः ।
 **नद्यः** प्रसिद्धाः **धन्वानो** दीर्घाण्यरण्यानि येषु ग्राम्याः पशवो न निवसन्ति ।
 एतेषां व्यतिक्रमे **उत्तरे यथालिङ्गं जपेत्** ।
 "ये गन्धर्वाः" इति वृक्षाणां व्यतिक्रमे, "या ओषधयः" इति नदीनां धन्वनाम् ।
 यथालिङ्गमिति वचनं जातकर्मवन्मा भूदिति ।
 क्षीरिणामित्यादि बहुत्वमविवक्षितम्, निमित्तगतत्वात्, हविरुभयत्ववत् ॥५॥
-</details>
-
-क्षीरिणामन्येषां वा लक्ष्मण्यानां वृक्षाणां नदीनां धन्वनां च व्यतिक्रम उत्तरे यथालिङ्गं जपेत् ।
 
 ## ०६ ०६ गृहानुत्तरया सङ्काशयति
 
+**वि॰प्र॰ - ०६.०६**—
 +++(ज्ञातिधनसंयुक्तान् )+++ गृहान् उत्तरया +++(="सङ्काशयामि" इत्यनया)+++ सङ्काशयति +++(=दर्शयति)+++॥  
 
 +++(गृहानुत्तरया संकाशयति, तत्र वहतुः पूर्वं प्रापयितव्यः।)+++  
 
-संका॑शयामि+++(=प्रदर्शयामि)+++ वह॒तुं+++(=स्त्रीधनं)+++ ब्रह्म॑णा  
-गृ॒हैर् +++(सह)+++ अघो॑रेण॒ चक्षु॑षा॒ मैत्रे॑ण ।  
-+++(आभरणादिकम्)+++ प॒र्या-ण॑द्धं वि॒श्वरू॑पं॒ यद् अ॒स्याँ  
-स्यो॒नं पति॑भ्यस्+++(=पत्यादिभ्यः)+++ सवि॒ता कृ॑णोतु॒ तत् ।+++(र४)+++  
+**सं᳓का᳜शयामि**+++(=प्रदर्शयामि)+++ वह॒तुं᳓+++(=स्त्रीधनं)+++ ब्र᳓ह्म᳜णा  
+गृ॒है᳓र् +++(सह)+++ अ᳓घो᳜रेण॒ च᳓क्षु᳜षा मै॒त्रे᳓ण᳜ ।  
++++(आभरणादिकम्)+++ **प॒र्या᳓ण᳜द्धं** वि॒श्व᳓रू᳜पं॒ य᳓द् अ॒स्याँ᳓  
+स्यो॒नं᳓ प᳓ति᳜भ्यस्+++(=पत्यादिभ्यः)+++ सवि॒ता᳓ **कृ᳜णोतु॒** त᳓त् ।+++(र४)+++  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 6. With the next (verse) he shows her the house(M. I, 7, 10).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ स्वं गृहं प्राप्य रथादवरोप्य यद्धनं तस्या वहतुत्वेनागतं तच्च गृहान् प्रपाद्य ततस्तया तान् **सङ्काशयति** सम्यगीक्षयति
 उत्तरयर्चा सङ्काशयामीत्येतया ।
 मन्त्रश्चास्मिन्नर्थे यथाकथञ्चित् योजनीयः ।
@@ -4247,79 +3716,65 @@ ___________
 अस्यां पर्याणद्धं विश्वरूपाख्यं यदाभरणं तत् परिभ्यः एकस्मिन् बहुवचनम् ।
 पत्यै मह्यं स्योनं मुखम् ।
 सविता करोत्विति ॥६॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 वरः स्वगृहान् ज्ञातिधनसंयुक्तान् वधूं"सङ्काशयामि" इति ऋचा **सङ्काशयति** दर्शयति ।
 ननु–यद्यपि समित्युपसर्गः "समवदाय दोहाभ्यां" (आप.श्रौ.२-२०-३.) इत्यादौ सहार्थे दृष्टः, तथापि गृहाणां ज्ञातिधनसहितत्वमेवात्राभिप्रेतमिति कुतो निश्चीयते?
 उच्यते– "सङ्काशयामि वहतुम्" इति मन्त्रलिङ्गानुसारात् ।
 मन्त्रार्थश्च भाष्योक्तः ॥६॥
-</details>
-
-गृहानुत्तरया सङ्काशयति ।
 
 ## ०६ ०७ वाहावुत्तराभ्यां विमुञ्चति
 
+**वि॰प्र॰ - ०६.०७**—
 वाहावुत्तराभ्यां +++("आवामगन्" इति द्वाभ्याम्)+++ विमुञ्चति दक्षिणमग्रे।  
 +++(वाहौ विमुञ्चति)+++  
 
-आ᳓ वाम् अगन्त् सुमति᳓र्, वाजिनी+++(=अश्वी)+++वसू  
-न्य् +++(हे)+++ अ᳓श्विना, हृत्सु᳓ +++(गृहप्राप्ति)+++का᳓माँ अयँसत+++(=नियती कृताः)+++ ।  
-अ᳓भूतङ् गोपा᳓ मिथुना᳓ शुभस्पती  
-प्रिया᳓ अर्यम्णो᳓ दु᳓र्याँ+++(=गृहान्)+++ अशीमहि+++(=प्रविशेम)+++ ।
+आ᳓ वा᳜म् **अगन्त्** सुम॒ति᳓र्, वाजिनी+++(=अश्वी)+++वसू  
+न्य् +++(हे)+++ अ᳓श्वि᳜ना, हृ॒त्सु᳓ +++(गृहप्राप्ति)+++का᳓माँ᳜ **अयँसत**+++(=नियती कृताः)+++ ।  
+**अ᳓भू᳜तङ्** गो॒पा᳓ मि᳜थु॒ना᳓ शु᳜भस्-पती  
+प्रि॒या᳓ अ᳜र्य॒म्णो᳓ दु᳓र्याँ᳜+++(=गृहान्)+++ अशीमहि+++(=प्रविशेम)+++ ।
 
-+++(वाह!)+++ अ॒यन् नो॑ दे॒वस् स॑वि॒ता बृह॒स्पति॑र्  
-इन्द्रा॒ग्नी मि॒त्रावरु॑णा स्व॒स्तये॑ ।  
-त्वष्टा॒ विष्णुः॑ प्र॒जया॑ सँररा॒णः+++(=सन्ददानः)+++  
-काम॒+++(य्)+++ आया॑तं॒ कामा॑य त्वा॒ विमु॑ञ्चतु ॥ (7)
++++(वाह!)+++ अ॒य᳓न् नो᳜ दे॒व᳓स् स᳜वि॒ता᳓ बृ᳓ह॒स्प᳓ति᳜र्  
+इन्द्रा॒ग्नी᳓ मि॒त्रा᳓व᳓रु᳜णा स्व॒स्त᳓ये᳜ ।  
+त्व᳓ष्टा॒ वि᳓ष्णुः᳜ प्र॒ज᳓या᳜ **सँररा॒णः᳓**+++(=सन्ददानः)+++  
+का᳓म᳜+++(य्)+++ **आ᳓या᳜तं॒** का᳓मा᳜य त्वा॒ **वि᳓मु᳜ञ्चतु** ॥ (7)
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 7. With the next two (verses; M. I, 7, 11. 12) he unyokes the two animals; the right one first.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 उत्तराभ्यां आवामगन् "अयं नो देवस्सविता" इत्येताभ्याम् ।
 योगवदेकैकेन मन्त्रेण विमोकः ॥९॥
 अर्थात् सव्यं पश्चात् ॥१०॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 "आवामगन्" इति द्वाभ्यामेकैकं वाहं विमुञ्चति ॥७॥
-</details>
-
-वाहावुत्तराभ्यां विमुञ्चति दक्षिणमग्रे।
 
 ## ०६ ०८ लोहितञ् चर्मानडुहम्
 
+**वि॰प्र॰ - ०६.०८**—
 लोहितं चर्माऽऽनडुहं प्राचीनग्रीवम् उत्तर+++(=ऊर्ध्व)+++लोमम् मध्येऽगारस्योत्तरया +++(="शर्मा वर्मे"त्येतया)+++ ऽऽस्तीर्य, गृहान् प्रपादयन्न् उत्तरां +++(="गृहान् भद्रान्")+++ वाचयति, दक्षिणेन पदा +++(गृहान् प्रपादयन्)+++।   
 _____________
 +++(चर्मास्तरणम्)+++  
 
-शर्म॒ वर्मे॒दम् आह॑रा॒+  
-ऽस्यै नार्या॑ उप॒स्तिरे॑+++(=उपस्तरणे)+++ ।  
-सिनी॑वालि॒+++(=शुक्लप्रथमाकला)+++ प्रजा॑यताम्  
-इ॒यं भग॑स्य सुम॒ताव् अ॑सत् ।  
+श᳓र्म॒ व᳓र्मे॒द᳓म् आ᳓ह᳜रा+  
+ऽस्यै᳓ ना᳓र्या᳜ उप॒स्ति᳓रे᳜+++(=उपस्तरणे)+++ ।  
+सि᳓नी᳜वालि+++(=शुक्लप्रथमाकला)+++ प्र᳓जा᳜यताम्  
+इ॒यं᳓ भ᳓ग᳜स्य सुम॒ता᳓व् अ᳜सत् ।  
   
 
 _____________
 +++(गृहान् प्रपादयन् वधूं वाचयति)+++  
 
-**गृ॒हान्** भ॒द्रान्त् सु॒मन॑सः॒ **प्रप॒द्ये**  
-ऽवी॑रघ्नी वी॒रव॑तस् सु॒वीरान्॑ ।  
-इरां॒+++(=अन्नं)+++ वह॑तो घृ॒तम् +++(प्र+)+++उ॒क्षमा॑णा॒स्  
-**तेष्व्** अ॒हँ सु॒मना॒स् **सं वि॑शामि** ।+++(र५)+++  
+**गृ॒हा᳓न्** भ॒द्रा᳓न्त् सु॒म᳓न᳜सः॒ **प्र᳓प᳜द्ये**  
++अ᳓-वी᳜र-घ्नी वी॒र᳓व᳜तस् सु॒वी᳓रा᳜न् ।  
+इ᳓रां᳜+++(=अन्नं)+++ व᳓ह᳜तो घृ॒त᳓म् +++(प्र+)+++**उ॒क्ष᳓मा᳜णास्**  
+**ते᳓ष्व्** अ॒हँ᳓ सु॒म᳓ना॒स् **सं᳓ वि᳜शामि** ।+++(र५)+++  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 8. Having, with the next (verse; M. I, 8, 1), spread out, in the centre of the house, a red bull's skin with the neck to the east, with the hair up, he causes her to recite the next (verse; M. I, 8, 2), while he makes her enter the house, (which she does) with her right foot.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 विमुच्य वाहौ वरः पूर्वं गृहं स्वयं प्रविश्य यत्र दम्पत्योर्वासः तत्रागारस्य मध्ये चर्मास्तृणाति उत्तरयर्चा "शर्म वर्मे"त्येतया तच्चानडुहं भवति लोहितञ्च वर्णेन ।
 प्राचीनमुत्तरलोमेत्यास्तरणे प्रकारः ।
 आस्तीर्य ततो दक्षिणेन पदा गृहान् **प्रपादयति ।**
@@ -4328,111 +3783,97 @@ _____________
 इदमेव ज्ञापकमन्तरगारमध्ये चर्मास्तरणमिति ।
 प्रपादयन् वाचयतीति वचनान्मन्त्रकर्मणोरादिसंयोगः ।
 न मन्त्रान्ते प्रदानम् ॥०८॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 ततो वरः पूर्वं स्वगृहान् प्रविश्य "शर्म वर्म" इत्येतया यथासूत्रं चर्मास्तीर्य ततो वधूं **दक्षिणेन पदा** गृहान् **प्रपादयन्** प्रवेशयन् "गृहान् भद्रान्" इत्येतां वाचयति ॥०८॥
-</details>
-
-लोहितं चर्मानडुहं प्राचीनग्रीवमुत्तरलोम मध्येऽगारस्योत्तरयाऽऽस्तीर्य गृहान् प्रपादयन्नुत्तरां वाचयति दक्षिणेन पदा।
 
 ## ०६ ०९ न च
 
+**वि॰प्र॰ - ०६.०९**—
 न च देहलीमभि+++(धि)+++तिष्ठति।  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 9. And she does not stand on the threshold.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 देहलीनामद्वाराधस्ताद्दारु ।
 पर्यन्तवेदिकेत्यपरे ।
 तां प्रपादनकाले स्वयं सा च नातिक्रामेदित्यर्थः ।
 तयोः प्रपन्नयोरग्निमनुप्रपादयति ॥१२॥
 प्रपद्य गृहान् अथ तत्कालमशनमश्नीयात्; ततो यस्मिन्नगारे चर्मास्तरणं तस्योत्तरपूर्वदेशे विवाहाग्निं प्रतिष्ठाप्याग्नेरुपसमाधानादि तन्त्रं प्रतिपद्यते ।
 सकृत् पात्राणि शम्याः परिध्यर्थे ॥९॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 सा च प्रविशन्ती देहलीं नाभितिष्ठति ।
 केचित् चकाराद्वरोऽपि–इति ॥९॥
-</details>
-
-न च देहलीमभि तिष्ठति।
 
 ## ०६ १० उत्तरपूर्वे
 
+**वि॰प्र॰ - ०६.१०**—
 उत्तरपूर्वे देशे ऽगारस्याग्नेर् उपसमाधानाद्याज्यभागान्ते ऽन्वारब्धायाम् उत्तरा +++(="आगन्गोष्ठ"मित्याद्याः, लिङ्गविरोधे सत्यपि वर एव जुहोति, विधेर्बलीयस्त्वात् )+++ आहुतीर् हुत्वा जयादि प्रतिपद्यते  
 
-आग॑न् गो॒ष्ठं महि॑षी॒ गोभि॒र् अश्वै॒र्  
-आयु॑ष्मत्पत्नी, प्र॒जया॑ स्व॒र्वित् +++(यतो "नापुत्रस्य लोकोस्ति")+++।  
-ब॒ह्वीं प्र॒जाञ् ज॒नय॑न्ती सुरत्ने॒-
--मम् अ॒ग्निँ श॒त-हि॑मास् +++(शतवर्षाणि)+++ सपर्यात्+++(=परिचरतु)+++ ।  
+**आ᳓ग᳜न्** गो॒ष्ठं᳓ म᳓हि᳜षी॒ गो᳓भि॒र् अ᳓श्वै᳜र्  
+आ᳓यु᳜ष्मत्-पत्नी, प्र॒ज᳓या᳜ स्व॒र्वि᳓त् +++(यतो "नापुत्रस्य लोकोस्ति")+++।  
+ब॒ह्वीं᳓ प्र॒जा᳓ञ् ज॒न᳓य᳜न्ती +++(~~सुरत्ने~~→)+++सु॒र᳓त्ने᳜-
+-म᳓म् अ॒ग्निँ᳓ श॒त᳓-हि᳜मास् +++(शतवर्षाणि)+++ **सपर्यात्**+++(=परिचरतु)+++ ।  
 
 +++(पुरा हिमवदृतुभिर् वर्षाणि गण्यन्ते स्मेति विस्मयः।)+++
 
-अ॒यम् अ॒ग्निर् गृ॒ह-प॑तिस्+++(!)+++  
-सुसँ॒सत्+++(=शोभनसदनः)+++ पु॑ष्टि॒वर्द्ध॑नः ।  
-यथा॒ भग॑स्या॒+++(=भगाय)+++ऽऽभ्यां दद॑द्  
-र॒यिं पुष्टि॒म् अथो॑ प्र॒जाम् ।  
+अ॒य᳓म् अ॒ग्नि᳓र् गृ॒ह᳓-प᳜तिस्+++(!)+++  
+सु-सँ॒स᳓त्+++(=शोभनसदनः)+++ पुष्टि॒व᳓र्द्ध᳜नः ।  
+य᳓था॒ भ᳓ग᳜स्या+++(=भगाय)+++ऽऽभ्यां᳓ **द᳓द᳜द्**  
+र॒यिं᳓ पु᳓ष्टि॒म् अ᳓थो᳜ प्र॒जा᳓म् ।  
 
-प्र॒जाया॑ आभ्यां प्रजापत॒  
-इन्द्रा॑ग्नी॒ शर्म॑ यच्छतम् ।  
-यथैन॑यो॒र् न प्र॑मी॒याता॑+++(य्)+++  
-उ॒भयो॒र् जीव॑तोः प्र॒जा ।  
+प्र॒जा᳓या᳜ आ॒भ्यां᳓ प्र᳜जापत  
+इ᳓न्द्रा᳜ग्नी॒ श᳓र्म᳜ **यच्छतम्** ।  
+य᳓थै᳜नयो॒र् न᳓ प्र॒मी᳓या᳜ता+++(य्)+++  
+उ॒भ᳓यो॒र् जी᳓व᳜तोः प्र॒जा᳓ ।  
 
-###### मन्त्रः
+ते᳓न᳜ भू॒ते᳓न᳜ ह॒वि᳓षा᳜  
+ऽय᳓म् आ᳓प्या᳜यतां॒ पु᳓नः᳜।  
+जा॒यां᳓ या᳓म् अ᳜स्मा आ॒+अ᳓वा᳜क्षुस्  
+तां᳓ र᳓से᳜ना॒भि᳓ व᳜र्धताम् ॥
 
-तेन॑ भू॒तेन॑ ह॒विषा॒यमा प्या॑यतां॒ पुनः॑।  
-जा॒यां याम॑स्मा॒ आवा॑क्षु॒स्तां रसे॑ना॒भि व॑र्धताम् ॥
+**अ॒भि᳓व᳜र्धतां॒** प᳓य᳜सा  
++अ॒भि᳓ रा॒ष्ट्रे᳓ण᳜ **वर्द्धताम्** ।  
+र॒य्या᳓ स॒ह᳓स्र᳜-पोषसा  
+इ॒मौ᳓ **स्ता॒म्** अ᳓न᳜पेक्षितौ ।+++(र४)+++  
 
-अ॒भिव॑र्द्धतां॒ पय॑सा॒  
-ऽभि रा॒ष्ट्रेण॑ वर्द्धताम् ।  
-र॒य्या स॒हस्र॑पोषसे॒-  
-मौ स्ता॒म् अन॑पेक्षितौ ।+++(र४)+++  
+इ॒है᳓व᳓ **स्तं॒** मा᳓ **वि᳓यो᳜ष्टं**  
+वि᳓श्व॒म् आ᳓यु॒र् **व्य᳙श्नुतम्** ।  
+म॒ह्या᳓+++(य्)+++ इन्द्र+++(~~स्~~)+++ स्व॒स्त᳓ये᳜ +++(ऽस्तु)+++ ।+++(र४)+++  
 
-इ॒हैव स्तं॒ मा वियो॑ष्टं॒  
-विश्व॒म् आयु॒र् व्य॑श्नुतम् ।  
-म॒ह्या+++(य्)+++ इ॑न्द्रस् स्व॒स्तये॑ +++(ऽस्तु)+++ ।+++(र४)+++  
+ध्रु॒वै᳓धि॒ पो᳓ष्या॒ म᳓यि᳜  
+म᳓ह्य᳜न् त्वा **ऽदा॒द्** बृ᳓ह॒स्प᳓तिः᳜ ।  
+म᳓या॒ प᳓त्या᳜ प्र॒जा᳓व᳜ती  
+सं᳓ जी᳜व श॒र᳓द᳜श् श॒त᳓म् ।+++(र४)+++  
 
-ध्रु॒वैधि पो॑ष्या॒ मयि॒  
-मह्य॑न् त्वा ऽदा॒द् बृह॒स्पतिः॑ ।  
-मया॒ पत्या॑ प्र॒जाव॑ती॒  
-सं जी॑व श॒रद॑श्श॒तम् ।+++(र४)+++  
-
-त्वष्टा॑ जा॒याम् अ॑जनय॒त्  
+त्व᳓ष्टा᳜ जा॒या᳓म् **अ᳜जनयत्**  
 +++("त्वष्टा रुपाणि पिंशतु" इति गर्भाधाने)+++  
-त्वष्टा॑ ऽस्यै॒+++(स्याः)+++ त्वां पति॑म् ।  
-त्वष्टा॑ स॒हस्र॒म् आयूँ॑षि  
-दी॒र्घम् आयुः॑ कृणोतु वाम् ।  
+त्व᳓ष्टा᳜ अस्यै+++(स्याः)+++ त्वां᳓ प᳓ति᳜म् ।  
+त्व᳓ष्टा᳜ स॒ह᳓स्र॒म् आ᳓यूँ᳜षि  
+दी॒र्घ᳓म् आ᳓युः᳜ **कृणोतु** वाम् ।  
 
-इमं᳓ मे वरुण श्रुधी +++(=श्रुणु)+++  
-ह᳓वम्+++(=आह्वानम्)+++ अद्या᳓ च मृळय +++(=सुखय)+++।  
-त्वा᳓म् अवस्यु᳓र् आ᳓ चके +++(=अवदन्)+++॥  
+इ॒मं᳓ मे᳜ वरुण **श्रुधी** +++(=श्रुणु)+++  
+ह᳓व᳜म्+++(=आह्वानम्)+++ अ॒द्या᳓ च᳜ **मृळय** +++(=सुखय)+++।  
+त्वा᳓म् अ᳜व॒स्यु᳓र् आ᳓ **च᳜के** +++(=अवदन्)+++॥  
 
 इति श्रीहरदत्तविरचिते एकाग्निकाण्डमन्त्रव्याख्याने अष्टमः खण्डः ॥  
 
-##### उपवेषनम्
+**उपवेषनम्**
 परिषेचनान्तं कृत्वोत्तरया +++(=इह गावः प्रजायध्वम्)+++ चर्मण्युपविशत उत्तरो वरः +++(प्राङ्मुखौ)+++ ।  
 
 +++(उत्तरया चर्मण्युपविशतः। आमन्त्रितनिघातः छान्दसत्वान्नभवति ।)+++  
 
-इ॒ह गावः॒ प्रजा॑यद्ध्वम्  
-इ॒हाश्वा॑ इ॒ह पूरु॑षाः ।  
-इ॒हो+++(ह+उ)+++ स॒हस्र॑-दक्षिणो  
-रा॒यस्पोषो॒ निषी॑दतु ।+++(र५)+++  
+इ॒ह᳓ गा᳓वः॒ प्र᳓जा᳜यध्वम्  
+इ॒हा᳓श्वा᳜ इ॒ह᳓ पू᳓रु᳜षाः ।  
+इ॒हो᳓+++(ह+उ)+++ स॒ह᳓स्र᳜-दक्षिणो  
+रा॒य᳓स्-पो᳓षो॒ नि᳓षी᳜दतु ।+++(र५)+++  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 10. In the north-east part of the house the ceremonies from the putting of wood on the fire down to the Ājyabhāga oblations are performed, and while she takes hold of him, he offers the oblations (indicated by the) next (Mantras; M. I, 8, 3-15); then he enters upon the performance of the Gaya and following oblations, and performs (the rites) down to the sprinkling (of water) round (the fire). Then they sit down with the next (verse; M. I, 9, 1) on the skin, the bridegroom to the north.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 उत्तरास्त्रयोदशप्रधानाहुतीः "आगन्गोष्ठम्" इत्याद्याः लिङ्गविरोधे सत्यपि वर एव जुहोति, विधेर्बलीयस्त्वात् ।
 भवति लिङ्गञ्चाविवक्षितम् ।
 देवतास्मरणार्थत्वात् मन्त्राणाम् ।
@@ -4444,64 +3885,51 @@ _____________
 तत्रोपवेशने मन्त्र उभयोरपि भवति ।
 इहाग्निसम्बन्धाभावात् उत्तरो वर इत्युक्तम् ।
 प्राङ्मुखौ चोपविशतः ॥१५॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **उत्तराः** "आगन् गोष्ठम्" इत्यादित्रयोदशाहुतीः ।
 **उत्तरया** "इह गावः प्रजायध्वम्" इत्येतया ।
 पूर्वमास्तीर्णे **चर्मण्युपविशतः** ।
 पूर्ववदुत्तर एव वरः ॥१०॥
-</details>
-
-उत्तरपूर्वे देशेऽगारस्याग्नेरुपसमाधानाद्याज्यभागान्तेऽन्वारब्धायामुत्तरा आहुतीर्हुत्वा जयादि प्रतिपद्यते परिषेचनान्तं कृत्वोत्तरया चर्मण्युपविशत उत्तरो वरः ।
 
 ## ०६ ११ अथास्याः पुँस्वोर्जीवपुत्रायाः
 
+**वि॰प्र॰ - ०६.११**—
 अथास्याः पुंस्वो +++(=या पुमांसमेव सूते न स्त्रियं सा )+++ जीवपुत्रायाः पुत्रमङ्क उत्तरयोपवेश्य +++(="सोमेनादित्या")+++ तस्मै फलान्युत्तरेण +++(=प्रस्वस्थः प्रेयः)+++ यजुषा प्रदायोत्तरे +++(="इह प्रियं प्रजयाः")+++ जपित्वा वाचं यच्छत +++(=मौनमाचरतः)+++ आ नक्षत्रेभ्यः ॥  
 
 __________________
 +++(अथ या पुमांसमेव सूतवती जीवपुत्रा च, तस्याः पुत्रं वध्वा अङ्के उपवेशयति।)+++  
 
-सोमे॑नादि॒त्या ब॒लिन॒स्  
-सोमे॑न पृथि॒वी दृ॒ढा ।  
-अथो॒ नक्ष॑त्राणाम् ए॒षाम्  
-उ॒पस्थे॒ सोम॒ आधि॑+++(हि)+++तः।  
+सो᳓मे॒ना᳓दि᳜त्या ब॒लि᳓न᳜स्  
+सो᳓मे᳜न पृथि॒वी᳓ दृ॒ढा᳓ ।  
+अ᳓थो॒ न᳓क्ष᳜त्राणाम् ए॒षा᳓म्  
+उ॒प᳓स्थे॒ सो᳓म॒ **आ᳓धि᳜+++(हि)+++तः**।  
 
 +++( एवमयं बालः तवोपस्थे उपविशतु)+++  +++(५)+++  
 
 __________________
 +++(तस्मै फलानि प्रयच्छति)+++  
-###### मन्त्रः
 
-+++(हे फलानि!)+++ प्र स्वस्+++(=सूताः)+++ स्थः॒,  
-प्रेयं प्र॒जया॒ भुव॑ने शोचेष्ट+++(=सोषीष्ट, √ सू)+++ ।  
++++(हे फलानि!)+++ प्र॒ स्व᳙स्+++(=सूताः)+++ **स्थः**,  
+प्रे᳓यं᳓ प्र॒ज᳓या॒ भु᳓व᳜ने **शोचेष्ट**+++(=सोषीष्ट, √ सू)+++ ।  
 
 __________________
 +++(उत्तरे जपति)+++  
 
-इह᳓ प्रिय᳓म् प्रज᳓या ते स᳓म् ऋध्यताम्  
-अस्मि᳓न् गृहे᳓ गा᳓र्हपत्याय जागृहि  
-एना᳓ प᳓त्या तनु᳓वं सं᳓ सृजस्व  
-अ᳓धा जि᳓व्री विद᳓थम् आ᳓ वदाथः
+इ॒ह᳓ प्रि॒य᳓म् प्र॒ज᳓या᳜ ते॒ स᳓म् **ऋ᳜ध्यताम्**  
+अ॒स्मि᳓न् गृ॒हे᳓ गा᳓र्ह᳜पत्याय +++(भावाय)+++ **जागृहि** +++(अतिथीनामग्नीनां च सेवया)+++।  
+ए॒ना᳓ प᳓त्या᳜ त॒नु᳓वं॒ **सं᳓ सृ᳜जस्व**  
+अ᳓था॒ जि᳓व्री᳜ +++(=जीर्णा)+++ वि॒द᳓थ᳜म्+++(=यज्ञं)+++ आ᳓ **व᳜दासि** +++(पौत्रादिभ्यः)+++।  
 
-इ॒ह प्रि॒यं प्र॒जया॑ ते॒ समृ॑द्ध्यताम्,  
-अ॒स्मिन् गृ॒हे गार्ह॑पत्याय +++(भावाय)+++ जागृहि +++(अतिथीनामग्नीनां च सेवया)+++।  
-ए॒ना पत्या॑ त॒न्वँ॑ सँ सृ॑ज॒स्वा-  
-ऽथा॒ जीव्री॑+++(=जीर्णा)+++ वि॒दथ॒म्+++(=यज्ञं)+++ आ व॑दासि +++(पौत्रादिभ्यः)+++।  
+सुमङ्ग॒ली᳓र् इ॒यं᳓ व॒धू᳓र्  
+इ॒माँ᳓ **स᳜मेत॒ प᳓श्य᳜त** ।  
+सौ᳓भा᳜ग्यम् अ॒स्यै᳓ **द॒त्वा᳓य᳜**+++(=दत्वा)+++-  
+**अ᳓था᳓ऽऽस्तं᳜** +++(स्वस्वगृहाणि)+++ वि᳓ **प᳓रे᳜तन**+++(=गच्छत)+++ ।+++(र४)+++  
 
-सुमङ्गली᳓र् इयं᳓ वधू᳓र्  
-इमाँ᳓ समेत प᳓श्यत ।  
-सौ᳓भाग्यम् अस्यै᳓ दत्वा᳓या᳓+++(=दत्वा)+++-  
-ऽथा᳓ऽऽस्तं +++(स्वस्वगृहाणि)+++ वि᳓ प᳓रेतन+++(=गच्छत)+++ ।+++(र४)+++  
-
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 11. He then places with the next (verse; M. I, 9, 2), the son of a wife who has only sons and whose children are alive, in her lap, gives fruits to the (child) with the next Yajus (M. I, 9, 3), and murmurs the next ṭwo (verses; M. I, 9, 4-5). Then he (and his wife) observe silence until the stars appear.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 या पुमांसमेव सूते न स्त्रियं सा पुंसूः" तस्याः पुंस्वः पुंस्वो जीवपुत्राया इति पाठः ।
 न रेफः पाठ्यः, पठ्यमानो वा छान्दसो द्रष्टव्यः ।
 जीवा एव पुत्रा यस्या न मृताः जीवपुत्रायाः जीवपत्या इति च द्रष्टव्यम् ।
@@ -4510,43 +3938,38 @@ __________________
 "इह प्रियं" "सुमङ्गलीः" इत्येते जपित्वा तत उभौ तस्मिन्नेव चर्मण्यासीनौ वाचं यच्छतः ।
 **आनक्षत्रेभ्यः** नक्षत्राणामुदयादित्यर्थः ।
 कुमारश्च फलानि गृहीत्वा यथार्थं गच्छति ॥११॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 पुंस्वोः पुंस्वाः इत्यर्थपाठः । या पुंस एव सूते न स्त्रीरपि, या च सूत एव, न तु वन्ध्या सती क्रयादिना पुत्रवती, सा पुंसूः ।
 जीवन्त एव पुत्राः पुमांसो यस्यास्सा जीवपुत्रा, न पुनः "भ्रातृपुत्रौ स्वसृदुहितृभ्याम्" (पा. १-२-६८.) इत्येकशेषवचनाद्यस्या दुहितरोऽपि जीवन्ति, पुत्रश्चैको जीवति, सापीह जीवपुत्रा विवक्षिता; पुंस्वोरिति विशेषणानुपपत्तेः ।
 एवं भूतायाः पुत्रं "सोमेनादित्याः" इत्येतया वध्वा अङ्क उपवेश्य "प्र स्वस्थः" इति यजुषा पुत्राय फलानि कदल्यादीनि प्रदाय "इह प्रियं प्रजया" इति ऋचौ जपित्वा, उभौ वाचं यच्छतः ।
 आनक्षत्रेभ्यः नक्षत्राणामोदयात् ॥११॥
-</details>
-
-अथास्याः पुँस्वोर्जीवपुत्रायाः पुत्रमङ्क उत्तरयोपवेश्य तस्मै फलान्युत्तरेण यजुषा प्रदायोत्तरे जपित्वा वाचं यच्छत आ नक्षत्रेभ्यः ।
 
 ## ०६ १२ उदितेषु नक्षत्रेषु
 
+**वि॰प्र॰ - ०६.१२**—
 उदितेषु नक्षत्रेषु प्राचीमुदीचीं वा दिशम् उपनिष्क्रम्योत्तराभ्यां +++(=ध्रुवक्षितिर् ध्रुवयोनिः)+++ यथालिङ्गं +++(=तेनोत्तरस्याम् ऋचि सर्वेषां सप्तर्षीणां कृत्तिकादिनाम् अरून्धत्याश्च सहदर्शनम्)+++ ध्रुवम् अरुन्धतीं च दर्शयति॥  
 
 +++(ध्रुवं दर्शयति)+++  
 
-ध्रु॒व-क्षि॑तिर् ध्रु॒व-यो॑निर्  
-ध्रु॒वम् अ॑सि ध्रु॒वत॑स् स्थि॒तम् ।  
-त्वन् नक्ष॑त्राणां मे॒थ्य्+++(=खलेवाली, खले धान्य-पेषण-स्थाने वाल्यन्ते वृषा इति)+++ असि॒  
+ध्रु॒व᳓-क्षि᳜तिर् ध्रु॒व᳓-यो᳜निर्  
+ध्रु॒व᳓म् अ᳜सि ध्रु॒व᳓त᳜स् स्थि॒त᳓म् ।  
+त्व᳓न् न᳓क्ष᳜त्राणां मेथ्य्+++(=खलेवाली, खले धान्य-पेषण-स्थाने वाल्यन्ते वृषा इति)+++ **अ᳓सि᳜**  
 +++(अन्यत्र ध्रुवसम्बन्धे मेढीकृत इति शब्दः प्रयुज्यते पुराणेषु।)+++  
-स मा॑ पाहि पृतन्य॒तः+++(=योद्धुकामात्)+++ ।  
+स᳓ मा᳜ **पाहि** पृतन्य॒तः᳓+++(=योद्धुकामात्)+++ ।  
 
 __________________
 +++(अरुन्धतीं दर्शयति। ६ कृत्तिकाः + अरुन्धती = ७ कृत्तिकाः सप्तऋषिपन्त्यः। अरुन्धती स्थिरा, शिष्टास् त्यक्ताः शङ्कया।)+++  
 
-स॒प्त॒ऋ॒षयः॑ प्रथ॒मां कृत्ति॑कानाम् अरुन्ध॒तीम् यद् ध्रु॒वताँ॒ ह नि॒न्युः। षट्कृत्ति॑कामुख्ययो॒गं वह॑न्ति +++(तस्याम्)+++।  
-+++(वधूर्)+++ इयम् अ॒स्माक॑म् एधत्व् अष्ट॒मी ।+++(र५)+++  
+सप्त-ऋ॒ष᳓यः᳜ प्रथ॒मां᳓ कृ᳓त्ति᳜कानाम्  
+अरुन्ध॒ती᳓म् य᳓द् ध्रु॒व᳓ताँ᳜ ह **नि॒न्युः᳓**।  
+ष᳓ट् कृ᳜त्तिका-मुख्य-यो॒गं᳓ **व᳜हन्ति** +++(तत्-प्राधान्यात्)+++,  
++++(वधूर्)+++ इ॒य᳓म् अ॒स्मा᳓क᳜म् **एधत्व्** अष्ट॒मी᳓ ।+++(र५)+++  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 12. When the stars have appeared, he goes out (of the house with her) in an easterly or northerly direction, and shows her the polar star and (the star) Arundhatī with the next two verses (M. I, 9, 6-7), according to the characteristics (contained in those verses).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 उदितेषु नक्षत्रेष्विति वचनात्ततः प्राक् तस्मिन्नेव चर्मणि वाग्यतयोरासनं पश्चादुपनिष्क्रमणम् ।
 उदितेष्वित्येव सिद्धे नक्षत्रग्रहणं विस्पष्टार्थम् ।
 **उत्तराभ्यां** "ध्रुवक्षिति" "सप्तर्षयः" इत्येताभ्याम् ।
@@ -4554,10 +3977,8 @@ __________________
 ततो वाग्विसर्गः । मन्त्रलिङ्गादेव यथालिङ्गदर्शने सिद्धे यथालिङ्गवचनं विकल्पार्थम् ।
 उत्तराभ्यां ध्रुवमरुन्धतीञ्च दर्शयति यथालिङ्गं वेति ।
 तेनोत्तरस्यामृचि सर्वेषां सप्तर्षीणां कृत्तिकादीनामरुन्धत्याश्च सहदर्शनं वध्वाः कर्म पक्षे भवति, केवलमरुन्धत्या एव वा ॥१२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 उत्तराभ्यां "ध्रुवक्षितिर्ध्रुवयोनिः" इत्येताभ्यां यथालिङ्गं पूर्वया  ध्रुवमुत्तरयाऽरुन्धतीं च दर्शयति वधूम् ।
 यथालिङ्गमिति च जातकर्मवद् द्वाभ्यां द्वाभ्यामेकैकं मा भूदिति ॥
 केचित्– यथालिङ्गमित्यत्र नास्ति, प्रयोक्तॄणां प्रमादात् प्रदेशान्तरदृष्टमिह सञ्चरितपठितमिति ॥
@@ -4569,23 +3990,18 @@ __________________
 कृतं सुदर्शनार्येण गृह्यतात्पर्यदर्शनम् ॥
 इति श्रीसुदर्शनाचार्यकृते गृह्यतात्पर्यदर्शने षष्ठः खण्डः ॥
 ॥ द्वितीयः पटलश्च समाप्तः ॥
-</details>
-
-उदितेषु नक्षत्रेषु प्राचीमुदीचीं वा दिशमुपनिष्क्रम्य उत्तराभ्यां यथालिङ्गं ध्रुवमरुन्धतीं च दर्शयति ।
 
 ## ०७ ०१ अथैनाम् आग्नेयेन
 
+**वि॰प्र॰ - ०७.०१**—
 अथैनाम् आग्नेयेन स्थालीपाकेन +++(वर ऋत्विग् इव)+++ याजयति +++(अथेति वचनादेतस्यामव रात्र्यां स्थालीपाको भवति ।)+++॥  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+1. [#1]  He then makes her offer the sacrifice of a Sthālīpāka sacred to Agni.
 
-1. [f1]  He then makes her offer the sacrifice of a Sthālīpāka sacred to Agni.
+- #1 :   7, 1 seq. Hiraṇyakeśin I, 7, 23, 2 seq.
 
-[f1]:  7, 1 seq. Hiraṇyakeśin I, 7, 23, 2 seq.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथेति वचनाद् एतस्याम् एव रात्र्यां स्थालीपाको भवति ।
 
 स्थाल्यां पच्यत इति स्थालीपाकः । तस्य देवताविधानं–आग्नेयेनेति । 
@@ -4598,10 +4014,8 @@ __________________
 "एनां याजयती"ति वचनात् सहत्वम् उभयोर् अस्मिन् कर्मणि नास्ति । वध्वा एवेदं कर्म, वरस्य त्व् आर्त्विज्यम् एव ।
 तेन यद् इदं स्थालीपाकरिवेषणं+++(??)+++ व्रीह्यादि-दक्षिणा च तत् वधूधनस्यैव भवति ।
 यत्रैदम् उच्यते "पत्नी हि पारीणह्यस्येशे" इति (तै.सं.६-१-६.) ॥१॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 ननु–"अथ पत्न्यवहन्ति" "श्रपयित्वा" इत्येतावद् एव वक्तव्यम् ; यत उत्तरत्र "अग्निर् देवता" (आप.गृ. ७-५.) इति विधानाद् आग्नेयत्वं सिद्धम्", स्थालीपाकेनेति तु श्रपयित्वेति विधानात्, एनां याजयतीति चान्वारब्धायाम् इति विधानात् ; अतः किमर्थम् इदम् अधिकम् आरभ्यते "अथैनाम् आग्नेयेन स्थालीपाकेन याजयति" इति ?
 
 उच्येते– सूत्रं तावद् ऋषि-प्रणीतं नानर्थकं भवितुम् अर्हति । तेन लोके व्युत्पत्ति-सिद्धाध्याहारादिभिर् अपि यस् सूत्रस्यार्थस् सम्पाद्यते सोऽपि वेदार्थो ऽनुष्ठेय उच्यते– ध्रुवम् अरुन्धतीं च दर्शयित्वा, अनन्तरं यत्राग्नेयेन स्थालीपाकेन यागं करोति तत्रैवैनां पत्नीं याजयति, पत्न्याम् अन्वारब्धायां जुहोति, न पर्वसु पार्वणविकारेषु च । एवम् अतिदेश-विशेषार्थतया सूत्रम् अर्थवदेव ॥
@@ -4616,31 +4030,24 @@ __________________
 "एनां याजयति" इति तु नास्मिन् कर्मण्य् उभयोरधिकारः, किन्तु वध्वा एव । वरस्तु ऋत्विक्-स्थानीयः । तेन होमादौ द्रव्यत्यागस् स्त्रीधनाद् एवेति ।
 तन् न ; वध्व् एकाधिकारे हि प्रकरणावगत-विवाहाङ्गत्व-बाधः, अधिकारसाध्यभेदेन शास्त्रतदर्थयोर्भेदात् ।
 आचारसिद्ध-वर-कर्तृकत्व-बाधापत्तिश् च - अन्यार्त्विज्येऽप्य् अविरोधात् ॥१॥
-</details>
-
-अथैनाम् आग्नेयेन स्थालीपाकेन याजयति।
 
 ## ०७ ०२ पत्न्यवहन्ति
 
+**वि॰प्र॰ - ०७.०२**—
 पत्न्य् अवहन्ति +++(व्रीहीन् यवान् वा नवान्। न तु श्रपणादिकमपि। पर्वसु पतिर् एवावहन्यात्।)+++ ॥  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 2. The wife husks (the rice grains out of which this Sthālīpāka is prepared).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अरुन्धतीदर्शनानन्तरमगारं प्रविश्य व्रीहीन् यवान् वा नवानग्नये संकल्पितान् निर्वपति यावद्धोमाय ब्रह्मणभोजनाय च पर्याप्तं मन्यते ।
 प्रोक्षणञ्च तूष्णीं संस्कृताभिरद्भिः ।
 ततस्तान् **पत्न्यवहन्ति** ।
 "एना पत्या" इत्यादिवत् सावहन्तीति सर्वनाम्ना निर्देशे कर्तव्ये पत्नीग्रहणं पत्नीकर्मेदं यथा विज्ञायेत ।
 इतरथा याजमानं विज्ञायेत ।
 वधूरिह यजमानेति कृत्वा पार्वणादिषु पत्युरवहननं प्राप्नोति ॥२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 स्थालीपाकार्थं व्रीह्यादिकम् ।
 "साऽवहन्ति" इति वक्तव्ये "पत्न्यवहन्ति" इत्यधिकाक्षरात् पत्न्यवघातमेव कुर्यात्, न तु श्रपणादिकमपि ।
 तदादिकं वर एव ।
@@ -4648,21 +4055,16 @@ __________________
 यजमानकर्मत्वे हि सहाधिकारे पार्वणादौ पत्युरवहननं स्यात्, तस्य तत्र यजमानत्वात् ।
 अत एव पार्वणादौ नान्वारम्भः ; पत्न्यवहन्तीतिवत् पत्न्यामन्वारब्धायामित्यवचनादिति ।
 मैवम् ; वध्वेकाधिकारस्यैव निरस्तत्वात् ॥२॥
-</details>
-
-पत्न्यवहन्ति।
 
 ## ०७ ०३ श्रपयित्वाभिघार्य
 
+**वि॰प्र॰ - ०७.०३**—
 श्रपयित्वा ऽभिघार्य प्रचीनम् उदीचीनं वोद्वास्य प्रतिष्ठितम् अभिघार्याऽग्नेरुपसमाधानाद्याज्यभागान्ते ऽन्वारब्धायां स्थालीपाकाज् जहोति ॥
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 3. After he has cooked (the Sthālīpāka), and has sprinkled (Ājya) over it, and has taken it from the fire towards the east or the north, and has sprinkled (Ājya) over it while it stands (there near the fire), (the ceremonies) from the putting of wood on the fire down to the Ājyabhāga oblations (are performed), and while she takes hold of him, he sacrifices of that Sthālīpāka.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 ततस्तानवहतांस्त्रिष्फलीकृतान् प्रक्षाल्य श्रपयति वरः ।
 अग्नेरुपसमाधानादिवचनं तन्त्रविधानार्थं कालविधानार्थं च प्रतिष्ठिताभिघारणान्ते कथं तन्त्रं प्रतिपद्येत, न प्रागिति ।
 तेनाभिघारणमसंस्कृतेनाज्येन भवति ।
@@ -4679,30 +4081,23 @@ __________________
 तेनाग्रयणे आज्यस्याभावः ।
 ततश्च सकृदुपघातपक्ष एव तत्र भवति, आज्याभावेनोपस्तरणाभिघारणयोरसम्भवात् ।
 विवाहे च "यथा स्थानमुपविश्ये"त्यत्र आज्याहुतिरिति विशेषणाभावादाज्यमेव तत्र धर्मवद्धविः, लाजास्त्वधर्मका इति सिद्धम् ॥३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 उद्वास्य सौकर्यादपरेणाग्निं प्रतिष्ठाप्य ।
 प्रतिष्ठितमभिघारयति ।
 ओषधिहविष्केऽप्यत्र तन्त्रविधानं क्रमार्थमित्युक्तमेव ।
 "आज्यभागान्तेऽन्वारब्धायाम्" ।
 उपस्तरणप्रभृत्यन्वारम्भः प्रधानहोमान्तम् ॥३॥
-</details>
-
-श्रपयित्वाभिघार्य प्राचीनमुदीचीनं वोद्वास्य प्रतिष्ठितमभिघार्याग्नेरुपसमाधानाद्याज्यभागान्तेऽन्वारब्धायां स्थालीपाकाज्जुहोति।
 
 ## ०७ ०४ सकृदुपस्तरणाभिघारणे
 
+**वि॰प्र॰ - ०७.०४**—
 सकृदुपस्तरणाभिघारणे द्विरवदानम् ॥  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 4. The 'spreading under' and the sprinkling over (of Ājya are done) once; two Avadānas (or cut-off portions are taken).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अनेन पौरोडाशिकोऽवदानकल्प इह प्रदर्शितो विज्ञेयः ।
 "तस्मादङ्गुष्ठपर्वमात्रम्" ( आप. श्रौ. २-१८-९.) इत्याद्यपि भवति ।
 पञ्चावत्तञ्च पञ्चावत्तिनाम् ।
@@ -4710,35 +4105,26 @@ __________________
 उपस्तीर्य द्विरवदाय द्विरभिघारयतीति वक्तव्ये सकृद्वचनमुपस्तरणाभिघारणयोश्चतुरवत्तसंपादनार्थतां ज्ञापयितुम् ।
 तेन चतुरवत्ताभावे उपस्तरणाभिघारणयोरप्यभावः ।
 यथा "सकृदुपहत्य जुहुयात्" (आप.गृ. ७-७.) "दध्न एवाञ्जलिने" (आप. गृ. २२-१०.)त्यादौ ॥४॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 होमदर्व्यां स्रुवेण दर्व्यन्तरेण वा सकृदुपस्तरणं कार्यम् ।
 ततश्चरोर्द्विरवदानम् ।
 त्रिर्जमदग्नीनाम्, सकृच्चाभिघारणम् ।
 ततः स्विष्टकृदर्थं चरोः प्रत्यभिघारणम् ।
 अस्यैष्टिकावदानविधिप्रदर्शनार्थत्वादाचाराच्च ॥४॥
-</details>
-
-सकृदुपस्तरणाभिघारणे द्विरवदानम्।
 
 ## ०७ ०५ अग्निर्देवता स्वाहाकारप्रदानः
 
+**वि॰प्र॰ - ०७.०५**—
 +++(त्रिर्जमदग्नीनाम्।)+++ अग्निर्देवता स्वाहाकारप्रदानः॥ 
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 5. Agni is the deity (of the first oblation); the offering is made with the word Svāhā.
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 देवतामाह–
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 प्रधानद्वित्वादुत्तरविवक्षया सिद्धानुवादोऽयम् ।
 अग्निरेव देवता पूर्वस्य होमस्य येयमाग्नेयेनेति विहिता ।
 उत्तरस्यान्या विधीयत इति ॥६॥
@@ -4750,10 +4136,8 @@ __________________
 एवमपि "स्थालीपाकाज्जुहोत्यग्नये स्वाहेत्येव वक्तव्यं" स्विष्टकृति च स्विष्टकृते स्वाहेति ।
 इदं तु वचनं पार्वणातिदिष्टेषु यथोपदेशं देवता इत्यत्र मन्त्रप्रतिषेधार्थम् ।
 तेन "पौर्णमास्यां पौर्णमासी" (आप. गृ. ७-२८.) इत्येवमादिषु यत्र स्थालीपाकस्य देवतैव चोद्यते तत्र देवताशब्देनैव होमः, न तद्दैवत्येन मन्त्रेणेति सिद्धम् ॥५॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अग्निर्देवतेति विहिताग्निविशेषणार्थमयं परिभाषोक्तानुवादः ।
 कथं विशेष्यते? इति चेत्, सोऽग्निस्स्वाहाकारप्रदानश्चेद्देवता, स्वाहाकारयोग्यया चतुर्थ्या विभक्त्या युक्तश्चेदित्यर्थः ।
 ननु "अन्वारब्धायामग्नये जुहोति" इति वक्तव्ये किमर्थमधिकाक्षरं "अग्निर्देवता स्वाहाकारप्रदानः" इत्युपदिश्यते? उच्यते–शब्दो देवता, नार्थः ; अर्थोऽपि यागे चोदितचतुर्थ्यन्तस्ववाचकशब्देनैवोपकरोति, अर्थस्योद्देष्टुमशक्यत्वात् ; उपकारान्तरस्य च दुर्निरूपत्वादिति मीमांसकमतमिह नाभिमतम् ; अर्थ एव देवतेति स्वमतज्ञापनार्थम् ।
@@ -4765,214 +4149,156 @@ __________________
 केचित्– कल्पान्तरेषु "अमुष्मै स्वाहेति जुहुयात् ऋचा वा तद्दैवत्यया" इति विकल्पः चोदितः ।
 स माभूदस्माकम् ।
 पार्वणेषु तद्विकारेषु च "अमुष्मै स्वाहा" इत्येव जुहुयादित्येवमर्थमिति ॥५॥
-</details>
-
-अग्निर्देवता स्वाहाकारप्रदानः ।
 
 ## ०७ ०६ अपि वा
 
+**वि॰प्र॰ - ०७.०६**—
 अपि वा सकृदुपहत्य जुहुयात् ॥  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+6. [#2]  Or he may sacrifice after having picked out, once, a portion (of the sacrificial food with the Darvi spoon).
 
-6. [f2]  Or he may sacrifice after having picked out, once, a portion (of the sacrificial food with the Darvi spoon).
+- #2 :   As to the technical meaning of upahatya or upaghātam, comp. the note on Gobhila I, 8, 2; Gṛhya-saṃgraha I, 111.
 
-[f2]:  As to the technical meaning of upahatya or upaghātam, comp. the note on Gobhila I, 8, 2; Gṛhya-saṃgraha I, 111.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 यया दर्व्या होमस्तयैव **सकृदुपहत्य** जुहुयात् ।
 अत्र पक्षे उपस्तरणाभिघारणयोरप्यभाव इति सिद्धम् ।
 केचित् कुर्वन्ति ।
 जुहुयादिति वचनं स्विष्टकृत्यपि प्राप्यत्यर्थम् ॥६॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अथवा दर्व्या सकृत् स्थालीपाकाद्गृहीत्वा जुहुयात्, न तु पूर्ववच्चतुरवत्तं पञ्चावत्तं वा अपूर्वत्वाद्दर्विहोमानाम् ॥६॥
-</details>
-
-अपि वा सकृदुपहत्य जुहुयात् ।
 
 ## ०७ ०७ अग्निस्स्विष्टकृद् द्वितीयः
 
+**वि॰प्र॰ - ०७.०७**—
 अग्निस्स्विष्टकृद् द्वितीयः।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 7. Agni Sviṣṭakṛt is the second (deity).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **अग्निः स्विष्टकृद् द्वितीयो** भवति देवतात्वेन ।
 द्वितीयवचनं पूर्वेण तुल्यधर्मत्वज्ञापनार्थम् ।
 तेन "यथोपदेशं प्रधानाहुतीर्" इत्यादौ स्विष्टकृतोऽपि ग्रहणं भवति ।
 तथा "सकृदुपहत्य जुहुयात्" "स्वाहाकारप्रदान" इत्येतयोश्च प्रवृत्तिः ॥७॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 देवतेति शेषः ।
 स्थालीपाकशेषात् द्वितीयो होमः कर्तव्यः ।
 तस्मिन् अग्निस्स्विष्टकृद्देवतेत्यर्थः ।
 अर्थसिद्धेऽपि द्वितीये "द्वितीय" इति ग्रहणे प्रयोजनं "सदसस्पतिर्द्वितीयः" (आप. गृ. ८-२.) इत्यत्र वक्ष्यते ।
 केचित्– पूर्वहोमेन तुल्यधर्मत्वज्ञापनम् ।
 तथा च सति "यथोपदेशं प्रधानाहुतीः" इत्यत्र स्विष्टकृतमपि हुत्वा जयादीत्येवमादि भवेदिति ॥७॥
-</details>
-
-अग्निस्स्विष्टकृद् द्वितीयः।
 
 ## ०७ ०८ सकृदुपस्तरणावदाने
 
+**वि॰प्र॰ - ०७.०८**—
 सकृदुपस्तरणावदाने द्विरभिघारणम् +++(जमदग्नीनां तु द्विरवदानम् ।)+++ ॥ 
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 8. (At the Sviṣṭakṛt oblation) the 'spreading under' and taking an Avadāna are done once, the sprinkling over (of Ājya) twice.
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 अस्य त्ववदानविधिमाह–
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अत्रापि पौरोडाशिकस्विष्टकृतोऽवदानकल्पः प्रदर्शितो विज्ञेयः ।
 "तेन द्विः पञ्चावत्तिनः उत्तरमुत्तरं ज्यायांसम्, न हविः प्रत्यभिघारयति" (आप. श्रौ.२-२१-३,४,५.) इति विशेषाः इहापि द्रष्टव्याः ॥८॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 सकृदुपस्तरणमवदानं च द्विरभिघारणं च कार्यम् ।
 जमदग्नीनां तु द्विरवदानम् ।
 अवदानं दैवताज्ज्यायः ।
 नापि हविःप्रत्यभिघारणम् ; ऐष्टिकसौविष्टकृतावदानविधिप्रदर्शनार्थत्वात्, आचाराच्च ॥८॥
-</details>
-
-सकृदुपस्तरणावदाने द्विरभिघारणम्।
 
 ## ०७ ०९ मध्यात् पूर्वस्यावदानम्
 
+**वि॰प्र॰ - ०७.०९**—
 मध्यात् पूर्वस्यावदानम् ॥
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 9. The Avadāna for the first deity (is taken) out of the middle (of the Sthālīpāka);
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **पूर्वस्य** प्रधानहोमस्येत्यर्थः ।
 उपघातपक्षार्थं वचनम् ।
 चतुरवत्तपक्षे तु पौरोडाशिकत्वात् सिद्धम्, ननु तत्रापि "पूर्वार्धाद्वितीयं पश्चार्धात् तृतीयम्" इत्येतयोर्देशविशेषयोः प्रतिषेधार्थं स्यात् ।
 यद्येवं उत्तरार्धादुत्तरस्येति स्विष्टकृति नारब्धव्यं, विशेषाभावात् ।
 तस्मात् चतुरवत्तपक्षे पौरोडाशिक एव विधिः ।
 इदं तु वचनमुपघातपक्षार्थम् ॥९॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 हविषो मध्यात् पूर्वस्य दैवतस्यावदानं कार्यम् ।
 उपघातपक्षार्थ एवायमारम्भः ।
 चतुरवत्तपक्षे त्वैष्टिकविधिप्रदर्शनबलान् मध्यादङ्गुष्ठपर्वमात्रावदानम् ।
 "तिरश्चीनमवद्यति पूर्वार्धाद् द्वितीयमनूचीनं चतुरवत्तिनः, पश्चार्धात्तृतीयं पञ्चावत्तिनः" (आप. श्रौ. २-१८-९.) इत्यवदानस्थानसिद्धेः । एतेनोपघातपक्षे चतुरवत्तधर्म उपस्तरणादिर्न प्रवर्तते इति दर्शयति ॥९॥
-</details>
-
-मध्यात् पूर्वस्यावदानम्।
 
 ## ०७ १० मध्ये होमः
 
+**वि॰प्र॰ - ०७.१०**—
 मध्ये होमः ॥
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 10. It is offered over the centre (of the fire).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 आघारसम्भेदो **मध्यम् ।**
 अत्रापि पौरोडाशिक एव होमदेशो दर्शितो विज्ञेयः ।
 तेनाहुतीनामनेकत्वे "पूर्वां पूर्वां संहिताम्" (आप. श्रौ.२-१९-९.) इत्येवमादयो विशेषा इहापि भवन्ति ॥१०॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **होमः** प्रक्षेपः ।
 दैवतस्य अग्नेर् **मध्ये** आघारसम्भेदे ।
 प्रधानाहुतिबहुत्वे "पूर्वां पूर्वां संहिताम्" (आप. श्रौ.२-१९-९.) इति च भवति ।
 अयं तूभयपक्षार्थः ॥१०॥
-</details>
-
-मध्ये होमः।
 
 ## ०७ ११ उत्तरार्धादुत्तरस्य
 
+**वि॰प्र॰ - ०७.११**—
 उत्तरार्धादुत्तरस्य ॥ 
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 11. (The Avadāna) for the second (deity is taken) from the northern part (of the Sthālīpāka);
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अयमप्युपघातपक्षार्थ आरम्भः ॥११॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 उत्तरार्धाद्धविष उत्तरस्य स्विष्टकृत अवदानं कार्यम् ।
 अयमपि पूर्ववदुपघातपक्षार्थ एव ॥११॥
-</details>
-
-उत्तरार्धादुत्तरस्य।
 
 ## ०७ १२ उत्तरार्धपूर्वार्धे होमः
 
+**वि॰प्र॰ - ०७.१२**—
 उत्तरार्धपूर्वार्धे होमः ॥
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 12. It is offered over the easterly part of the northerly part (of the fire).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अत्रापि पौरोडाशिकस्य स्विष्टकृतो धर्मो विज्ञेयः ।
 तेना"संसक्तामितराभिर्" (आप. श्रौ. २-२१-६.) इति विशेष इहापि भवति ।
 होमग्रहणे आश्रिमाणे उत्तरार्धपूर्वार्ध इत्यस्य लेपयोः प्रस्तरवदित्त्युत्तरेणापि सम्बन्धस्सम्भाव्येत ॥१२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 तस्य स्विष्टकृतो **होमो**ऽग्नेर् **उत्तरार्धपूर्वार्धे** ।
 अस्यापि प्रदर्शनार्थत्वात् "असंसक्तामितराभिराहुतिभिः" (आप. श्रौ. २-२१-६.) इत्यपि भवति ॥१२॥
-</details>
-
-उत्तरार्धपूर्वार्धे होमः।
 
 ## ०७ १३ लेपयोः प्रस्तरवत्
 
+**वि॰प्र॰ - ०७.१३**—
 लेपयोः प्रस्तरवत्तूष्णीं बर्हिरङ्क्त्वा ऽऽग्नौ प्रहरति ॥
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+13. [#3]  Having silently anointed (a part of) the Barhis (by dipping it) into the remains both (of the Sthālīpāka and the Ājya) in the way prescribed (in the Śrauta ritual) for the (part of the Barhis called) Prastara, he throws (that part of the Barhis) into the fire.
 
-13. [f3]  Having silently anointed (a part of) the Barhis (by dipping it) into the remains both (of the Sthālīpāka and the Ājya) in the way prescribed (in the Śrauta ritual) for the (part of the Barhis called) Prastara, he throws (that part of the Barhis) into the fire.
+- #3 :   Comp. Śrauta-sūtra III, 5, 9 seqq. - On the prastara, see Hillebrandt, Neu- and Vollmondsopfer, 64. 142. 146.
 
-[f3]:  Comp. Śrauta-sūtra III, 5, 9 seqq. - On the prastara, see Hillebrandt, Neu- and Vollmondsopfer, 64. 142. 146.
-</details>
-
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 होमोपस्तरणाद्यर्थदर्वीद्वयलेपयोः पात्रप्रयोगार्थं संस्तीर्णस्य च वर्हिषः प्रतिपत्तिमाह—
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 यस्मिन् बर्हिषि प्रतिष्ठितं हविराज्यं च तस्मात् किञ्चिदुपादाय तद्बर्हिरन्नस्य चाज्यस्य च यौ लेपौ तयोः प्रस्तरवत् तूष्णीमङ्क्त्वा
 प्रस्तरवदेव तूष्णीमग्नौ प्रहरति ।
 अत एव प्रतिपत्तिविधानादपरेणाग्निं बर्हिषः स्तरणं भवति ।
@@ -4985,10 +4311,8 @@ __________________
 उपघातपक्षे तूपस्तरणाभिघारणार्थाया दर्व्या अभावादाज्यस्थाल्यां मध्यस्य मूलस्य चरुस्थाल्याम् ।
 अक्तस्य तृणमपादायेत्येतदपि भवति ।
 तथा यया होमस्तस्यां प्रतिष्ठापनं च आग्नीध्रकर्म च स्वयमेव करोति ॥१३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **लेपयोः** दर्वीद्वयलग्नयोः पात्रासादनार्थं संस्तीर्णं **बर्हिः** प्रस्तरवत्तूष्णीमङ्क्त्वा तद्वदेवाग्नौ प्रहरति ।
 इदमपि प्रदर्शनार्थम् ।
 तेनाञ्जनादिसंस्रावान्तं श्रौतवत्तूष्णीं करोति ।
@@ -5001,28 +4325,21 @@ __________________
 इह तु पक्षे लेपयोरिति द्विवचनमाज्यौषधलेपाभिप्रायम्, न तु पूर्ववदाघारद्वित्वाभिप्रायम् ॥
 केचित्— कल्पान्तरादपरेणाग्निं यस्मिन् बर्हिषि हविराज्यं च प्रतिष्ठितं तस्माद्वा, परिस्तरणाद्वा किञ्चिदुपादायाञ्जनमिति ।
 तन्न;  कल्पान्तरोक्तबर्हिःप्रतिष्ठापनोपसंहारस्य पाक्षिकत्वेन नित्यत्ववदञ्जनानुपपत्तेः॥१३॥
-</details>
-
-लेपयोः प्रस्तरवत् तूष्णीं बर्हिरङ्क्त्वाग्नौ प्रहरति ।
 
 ## ०७ १४ सिद्धमुत्तरम् परिषेचनम्
 
+**वि॰प्र॰ - ०७.१४**—
 सिद्धमुत्तरं परिषेचनम्  +++(= अनेनोपहोमा भवन्तीति केचिन्, नेत्यन्ये)+++॥  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+14. [#4]  (The rule regarding) the second sprinkling (of water round the fire) is valid (here).
 
-14. [f4]  (The rule regarding) the second sprinkling (of water round the fire) is valid (here).
+- #4 :   See above, I, 2, 8. The upahomas prescribed above, I, 2, 7, are not performed here, but the second paṛṣecana is.
 
-[f4]:  See above, I, 2, 8. The upahomas prescribed above, I, 2, 7, are not performed here, but the second paṛṣecana is.
-</details>
-
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 अत्र वचनाभावात् जयादिनिवृत्तौ सत्यां तद्बद्धक्रममपि परिषेचनं न निवर्तते, अग्नयङ्गत्वादित्याह—
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **उत्तरं** तन्त्रं जयादि यथासिद्धमत्रापि कर्तव्यमित्यर्थः ।
 कथं च सिद्धम्? उपजुहोतीतिवचनात् ।
 प्रधानहोमानन्तरं तेनोपहोमानामुपरिष्टाद्वर्हिषोऽनुप्रहरणं भवति ।
@@ -5034,10 +4351,8 @@ __________________
 तेनेह स्थालीपाके प्रधानहोमानन्तरं तन्त्रशेषस्य प्राप्तस्य परिषेचनमेव सिद्धमन्यदसिद्धमिति ।
 तेनोपहोमानामिह लोपश्चोद्यत इति ।
 तेषाम् "उत्तरम्" इति व्यर्थम् ॥१४॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 स्पष्टेमेतत् ।
 ततः प्रणीताविमोकोऽपि ।
 केचित्– सिद्धमुत्तरमिति पदद्वयमेकं वाक्यम् ।
@@ -5051,79 +4366,60 @@ __________________
 तथा "परिषेचनम्" इत्यस्यापि सिद्धमुत्तरमित्येतदन्वयनिराकाङ्क्षत्वात् कृत्वेत्यध्याहारो निर्बीजः ।
 आनन्तर्यं तु पाठप्राप्तं न विधेयमेव ।
 तस्माद्वरं यथोक्तशङ्कानिवृत्यर्थमेवेदं सूत्रमिति ॥१४॥
-</details>
-
-सिद्धमुत्तरं परिषेचनम् ।
 
 ## ०७ १५ तेन सर्पिष्मता
 
+**वि॰प्र॰ - ०७.१५**—
 तेन सर्पिष्मता ब्राह्मणं भोजयेत् ॥ 
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 15. He gives (the remains of) that (sacrificial food) with butter to a Brāhmaṇa to eat -
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **सर्पिष्मतेति** वचनमतिशयार्थमभिघारणेन प्रागपि सर्पिष्मत्वात् ।
 लौकिकेन सर्पिषा प्रभूतेनोपसिच्येत्यर्थः ।
 यो दक्षिणत आस्ते स इह ब्राह्मणः तं भोजयेत् वधूर्वरो वा ॥१५॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **तेन** हविश्शेषेण ।
 **सर्पिष्मता** प्रभूतलौकिकाज्योपसिक्तेन ।
 **ब्राह्मणं** दक्षिणतो दर्भेषु निषादितं **भोजयेत्** तस्येह प्रकृतत्वात् ।
 इह तु सर्पिष्मतेति मतुबतिशयार्थः ।
 भोजयेदिति बलाच्च होमब्राह्मणभोजनायालं चरुः कार्यः ॥१५॥
-</details>
-
-तेन सर्पिष्मता ब्राह्मणं भोजयेत्।
 
 ## ०७ १६ योऽस्यापचितस्तस्मा ऋषभम्
 
+**वि॰प्र॰ - ०७.१६**—
 योऽस्यापचितस् तस्मा ऋषभं ददाति +++(वराय याजकेन न दक्षिणा वध्वा देयेति भावेन, तत्प्रतिनिधिः)+++॥
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+16. [#5]  Whom he reveres. To that (Brāhmaṇa) he makes the present of a bull.
 
-16. [f5]  Whom he reveres. To that (Brāhmaṇa) he makes the present of a bull.
+- #5 :   I have altered in my translation the division of the two sentences. Comp. Hiraṇyakeśin I, 7, 23, 5-6, and the note there.
 
-[f5]:  I have altered in my translation the division of the two sentences. Comp. Hiraṇyakeśin I, 7, 23, 5-6, and the note there.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **अस्य** वरस्य **योऽपचितः** पूज्यः आचार्यः, **तस्मै ऋषभं** स्थालीपाकस्य दक्षिणां **ददति** वधूः ।
 स्वकुलादानीयर्त्विजे वराय दातव्या सती दक्षिणा जायापत्योः अन्योन्यदानप्रतिग्रहाभावात् तदाचार्याय चोद्यते ।
 तेनासौ परिक्रीतो भवति ।
 दृश्यते चायं न्यायो धर्मशास्त्रे– "न पिता याजयेत् पुत्रं न पुत्रः पितृयाजनम्" इत्याद्युक्त्वा ऽऽचार्याय दक्षिणां दद्युरिति ॥१६॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अत्रोच्यते– एवं तर्ह्यध्याहारेण वा विपरिणामेन वा व्याख्यायते ।
 योऽस्यात्मनोऽपचितः पूज्यः तस्मा ऋषभं ददाति ।
 यद्वा योऽस्य स्थालीपाकयागस्य कर्तुरपचितस्तस्मा एतद्यागकर्ता ऋषभं ददाति, न तु स्थालीपाकयागान्तराणां कर्ता; तेषामपूर्वत्वात् ।
 अथवा– अस्येति षष्ठ्या अयमिति विपरिणामः ।
 योऽयं लोके विद्याभिजनादिसम्पत्त्या अपचितः तस्मा अयमेतत्स्थालीपाककर्ता ऋषभं ददाति ।
 सर्वथा त्वेतद्विकृतिष्वपि स्थालीपाकान्तरेषु ऋषभदानं नास्त्येव ॥१६॥
-</details>
-
-योऽस्यापचितस्तस्मा ऋषभं ददाति।
 
 ## ०७ १७ एवमत ऊर्ध्वम्
 
+**वि॰प्र॰ - ०७.१७**—
 एवम् अत ऊर्ध्वं दक्षिणावर्जम् उपोषिताभ्यां पर्वसु कार्यः ॥  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 17. In the same way, with the exception of the sacrificial gift, they should sacrifice a Sthālīpāka from then onwards, on the days of the new and full moon, after having fasted.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **अतः** स्थालीपाकाद् **ऊर्ध्वं** दक्षिणां वर्जयित्वा **उपोषिताभ्यां** "पर्वसु चोभयोरुपवास, (आप.ध.२-१-४.) इत्यनेन प्रकारेण कृतोपवासाभ्यां गृहमेधिभ्यां **पर्वसु** पौर्णमासीषु चामावास्यासु च एवमेवाग्नेयस्थालीपाककल्पेन स्थालीपाकः कार्यः ।
 कल्पातिदेशोऽयम्–पर्वसु स्थालीपाकः कार्यः, तस्य च "आग्नेयेन स्थालीपाकेन याजयति" इत्येवमादिः तस्मा ऋषभं ददाति "इत्येवमन्तः कल्प इत्यर्थः ।
 'अत्रोपोषिताभ्याम्' इति द्विवचननिर्देशादुभावप्यधिकारिणौ तत्र तु पत्न्येव ।
@@ -5157,10 +4453,8 @@ __________________
 इध्माबर्हिषोश्च सन्नहनम्" (आश्व. गृ. १-१०-१,२,३.)
 इति ।
 उभाभ्यां पर्वसु कार्य इत्युच्यमाने पर्वस्वेव स्थालीपाकस्स्यात्, उपवासश्च, निर्देशतुल्यत्वात् ॥१७॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **अतः** स्थालीपाकाद्** ऊर्ध्वं उपोषिताभ्यां** "पर्वसु चोभयोरुपवासः" (आप. ध. २-१-४.) इत्यादिविधिना कृतोपवासाभ्यां जायापतिभ्यां **पर्वसु** पौर्णमासीष्वमावास्यासु च द्वितीयासु **दक्षिणावर्जं** ऋषभदानवर्जं **एवम्** एवंप्रकार एतत्स्थालीपाकसदृशो होमः कर्तव्य इति विधिः ।
 धर्मशास्त्रे तु "श्वोभूते स्थालीपाकः" (आप. ध.२-१-१०.) इत्युपवासादिधर्मसम्बन्धार्थोऽनुवादः ।
 सादृश्यं चात्र द्रव्यदेवतादिसमस्तधर्मनिबन्धनम् ।
@@ -5184,28 +4478,21 @@ __________________
 तस्मात् स्थालीपाकानन्तरं पौर्णमासी चेत् पूर्वमागच्छेत्, तदा विवाहमध्येऽपि पर्वारम्भः ।
 मासिश्राद्धस्य त्वारम्भश्चतुर्थीहोमान्ते अपरपक्षे; शिष्टाचारात्, बोधायनवचनात्, कर्ममध्ये कर्मान्तरारम्भस्यायुक्तत्वाच्च ।
 तथा वैश्वदेवस्यापि, "तेषां मन्त्राणामुपयोगे द्वादशाहमधश्शय्या" (आप. ध.२-३-१३.) इत्यादिव्रतं सपत्नीकश्चरित्वा प्रशस्तेऽहन्यारम्भः ॥१७॥
-</details>
-
-एवमत ऊर्ध्वं दक्षिणावर्जमुपोषिताभ्यां पर्वसु कार्यः ।
 
 ## ०७ १८ पूर्णपात्रस्तु दक्षिणेत्येके
 
+**वि॰प्र॰ - ०७.१८**—
 पूर्णपात्रस् तु +++(=१००/ १२८ मुष्टिमात्रम् अन्नम् पात्रे)+++ दक्षिणेत्येके ॥
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 18. Some say that a vessel full (of grain) is the sacrificial gift.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 पात्रशब्द उभयलिङ्गः ।
 धान्यमुष्टिशतस्य पूर्णं पात्रं **पूर्णपात्रम्** इत्याहुः ।
 दक्षिणा चेयं ब्रह्मणे देया ॥१८॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 धान्यादेः पूर्ण यत्किंचित् पात्रं **पूर्णपात्रम्** ।
 यद्वा–
 "अष्टमुष्टि भवेत् किञ्चित् किञ्चिच्चत्वारि पुष्कलम् ।
@@ -5213,23 +4500,18 @@ __________________
 इति वचनात् धान्यमुष्टीनां अष्टाविंशत्यधिकं शतं पूर्णपात्रम् ।
 पात्रशब्दश्चोभयलिङ्गः ।
 तुशब्दात् पर्वस्वयं विकल्पो, न वृषभदाने ॥१८॥
-</details>
-
-पूर्णपात्रस्तु दक्षिणेत्येके।
 
 ## ०७ १९ सायम् प्रातरत
 
+**वि॰प्र॰ - ०७.१९**—
 सायं प्रातरत ऊर्ध्वं हस्तेनैते आहुती तण्डुलैर्यवैर्वा जुहुयात् ॥  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+19. [#6]  From then onwards he should offer morning and evening with his hand these two oblations (to Agni and to Agni Sviṣṭakṛt) of (rice) grains or of barley.
 
-19. [f6]  From then onwards he should offer morning and evening with his hand these two oblations (to Agni and to Agni Sviṣṭakṛt) of (rice) grains or of barley.
+- #6 :   The two regular daily oblations corresponding to the Agnihotra of the Śrauta ritual.
 
-[f6]:  The two regular daily oblations corresponding to the Agnihotra of the Śrauta ritual.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अस्मात् स्थालीपाकादूर्ध्वं सायञ्च प्रातश्च एते आहुती व्रीहितण्डुलैर्यवैर्वा जुहुयात् ।
 अत ऊर्ध्वमित्यस्य पार्वणवदेव प्रयोजनम् ।
 तेन तस्यामेव रात्रावारम्भः ।
@@ -5242,10 +4524,8 @@ __________________
 तन्त्रस्य चानुपदेशादपूर्वत्वम् ।
 परिस्तरणं तु भवत्येव ।
 परिषेचनं त्विहैव विधीयते ॥१९॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 सायं प्रातरित्यग्निहोत्रकालानां चतुर्णामुपलक्षणम् ; अग्निहोत्रानुकारित्वादौपासनहोमस्य ।
 **अत ऊर्ध्वं** स्थालीपाकान्ताद्विवाहादूर्ध्वम्; विवाहस्यैवात्र परमप्रकृतत्वात्, न त्वनन्तरप्रकृतत्वात्पर्वण ऊर्ध्वम्, यतो न प्रासङ्गिकप्रकृतपरामर्शस्स्वरसस्सर्वनाम्नाम् ।
 स्थालीपाकान्तादिति च स्थालीपाकं विधाय, "अत ऊर्ध्वम्" इति वचनात् ।
@@ -5258,77 +4538,56 @@ __________________
 वेश्वदेवेऽपीत्थमेव व्याख्यानम् ।
 "एते" इति विशेषणादत्रापि द्वितीयाहुतिः स्विष्टकृत्स्थानीत्या अङ्गमित्यर्थः । तेनैतां विस्मृत्य कर्मसमाप्तौ नैषा पुनर्होतव्या ।
 किन्तु सर्वप्रायाश्चित्तमेव ॥१९॥
-</details>
-
-सायं प्रातरत ऊर्ध्वं हस्तेनैते आहुती तण्डुलैर्यवैर्वा जुहुयात्।
 
 ## ०७ २० स्थालीपाकवद्दैवतम् देवतैव
 
+**वि॰प्र॰ - ०७.२०**—
 स्थालीपाकवद्दैवतम् ॥  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 20. The deities are the same as at the Sthālīpāka (just described).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 देवतैव दैवतम् ।
 अग्नये स्वाहेति पूर्वाहुतिः ।
 अग्नये स्विष्टकृते स्वाहेत्युत्तरा ॥२०॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अयं "एते आहुती" इति प्राप्तस्यानुवादः पूर्वाहुतेर्विकल्पं विधातुम् ; यथा–पात्नीवते "नानुवषट्करोति ।
 अपि वोपांश्वनुवषट्कुर्यात्" ( आप. श्रौ. १३-१४-९,१०.) इति ॥२०॥
-</details>
-
-स्थालीपाकवद्दैवतम्।
 
 ## ०७ २१ सौरी पूर्वाहुतिः
 
+**वि॰प्र॰ - ०७.२१**—
 सौरी पूर्वाहुतिः प्रातरित्येके ॥ 
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 21. Some say that the first oblation in the morning is sacred to Sūrya.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **सौरी** सूर्यदेवत्या ।
 सूर्याय स्वाहेति वा पूर्वाहुतिर्भवति ।
 अन्यत् समानम् ।
 तत्र यथाकामी प्रक्रमेत ।
 प्रक्रमात्तु नियम्यते ॥२१॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **सौरी** सूर्यदेवत्या "सूर्याय स्वाहा" इति पूर्वाहुतिः प्रातर्होमे इत्येके ॥२१॥
-</details>
-
-सौरी पूर्वाहुतिः प्रातरित्येके।
 
 ## ०७ २२ उभयतः परिषेचनम्
 
+**वि॰प्र॰ - ०७.२२**—
 उभयतः परिषेचनं यथा पुरस्तात् ॥
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+22. [#7]  Before and after (those oblations) the sprinkling (of water) round (the fire is performed) as stated above.
 
-22. [f7]  Before and after (those oblations) the sprinkling (of water) round (the fire is performed) as stated above.
+- #7 :   See I, 2, 3. 8.
 
-[f7]:  See I, 2, 3. 8.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अस्य होमस्य परिषेचनं **उभयतः** पुरस्तादुपरिष्टाच्च कर्तव्यम्, यथा पुरस्ताच्चोदितम्— अग्निं परिषिञ्चति पूर्ववत् परिषेचमिति ॥२२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **उभयतः** एतयोराहुत्योः पुरस्तादुपरिष्टाच्च **परिषेचनं यथा पुरस्ताद्** विहितं "अग्निं परिषिञ्चति" (आप.गृ. २-३.)
 "पूर्ववत्परिषेचनमन्वमंस्थाः" (आप.गृ. २-८.) इति ।
 पाकयज्ञेषु सप्तसु न विद्युद्वृष्टी ।
@@ -5336,23 +4595,18 @@ __________________
 अथो आहुः ।
 "सर्वेषु यज्ञक्रतुष्विति" (तै. ब्रा. ३-१०-९.) इत्यत्र "तदिदं सर्वयज्ञेषूपस्पर्शनं भवति" (आप. श्रौ. ४-१-७.) इत्यत्र च सर्वशब्देन प्रकृतपरामर्शिना प्रकृतश्रौतसर्वयज्ञानामेव परामर्शात् ।
 अस्मादेव हेतोः "द्विर्जुहोति" (आप. गृ. २-११.) इत्यादिना परिसङ्ख्याय कृत्स्नविधानाच्चाग्निहोत्रिकविधावपि नैव विद्युद्वृष्टी ॥२२॥
-</details>
-
-उभयतः परिषेचनं यथा पुरस्तात्।
 
 ## ०७ २३ पार्वणेनातो ऽन्यानि
 
+**वि॰प्र॰ - ०७.२३**—
 पार्वणेनातो ऽन्यानि +++(पक्व-हविर्-युक्तानि स्थालीपाक-पश्वादीनि)+++ कर्माणि व्याख्यातान्य्  - आचाराद् +++(→शास्त्रान्तराद् अपि)+++ यानि गृह्यन्ते २३
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+23. [#8]  By the sacrifice of the new and full moon the other ceremonies have been explained (the knowledge of) which is derived from practice.
 
-23. [f8]  By the sacrifice of the new and full moon the other ceremonies have been explained (the knowledge of) which is derived from practice.
+- #8 :   See I, 1, 1.
 
-[f8]:  See I, 1, 1.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 पर्वसु भवः पार्वणः । तेन **पार्वणेन** स्थालीपाकेनातो ऽस्मात् पार्वणाद् **अन्यानि कर्माणि व्याख्यातानि यान्य् आचाराद् गृह्यन्ते** = ज्ञायन्ते तानि सर्वाणि । अयमपि कल्पातिदेशः ।
 
 योऽयं पार्वणस्य कल्पः "एवम् अत ऊर्ध्वम्" इत्यादिः "पूर्णपात्रस् तु दक्षिणेत्य् एक" इत्येवम् अन्तः - स एव सर्वेषां पाकयज्ञानां कल्प इत्यर्थः । तत्रोपवासः पार्वणाद् अन्यत्र न भवति । पर्वसंयोगेन प्रकरणान्तरे विधानात् उपोषिताभ्याम् इत्य् अस्य चाविधायकत्वात् ।
@@ -5369,10 +4623,8 @@ __________________
 तेनानारब्ध-पार्वणस्यापि कालागमे सर्पबल्यादौ प्रवृत्तिर् भवति ।
 
 "आचाराद् यानि गृह्यन्त" इति वचनात् अस्मिन् शास्त्रे ऽनुपदिष्टानाम् अपि शास्त्रान्तर-दृष्टानां पक्व-गुणकानाम् अयम् उपदेशो भवति । यथा– काम्यानां स्थाने काम्याश् चरवः "षडाहुतिश् चरुर्" इत्य् एवमादीनाम् ॥२३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **पार्वणेन** वैवाहिकेन स्थाली-पाकेन ।
 **अतोऽन्यानि** अस्माद् अन्यानि सर्प-बल्यादीनि **यान्य् आचाराद् गृह्यन्ते** तानि **कर्माणि व्याख्यातानि** तेष्व् एतद्-धर्मातिदेश इत्यर्थः ॥
 
@@ -5441,42 +4693,30 @@ __________________
 अविकृतमातिथ्यमाग्रयणं चेत्येतावन्मात्रसूत्रादेव स्वाभिमतसिद्धेः ।
 अतस्तानि तन्त्रसूत्राणि यथोक्तप्रयोजनार्थानि ।
 आग्रयणमपि तन्त्रवदेव ॥२३॥
-</details>
-
-पार्वणेनातो ऽन्यानि कर्माणि व्याख्यातान्य् - आचाराद् यानि गृह्यन्ते।
 
 ## ०७ २४ यथोपदेशन् देवताः
 
+**वि॰प्र॰ - ०७.२४**—
 यथोपदेशं देवताः २४
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 24. The deities (of those rites) are as stated (with regard to each particular case),
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 +++(सम्पादकटिप्पानी - इदं सूत्रम् अग्रिमे व्याख्यातम्।)+++
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 +++(सम्पादकटिप्पानी - इदं सूत्रम् अग्रिमे व्याख्यातम्।)+++
-</details>
-
-यथोपदेशं देवताः।
 
 ## ०७ २५ अग्निं स्विष्टकृतम्
 
+**वि॰प्र॰ - ०७.२५**—
 अग्निं स्विष्टकृतं चान्तरेण २५
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 having their place between Agni (Sūtra 5) and Sviṣṭakṛt (Sūtra 7).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 पार्वणेनातोन्यानीत्ययं कल्पातिदेशः इत्युक्तम् ।
 तेन पार्वणे ये देवते यश्च स्थालीपाकः तेषां सर्वेषु कर्मसु प्रवृत्तिः ।
 तत्र तत्रोपदिष्टाभिस्तु देवताभिः पार्वणदेवतयोः बाधे प्राप्ते तन्निवृत्त्यर्थं वचनं तत्र चोदितानां देवतानां देशविधानार्थञ्च योऽयमग्निः पार्वणो यश्च स्विष्टकृत्, तावन्तरेण तयोर्मध्ये ता देवता यष्टव्या इति ।
@@ -5500,10 +4740,8 @@ having their place between Agni (Sūtra 5) and Sviṣṭakṛt (Sūtra 7).
 अन्तरेण इत्यनेन तु तस्यैव स्विष्टकृतो देशो नियम्यते –प्रधानाहुतीश्चोपहोमांश्चान्तरेणाग्निं स्विष्टकृतं यजतीति ।
 तेन यत्राप्युत्तरा आहुतीर्हुत्वा जयादि प्रतिपद्यते, "आज्याहुतीरुत्तराः जयादि प्रतिपद्यत" इति च क्रमपरं वचनं तत्रापि नित्यमग्निस्विष्टकृदस्मिन्नन्तराले यष्टव्यो भवतीति ।
 प्रकरणाच्च प्रधानाहुतीरुपहोमाश्चान्तरेणेत्यर्थोऽपि लभ्यते ॥२५॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अत्रास्वपदो विग्रहः, अव्ययीभावसमासत्वात् ।
 अध्याहारश्च, साकाङ्क्षत्वात् ।
 यथोपदेशं सर्पबल्यादिषु याश्च यावत्यश्च येन येन प्रकारेण मन्त्रविधानादिनोपद्ष्टाः देवतास्ता एव भवन्ति, न पार्वणदेवताः । न तेषु पार्वणं प्रधानं समुच्चेतव्यमित्यर्थः ।
@@ -5533,61 +4771,47 @@ having their place between Agni (Sūtra 5) and Sviṣṭakṛt (Sūtra 7).
 तथापि यदि स्विष्टकृतः प्रधानतुल्यधर्मकत्वं, तदा तल्लोपेऽपि प्रधानलोपप्रायश्चित्तमेवापद्यते ।
 तथा "अन्तरेण" इत्यस्य यथोक्तश्रुतसम्बन्ध्यन्वयसम्भवे अप्रकृतगम्यमानान्वयो न युक्तः ।
 व्यर्थं चैतत्; स्वमते स्विष्टकृतस्समुच्चयविधानादेव त्रिदोषायाः परिसङ्ख्याया अपि निरस्तत्वात्, तस्य सर्वत्र नित्यत्वेनालोपसिद्धेः ॥२५॥
-</details>
-
-अग्निं स्विष्टकृतं चान्तरेण ।
 
 ## ०७ २६ अविकृतमातिथ्यम् 
 
+**वि॰प्र॰ - ०७.२६**—
 अविकृतम् आतिथ्यम्  +++(= गवालम्भे न स्थालीपाकतन्त्रम्)+++२६
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+25. [#9]  The sacrifice (of a cow) on the arrival of a guest (should be performed as stated below) without alterations.
 
-25. [f9]  The sacrifice (of a cow) on the arrival of a guest (should be performed as stated below) without alterations.
+- #9 :   See below, V, 13, 16.
 
-[f9]:  See below, V, 13, 16.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 या गौरतिथय आलभ्यते "गौरिति गां प्राहेति" तदातिथ्यं नाम कर्म **तदविकृतम्** अपूर्वं पार्वणधर्मास्तद्वपाहोमे न कर्तव्या इत्यर्थः ।
 इदमेव ज्ञापकं न स्थालीपाकेष्वेव सोऽतिदेशः ।
 किं तर्हि ? सर्वेषु पक्वगुणेषु पशुष्वपीति ।
 तेनाष्टकायां काम्यपशुषु च शास्त्रान्तरदृष्टेषु पार्वणधर्मसिद्धिः ॥२८॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अतिथिर्यस्य कर्मणो निमित्तं त**दातिथ्यम्**, गवालम्भ इत्यर्थः ।
 त**दविकृतं** यथोपदिष्टमेव स्यात् ।
 नात्र "अग्निमिद्ध्वा" (आप. गृ. १-१२.) इत्यादि सामान्यमपि तन्त्रम्, पार्वणं तु दूरे; "कृत्स्नविधानात् यजतेरपूर्वत्वम्" (जै. सू. ८-१-५.) इति न्यायात् ।
 "कृत्स्नविधानं च तस्यै वपां श्रपयित्वोपस्तीर्णाभिघारितां मध्यमेन्तमेन वा पलाशपर्णेनोत्तरया जुहोति" (आप. गृ. २२-४.) इति ।
 एतच्च प्रदर्शनार्थम् ।
 तेन वपाहोमानन्तरं किंशुकहोमसर्षपहोमफलीकरणहोमादयोऽप्यपूर्वा एव; कृत्स्नविधानस्य तुल्यत्वात् ।
-</details>
-
-अविकृतमातिथ्यम् ।
 
 ## ०७ २७ वैश्वदेवे विश्वे
 
+**वि॰प्र॰ - ०७.२७**—
 वैश्वदेवे विश्वे देवाः २७  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+26. [#10]  (The deities) of the Vaiśvadeva ceremony are the Viśve devās,
 
-26. [f10]  (The deities) of the Vaiśvadeva ceremony are the Viśve devās,
+- #10 :   See Āpastamba Dharma-sūtra II, 2, 3, 1 (S.B.E., vol. ii, p. 103).
 
-[f10]:  See Āpastamba Dharma-sūtra II, 2, 3, 1 (S.B.E., vol. ii, p. 103).
-</details>
-
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 ननु– "नानग्नौ प्रधानम्" इति याज्ञिकवचनात् वैश्वदेवबलिहरणानि तावदङ्गानि ।
 अग्नौ होमेषु च आग्नेयसौविष्टकृतावन्तरेण ये होमास्त एव प्रधानाः ।
 तौ तु सर्पबल्यादिसामान्यादङ्गमित्याशङ्क्याह—
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 "आर्याः प्रयता वैश्वदेव" इति चोदिते वैश्वदेवाख्ये कर्मणि देवतोपदेशोऽयं निर्वापकाले सङ्कल्पार्थम् ।
 यास्तु तत्र देवताः षड्भिराद्यैः प्रतिमन्त्रं ( आप. ध.२-३-१६.) इत्येवमाद्याः ताः प्रदानकाले देवताः, तेन विश्वेभ्यो देवेभ्यः इति सङ्कल्प्य गृहस्थेन स्वगृहे पाकः कार्यः ।
 तथा पक्वादेवान्नात् होमा बलयश्च तस्यै तस्यै देवतायै ।
@@ -5605,10 +4829,8 @@ having their place between Agni (Sūtra 5) and Sviṣṭakṛt (Sūtra 7).
 अथ तर्हि देवतोपदेशः तत्रैव कस्मान्न कृतः ? इहोपदेशप्रयोजनमस्मिन् गृह्ये तदपि वैश्वदेवं कर्मोपदिष्टं यथा स्यादिति ।
 तेनास्मदीयानां स एव वैश्वदेवकल्पो नान्येषु धर्मशास्त्रेषु चोदितः ।
 यज्ञोपवीतिना प्रदक्षिणमित्यादि परिभाषाप्रवृत्तिश्च भवति ॥२७॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **वैश्वदेवम्** इति कर्मनामधेयम् ।
 प्रवृत्ति-निमित्तं च, विश्वे सर्वे देवा अत्रेज्यन्त इति ।
 इह च मन्त्रवर्णसिद्धानां देवतात्वस्याविधेयत्वात्,  
@@ -5656,8 +4878,7 @@ having their place between Agni (Sūtra 5) and Sviṣṭakṛt (Sūtra 7).
 इति प्रमित-भेदापह्नवो युक्तः,  
 यतो +++(कपर्दि??-)+++भाष्ये वैश्वदेवस्य, तेषां च प्रयोगः पृथग् एवोपपादितः ॥
 
-<details open=><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
-
+**विस्तारः**—
 अत्रानुवादः - 
 
 प्रकरणान्तरात् संज्ञा-भेदाच् च कर्म-भेदावगतेः = due to understanding in difference in the karma-s based on  chapter/context -difference, name-difference.
@@ -5666,12 +4887,11 @@ having their place between Agni (Sūtra 5) and Sviṣṭakṛt (Sūtra 7).
 इति प्रमित-भेदापह्नवो युक्तः = not proper to hide the evidenced difference (in the karmas) by saying that the procedures are unclarifiable.
 
 भाष्ये वैश्वदेवस्य, तेषां च प्रयोगः पृथग् एवोपपादितः = the procedures are described separately in the bhAShya (अधुना नोपलभ्यते कपर्दिभाष्यम्। कारिकास् तु काश्चन लभ्यन्ते।  )
-</details>
 
 अथ प्रयोगभाष्यम् ईषद्-भेदं लिख्यते–  
 "वैश्वदेवस्य कर्मोच्यते" प्रसङ्गात् पञ्च-महा-यज्ञानां च ।
 
-###### वैश्वदेवम्
+##### वैश्वदेवम्
 समावेशनजपान्ते विवाहे समाप्ते  
 वैश्व-देव--मन्त्राणाम् उपयोगे यद् व्रतं  
 "द्वादशाहमधश्शय्या" (आप.ध.२-३-१३.) इत्यादि  
@@ -5695,7 +4915,7 @@ having their place between Agni (Sūtra 5) and Sviṣṭakṛt (Sūtra 7).
 ऽग्रं ब्राह्मणाय दत्वा,  
 ब्राह्मणोक्तत्वाद् अपार्वण+++(ं??)+++ व्याख्यातं सन्निपातीतिकर्तव्यताकं देवयज्ञं कुर्वीत ।
 
-###### देवयज्ञः
+##### देवयज्ञः
 देवयज्ञेन यक्ष्य इत्यागूर्य,  
 "विद्युदसि ।"  
 औपासने पचने वा कल्पिताद् अन्नात्,  
@@ -5706,7 +4926,7 @@ having their place between Agni (Sūtra 5) and Sviṣṭakṛt (Sūtra 7).
 "वृष्टिरसि ।"  
 "वषट्कार-होमेषु विद्युद्-वृष्टी" इत्युपदेशः ।
 
-###### पितृयज्ञः
+##### पितृयज्ञः
 अथ प्राचीनावीती पितृयज्ञेन यक्ष्ये इत्युक्त्वा - विद्युद् असि ।  
 शुचौ भूमौ  
 कल्पिताद् ओदनात्  
@@ -5714,21 +4934,21 @@ having their place between Agni (Sūtra 5) and Sviṣṭakṛt (Sūtra 7).
 वृष्टिरसि ।  
 पित्र्यं बलिहरणविधिनेत्युपदेशः ।
 
-###### भूत-यज्ञः
+##### भूत-यज्ञः
 अथ बलिहरणस्य होमतुल्यत्वात् यज्ञोपवीती "भूतयज्ञेन यक्ष्य" इत्युक्त्वा,  
 विद्युत् ।  
 शुचौ भूमाव् एव हस्तेन "इदं भूतेभ्योऽस्तु" इति दद्यात् ।  
 वृष्टिः  
 - बलिहरण-विधिनेत्य् उपदेशः ।
 
-###### मनुष्य-यज्ञः
+##### मनुष्य-यज्ञः
 अथ दानस्य होमतुल्यत्वात् यज्ञोपवीती "मनुष्ययज्ञेन यक्ष्य" इत्युक्त्वा,  
 विद्युत ।  
 ब्राह्मणतर्पणं, सङ्कल्पितस्य वा दानम् ।  
 वृष्टिः -  
 दानमात्रम् इत्युपदेशः ।
 
-###### ब्रह्मयज्ञः
+##### ब्रह्मयज्ञः
 ब्रह्मयज्ञं तु पूर्वमेव कुर्वीत अग्निहोत्रमौपासनं वा हुत्वा; "उदित आदित्ये" (तै. आ.२-११.) इति वचनात् ।
 तस्य कर्मोच्यते– "ब्रह्मयज्ञेन यक्ष्यमाणः" (तै.आ.२-११.) इत्यादि ब्राह्मणोक्तदेशे यथाविध्याचमेत् ।
 अस्मिंस्त्वाचमने विशेषः "दक्षिणत उपवीय" इत्यारभ्य "सकृदुपस्पृश्य" (तै.आ. २-११.) इत्येवमन्ते विगुणे कृते "यदि यजुष्ट" इति "भुवस्वाहा" इति होमः प्रायश्चित्तम् ।
@@ -5751,7 +4971,7 @@ having their place between Agni (Sūtra 5) and Sviṣṭakṛt (Sūtra 7).
 
 एवं यावज्जीवं ब्रह्मयज्ञं कुर्वीत ।
 
-###### रौद्रम्
+##### रौद्रम्
 मनुष्ययज्ञान्ते "सर्वान् वैश्वदेवभागिनः कुर्वीत, (आप.ध.२-९-५.) इत्यादिविधानेन सर्वेषु पत्न्यन्तेषु भुक्त्वत्सु, पाकपरिवेषणपात्रेभ्यो लेपान् सङ्कृष्योत्तरतः शुचौ देशे रुद्राय सम्प्रदानभूताय निनयेत्, "रुद्राय स्वाहा" इति । नित्यवच्च निनयनम्; प्रतिपत्तिकर्मत्वात् ।
 
 "एवं वास्तु शिवं भवति" (आप.ध.२-४-२३.) इत्यर्थवादः ।
@@ -5766,88 +4986,66 @@ having their place between Agni (Sūtra 5) and Sviṣṭakṛt (Sūtra 7).
 "नक्तमेवोत्तमेन" (आप.२-४-८.) इत्य्-एव-कारस्य व्यवहितान्वयाद्  
 वैहायसमेव सायम् इति ॥
 
-</details>
-
-वैश्वदेवे विश्वे देवाः।
-
 ## ०७ २८ पौर्णमास्याम् पौर्णमासी
 
+**वि॰प्र॰ - ०७.२८**—
 पौर्णमास्यां पौर्णमासी यस्यां क्रियते २८
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+27. [#11]  Of ceremonies performed on full-moon days, the full-moon day on which they are performed.
 
-27. [f11]  Of ceremonies performed on full-moon days, the full-moon day on which they are performed.
+- #11 :   For instance, the Srāvaṇī paurṇamāsī is the deity of the ceremony described below, VII, 18, 5 seq.
 
-[f11]:  For instance, the Srāvaṇī paurṇamāsī is the deity of the ceremony described below, VII, 18, 5 seq.
-</details>
-
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 इदानीं प्रसङ्गात् सर्पबलेस्तदुत्सर्गस्य च देवतामुपदिशति–
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 "श्रावण्यां 'पौर्णमास्यामस्तमिते स्थालीपाक" इत्यादि पौर्णमास्यां यत् कर्म चोदितं तत्र पौर्णमासीदेवता ।
 का सा ? यस्यां तत् कर्म क्रियते श्रावण्यै पौर्णमास्यै स्वाहेति ।
 एवं स्थालीपाकाद्धोमः ।
 ततो यथोपदेशं किंशुकानि समिध आज्याहुतयश्च, ततः स्थालीपाकात् स्विष्टकृत् ।
 ततो जयादि ।
 "यस्यां क्रियत" इत्यनुच्यमाने पौर्णमास्यै स्वाहेत्येव होमः स्यात् ॥२८॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 यस्यां पौर्णमास्यां श्रावण्यां मार्गशीर्ष्यां च निमित्तभूतायां स्थालीपाकः क्रियते, तस्य सैव पौर्णमासी देवता ।
 अयमर्थः सर्पबलौ "श्रावण्यै पौर्मास्यै स्वाहा" इति स्थालीपाकस्य होमः ।
 उत्ससर्जने तु "मार्गशीर्ष्यै पौर्णमास्यै स्वाहा" इति ॥२८॥
 
 इति श्रीसुदर्शनाचार्यकृते गृह्यतात्पर्यदर्शने सप्तमः खण्डः ॥
-</details>
-
-पौर्णमास्यां पौर्णमासी यस्यां क्रियते।
 
 ## ०८ ०१ उपाकरणे समापने
 
+**वि॰प्र॰ - ०८.०१**—
 +++(स्थालीपाकतन्त्रेण होमे - )+++ उपाकरणे समापने च ऋषिर् यः प्रज्ञायते १  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+1. [#1]  At the opening and concluding ceremonies of the Vedic study, the Ṛṣi who is indicated (as the
 
-1. [f1]  At the opening and concluding ceremonies of the Vedic study, the Ṛṣi who is indicated (as the
-
-[f1]:  8, 1. Haradatta observes that at the kāṇḍopākaraṇa and kāṇḍasamāpana the Ṛṣi of that kāṇḍa, at the general adhyāyopākaraṇa and samāpana all kāṇḍarshis, should be worshipped.
+- #1 :   8, 1. Haradatta observes that at the kāṇḍopākaraṇa and kāṇḍasamāpana the Ṛṣi of that kāṇḍa, at the general adhyāyopākaraṇa and samāpana all kāṇḍarshis, should be worshipped.
 
 Ṛṣi of the Kāṇḍa which they study, is the deity to whom the ceremony belongs),
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 +++(सम्पादकटिप्पानी - इदं सूत्रम् अग्रिमे व्याख्यातम् ।)+++
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 +++(सम्पादकटिप्पानी - इदं सूत्रम् अग्रिमे व्याख्यातम् ।)+++
-</details>
-
-उपाकरणे समापने च ऋषिर्यः प्रज्ञायते।
 
 ## ०८ ०२ सदसस्पतिर्द्वितीयः
 
+**वि॰प्र॰ - ०८.०२**—
 +++(सदसस्पतिमद्भुतमिति मन्त्रेण)+++ सदसस्पतिर् द्वितीयः +++(स्विष्टकृतस् स्थान इति सुदर्शनसूरिः)+++ २
 
-स᳓दसस्प᳓तिम् अ᳓द्भुतं  
-प्रिय᳓म् इ᳓न्द्रस्य का᳓म्यम् ।  
-सनिं᳓ +++(=दानरूपम्)+++ मेधा᳓म् अयासिषम् ६
+स᳓द᳜स॒स्प᳓ति॒म् अ᳓द्भु᳜तं  
+प्रि॒य᳓म् इ᳓न्द्र᳜स्य॒ का᳓म्य᳜म् ।  
+स॒निं᳓ +++(=दानरूपम्)+++ मे॒धा᳓म् अ᳜यासिषम् ६
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 2. And in the second place Sadasaspati (cf. Mantrap. I, 9, 8).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
-###### उपाकर्मोत्सर्जनयोर् द्वैविध्यम्
+**हरदत्तः**—
+##### उपाकर्मोत्सर्जनयोर् द्वैविध्यम्
 द्विविधम् **उपाकरणम्** – काण्डोपकरणम् अध्यायोपाकरणञ् चेति ।  
 तथा समापनम् ।  
 तथा चान्यपरे वाक्ये दर्शनं "काण्डोपाकरणे चामातृकस्य काण्डसमापने चापितृकस्ये"ति (आप.ध. १-११-१-२.)।  
@@ -5859,7 +5057,7 @@ having their place between Agni (Sūtra 5) and Sviṣṭakṛt (Sūtra 7).
 तत्र सदसस्पतिर्द्वितीयः ।  
 काण्डऋषये हुत्वा सदसस्पतये होतव्यमित्यर्थः ।
 
-###### काण्डानि
+##### काण्डानि
 तत्र प्राजापत्यं सौम्यं आग्नेयं वैश्वदेवमिति **काण्डानि** ।  
 प्रजापतिः सोमो ऽग्निर् विश्वेदेवा इति **काण्डर्षयः** ।  
 **सारस्वतं** नाम सङ्कीर्णानि काण्डानि ।  
@@ -5884,11 +5082,11 @@ having their place between Agni (Sūtra 5) and Sviṣṭakṛt (Sūtra 7).
 तानीमानि **चत्वारि वेदव्रतानि** यानि प्रतिकाण्डम् **उपाकरणानि** ।  
 यानि समापनानि तानि **व्रतविसर्जनानि** ।  
 
-###### अध्यायोपाकरणसमापने
+##### अध्यायोपाकरणसमापने
 **अध्यायोपाकरणे** तु सर्वेषां काण्डर्षीणां होमः, ततस्सदसस्पतेः ।  
 जयादयश्च भवन्ति वा, न वा ।
 
-###### आर्षेय-पाठ-पक्षः
+##### आर्षेय-पाठ-पक्षः
 तत्र काण्डोपाकरण-समापनयोर् उदगयनादि-प्राप्तेर् उपनयनानन्तरं तदानीम् एव +++(→उपनयनात् समनन्तरम् एव)+++ प्राजापत्यं काण्डम् उपाकृत्य  
 श्रावण्यां पौर्णमास्याम् उपाकृत्य प्राजापत्यस्य काण्डस्याध्ययनम् ।  
 तैष्यामुत्सर्गः ।  
@@ -5904,18 +5102,18 @@ having their place between Agni (Sūtra 5) and Sviṣṭakṛt (Sūtra 7).
 एवमितरयोः ।  
 सर्वत्र उत्सर्जनाद् ऊर्ध्वं पूर्व-गृहीतस्यांशस्य धारणाध्ययनम् अङ्गाध्ययनञ् च होमः प्रथमःकल्पः ।
 
-###### सारस्वत-पाठ-पक्षः
+##### सारस्वत-पाठ-पक्षः
 अथ ये सारस्वतं पाठम् अधीयते तेषाम् उपनयनानन्तरं तदानीम् एव चत्वारि वेदव्रतानि क्रमेण कृत्वा कालेऽध्यायमुपाकृत्य यथापाठम् अध्ययनं तैष्याम् उत्सर्गः ।+++(5)+++  
 पूर्ववद्धारणाध्ययनम् अङ्गाध्ययनं च, पुनर् उपाकरणम् इत्यादि ।
 
-###### आर्षेय-पाठिष्व् आचारभेदाः
+##### आर्षेय-पाठिष्व् आचारभेदाः
 आद्यकल्पे तु केचिद् उत्सर्जनं न कुर्वते ।  
 ओपाकरणाद् अधीत्य पुनर् उपाकुर्वते ।  
 अन्ये तूत्सृज्य पुनरधीयते ।
 वेदव्रतानि च यदा कदाचित् कुर्वते ।  
 तेषां मूलं मृग्यम् ।
 
-###### शुक्रियाणाम् 
+##### शुक्रियाणाम् 
 सर्वेष्व् अपि पक्षेषु शुक्रियाणां पृथग् उपाकरणम् उत्सर्जनञ् च ।  
 
 तत्र प्रयोगः— 
@@ -5923,33 +5121,31 @@ having their place between Agni (Sūtra 5) and Sviṣṭakṛt (Sūtra 7).
 पर्वण्य् उदयगयन इत्यारभ्याज्यभागान्ते सोमाय काण्डर्षये स्वाहेति, सदसस्पतिम् इति च हुत्वा  
 जयादि-परिषेचनान्ते मदन्तीर् उपस्पृश्येत्य् एवमादि प्रतिपद्यते ।
 एवम् एव पूर्ववत् विसृज्येत्य् अत्रापि प्रयोगः ॥२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अत्र विषयशुध्यर्थम् अध्यायस्य च, प्राजापत्य-सौम्याग्नेय-वैश्वदेवाख्यानां काण्डानां च, तत्-तत्-काण्डाख्य-व्रतानां चोपाकरण-समापनयोश् च स्वरूपम् उच्यते।  
 
-###### अध्यायानाम्
+##### अध्यायानाम्
 तत्राध्यायस्योपाकरणं, श्रावण्यां पौर्णमास्यां विहित-होम-पूर्वकम् अध्यायानाम् आरम्भः ।  
 समापनं च, तस्य तैष्यां पौर्णमास्याम् इत्यादिषु होम-पूर्वकम् एवाध्ययनोत्सर्गः ।
 
-###### काण्डानाम्
+##### काण्डानाम्
 काण्डानाम् उपाकरणं तु, क्रम-प्राप्ते काले होम-पूर्वकम् एव तत्-तत्-काण्डानाम् अध्ययनोपक्रमः ।  
 समापनं चैषां तत्-तत्-काण्डाध्ययने समाप्ते होम-पूर्वकम् एवोत्सर्गः ।  
 य एते काण्डानाम् उपाकरण-समापने, ते एव व्रतानाम् इति, न भेदेन, अध्ययनाङ्गत्वात् सर्वेषां ब्रह्मचारि-व्रतानाम् ।+++(4)+++
 
 सारस्वतपाठाध्ययने तु काण्डानां सङ्कीर्णत्वेन यथाकाण्डम् अध्ययनासम्भवात्, व्रतान्य् एवोदगयने काण्डवद् एकैकशः उपाकृत्य संवत्सरं चरित्वा विधिवद् उत्सृजेत् ।
 
-###### वेदव्रतानि
+##### वेदव्रतानि
 चत्वार्येव च वेदव्रतानि, न तु गृह्यान्तरोक्ते सावित्र-सम्मिताख्ये वेद-व्रते, सावित्र-सम्मिताख्य-काण्डयोर् अभावात् ।  
 "चौलोपनयनं, चत्वारि वेदव्रतानि", (गौ. ध. ८-१५.) इति गौतमवचनाच् च ॥
 
-###### प्रयोगः
+##### प्रयोगः
 
 तथा विषयशुध्यर्थम् एव प्रयोग-भाष्यम् अल्प-भेदम् एव लिख्यते ।  
 आपस्तम्ब-दर्शनानुगतोपदेशेनाध्यायोपाकरणादीनां कर्मोच्यते ।
 
-###### अध्यायोपाकरणस्य
+##### अध्यायोपाकरणस्य
 तत्र तावद् अध्यायोपाकरणस्य - 
 
 श्रावण्यां पौर्णमास्यां आचार्यश् शिष्यैस् सह कृत-प्राणायामो "ऽध्यायमुपाकरिष्य" इति सङ्कल्प्य महा-नद्यां विधिवत् स्नात्वा पवित्रपाणिः नव ऋषीन् तर्पयेत्– 
@@ -5989,35 +5185,119 @@ having their place between Agni (Sūtra 5) and Sviṣṭakṛt (Sūtra 7).
 वेदस्यादितश् चतुरो ऽवरार्ध्यान् अनुवाकान् अधीयीरन् ।  
 अथ जयादि, परिषेचनान्ते ब्राह्मण-तर्पणम् ।
 
-###### उत्सर्गः
+##### उत्सर्गः
 एवम् एवोत्सर्गो,  
 न ततोऽधिकं स्मृत्य्-अन्तरोपसंहारेणापि, किन्तु यथापस्तम्बीयं सूत्रम् ।  
 
 तथा नादितो वेदस्यानुवाकानाम् अध्ययनम् ।  
 जयादयस् तु भवन्ति ।
 
-###### सौम्ये विशेषः
+##### सौम्ये विशेषः
 सौम्याद् ऋते काण्डोपाकरण-समापनयोश् च  
 न सूक्तोपहोम-देवतोपस्थान-जयादयः ।  
 सौम्यस्यैव सूक्त-जयादयः ।
 एवम् आपस्तम्ब-मत एवावस्थिताः  
 केचित् कुर्वते यथोक्तम् ॥
 
-###### प्राजापत्य-व्रतम्
+##### प्राजापत्य-व्रतम्
 ###### आरम्भः
 अथ प्राजापत्ये व्रते  
 पूर्ववत् स्नात्वा  
-सोमाग्नि-विश्वेदेव-वर्ज्यानां तर्पणम् ।  
-अग्नि-मुखान्ते चान्वारब्धे  
-व्रतिनि जुहोति-  
+सोमाग्नि-विश्वेदेव-वर्जानां तर्पणम् ।  
 
-> प्रजापतये काण्डऋषये स्वाहा ।
+अग्नि-मुखान्ते च  
+अन्वारब्धे व्रतिनि, जुहोति-  
+
+> प्र॒जा᳓प᳜तये काण्डऋ॒ष᳓ये॒ स्वा᳓हा᳜ ।
 
 "प्रजापते न त्वदेतान्यन्यः" ( तै. ब्रा. २-८-१-२.)  
 इति सूक्तेन प्रत्यृचं षडाहुतीः,  
+
+**वि॰प्र॰**—
+प्र᳓जा᳜पते॒ न᳓ त्व᳓द् +++(विश्वा जातानि→)+++ ए॒ता᳓न्य् अ॒न्यो᳓  
+वि᳓श्वा᳜ जा॒ता᳓नि॒ **प᳓रि॒** ता᳓ **ब᳜भूव** ।  
+य᳓त्-का᳜मास् ते जुहु॒म᳓स् त᳓न् नो᳜ **अस्तु**  
+व॒यँ᳓ **स्या᳜म॒** प᳓त᳜यो रयी॒णा᳓म्॥
+
+**वि॰प्र॰**—
+प्र᳓जा᳜पते॒ न᳓ त्व᳓दे॒ता᳓न्य॒न्यः᳓ ।  
+वि᳓श्वा᳜ जा॒ता᳓नि॒ प᳓रि॒ ता᳓ ब᳜भूव ।  
+य᳓त्का᳜मास्ते जुहु॒म᳓स्त᳓न्नो᳜ अस्तु ॥ 2 ॥  
+व॒यँ᳓ स्या᳜म॒ प᳓त᳜यो रयी॒णा᳓म् ।
+
+**वि॰प्र॰**—
+रयी॒णा᳓म् प᳓तिय्ँ᳜ **यज॒त᳓म्**+++(=यजनीयम्)+++ बृ॒ह᳓न्त᳜म् ।  
+अ॒स्मि᳓न् भ᳓रे॒ नृ᳓त᳜मव्ँ॒ वा᳓ज᳜+++(=अन्न)+++-**सातौ**+++(=दाने)+++ ।  
+प्र॒जा᳓-प᳜तिम् प्रथम॒-जा᳓म् ऋ॒त᳓स्य᳜ ।   
+**य᳓जा᳜म** दे॒व᳓म् अ᳓धि᳜ नो **ब्रवीतु** ।
+
+**वि॰प्र॰**—
+प्र᳓जा᳜-पते॒ त्व᳓न् नि᳜धि॒-**पाᳶ᳓** पु᳜रा॒णः᳓ ।  
+दे॒वा᳓ना᳜म् पि॒ता᳓, जनि॒ता᳓ प्र॒जा᳓ना᳜म् ।  
+प᳓ति॒र् वि᳓श्व᳜स्य, ज᳓ग᳜तᳶ पर॒स्-**पाः᳓**+++(=पालकः)+++ ।   
+ह॒वि᳓र् नो᳜ देव विह॒वे᳓+++(=यज्ञे)+++ **जुषस्व** ।
+
+**वि॰प्र॰**—
+त᳓वे॒मे᳓ लो॒काᳶ᳓ प्र॒दि᳓शो॒ दि᳓श᳜श् च ॥ 3 ॥  
+परा॒व᳓तो᳜ नि॒व᳓त᳜+++(=अधरा)+++ उ॒द्व᳓त᳜श्+++(=ऊर्ध्वाश्)+++ च ।  
+प्र᳓जा᳜पते विश्व॒-**सृ᳓ज्** जी॒व᳓-ध᳜न्य  
+इ॒द᳓न् नो॒ दे᳓व᳓ **प्र᳓ति᳜हर्य** ह॒व्य᳓म् ।
+
+**वि॰प्र॰**—
+प्र॒जा᳓प᳜तिम् प्रथ॒मय्ँ᳓ य॒ज्ञि᳓या᳜नाम् ।  
+दे॒वा᳓ना॒म् अ᳓ग्रे᳜ यज॒तय्ँ᳓ **य᳜जध्वम्** ।  
+स᳓ नो᳜ **ददातु॒** द्र᳓वि᳜णँ सु॒वी᳓र्य᳜म् ।  
+रा॒य᳓स्-पो᳓षव्ँ॒ **वि᳓ ष्य᳜तु**+++(=शिथिलयतु)+++ ना᳓भि᳜म्+++(=नहनं)+++ अ॒स्मे᳓ ।
+
+**वि॰प्र॰**—
+यो᳓ रा॒य᳓ **ई᳓शे᳜** शतदा॒य᳓ उ॒क्थ्यः᳙ ।   
+यᳶ᳓ प᳜शू॒नाँ᳓ **र᳜क्षि॒ता᳓** वि᳓ष्ठि᳜तानाम् ।  
+प्र॒जा᳓प᳜तिᳶ प्रथम॒-जा᳓ ऋ॒त᳓स्य᳜ ॥ 4 ॥  
+स॒ह᳓स्र᳜-धामा **जुषताँ** ह॒वि᳓र् नः᳜ ।
+
+  
+
 चतस्र उपहोमाहुतीः -  
 साँहितीभ्य इत्यादिभिर् एव,  
 "सदसस्पतिम्" इत्य् एतयैव सदसस्पतिं च ।
+
+**वि॰प्र॰**—
+सां॒हि᳓ती᳜भ्यो दे॒व᳓ता᳜भ्य उपनि॒ष᳓द्भ्यः॒ स्वा᳓हा᳜  
+(सां॒हि᳓ती᳜भ्यो दे॒व᳓ता᳜भ्य उपनि॒ष᳓द्भ्य᳜ इ॒द᳓न् न᳓ म᳓म᳜)  
+
+**पद-पाठः**—
+या॒ज्ञिकी॑भ्यः, दे॒वता॑भ्यः, उ॒प॒नि॒षद्भ्यः॒ स्वाहा॑ । 
+
+**वि॰प्र॰**—
+या॒ज्ञि᳓की᳜भ्यो दे॒व᳓ता᳜भ्य उपनि॒ष᳓द्भ्यः॒ स्वा᳓हा᳜  
+(या॒ज्ञि᳓की᳜भ्यो दे॒व᳓ता᳜भ्य उपनि॒ष᳓द्भ्य᳜ इ॒द᳓न् न᳓ म᳓म᳜)  
+
+**पद-पाठः**—
+या॒ज्ञिकी॑भ्यः, दे॒वता॑भ्यः, उ॒प॒नि॒षद्भ्यः॒ स्वाहा॑ । 
+
+**वि॰प्र॰**—
+वा॒रु᳓णी᳜भ्यो दे॒व᳓ता᳜भ्य उपनि॒ष᳓द्भ्यः॒ स्वा᳓हा᳜  
+(वा॒रु᳓णी᳜भ्यो दे॒व᳓ता᳜भ्य उपनि॒ष᳓द्भ्य᳜ इ॒द᳓न् न᳓ म᳓म᳜)   
+
+**पद-पाठः**—
+वा॒रुणी॑भ्यः॒, दे॒वता॑भ्यः, उ॒प॒नि॒षद्भ्यः॒ स्वाहा॑
+
+**वि॰प्र॰**—
+ब्र᳓ह्म᳜णे स्वय॒म्भु᳓वे॒ स्वा᳓हा᳜ ।  
+(ब्र᳓ह्म᳜णे स्वय॒म्भु᳓व᳜ इ॒द᳓न् न᳓ म᳓म᳜)
+
+**पद-पाठः**—
+ब्रह्म॑णे, स्व॒य॒म्भुवे॑ - स्वाहा॑ 
+
+**०६ सदसस्पतिमद्भुतं प्रियमिन्द्रस्य**—
+स᳓द᳜स॒स्प᳓ति॒म् अ᳓द्भु᳜तं  
+प्रि॒य᳓म् इ᳓न्द्र᳜स्य॒ का᳓म्य᳜म् ।  
+स॒निं᳓ +++(=दानरूपम्)+++ मे॒धा᳓म् अ᳜यासिषम् ६
+
+**वि॰प्र॰**—
+(स᳓द᳜स॒स्-प᳓त᳜य इ॒द᳓न् न᳓ म᳓म᳜॥)
+
+  
 
 अथ व्रती उपस्थेय-  
 देवता अभिसन्धायाग्निपुरोगाश् चतस्रो देवता उपतिष्ठते ।  
@@ -6027,9 +5307,39 @@ having their place between Agni (Sūtra 5) and Sviṣṭakṛt (Sūtra 7).
 {वायो व्रतपते, आदित्य व्रतपते, व्रतानां व्रतपते} -  
 > काण्डऋषिभ्यः {प्राजापत्यं} व्रतं चरिष्यामि, तच् छकेयं, तन् मे राध्यताम्," (तै.आ. ४-४१-३.) 
 
-इत्येतैश् चतुर्भिर् यथादैवतम् ।  
+**वि॰प्र॰ - ०१ अग्ने व्रतपते!**—
+अ᳓ग्ने᳜ व्रतपते!
 
-ततो जयादि, ब्राह्मणतर्पणं च ।  
+**वि॰प्र॰**—
+(…) व्र॒त᳓ञ्च᳜रिष्यामि । (84)  
+त᳓च्छ᳜केय॒न्त᳓न्मे᳜ राद्ध्यताम् ।
+
+**वि॰प्र॰ - ०२ वायो व्रतपते**—
+वा᳓यो᳜ व्रतपते
+
+**वि॰प्र॰**—
+(…) व्र॒त᳓ञ्च᳜रिष्यामि । (84)  
+त᳓च्छ᳜केय॒न्त᳓न्मे᳜ राद्ध्यताम् ।
+
+**वि॰प्र॰ - ०३ आदित्य व्रतपते**—
+आ᳓दि᳜त्य व्रतपते
+
+**वि॰प्र॰**—
+(…) व्र॒त᳓ञ्च᳜रिष्यामि । (84)  
+त᳓च्छ᳜केय॒न्त᳓न्मे᳜ राद्ध्यताम् ।
+
+**वि॰प्र॰ - ०४ व्रतानाव्व्ँरतपते**—
+व्र॒ता᳓ना᳜व्व्ँरतपते
+
+**वि॰प्र॰**—
+(…) व्र॒त᳓ञ्च᳜रिष्यामि । (84)  
+त᳓च्छ᳜केय॒न्त᳓न्मे᳜ राद्ध्यताम् ।
+
+  
+
+इत्येतैश् चतुर्भिर् यथा-दैवतम् ।  
+
+ततो जयादि, ब्राह्मण-तर्पणं च ।  
 
 ###### समाप्तिः
 एवम् एव समापने प्रयोगः - संवत्सरे संवत्सरे पर्यवेते+++(=समाप्ते)+++ ।  
@@ -6040,16 +5350,52 @@ having their place between Agni (Sūtra 5) and Sviṣṭakṛt (Sūtra 7).
 
 एवम् एवाग्नेये वाश्वदेवे च ।
 
-###### आग्नेयम्
+##### आग्नेयम्
 अग्नये काण्डऋषये स्वाहा;  
-"अग्ने नय" (तै.ब्रा.२-८-३.) इति षडृचं सूक्तम्, ;  
-"अग्ने व्रतपते काण्डऋषिभ्यः {आग्नेयं} व्रतं चरिष्यामि" इत्याग्नेये विशेषः ।
+"अग्ने नय" (तै.ब्रा.२-८-३.) इति षडृचं सूक्तम्;  
+"अग्ने व्रतपते काण्ड-ऋषिभ्यः {आग्नेयं} व्रतं चरिष्यामि" इत्य् आग्नेये विशेषः ।
 
-###### वैश्वदेवम्
+##### वैश्वदेवम्
 विश्वेभ्यो देवेभ्यः काण्डऋषिभ्यः स्वाहा ; "आ नो विश्वे अस्क्रागमन्तु" (तै. ब्रा.२-८-६-३.) इति षडृचं सूक्तम् ;
 "वैशवदेवं व्रतं चरिष्यामी"ति वैश्वदेवव्रते विशेषः ॥
 
-###### सौम्यम् - शुक्रियम्
+**वि॰प्र॰ - ०१ आ नो**—
+आ᳓ नो॒ वि᳓श्वे᳜ +++(अभि=)+++अ᳓स्क्रा᳜ **ऽऽगमन्तु** दे॒वाः᳓ ।  
+मि॒त्रो᳓ अ᳜र्य॒मा᳓ व᳓रु᳜णस् स॒-जो᳓षाः᳜ ।   
+**भु᳓व॒न्** य᳓था᳜ नो॒ वि᳓श्वे᳜ वृ॒धा᳓सः᳜ ।  
+**क᳓र᳜न्त्** सु॒-षा᳓हा᳜ विथु॒र᳓न्+++(=अचलं)+++ न᳓ श᳓वः᳜+++(=बलम्)+++ ।
+
+**वि॰प्र॰ - ०२ शन् नो**—
+श᳓न् नो᳜ दे॒वा᳓ वि॒श्व᳓-दे᳜वा **भवन्तु** ।  
+शँ᳓ स᳓र᳜स्वती स॒ह᳓ धी॒भि᳓र् अ᳜स्तु ॥ 42 ॥  
+श᳓म् **अ᳜भि॒षा᳓च᳜श्**+++(←सच् सेवायाम्)+++ श᳓मु᳜ राति॒-**षा᳓चः᳜** ।  
+श᳓न् नो᳜ दि॒व्याᳶ᳓ पा᳓र्थि᳜वा॒श् श᳓न् नो॒ अ᳓प्याः᳜ ।
+
+**वि॰प्र॰ - ०३ ये सवितुस्**—
+ये᳓ स᳜वि॒तु᳓स् स॒त्य᳓-**स᳜वस्य॒** वि᳓श्वे᳜ ।     
+मि॒त्र᳓स्य᳜ व्र॒ते᳓ व᳓रु᳜णस्य दे॒वाः᳓ ।  
+ते᳓ सौ᳓भ᳜गव्ँ वी॒र᳓व॒द् गो᳓म॒द् अ᳓प्नः᳜ ।  
+**द᳓धा᳜तन॒** द्र᳓वि᳜णञ् चि॒त्र᳓म् अ॒स्मे᳓ ।
+
+**वि॰प्र॰ - ०४ अग्ने याहि**—
+अ᳓ग्ने᳜ **या॒हि᳓** दू॒त्यव्ँ᳙ वा᳓ **ऽरि᳜षेण्यः** ।  
+दे॒वाँ᳓ अ᳓च्छा᳜ ब्रह्म॒-कृ᳓ता᳜ ग॒णे᳓न᳜ ।  
+स᳓र᳜स्वतीम् म॒रु᳓तो᳜ अ॒श्वि᳓ना॒पः᳓ ।  
+य᳓क्षि᳜+++(~~यक्षि~~)+++ दे॒वा᳓न् र᳜त्न॒-**धे᳓या᳜य॒** वि᳓श्वा᳜न् ॥ 43 ॥
+
+**वि॰प्र॰ - ०५ द्यौ पित**—
+द्यौᳶ᳓ पि᳜तᳶ॒ पृ᳓थि᳜वि॒ मा᳓त॒र् अ᳓-ध्रु᳜क+++(←द्रुह्)+++ ।  
+अ᳓ग्ने᳜ भ्रातर् वसवो **मृ॒ड᳓ता᳜** नः ।  
+वि᳓श्व᳜ आदित्या अदिते स॒जो᳓षाः᳜ ।  
+अ॒स्म᳓भ्यँ॒ श᳓र्म᳜ बहु॒लव्ँ᳓ **वि᳓ य᳜न्त** ।
+
+**वि॰प्र॰ - ०६ विश्वे देवाश्**—
+वि᳓श्वे᳜ देवाश् **शृणु॒ते᳓मँ᳓ ह᳓व᳜म्** मे ।   
+ये᳓ अ॒न्त᳓रि᳜क्षे॒ य᳓ उ᳓प॒ द्य᳓वि॒ ष्ठ᳓ ।  
+ये᳓ अ᳜ग्नि-जि॒ह्वा᳓ उ॒त᳓ वा॒ **य᳓ज᳜त्राः** ।  
+**आ॒स᳓द्या॒स्मि᳓न्** ब॒र्हि᳓षि᳜ **मादयध्वम्** ।
+
+##### सौम्यम् - शुक्रियम्
 ###### उपाकर्म
 सोमस्य काण्डोपाकरण-समापने शुक्रिय-कल्पोक्ते ।
 अत्राप्युक्तं यत्तदुच्यते– पूर्ववद् उपाकृत्याग्नेर् उपसमाधानाद्य्-अग्निमुखान्ते, "सोमाय काण्डऋषये स्वाहा" ।  
@@ -6082,7 +5428,7 @@ having their place between Agni (Sūtra 5) and Sviṣṭakṛt (Sūtra 7).
 उत्तमेनानुवाकेन शान्तिं कृत्वा गुरवे वरं दत्वा केशश्मश्रु वापयित्वा ब्राह्मणभोजनम् ।
   
 
-###### सूत्रपरीक्षा
+##### सूत्रपरीक्षा
 ###### सूत्राव्यर्थता
 अथ सूत्रम् आक्षिप्यते— ननु- "उपाकरणे समापने च ऋषिर् यः प्रज्ञायते" इति यः प्रजापत्यादीनाम् अन्यतमः काण्डानुक्रमण्यां काण्ड-ऋषित्वेन समाम्नायते स ऋषिः देवतेति व्यर्थम् एवेदं सूत्रम् ।
 
@@ -6123,21 +5469,16 @@ having their place between Agni (Sūtra 5) and Sviṣṭakṛt (Sūtra 7).
 मन्त्र-प्रतीकं लक्षयित्वा तेन लक्षितेन मन्त्र-लक्षणाया अयुक्तत्वात्,  
 उक्तविधयानयोर् इहैव प्रयोगस्य प्रसिद्धत्वात्,  
 अन्यत्र प्रसिद्धस्याभ्यन्तरीभाव-वैयर्थ्याच् च ॥२॥
-</details>
-
-सदसस्पतिर्द्वितीयः।
 
 ## ०८ ०३ स्त्रियाऽनुपेतेन
 
+**वि॰प्र॰ - ०८.०३**—
 स्त्रिया ऽनुपेतेन क्षार-लवणावरान्न-संसृष्टस्य च होमं परिचक्षते ३
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 3. They reject a sacrifice performed by a wife or by one who has not received the Upanayana initiation, and a sacrifice of salt or pungent food, or of such food as has an admixture of a despised sort of food.
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 > "यस्याग्नौ न क्रियते  
 > न तद् भोक्तव्यम्" (आप.ध.२-१५-११.) 
 
@@ -6165,10 +5506,8 @@ having their place between Agni (Sūtra 5) and Sviṣṭakṛt (Sūtra 7).
 **संसृष्टस्यापि** भवति हविषो होमे प्रसक्तिः ।
 
 तद् उभयनिषेधार्थम् आह—
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 पाक-यज्ञाधिकारे सर्वत्रायं प्रतिषेधः श्रद्धादिष्व् अप्य्  
 **अवरान्नानि** कोशी-धान्यानि माषादीनि कृष्ण-धान्यानि चणक-कोद्रवादीनि  
 **परिचक्षते** वर्जयन्ति शिष्टाः ।
@@ -6185,10 +5524,8 @@ having their place between Agni (Sūtra 5) and Sviṣṭakṛt (Sūtra 7).
 
 इति आश्वलायन-वचनेन  
 पन्त्य्-आदीनाम् औपासन-होम-प्राप्त्य्-आशङ्कायां प्रतिषेधः ॥३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **स्त्रिया +अनुपेतेन** अनुपनीतेन च  
 **होमं** होम-मात्रं - श्रौतं स्मार्तं च  
 शिष्टाः **परिचक्षते** वर्जयन्ति "यस्मात्,  
@@ -6216,26 +5553,19 @@ having their place between Agni (Sūtra 5) and Sviṣṭakṛt (Sūtra 7).
 "न स्त्री जुहुयात् नानुपेतः" (आप.ध.२-१५-१५,१६) इति  
 तत् क्षारादि यथोष्ण-भस्मनि हूयते,  
 तथा तस्मिन्न् अपि स्त्र्य्-अनुपनीताभ्यां न होतव्यम् इति निषेद्धुम् ॥३॥
-</details>
-
-स्त्रियाऽनुपेतेन क्षारलवणावरान्नसंसृष्टस्य च होमं परिचक्षते।
 
 ## ०८ ०४ यथोपदेशङ् काम्यानि
 
+**वि॰प्र॰ - ०८.०४**—
 यथोपदेशं काम्यानि बलयश् च ४
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 4. Sacrifices connected with special wishes and Bali sacrifices (should be performed) as stated (even against the clauses of the last Sūtra).
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 अस्य प्रतिषेधस्य प्रतिप्रसवमाह–
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 योऽयं स्त्र्यादीनां प्रतिषेधः स काम्येषु कर्मसु नादरणीयः।  
 **यथोपदेशमेव** तानि कर्तव्यानि ।  
 तथा **बलयश् च** यथोपदेशम् एव कर्तव्याः ।
@@ -6248,10 +5578,8 @@ having their place between Agni (Sūtra 5) and Sviṣṭakṛt (Sūtra 7).
 "न काम्येषु बलिषु च" इत्येव सिद्धे यथोपदेशम् इति वचनम्  
 उपदेशाद् एवैषां प्रवृत्तिः -  
 स्वशास्त्रेण शास्त्रान्तरेण वा न प्रतिनिधित्वेन ॥४॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 यानि **काम्यानि** येन प्रकारेणोपदिष्टानि तानि तथैव भवन्ति - नैव तत्र क्षारादिवर्जनम्।   
 
 "यदस्य गृहे पण्यं स्यात्" (आप.गृ. २-३-५.) इत्य् उपदेशस्य गृह-शब्देन विशेषितत्वात् । यदि तत्र क्षारादि-वर्जनम् इष्टं स्यात्, तदा "यदस्य पण्यं स्याद्" इत्य् एतावद् एव ब्रूयात् ।+++(???)+++
@@ -6263,31 +5591,26 @@ having their place between Agni (Sūtra 5) and Sviṣṭakṛt (Sūtra 7).
 
 केचित्— **यथोपदेशं काम्यानि बलयश्** चेत्य् अस्माद् एव ज्ञापनाद्+धोम-धर्माणां बलिष्व् अपि प्रसक्तिर् इति ।  
 तेषां सर्पबलौ सक्तु-निर्वापे स्वाहा-कारो दुर्वारः ॥४॥
-</details>
-
-यथोपदेशं काम्यानि बलयश्च।
 
 ## ०८ ०५ सर्वत्र स्वयम्
 
+**वि॰प्र॰ - ०८.०५**—
 सर्वत्र स्वयं +++(धमनादि पुरुषप्रयत्नमन्तरेण)+++ प्रज्वलितेऽग्नावुत्तराभ्यां +++(=उद्दीप्यस्व जातवेदः, मा नो हिंसीः)+++ समिधावादध्यात् ५  
 
-उद्दी॑प्यस्व जातवेदो  
-ऽप॒घ्नन् निर्ऋ॑तिं॒ मम॑ ।  
-प॒शूँश् च॒ मह्य॒म् आ व॑ह॒  
-जीव॑नञ् च॒ दिशो॑ दश ।+++(र५)+++
+**उ᳓द्दी᳜प्यस्व** जातवेदो  
+**अप॒घ्न᳓न्** नि᳓रृ᳜तिं॒ म᳓म᳜ ।  
+प॒शूँ᳓श् च॒ म᳓ह्य॒म् **आ᳓ व᳜ह**  
+जी᳓व᳜नञ् च॒ दि᳓शो᳜ **दिश** ।+++(र५)+++
 
-मा नो॑ हिँसीज् जातवेदो॒  
-गाम् अश्वं॒ पुरु॑ष॒ञ् जग॑त् ।  
-+++(परहवींष्य्)+++ अबि॑भ्र॒द्+++(न्)+++ अग्न॒ आग॑हि+++(=आगच्छ)+++,  
-श्रि॒या मा॒ परि॑पातय ॥ (9)
+मा᳓ नो᳜ हिँसीज् जातवेदो  
+गा᳓म् अ᳓श्वं॒ पु᳓रु᳜ष॒ञ् ज᳓ग᳜त् ।  
++++(परहवींष्य्)+++ अ᳓बि᳜भ्रद्+++(न्)+++ अग्न॒ आ᳓ग᳜हि+++(=आगच्छ)+++,  
+श्रि॒या᳓ मा॒ प᳓रि᳜पातय ॥ (9)
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 5. Whenever the fire flames up of itself, he should put two pieces of wood on it with the next two (verses: M. I, 9, 9-10),
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **सर्वत्र** सर्वेषु पाकयज्ञेषु अग्नौ स्वयं प्रज्वलिते धमनादि पुरुषप्रयत्नमन्तरेणेत्यर्थः ।
 एतस्मिन् निमित्ते संप्राप्ते उत्तराभ्यामृग्भ्यां द्वे समिधावग्नावादध्यात् "उद्दीप्यस्व" "मा नो हिंसीः" इति ।
 आदधातिचोदितत्वात् स्वाहाकारो नास्ति ।
@@ -6295,10 +5618,8 @@ having their place between Agni (Sūtra 5) and Sviṣṭakṛt (Sūtra 7).
 अन्यथा प्रकरणाद्विवाह एव स्यात् ।
 सर्वत्र लौकिके वैदिके गार्ह्ये वाग्नाविति ।
 एककर्मकालेष्वित्यन्ये ॥५॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **सर्वत्र** सर्वाचारलक्षणेषु कर्मसु ।
 अन्ये— सर्वदा अकर्मकालेष्वपीति ।
 स्वयंप्रज्वलितेऽग्नौ प्रयत्नमन्तरेणौपासने प्रज्वलिते ।
@@ -6307,42 +5628,30 @@ having their place between Agni (Sūtra 5) and Sviṣṭakṛt (Sūtra 7).
 आदधातिप्रहरतीत्याद्यजुहोतिचोदितेषु न स्वाहाकारो विहितः ।
 प्रस्तरप्रहरणेऽपि "न स्वाहाकरोति" (आप.श्रौ.३-६-७.) इत्येतत्, आदधातीत्यादिष्वपि प्रतिषेधदर्शनार्थम् ।
 अन्ये तु– "न स्वाहाकरोति" इत्येष प्रतिषेधः अजुहोतिचोदितेष्वप्यादधातीत्यादिषु स्वाहाकार् ज्ञापयतीति ॥५॥
-</details>
-
-सर्वत्र स्वयं प्रज्वलितेऽग्नावुत्तराभ्यां समिधावादध्यात् ।
 
 ## ०८ ०६ आपन्माश्रीः श्रीर्मागादिति
 
+**वि॰प्र॰ - ०८.०६**—
 "आपन् मा श्रीः, श्रीर् मा गाद्" इति वा ६
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 6. Or with (the two formulas), 'May fortune reach me! May fortune come to me!'
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 एताभ्यां यजुर्भ्यां एते समिधावादध्यादिति मन्त्रविकल्पः ॥६॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 "उद्दीप्यस्वे"ति ऋग्द्वयेन आपन्मेत्येतद्यजुर्द्वयं विकल्प्यते ॥६॥
-</details>
-
-आपन्माश्रीः श्रीर्मागादिति वा।
 
 ## ०८ ०७ एतदहर्विजानीयाद्यदहर्भार्यामावहते 
 
+**वि॰प्र॰ - ०८.०७**—
 एतदहर् विजानीयाद् यदहर् भार्याम् आवहते +++(विवाहाब्दिकम् अत्रोक्तम् इति हरदत्तः)+++ ७
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 7. Let him notice the day on which he brings his wife home.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **एतदहः** एतन्नक्षत्रम् ।
 **विजानीयात्** न विस्मरेत् ।
 **यदहः** यस्मिन्नक्षत्रे भार्यां **आवहते** तत्कुलादानयति ।
@@ -6354,41 +5663,32 @@ having their place between Agni (Sūtra 5) and Sviṣṭakṛt (Sūtra 7).
 पार्वणविशेषो यदि स्यात् तस्योपचारः पार्वणेन व्याख्यात इत्येतदसमञ्जसं स्यात् ।
 अथ स विधिरेवेह कस्मान्नोपदिश्यते? उच्यते– इहोपदेशे प्रकरणाद्विवाहाङ्गत्वं विज्ञायेत ।
 ततश्च शम्यादयोऽपि विवाहधर्माः स्युः किञ्च सर्वचरणार्थः तत्रोपदेशः ॥७॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 यस्मिन्नहनि गृहप्रवेशनादि स्थालीपाकान्तं कर्म करोति तद् **एतदहर्** अवधित्वेन **विजानीयात्** तत आरभ्य त्रिरात्रमुभयोरधश्शय्येत्यादि कर्तुम् ।
 केचित्—यस्मिन्नक्षत्रे विवाहोऽभूत् तस्य न विस्मरेत् ।
 धर्मशास्त्रे "श्वोभूते स्थालीपाकः" (आप. ध.२-१-१०.) इत्युपदिष्टकर्म प्रतिसंवत्सरं कर्तुम् ।
 तस्य चेहोपदिष्टस्य तत्रोपदेशः– कथं विवाहाङ्गत्वं शम्याश्च मा भूवन्, सर्वचरणार्थता च कथं स्यादिति ।
 प्रकृतत्वादेव च स्थालीपाकादारभ्य त्रिरात्रमुभयोरधश्शय्येत्यादि भविष्यतीति ।
 तन्न; यथोक्तकर्मान्तरे विधेरेव निरस्तत्वात् "पार्वणेन" (आप. गृ. ७-२-३.) इत्यत्र ॥७॥
-</details>
-
-एतदहर्विजानीयाद्यदहर्भार्यामावहते ।
 
 ## ०८ ०८ त्रिरात्रमुभयोरधश्शय्या
 
+**वि॰प्र॰ - ०८.०८**—
 त्रिरात्रमुभयोरधश् शय्या ब्रह्मचर्यं क्षारलवणवर्जनं च ८ 
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 8. (From that day) through three nights they should both sleep on the ground, they should be chaste, and should avoid salt and pungent food.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 स्थालीपाकादारभ्य **त्रिरात्रमुभयोः** दम्पत्योः **अधश्शय्या** नोपरि खट्वादौ ।
 **ब्रह्मचर्यं** मैथुनवर्जनं, **क्षारलवणयोश्च वर्जनं** भोजने ।
 तत्र क्षारलवणवर्जनं स्थालीपाकात् प्रागध्वनि न भवति ।
 ब्रह्मचर्यं तु तत्रापि भवति ।
 चतुर्थ्यां समावेशनविधानात् इदं तु ब्रह्मचर्यवचनं दार्ढ्यार्थम् ।
 यद्यपि सहशयनमुभयोः, तथापि मैथुनवर्जने यत्नः कार्य इति ॥८॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **उभयोर्** दम्पत्योः स्थालीपाकादारभ्य त्रिरात्रम् **अधश्शय्या** स्यात्, न तु खट्वादौ ।
 नापि पृथक्शय्या, उभयोरिति ग्रहणात् ।
 तथाष्टाङ्गमैथुनवर्जनलक्षणं **ब्रह्मचर्यं** स्यात् ।
@@ -6405,27 +5705,20 @@ having their place between Agni (Sūtra 5) and Sviṣṭakṛt (Sūtra 7).
 यद्वा ब्रह्मचर्यपदेनैव मध्वादिसप्तकमपि निषिद्धम् ।
 चकारस्तूक्तसमुच्चयार्थ एव ।
 सर्वत्र त्रिरात्रमित्येव ॥८॥
-</details>
-
-त्रिरात्रमुभयोरधश्शय्या ब्रह्मचर्यं क्षारलवणवर्जनं च ।
 
 ## ०८ ०९ तयोश्शय्यामन्तरेण दण्डो
 
+**वि॰प्र॰ - ०८.०९**—
 तयोश् शय्यामन्तेरण दण्डो गन्धलिप्तो वाससा सूत्रेण वा परिवीतस्तिष्ठति ॥  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 9. Between their sleeping-places a staff is interposed, which is anointed with perfumes and wrapped round with a garment or a thread.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **तयोः** दम्पत्योः **शय्यामन्तरेण** शयनस्य मध्ये **दण्डः** क्षीरिवृक्षोद्भवः **गन्धेन** सुरभिणा **लिप्तः** पुष्पैश्चालङ्कृतः **वाससा सूत्रेण वा परिवीतः तिष्ठति** स्थापयितव्यः ।
 अन्योन्यसंस्पर्शो मा भूदिति ॥९॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **तयोः** व्रतस्थयोर्दम्पत्योर्यावत्त्रिरात्रमभिन्ना शय्या ताम् **एवान्तरेण** तस्या एव मध्ये, न तु त्रिरात्रादूर्ध्वं नानाशय्यामेकशय्यां चान्तरेणापीति ; तयोरिति प्रकृतपरामशात् ।
 **दण्डो गन्धलिप्तः** चन्दनानुलिप्तः ।
 गन्धस्य प्रदर्शनार्थत्वात् पुष्पैरप्यलङ्कृतः ।
@@ -6433,156 +5726,156 @@ having their place between Agni (Sūtra 5) and Sviṣṭakṛt (Sūtra 7).
 अस्मिंश्च दण्डे गन्धर्वो विश्वावसुर्भावयितव्यः, "उदीर्ष्वातो विश्वावसो" इति मन्त्रलिङ्गात् ।
 अत एवायं दण्डो नैयग्रोध औदुम्बर आश्वत्थः प्लाक्षो वा, "एते वै गन्धर्वाप्सरसां गृहाः" (तै.सं.३-४-८.)
 इत्यर्थवादात् ॥९॥
-</details>
-
-तयोश्शय्यामन्तरेण दण्डो गन्धलिप्तो वाससा सूत्रेण वा परिवीतस्तिष्ठति ।
 
 ## ०८ १० तञ् चतुर्थ्याऽपररात्र
 
+**वि॰प्र॰ - ०८.१०**—
 तं +++(दण्डं)+++ चतुर्थ्या ऽपररात्र +++(=रात्रेस्तृतीयो भागः)+++
 उत्तराभ्याम् +++(="उदीर्ष्वात" इत्येताभ्यां)+++ उत्थाप्य, प्रक्षाल्य, निधाय,  
 
-उदीर्ष्वा᳓ऽतो विश्वावसो +++(गन्धर्व)+++  
-न᳓मसेडामहे त्वा ।  
-अन्या᳓म् इच्छ प्रफर्व्यँ᳙+++(=प्रथमवयसं)+++  
-सञ्जायां᳓ प᳓त्या सृज ।  
+उदी॒र्ष्वा᳓ऽतो᳜ विश्वावसो +++(गन्धर्व)+++  
+न᳓म᳜सेडामहे त्वा ।  
+अ॒न्या᳓म् इ᳜च्छ प्रफ॒र्व्यँ᳙+++(=प्रथमवयसं)+++  
+सञ्जा॒यां᳓ प᳓त्या᳜ सृज ।  
 
-उ᳓दीर्ष्व᳓+++(=उद्गच्छ)+++ +अ᳓तः प᳓तिवती ह्ये३᳓षा᳓  
-विश्वा᳓वसुं न᳓मसा गीर्भि᳓र् ईळे ।  
-अन्या᳓म् इच्छ पितृष᳓दं व्य᳙क्तां  
-स᳓ ते भागो᳓ जनु᳓षा त᳓स्य विद्धि ॥२१
+उ᳓दी᳜र्ष्व+++(=उद्गच्छ)+++ +अ᳓तः॒ प᳓ति᳜वती॒ ह्य्+ए᳙षा᳓  
+वि॒श्वा᳓व᳜सुं॒ न᳓म᳜सा गी॒र्भि᳓र् **ई᳜ट्टे**+++(=याचे)+++ ।  
+अ॒न्या᳓म् **इ᳜च्छ** पितृ॒-ष᳓दं॒ व्य᳙क्तां  
+स᳓ ते᳜ भा॒गो᳓ ज॒नु᳓षा॒ त᳓स्य᳜ **विद्धि** ॥
 
-उ॒दी॒र्ष्वातः॒ पति॑वती॒ ह्य् ए॑षा  
-वि॒श्वाव॑सुं॒ नम॑सा गी॒र्भिर् ई॑ट्टे+++(=याचे)+++ ।  
-अ॒न्याम् इ॑च्छ पितृ॒षदं॒ व्य॑क्ताँ॒  
-स ते॑ भा॒गो ज॒नुषा॒ तस्य॑ विद्धि ।  
-
-##### शेष-होम-मन्त्राः  
+**शेष-होम-मन्त्राः**
 अग्नेरुपसमाधानाद्याज्यभागान्ते ऽन्वारब्धायाम् उत्तरा आहुतीर् +++(=सप्त प्रधानाहुतीर्जुहोति "अग्ने प्रायश्चित्ते"इत्येवमाद्याः)+++ हुत्वा जयादि प्रतिपद्यते।  
 
-अग्ने॑ प्रायश्+++(=विनाश)+++-चित्ते॒+++(=सन्धातः)+++! त्वन् दे॒वानां॒ प्राय॑श्चित्तिर् असि।  
-ब्राह्म॒णस् त्वा॑ ना॒थ-का॑मः॒ प्रप॑द्ये॒।  
-याऽस्यां प॑ति॒घ्नी त॒नूः प्र॑जा॒घ्नी प॑शु॒घ्नी ल॑क्ष्मि॒घ्नी, जा॑र॒घ्नीम् अ॑स्यै॒ ताङ् कृ॑णोमि॒ स्वाहा॑ ।+++(र५)+++  
+अ᳓ग्ने᳜ प्रायश्+++(=विनाश)+++-चित्ते+++(=सन्धातः)+++!  
+त्व᳓न् दे॒वा᳓नां॒ प्रा᳓य᳜श्चित्तिर् असि।  
+ब्राह्म॒ण᳓स् त्वा᳜ ना॒थ᳓-का᳜मः॒ प्र᳓प᳜द्ये।  
+या᳓ऽस्यां᳓ प᳜ति॒घ्नी᳓ त॒नूः᳓  
+प्रजा॒घ्नी᳓ प᳜शु॒घ्नी᳓ ल᳜क्ष्मि॒घ्नी᳓,  
+जार॒घ्नी᳓म् अ᳜स्यै॒ ता᳓ङ् कृ᳜णोमि॒ स्वा᳓हा᳜ ।+++(र५)+++  
 
-वायो॑ प्रायश्चित्ते॒! त्वन् दे॒वानां॒ प्राय॑श्चित्तिर् असि।  
-ब्राह्म॒णस् त्वा॑ ना॒थ-का॑मः॒ प्रप॑द्ये॒।  
-याऽस्यां प॑ति॒घ्नी त॒नूः प्र॑जा॒घ्नी प॑शु॒घ्नी ल॑क्ष्मि॒घ्नी, जा॑र॒घ्नीम् अ॑स्यै॒ ताङ् कृ॑णोमि॒ स्वाहा॑ ।+++(र५)+++  
+वा᳓यो᳜ प्रायश्चित्ते॒! त्व᳓न् दे॒वा᳓नां॒ प्रा᳓य᳜श्चित्तिर् असि।  
+ब्राह्म॒ण᳓स् त्वा᳜ ना॒थ᳓-का᳜मः॒ प्र᳓प᳜द्ये।  
+या᳓ऽस्यां᳓ प᳜ति॒घ्नी᳓ त॒नूः᳓  
+प्रजा॒घ्नी᳓ प᳜शु॒घ्नी᳓ ल᳜क्ष्मि॒घ्नी᳓,  
+जार॒घ्नी᳓म् अ᳜स्यै॒ ता᳓ङ् कृ᳜णोमि॒ स्वा᳓हा᳜ ।+++(र५)+++
 
-आदि॑त्य प्रायश्चित्ते॒!  त्वन् दे॒वानां॒ प्राय॑श्चित्तिर् असि।  
-ब्राह्म॒णस् त्वा॑ ना॒थ-का॑मः॒ प्रप॑द्ये॒।  
-याऽस्यां प॑ति॒घ्नी त॒नूः प्र॑जा॒घ्नी प॑शु॒घ्नी ल॑क्ष्मि॒घ्नी, जा॑र॒घ्नीम् अ॑स्यै॒ ताङ् कृ॑णोमि॒ स्वाहा॑ ।+++(र५)+++
+आ᳓दि᳜त्य प्रायश्चित्ते॒!  त्व᳓न् दे॒वा᳓नां॒ प्रा᳓य᳜श्चित्तिर् असि।  
+ब्राह्म॒ण᳓स् त्वा᳜ ना॒थ᳓-का᳜मः॒ प्र᳓प᳜द्ये।  
+या᳓ऽस्यां᳓ प᳜ति॒घ्नी᳓ त॒नूः᳓  
+प्रजा॒घ्नी᳓ प᳜शु॒घ्नी᳓ ल᳜क्ष्मि॒घ्नी᳓,  
+जार॒घ्नी᳓म् अ᳜स्यै॒ ता᳓ङ् कृ᳜णोमि॒ स्वा᳓हा᳜ ।+++(र५)+++
 
-प्रजा॑पते प्रायश्चित्ते॒!  त्वन् दे॒वानां॒ प्राय॑श्चित्तिर् असि।  
-ब्राह्म॒णस् त्वा॑ ना॒थ-का॑मः॒ प्रप॑द्ये॒।  
-याऽस्यां प॑ति॒घ्नी त॒नूः प्र॑जा॒घ्नी प॑शु॒घ्नी ल॑क्ष्मि॒घ्नी, जा॑र॒घ्नीम् अ॑स्यै॒ ताङ् कृ॑णोमि॒ स्वाहा॑ ।+++(र५)+++
+प्र᳓जा᳜पते प्रायश्चित्ते!  
+त्व᳓न् दे॒वा᳓नां॒ प्रा᳓य᳜श्चित्तिर् असि।  
+या᳓ऽस्यां᳓ प᳜ति॒घ्नी᳓ त॒नूः᳓  
+प्रजा॒घ्नी᳓ प᳜शु॒घ्नी᳓ ल᳜क्ष्मि॒घ्नी᳓,  
+जार॒घ्नी᳓म् अ᳜स्यै॒ ता᳓ङ् कृ᳜णोमि॒ स्वा᳓हा᳜ ।+++(र५)+++  
 
-प्र॒स॒वश्+++(=अनुज्ञा)+++ चो॑पया॒मश्+++(=पृथिवी)+++ च॒  
+प्रस॒व᳓श्+++(=अनुज्ञा)+++ चोपया॒म᳓श्+++(=पृथिवी)+++ च  
 +++(इयं वा उपयामः इति श्रुतेः)+++  
-काट॑श्+++(=लिङ्गरूपरुद्रः)+++ चार्ण॒वश् च॑  
-धर्ण॒सिश्+++(=गृहं)+++ च॒ द्रवि॑णञ् च॒  
-भग॑श् चा॒न्तरि॑क्षञ् च॒  
-सिन्धु॑श् च समु॒द्रश् च॒  
-सर॑स्वाँश् च वि॒श्वव्य॑चाश् च॒  
-ते यं द्वि॒ष्मो यश्च॑ नो॒ द्वेष्टि॒, तमे॑षा॒ञ् जम्भे॑+++(=दन्ते)+++ दद्ध्म॒स् स्वाहा॑ ।  
+का॒ट᳓श्+++(=लिङ्गरूपरुद्रः)+++ चार्ण॒व᳓श् च᳜  
+धर्ण॒सि᳓श्+++(=गृहं)+++ च॒ द्र᳓वि᳜णञ् च  
+भ᳓ग᳜श् चा॒न्त᳓रि᳜क्षञ् च  
+सि᳓न्धु᳜श् च समु॒द्र᳓श् च᳜  
+स᳓र᳜स्वाँश् च वि॒श्व᳓व्य᳜चाश् च  
+ते᳓ यं᳓ द्वि॒ष्मो᳓  
+य᳓श्च᳜ नो॒ द्वे᳓ष्टि᳜,  
+त᳓म् ए᳜षा॒ञ् ज᳓म्भे᳜+++(=दन्ते)+++ दध्म॒स् स्वा᳓हा᳜ ।  
 
 +++(वसन्तादीनां षण्णामृतूनां द्वौद्वौ मासौ-)+++  
 
-मधु॑श्च॒ माध॑वश्च  
-शु॒क्रश्च॒ शुचि॑श्च॒  
-नभ॑श्च नभ॒स्य॑श् च॒  
-+इ॒षश् चो॒र्जश्च॒  
-सह॑श् च सह॒स्य॑श् च॒  
-तप॑श् च तप॒स्य॑श् च॒  
-ते यं द्वि॒ष्मो यश्च॑ नो॒ द्वेष्टि॒ तमे॑षा॒ञ् जम्भे॑+++(=दन्ते)+++ दद्ध्म॒स् स्वाहा॑ ।  
+म᳓धु᳜श् च॒ मा᳓ध᳜वश् च  
+शु॒क्र᳓श् च॒ शु᳓चि᳜श् च  
+न᳓भ᳜श् च नभ॒स्य᳙श् च  
++इ॒ष᳓श् चो॒र्ज᳓श् च᳜  
+स᳓ह᳜श् च सह॒स्य᳙श् च  
+त᳓प᳜श् च तप॒स्य᳙श् च  
+ते᳓ यं᳓ द्वि॒ष्मो᳓  
+य᳓श्च᳜ नो॒ द्वे᳓ष्टि᳜  
+त᳓म् ए᳜षा॒ञ् ज᳓म्भे᳜+++(=दन्ते)+++ दध्म॒स् स्वा᳓हा᳜ ।  
 
-चि॒त्तञ् च॒ चित्ति॒श् चा+  
-ऽकू॑त॒ञ्+++(=अभिप्रेतम्)+++ चाकू॑ति॒श्+++(=अभिप्रायः)+++ च  
-+अधी॑त॒ञ् चाधी॑तिश्च॒  
-विज्ञा॑तञ्च वि॒ज्ञान॑ञ्च॒  
-नाम॑ च॒ क्रतु॑श्+++(=आकृतिः)+++ च॒  
-दर्श॑श्च पू॒र्णमा॑सश्च॒  
-ते यं द्वि॒ष्मो यश्च॑ नो॒ द्वेष्टि॒ तमे॑षा॒ञ् जम्भे॑+++(=दन्ते)+++ दद्ध्म॒स् स्वाहा॑ ।  
+चि॒त्त᳓ञ् च॒ चि᳓त्ति᳜श् च+  
++आ᳓कू᳜तञ्+++(=अभिप्रेतम्)+++ चा᳓कू᳜तिश्+++(=अभिप्रायः)+++ च  
++अ᳓धी᳜त॒ञ् चा᳓धी᳜तिश् च  
+वि᳓ज्ञा᳜तञ्च वि॒ज्ञा᳓न᳜ञ् च  
+ना᳓म᳜ च॒ क्र᳓तु᳜श्+++(=आकृतिः)+++ च  
+द᳓र्श᳜श् च पू॒र्ण᳓मा᳜सश् च  
+ते᳓ यं᳓ द्वि॒ष्मो᳓  
+य᳓श् च᳜ नो॒ द्वे᳓ष्टि᳜  
+त᳓म् ए᳜षा॒ञ् ज᳓म्भे᳜+++(=दन्ते)+++ दध्म॒स् स्वा᳓हा᳜ ।  
 
-###### वध्वाश् शिरस्य् आज्यशेषानयनम्
+**वध्वाश् शिरस्य् आज्यशेषानयनम्**
 
-भूस् स्वाहा॒, भुव॒स् स्वाहा॒, सुव॒स् स्वाहोँ स्वाहा॑ ॥ (10)
+भू᳓स् स्वा᳓हा᳜, भु᳓व॒स् स्वा᳓हा᳜, सु᳓व॒स् स्वा᳓होँ᳓ स्वा᳓हा᳜ ॥ (10)
 
 +++(भूरादयः त्रयो लोकाः । ओमिति ब्रह्म ॥)+++
 
 इति श्रीहरदत्तविरचिते एकाग्निकाण्डमन्त्र व्याख्याने दशमः खण्डः
 
-###### परस्परवीक्षणम्
+**परस्परवीक्षणम्**
 परिषेचनान्तं कृत्वा,
 अपरेणाग्निं प्राचीम् उपवेश्य तस्याश् शिरस्याज्यशेषाद् व्याहृतिभिर् ओङ्कारचतुर्थाभिरानीयोत्तराभ्यां +++(="अपश्यं त्वे"त्येताभ्यां)+++ यथालिङ्गं +++(=पूर्वया वधूः उत्तरया वरः)+++ मिथस्समीक्ष्य,  
 
 +++(वधूर् वरं समीक्षते)+++  
 
-अप॑श्यन् त्वा॒ मन॑सा॒ चेकि॑तानं॒+++(=जानन्तं)+++  
-तप॑सो जा॒तं तप॑सो॒ विभू॑तम् ।  
-इ॒ह प्र॒जाम् इ॒ह र॒यिँ ररा॑णः॒  
-प्रजा॑यस्व प्र॒जया॑ पुत्रकाम ।  
+**अ᳓प᳜श्यन्** त्वा॒ म᳓न᳜सा॒ **चे᳓कि᳜तानं**+++(=जानन्तं)+++  
+त᳓प᳜सो **जा॒तं᳓** त᳓प᳜सो॒ **वि᳓भू᳜तम्** ।  
+इ॒ह᳓ प्र॒जा᳓म् इ॒ह᳓ र॒यिँ᳓ **र᳓रा᳜णः**  
+**प्र᳓जा᳜यस्व** प्र॒ज᳓या᳜ पुत्रकाम ।  
 
 ______________
 +++(वरो वधूम् ईक्षते)+++  
 
-अप॑श्यन् त्वा॒ मन॑सा॒ दीध्या॑नाँ॒+++(=ध्यायन्तीं)+++  
-स्वायां॑ त॒नूँ+++(न्वां)+++ ऋ॒त्विये॒ +++(काले)+++ नाथ॑मानाम् ।  
-उप॒ माम् +++(सम्भोगकाले)+++ उ॒च्चा यु॑व॒तिर् बुभू॑याः॒+++(=अनुभूयाः)+++  
-प्रजा॑यस्व प्र॒जया॑ पुत्रकामे ।+++(४)+++  
+**अ᳓प᳜श्यन्** त्वा॒ म᳓न᳜सा॒ **दी᳓ध्या᳜नाँ**+++(=ध्यायन्तीं)+++  
+स्वा᳓यां᳜ त॒नूँ᳓+++(न्वां)+++ ऋ॒त्वि᳓ये᳜ +++(काले)+++ **ना᳓थ᳜मानाम्** ।  
+उ᳓प॒ मा᳓म् +++(सम्भोगकाले)+++ उ॒च्चा᳓ यु᳜व॒ति᳓र् **बु᳜भूयाः**+++(=अनुभूयाः)+++  
+**प्र᳓जा᳜यस्व** प्र॒ज᳓या᳜ पुत्र-कामे ।+++(४)+++  
 
 उत्तरया +++(="समञ्जन्त्वि"त्येतया)+++ ऽज्यशेषेण हृदयदेशौ संमृज्य,  
 ______________
 +++(उत्तरयाऽऽज्यशेषेण हृदयदेशौ समनक्ति)+++
 
-स᳓मञ्जन्तु वि᳓श्वे देवाः᳓  
-स᳓मा᳓पो हृ᳓दयानि नौ ।  
-सं᳓ मातरि᳓श्वा सं᳓ धाता᳓  
-स᳓मु दे᳓ष्ट्री+++(=दात्री [फलानाम्])+++ दधातु नौ ॥
+स᳓म᳜ञ्जन्तु॒ वि᳓श्वे᳜ दे॒वाः᳓  
+स᳓मा᳓पो॒ हृ᳓द᳜यानि नौ ।  
+सं᳓ मा᳜त॒रि᳓श्वा॒ सं᳓ धा॒ता᳓  
+स᳓म् उ॒ दे᳓ष्ट्री᳜+++(=दात्री [फलानाम्])+++ दिदेष्टु नौ ।+++(र५)+++  
 
-सम॑ञ्जन्तु॒ विश्वे॑ दे॒वास्  
-समापो॒ हृद॑यानि नौ ।  
-सं मा॑त॒रिश्वा॒ सं धा॒ता  
-समु॒ देष्ट्री॑+++(=सरस्वती)+++ दिदेष्टु नौ ।+++(र५)+++  
-
-###### अथ जपः  
+**अथ जपः**
 उत्तरास् तिस्रो +++(="प्रजापते तन्व"मित्याद्याः)+++ जपित्वा,  
 
-प्रजा॑पते त॒न्वं॑ मे जुषस्व॒  
-त्वष्ट॑र् दे॒वेभि॑स् स॒हसा॒म+++(न= सममान)+++ इ॑न्द्र ।  
-विश्वै॑र् दे॒वै रा॒तिभि॑स् सँ ररा॒णः  
-पुँ॒सां ब॑हू॒नां मा॒तर॑स् स्याम ।+++(र४)+++  
+प्र᳓जा᳜पते त॒न्वं᳙ मे **जुषस्व**  
+त्व᳓ष्ट᳜र् दे॒वे᳓भि᳜स् स॒ह᳓ सा॒म᳓+++(न= सममान)+++ इन्द्र ।  
+वि᳓श्वै᳜र् दे॒वै᳓ रा॒ति᳓भि᳜स् सँ॒ र᳓रा᳜णः  
+पुँ॒सां᳓ ब᳜हू॒नां᳓ मा॒त᳓र᳜स् स्याम ।+++(र४)+++  
 
 +++(गृहप्रवेशे - )+++  
 
-आ᳓ नः प्रजा᳓ञ् जनयतु प्रजा᳓पतिर्  
-आजरसा᳓य +++(स्नेहाय)+++ स᳓मनक्त्व् अर्यमा᳓ ।  
-अ᳓-दुर्-मङ्गलीः पतिलोक᳓म् आ᳓ विश  
-श᳓न् नो भव द्विप᳓दे श᳓ञ् च᳓तुष्पदे ।  
+आ᳓ नः᳜ प्र॒जा᳓ञ् **ज᳜नयतु** प्र॒जा᳓प᳜तिर्  
+आजर॒सा᳓य᳜ +++(स्नेहाय)+++ **स᳓म᳜नक्त्व्** अर्य॒मा᳓ ।  
+अ᳓-दु᳜र्-मङ्गलीः पतिलो॒क᳓म् **आ᳓ वि᳜श**  
+श᳓न् नो᳜ **भव** द्वि॒प᳓दे॒ श᳓ञ् च᳓तु᳜ष्पदे ।  
 
-तां᳓ पूषञ् छिव᳓तमाम् ए᳓रयस्व  
-य᳓स्यां बी᳓जं मनुष्या᳙ व᳓पन्ति ।  
-या᳓ न ऊरू᳓ उशती᳓+++(=कामयमाना)+++ विस्र᳓+++(श्र)+++यातै+++(=विश्लिष्टौ कुर्यात्)+++  
-य᳓स्याम् उश᳓न्तः+++(=कामयमानाः)+++ प्र᳓हरेम शे᳓फम् ॥+++(५)+++ (11)
+तां᳓ पू᳜षञ् छि॒व᳓त᳜मा॒म् **ए᳓र᳜यस्व**  
+य᳓स्यां॒ बी᳓जं᳜ मनु॒ष्या᳙ **व᳓प᳜न्ति** ।  
+या᳓ न᳜ ऊ॒रू᳓ **उ᳜श॒ती᳓**+++(=कामयमाना)+++ **वि॒स्र᳓+++(श्र)+++यातै+++(=विश्लिष्टौ कुर्यात्)+++**  
+य᳓स्या᳜म् **उ॒श᳓न्तः᳜+++(=कामयमानाः)+++ प्र᳓ह᳜रेम॒** शे᳓फ᳜म् ॥+++(५)+++ (11)
 
 शेषं +++(="आरोहोरु"मित्यादि)+++ समावेशने जपेत् ॥  
 
-+++(अन्तरात्मन्!)+++ आरो॑हो॒रुम् उप॑बर्हस्व बा॒हुं  
-परि॑ष्वजस्व जा॒याँ सु॑मन॒स्यमा॑नः +++(=प्रीयमाणः)+++ ।  
-तस्यां॑ पुष्यतं मिथु॒नौ सयो॑नी (=सङ्गतोपस्थौ)  
-ब॒ह्वीं प्र॒जां ज॒नय॑न्तौ॒ सरे॑तसा ।  
++++(अन्तरात्मन्!)+++ आ᳓रो᳜हो॒रु᳓म् उ᳓प᳜बर्हस्व बा॒हुं᳓  
+प᳓रि᳜ष्वजस्व जा॒याँ᳓ सु᳜मन॒स्य᳓मा᳜नः +++(=प्रीयमाणः)+++ ।  
+त᳓स्यां᳜ **पुष्यतं** मिथु॒नौ᳓ स᳓यो᳜नी +++(=सङ्गतोपस्थौ)+++  
+ब॒ह्वीं᳓ प्र॒जां᳓ ज॒न᳓य᳜न्तौ॒ स᳓रे᳜तसा ।  
 
-आ॒र्द्रया+++(आज्याक्तया)+++ऽर॑ण्या॒ +++(अग्निम्)+++ यत्रा+++(था)+++ऽम॑न्थ॒त्,  
-+++(तथा)+++ पुरु॑षं॒ +++(गर्भम्)+++ पुरु॑षेण +++(शेफेन)+++ श॒क्रः ।  
-तद् ए॒तौ मि॑थु॒नौ सयो॑नी+++(=सङ्गतोपस्थौ)+++  
-प्र॒जया॒ऽमृते॑ने॒ह ग॑च्छतम् ।  
+आ॒र्द्र᳓या᳜+++(आज्याक्तया)+++ऽर᳓ण्या᳜ +++(अग्निम्)+++ य᳓त्रा᳓+++(था)+++ऽमन्थत्,  
++++(तथा)+++ पु᳓रु᳜षं +++(गर्भम्)+++ पु᳓रु᳜षेण +++(शेफेन)+++ श॒क्रः᳓ ।  
+त᳓द् ए॒तौ᳓ मि᳜थु॒नौ᳓ स᳓यो᳜नी+++(=सङ्गतोपस्थौ)+++  
+प्र॒ज᳓या॒ऽमृ᳓ते᳜ने॒ह᳓ ग᳜च्छतम् ।  +++(5)+++
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 10. In the last part of the fourth night he takes up the (staff) with the next two (verses; M. I, 10, 1-2), washes it and put it away; then (the ceremonies) from the putting of wood on the fire down to the Ājyabhāga oblations (are performed), and while she takes hold of him, he sacrifices the oblations (indicated by the) next (Mantras; M. I, 10, 3-9); then he enters upon the performance of the Jaya and following oblations, and performs (the rites) down to the sprinkling (of water) round (the fire). Then he makes her sit down to the west of the fire, facing the east, and pours some Ājya of the remains (of those oblations) on her head with the (three) Vyāhṛtis and the word Om as the fourth (M. I, 10, 10-13). Then they look at each other with the next two verses (M. I, 11, 1-2), according to the characteristics (contained in those verses); with the next verse (M. I, 11, 3) he besmears the region of their hearts with remains of Ājya; then he should murmur the next three verses (I, 11, 4-6), and should murmur the rest (of the Anuvāka; I, 11, 7-11) when cohabiting with her.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **अपररात्रो** रात्रेस्तृतीयो भागः **उत्तराभ्याम्** उदीर्ष्वात इत्येताभ्याम् ।
 अत्र प्राप्तस्य निधानस्य विधानं पुनस्तस्मिन् शयने दण्डस्य निधानं मा भूदिति ॥९॥
 **उत्तराः** सप्त प्रधानाहुतीर्जुहोति– "अग्ने प्रायश्चित्ते" इत्येवमाद्याः ।
@@ -6601,10 +5894,8 @@ ______________
 परिषेचनान्तवचनमानन्तर्यार्थम् ।
 परिषेचनान्ते एतदेव कर्म यथा स्यात् ।
 तेन भोजनं प्रागेव भवति ॥१०॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 चतुर्थ्या अपररात्रे इति विवृत्यार्थपाठः ।
 चतुर्थ्या रात्रेः चतुर्थस्याहोरात्रस्यापररात्रे रात्रेरपरत्र तृतीयभागे **तं दण्डं उत्तराभ्यां** "उदीर्ष्वात" इत्येताभ्यां **उत्थाप्याद्भिः प्रक्षाल्य** शयनादन्यत्र **निधायाग्नेरुपसमाधानादि** तन्त्रं प्रतिपद्यते ।
 **आज्यभागान्ते** कृते **वध्वामन्वारब्धायां उत्तराः** "अग्ने प्रायश्चित्ते" इत्याद्यास्सप्ताहुतीर्जुहोति ।
@@ -6620,32 +5911,29 @@ ______________
 बौधायनेन तु विकल्पोऽभिहितः (बौ.गृ.२-७-१२.) इति ।
 अस्मिन्नेव क्रमे यदि दैवादृतुगमनमपि कर्तव्यं स्यात् तदा पूर्वं "आरोहोरुम्" इत्यादिजपः ।
 ततो "विष्णुर्योनिम्" इत्यादिभिरभिमन्त्रणम् ॥१०॥
-</details>
-
-तं चतुर्थ्याऽपररात्र उत्तराभ्यामुत्थाप्य प्रक्षाल्य निधायाग्नेरुपसमाधानाद्याज्यभागान्तेऽन्वारब्धायामुत्तरा आहुतीर्हुत्वा जयादि प्रतिपद्यते परिषेचनान्तं कृत्वाऽपरेणाग्निं प्राचीमुपवेश्य तस्याश्शिरस्याज्यशेषाद्व्याहृतिभिरोङ्कारचतुर्थाभिरानीयोत्तराभ्यां यथालिङ्गं मिथस्समीक्ष्योत्तरया ऽऽज्यशेषेण हृदयदेशौ सम्मृज्योत्तरास्तिस्रो जपित्वा शेषँ समावेशने जपेत् ।
 
 ## ०८ ११ अन्यो वैनामभिमन्त्रयेत
 
+**वि॰प्र॰ - ०८.११**—
 अन्यो वैनाम् अभिमन्त्रयेत  +++(अत्र सुदर्शनाचार्यः - इदं च "अहं गर्भमदधाम्" इत्यादि लिङ्गविरोधेऽपि श्रुतेर्बलीयस्त्वा)+++११  
 
-अ॒हं गर्भ॒म् अद॑धा॒म् ओष॑धीष्व्  
-अ॒हं विश्वे॑षु॒ भुव॑नेष्व् अ॒न्तः ।  
-अ॒हं प्र॒जा अ॑जनयं पितॄृ॒णाम्  
-अ॒हं जनि॑भ्यो +++(=जन्याः = वध्वाः)+++ अप॒रीषु॑ +++(=पश्चात्कालस्नुषासु)+++ पु॒त्रान् ।+++(५)+++
+अ॒हं᳓ ग᳓र्भ᳜म् अदधा॒म् ओ᳓ष᳜धीष्व्  
+अ॒हं᳓ वि᳓श्वे᳜षु॒ भु᳓व᳜नेष्व् अ॒न्तः᳓ ।  
+अ॒हं᳓ प्र॒जा᳓ **अ᳜जनयं** पितॄृ॒णा᳓म्  
+अ॒हं᳓ ज᳓नि᳜भ्यो +++(=जन्याः = वध्वाः)+++ अप॒री᳓षु᳜ +++(=पश्चात्कालस्नुषासु)+++ पु॒त्रा᳓न् ।+++(५)+++
 
-पु॒त्रिणे॒मा कु॑मा॒रिणा॒ विश्व॒म् आयु॒र् व्य॑श्नुतम् ।  
-उ॒भा हिर॑ण्य-पेशसा+++(=रूपौ)+++ वी॒ति+++(=हविर्)+++हो॑त्रा कृ॒तद्व॑सू (=कृतवसू)।  
+पु॒त्रि᳓णे॒मा᳓ कु᳜मा॒रि᳓णा᳜  
+वि᳓श्व॒म् आ᳓यु॒र् **व्य᳙श्नुतम्** ।  
+उ॒भा᳓ हि᳓र᳜ण्य-पेशसा+++(=रूपौ)+++  
+वी॒ति᳓+++(=हविर्)+++होत्रा कृ॒त᳓द्व᳜सू +++(=कृतवसू)+++।  
 
-द॒श॒स्यन्त्वा॒ +++(=दशस्यन्तौ =दातारौ)+++ ऽमृता॑य॒ कँ (पादपूरणे) श+++(स)+++म् ऊधो॑  
-रोम॒शँ ह॑थो+++(=श्लिष्टं कुरुतम्)+++ दे॒वेषु॑ कृ॒णुतो॒ दुवः॑ (=परिचरणम्)।+++(४)+++  
+दश॒स्य᳓न्त्वा᳜ +++(=दशस्यन्तौ =दातारौ)+++ ऽमृ᳓ता᳜य॒ कँ᳓ +++(पादपूरणे)+++ श᳓+++(स)+++म् ऊ᳓धो᳜  
+रोम॒शँ᳓ **ह᳜थो**+++(=श्लिष्टं कुरुतम्)+++ दे॒वे᳓षु᳜ **कृणुतो॒ दु᳓वः᳜** +++(=परिचरणम्)+++।+++(४)+++  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 11. Or another person should recite (the rest of the Anuvāka) over her, (before they cohabit).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **अन्यो वा** ब्राह्मणः कश्चित् एनौ जायापती समागमिष्यन्तौ अनुवाकशेषेणा**भिमन्त्रयेत** ।
 न स्वयं वरो जपेत् ।
 तत्र यत्
@@ -6655,29 +5943,22 @@ ______________
 तद्वासः श्वोभूते परादेहि शावल्यमित्येताभिश्चतसृभिः ऋग्भिस्सूर्याविदे ब्राह्मणाय वरो दद्यात् ।
 यथा वक्ष्यति– "वधूवास उत्तराभिरेतद्विदे दद्यात्" (आप. गृ. ९-११.) इति आश्वलायनेनाप्युक्तं– "सूर्याविदे वधूवस्त्रं दद्यात् ।
 अन्नं ब्राह्मणेभ्यः" (आश्व. गृ. १-८-१३,१४) इति ॥११॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 व्यक्तार्थम् ।
 इदं च "अहं गर्भमदधाम्" इत्यादि लिङ्गविरोधेऽपि श्रुतेर्बलीयस्त्वात् ॥११॥
-</details>
-
-अन्यो वैनामभिमन्त्रयेत।
 
 ## ०८ १२ यदा मलवद्वासाः
 
+**वि॰प्र॰ - ०८.१२**—
 यदा मलवद्वासाः स्यादथैनां ब्राह्मण-प्रतिषिद्धानि कर्माणि संशास्ति "यां मलवद्वाससम्"+++(तै.सं. २.५.१)+++ इत्येतानि ॥
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+12. [#2]  During her (first) monthly illness he instructs her about the things forbidden (to menstruous women), contained in the Brāhmaṇa, in the section, 'A menstruous woman with whom,' &c.
 
-12. [f2]  During her (first) monthly illness he instructs her about the things forbidden (to menstruous women), contained in the Brāhmaṇa, in the section, 'A menstruous woman with whom,' &c.
+- #2 :   Taittirīya Saṃhitā II, 5, 1, 6 seq.
 
-[f2]:  Taittirīya Saṃhitā II, 5, 1, 6 seq.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **मलवद्वासा** इति रजस्वलाया अभिधानम् ।
 यदेतिवचनं विवाहादूर्ध्वमपि प्राप्त्यर्थम् ।
 अन्यथा विवाहमध्य एव स्यात् ; प्रकरणात् ।
@@ -6707,10 +5988,8 @@ ______________
 एकदेशविलुप्तं खर्वम् ।
 "तिस्रो रात्रीर्" इत्येतेषां प्रतिषेधानां कालनियमः ।
 "अञ्जलिना वा पिबेद्" इत्यादिर्भोजने पात्राविधिः॥१२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **मलवद्वासाः** कालनिर्गतेन शोणितेन मलिनं वासो वसनं यस्यास्सा; रजस्वलेत्यर्थः ।
 रूढशब्दत्वाद्यदृच्छया निर्मलवासा अपि यदेयं रजस्वला स्यात्, तदा पतिरेवैनां **ब्राह्मणप्रतिषिद्धानि कर्माणि संशास्ति** लौकिकभाषया शिक्षयति ।
 कानि तानि ब्राह्मणप्रतिषिद्धानीत्यत आह– **यां मलवद्वाससम्" इत्येतानि ।**
@@ -6732,23 +6011,18 @@ ______________
 ततोऽन्योऽखर्वः ।
 अत्र चामी मैथुनादिनिषेधा अमैथुनादिसङ्कल्प विधयो वेति भाष्ये न विविक्तम् ।
 न्यायतस्तु "तिस्त्रो रात्रीर्व्रतं चरेत्" (तै. सं.२-५-१.) इति वचनात् "नेक्षेतोद्यन्तमस्तंयन्तमादित्यम्" इत्यादि प्राजापत्यविधिवत् सङ्कल्पविधय एव ॥१२॥
-</details>
-
-यदा मलवद्वासाः स्यादथैनां ब्राह्मणप्रतिषिद्धानि कर्माणि सँशास्ति "या मलवद्वासस"मित्येतानि ।
 
 # ०५ ऋतुसमवेशनम्
 
 ## ०८ १३ रजसः प्रादुर्भावात्
 
+**वि॰प्र॰ - ०८.१३**—
 रजसः प्रादुर्भावात्स्नातामृतुसमावेशने उत्तराभिरभिमन्त्रयेत +++(=ऽविष्णुर्योनिऽमित्यादिभिः त्रयोदशभिः)+++ १३
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 13. After the appearance of her monthly illness, he should, when going to cohabit with her after her illness, recite over her, after she has bathed, the next verses (M. I, 12, 1-13, 4).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **रजसः** लोहितस्य ।
 **ऋतौ** यत् **समावेशनं** तत्र कर्तव्ये, **उत्तराभिर्** ऋग्भिः "विष्णुर्योनिम्" इत्यादिभिः त्रयोदशभिर् **अभिमन्त्रयेत** ।
 "रजसः प्रादुर्भावाद्" इति वचनात् सर्वस्मिन् रजसः प्रादुर्भावेऽभिमन्त्रणं भवति ।
@@ -6758,10 +6032,8 @@ ______________
 तेनाञ्जनाभ्यञ्जनान्यपि भवति ॥१३॥
 
 इति श्रीहरहरदत्तविरचितायां गृह्यसूत्रवृत्तावनाकुलायामष्टमः खण्डः ॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **रजसः** शोणितस्य ।
 **प्रादुर्भावात्** काले निर्गमात्कारणात्, न मालिन्यादेः ।
 **स्नातां** पूर्णे त्रिरात्रे स्नातां भार्याम् ।
@@ -6771,21 +6043,16 @@ ______________
 अत्र रजसः प्रादुर्भावात् स्नातामितिवचनाच्चतुर्थऽहनि प्रायत्यार्थमनया स्नातव्यमेव ॥१३॥
 
 इति श्री सुदर्शनाचार्यविरचिते गृह्यतात्पर्यदर्शनेऽष्टमः खण्डः॥
-</details>
-
-रजसः प्रादुर्भावात् स्नातामृतुसमावेशने उत्तराभिरभिमन्त्रयते ।
 
 ## ०९ ०१ चतुर्थीप्रभृत्याषोडशीमुत्तरामुत्तरां
 
+**वि॰प्र॰ - ०९.०१**—
 चतुर्थीप्रभृत्याषोडशीमुत्तरामुत्तरां युग्मां प्रजानिःश्रेयसमृतुगमन इत्युपदिशन्ति १
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 1. Each following night with an even number, from the fourth (after the beginning of her monthly illness) till the sixteenth, brings more excellent offspring to them, if chosen for the (first) cohabiting after her illness; thus it is said.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **षोडशीम्** इति पञ्चम्यर्थे द्वितीया ।
 आषोडश्या इत्यर्थः ।
 आङ्चाभिविधौ ।
@@ -6799,37 +6066,28 @@ ______________
 तत्र पूर्वमृतुगमनमन्त्राः ।
 पश्चात् समावेशनमन्त्राः ।
 विपरीतमन्ये ॥१॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 चतुर्थीप्रभृतीति दीर्घेणार्थपाठः ।
 **चतुर्थी** रात्रिमारभ्य् **आषोडशीं;** आङ् अभिविधौ, द्वितीया च पञ्चम्यर्थे; आषोडश्या इति यावत् ।
 **उत्तरामुत्तरां युग्मां** रात्रिं प्रति **ऋतुगमने** ऋतौ मैथुने कृते, **प्रजानिःश्रेयसं,** प्रजाः पुत्राः तेषां निश्श्रेयसं आयुरादीप्सितगुणसम्पत्तिर्भवति **इत्युपदिशन्ति** मन्वादयः ।
 एतदुक्तं भवति–त्रयोदशसु रात्रिषु ऋतुगमने शुक्लाधिक्ये सति पुत्रा जायन्ते ।
 उत्तरोत्तरासु च युग्मासु यथाक्रमं तरतमभावेन ते सद्गुणाधिका भवन्ति ॥१॥
-</details>
-
-चतुर्थीप्रभृत्याषोडशीमुत्तरामुत्तरां युग्मां प्रजानिश्श्रेयसमृतुगमन इत्युपदिशन्ति ।
 
 # ०६ कर्मान्तराणि
 
 ## ०९ ०२ अर्थप्राध्वस्य परिक्षवे
 
+**वि॰प्र॰ - ०९.०२**—
 अर्थप्राध्वस्य +++(अर्थाय प्रस्थितस्य)+++ परिक्षवे परिकासने चाप उपस्पृश्योत्तरे +++(अनुहवं परिहवं)+++ यथालिङ्गं +++(अनुहवे = अन्वाह्वाने, परिहवे, दुःस्वप्ने … ऽपीति हरदत्तः)+++ जपेत् ॥  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 2. If he sneezes or coughs while going about on business, he should touch water and should murmur the two following (verses; M. I, 13, 5. 6) according to the characteristics (which they contain).
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 संस्कारकाण्डे कर्मान्तरव्याख्यानम् असङ्गतम् अपि मन्त्राम्नान-क्रमेणैव कार्यम् इत्युत्तरसूत्रजातं यावत्पटलान्तरमारभ्यते—
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अध्वानं प्रस्थितः प्राध्वः ।
 अर्थः प्रयोजनम् ।
 यत्किञ्चित् प्रयोजनमुद्दिश्य योऽध्वानं प्रस्थितः, तस्य **अर्थप्राध्वस्य ।
@@ -6862,10 +6120,8 @@ ______________
 प्रकरणान्तरे तु श्रुतानां विवाहादूर्ध्वमेव प्रवृत्तिः ।
 इदं तु अर्थप्राध्वस्येति वचनात् सर्वार्थं च भवति ।
 प्रकरणात् विवाहेऽपि स्वाध्यायस्थाननियमार्थं च मन्त्रयोरेतयोरिह पाठः ॥२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **अर्थः** प्रयोजनं, धर्मार्थ तदुपकारकाणि ।
 अर्थमुद्दिश्य यः प्रसिद्धमध्वानं प्रस्थितः सोऽर्थप्राध्वः, न तु स्नान, ब्रह्मयज्ञोदक,युग्यघासादिकमुद्दिश्य समीपदेशं प्रति निर्गतः ।
 तस्य **परिक्षवे** क्षवधौ **परिकासने** कासे च दुर्निमित्ते जाते **अप उपस्पृश्य** उपस्पर्शनमाचमनं स्पर्शनमात्रं वा यथातुष्टि कृत्वा **उत्तरे** "अनुहवं परिहवम्" इत्येते **यथालिङ्गे** परिक्षवे पूर्वां, परिकासने चोत्तरां **जपेत्** ।
@@ -6873,21 +6129,16 @@ ______________
 अत्र च यथालिङ्गमित्यनेनैतत् ज्ञापयति–पूर्वया वर्णव्यत्ययेन परिक्षव एव प्रकाश्यः, उत्तरया त्वध्याहृतं परिकासनमेव ।
 यथा चैते ऋचौ क्षवधुकासावेव तात्पर्येण प्रकाशयतः, तथा व्याख्याते भाष्यकारेण ।
 केचित्– यथालिङ्गमिति न केवलं परिक्षवे परिकासने चानयोर्जपः, अन्येषु च मन्त्रलिङ्गप्रतीतेष्वनुहवादिषु दुर्निमित्तेष्वपीति ॥२॥
-</details>
-
-अर्थप्राध्वस्य परिक्षवे परिकासने चाप उस्पृश्योत्तरे यथालिङ्गं जपेत्।
 
 ## ०९ ०३ एवमुत्तरैर्यथालिङ्गञ्
 
+**वि॰प्र॰ - ०९.०३**—
 एवम् +++(अर्थप्राध्वस्य दुर्निमित्ते ऽप उपस्पृश्य)+++ उत्तरैर्यथालिङ्गं +++(=अग्निरस्त्विति चित्रियपक्षे, सिग्वाते सिगसिनसि, शकुनौ "उद्गातेव शकुने", "आरात्ते अग्निः" इति वनस्पतौ, "नमश्शकृत्सदे" इति शकृद्रीतौ)+++ चित्रियं+++(=अश्वत्थविशेषं)+++ वनस्पतिं+++(पुष्पैर्विना फलवन्तम्)+++ शकृद्रीति सिग्वातं+++(=सिचो वस्त्रस्य वातम्)+++ शकुनिम् +++(=सुवचनम्। अशुभवचनम् इति सुदर्शनः।)+++ इति ॥
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 3. In the same way with the next (Mantras - M. I, 13, 7-10 - he should address the following objects), according to the characteristics (which those Mantras contain): a conspicuous tree, a heap of excrements, the skirt (of his garment) which is blown against him by the wind, and a shrieking bird.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **एवम्** इत्यनेन "अर्थप्राध्वे"ति च, अप उपस्पृश्येति च, "जपेद्" इति चापेक्ष्यते ।
 एवञ्च यथालिङ्गवचनं विस्पष्टार्थम् ।
 **चित्रियः** प्रसिद्धः तत्रार्थप्राध्वः चित्रियं वृक्षमासाद्याप उपस्पृश्य "अग्निरस्त्वि"ति एतयर्चानुमन्त्रयते ।
@@ -6897,10 +6148,8 @@ ______________
 सिगसि नासीति दीर्घान्ते प्राप्ते छान्दसो ह्रस्वः ।
 **शकुनिं** शुभां वाचमनुमन्त्रयेत "उद्गातेव शकुने" इत्येतयर्चा अशुभवचने तु प्रागुक्तो जपः ।
 केचिदिदमपि तत्रैवेच्छन्ति ॥३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 एवमित्यनेन अर्थप्राध्वोऽप उपस्पृश्येत्याकृष्यते ।
 इहोत्तरैरिति करणविभक्तिदर्शनाद् वनस्पत्यादीनि यथालिङ्गमभिमन्त्रयते ।
 न तु पूर्ववज्जपेत् ।
@@ -6914,21 +6163,16 @@ ______________
 स चान्यकृतः स्वदेहसंस्पृष्टश्चेदमङ्गलः ।
 "उद्गातेव शकुने" इत्येतया **शकुनिम्** अशोभनवाचम्, "प्रति नस्सुमना भव" इति मन्त्रलिङ्गात् ॥
 केचित्— शुभवाचं, अशुभदर्शने तु पूर्वसूत्रेणोक्तो जप इति ॥३॥
-</details>
-
-एवमुत्तरैर्यथालिङ्गं चित्रियं वनस्पतिं शकृद्रीतिं सिग्वातं शकुनिमिति ।
 
 ## ०९ ०४ उभयोर्हृदयसंसर्गेऽप्सुस्त्रिरात्रावरम्
 
+**वि॰प्र॰ - ०९.०४**—
 उभयोर् हृदय-संसर्गेप्सुस् त्रिरात्रावरं ब्रह्मचर्यं चरित्वा, +++(पुनर्वस्वोः)+++ स्थालीपाकं श्रपयित्वा ऽऽग्नेरुपसमाधानाद्याज्यभागान्ते ऽन्वारब्धायाँ स्थालीपाकादुत्तरा आहुतीर् +++(सप्त प्रधानाहुतयः प्रातरग्निमित्येवमाद्याः)+++ हुत्वा, जयादि प्रतिपद्यते, परिषेचनान्तं कृत्वा, तेन +++(स्थालीपाकेन)+++ सर्पिष्मता युग्मान् द्व्यवरान् ब्राह्मणान् भोजयित्वा सिद्धिं वाचयीत।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 4. One (for instance, the wife's father) who wishes that the hearts of both (husband and wife) may be in accord should observe chastity through at least three nights and should prepare a Sthālīpāka. Then (the ceremonies) from the putting (of wood) on (the fire) down to the Ājyabhāga oblations (are performed), and while the wife takes hold of him, he sacrifices of the Sthālīpāka the oblations (indicated by the) next (Mantras; M. I, 14, 1-7); then he enters upon the performance of the Jaya and following oblations, and performs (the rites) down to the sprinkling (of water) round (the fire). (The remains of) the (sacrificial food) with butter, he should give to eat to an even number of Brāhmaṇas, at least to two, and should cause them to pronounce wishes for his success.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 यदि वरस्य मनो वध्वां न तुष्येत् अथ तत्सिद्धिकामेन वध्वाः पित्रादिना तपोयुक्तेनेदं कर्म कर्तव्यमज्ञातं वरस्य ।
 वशीकरणार्थत्वात् ।
 औपासने च कर्तव्यम् ।
@@ -6950,60 +6194,46 @@ ______________
 **सिद्धिं वाचयीत** तैर्भुक्तवद्भिः सङ्कल्पसिद्धिरस्तित्वति वाचनम् ।
 परिषेचनान्तवचनं कर्तृनियमार्थम् ।
 कथम्? यो होमस्य कर्ता स एव ब्राह्मणभोजनं सिद्धिवाचनं च कुर्यादिति तेन यदुत्तरं कर्म परिकिरणादि तस्य वधूः कर्त्रीति ॥६॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **उभयोर्** जायापत्योः "त्रिरात्रमुभयोरधश्शय्या" इत्यधिकारात्, इह अन्वारब्धायामिति स्त्रीलिङ्गनिर्देशाच्च ।
 **हृदयसंसर्ग** मनसोस्सम्प्रीतिमीप्सुः वध्वा हितैषी पितृभ्रात्रादिरपापोऽपि त्रिरात्रादनूनं यावन्मनस्तोषं **ब्रह्मचर्यं चरित्वा** तस्यौपासन एव स्थालीपाकश्रपणाद्यग्निमुखान्तं कृत्वा तस्याम्** अन्वारब्धायां स्थालीपाकाद्** अवदाय "प्रातरग्निम्" इत्यादिभिस्सप्तभिर्मन्त्रैः प्रत्यृचं प्रधानाहुतीर्हुत्वा जयादि प्रतिपद्यते ।
 तदनन्तरं स्विष्टकृदादि तन्त्रशेषं पार्वणवत् समाप्य, **तेन** हुतशेषेण **सर्पिष्मता युग्मान्** **द्व्यवरान्** द्वाववरौ संख्यातो येषां तान् **ब्राह्मणान्** यथालाभं **भोजयित्वा** तैरेव भुक्तवद्भिः कर्मफलसिद्धिरस्त्विति **सिद्धिं वाचयीत** ।
 तेन सर्पिष्मतेति च पार्वणसिद्धानुवादो युग्मानिति विधातुम् ॥४॥
-</details>
-
-उभयोर्हृदयसंसर्गेऽप्सुस्त्रिरात्रावरं ब्रह्मचर्यं चरित्वा स्थालीपाकं श्रपयित्वाऽग्नेरुपसमाधानाद्याज्यभागान्तेऽन्वारब्धायां स्थालीपाकादुत्तरा आहुतीर्हुत्वा जयादि प्रतिपद्यते परिषेचनान्तं कृत्वा तेन सर्पिष्मता युग्मान् द्व्यवरान् ब्राह्मणान् भोजयित्वा सिद्धिं वाचयीत ।
 
 ## ०९ ०५ श्वस्तिष्येणेति
 
+**वि॰प्र॰ - ०९.०५**—
 +++(विवाहप्रकरणे तूपदेशात्सकृत्पात्रप्रयोगः शम्याश्च ।)+++  
 श्वस्तिष्येणेति त्रिस्सप्तैर्+++(=२१)+++ यवैः पाठां+++(=ओषधिविशेषम्)+++ परिकिरति - "यदि वारुण्यसि वरुणात्त्वा निष्क्रीणामि यदि सौम्यसि सोमात्त्वा निष्क्रीणामि" इति ५
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+5. [#1]  When the moon, on the following day, will be in conjunction with Tiṣya, she strews three times seven barley-grains around (the plant) Clypea Hernandifolia with (the formula), 'If thou belongest to Varuṇa, I redeem thee from Varuṇa. If thou belongest to Soma, I redeem thee from Soma.'
 
-5. [f1]  When the moon, on the following day, will be in conjunction with Tiṣya, she strews three times seven barley-grains around (the plant) Clypea Hernandifolia with (the formula), 'If thou belongest to Varuṇa, I redeem thee from Varuṇa. If thou belongest to Soma, I redeem thee from Soma.'
+- #1 :   9, 5. Comp. Gobhila II, 6, 6 seq.
 
-[f1]:  9, 5. Comp. Gobhila II, 6, 6 seq.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **श्वो** यत् करणीयं कर्म तत् **तिष्येण** नक्षत्रेण सम्पाद्यत इति कृत्वा पूर्वेद्युस्सिद्धिवाचनान्ते कर्मणि कृते पित्रादिना ऋत्विजा यजमानभूता वधूः यत्र प्रदेशे पाठा तिष्ठति तत्र गत्वा तां **पाठां त्रिस्सप्तैः** **एकविंशत्या यवैः परिकिरति** "वारुण्यसी"त्येताभ्याम् ।
 त्रिस्सप्तैरिति छान्दसो निर्देशः पाठा ओषधिविशेषः ।
 आथर्विणिकास्तु पाशेत्यधीयते ॥५॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 पाठोत्थापनादि भर्तृपरिग्रहणान्तं कर्म श्वोभूते परेद्युस्तिष्यो भवतीति कृत्वा पूर्वेद्युः **श्वस्तिष्यः** पुनर्वसू इत्यर्थः ।
 तस्मिन् नक्षत्रे पित्रादिना सिद्धिवाचनान्ते कर्मणि कृते, अनन्तरं वधूर्यत्र भूमौ पाठास्ति तत्र गत्वा तां **पाठां त्रिस्सप्तैः** एकविंशत्या यवैः "यदि वारुण्यसि" इत्येताभ्यां **परिकिरति** परितो वपति ।
 त्रिस्सप्तैरिति छान्दसं रूपम् ॥५॥
-</details>
-
-श्वस्तिष्येणेति त्रिस्सप्तैर्यवैः पाठां परिकिरति "यदि वारुण्यसि वरुणात्त्वा निष्क्रीणामि यदि सौम्यसि सोमात्त्वा निष्क्रीणामी"ति ।
 
 ## ०९ ०६ श्वोभूते
 
+**वि॰प्र॰ - ०९.०६**—
 +++(उपोष्य)+++ श्वोभूते +++(पाठाम्)+++ उत्तरया +++("इमां खनीमि")+++ +उत्थाप्य +++(उत्खाय खनित्रेण)+++  
 +उत्तराभिस् तिसृभिर् +++("उत्तानपर्णे")+++ अभिमन्त्र्य  
 उत्तरया +++("अहमस्मी"ति)+++ प्रतिच्छन्नां +++(छित्त्वा)+++ हस्तयोराबध्य  
 शय्याकाले बाहुभ्यां भर्तारं परिगृह्णीयाद् उपधानलिङ्गया +++("उपतेऽधा")+++ ६
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 6. On the following day she should set upright (the plant) with the next (verse; M. I, 15, 1), should recite the next three (verses; M. I, 15, 2-4) over it, should tie (its root) with the next (verse; M. I, 15, 5) to her hands so that (her husband) does not see it, and should, when they have gone to bed, embrace her husband with her arms, with the verse alluding to the word upadhāna ('putting on;' M. I, 15, 6).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 कृत्वा परिकिरणमुपोष्य ततः **श्वोभूते** तां पाठां उत्थापयति खनित्रेण खात्वोत्खिदति **उत्तरयर्चा** "इमां खनीमी"त्येतया ।
 ततस्तामुत्तराभिस् तिसृभिः ऋग्भिः अभिमन्त्रयेत "उत्तानपर्णे" इत्येताभिः ।
 तस्या मूलं द्वेधा प्रच्छिद्य हस्तयोराबध्नाति उत्तरयर्चा "अहमस्मी"त्येतया ।
@@ -7012,48 +6242,36 @@ ______________
 **उपधानलिङ्गया** ऋचा "उपतेऽधाम्" इत्येतया उत्तरयेति वक्तव्ये उपधानलिङ्गयेति वचनं परिग्रहे विशेषविधानार्थम् ।
 यथा मूलयोः
 अन्यतरदधस्तादुपधानं भवति इतरच्चोपरिष्टादपिधानं तथा परिग्रहः कर्तव्यः ॥६॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 परेद्युर्वधूरेव तां पाठां "इमां खनामि" इत्येतया खमित्रेणोत्खाय "उत्तानपर्णे" इत्यादिभिस् **तिसृभिरभिमन्त्र्य** तस्याः मूलं द्विधा छित्वा
 उपायेन भर्तुरदृश्ये कृत्वा "अहमस्मि सहमाना" इत्येतयाभ्यस्तया स्व**हस्तयोराबध्य** रात्रौ **शय्याकाले** "उपतेऽधाम्" **इत्युपधानलिङ्गया** **बाहुभ्यां भर्तारं परिगृह्णीयात्** ।
 उपधानलिङ्गयेति ज्ञापनं च कर्माङ्गम् ॥
 केचित्— आबध्य पाठामूलयोर्हस्तयोरुपधानमेको ऽन्यश्चापिधानं यथा स्यात् तथा परिगृह्णीयादिति ॥६॥
-</details>
-
-श्वोभूते उत्तरयोत्थाप्योत्तराभिस्तिसृभिरभिमन्त्र्योत्तरया प्रतिच्छन्नां हस्तयोराबध्य शय्याकाले बाहुभ्यां भर्तारं परिगृह्णीयादुपधानलिङ्गया ।
 
 ## ०९ ०७ वश्यो भवति
 
+**वि॰प्र॰ - ०९.०७**—
 वश्यो भवति ७
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 7. Thus he will be subject to her.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 यदि भार्या भर्तरि न रमते तदा नैवैतत्कर्म भवतीति प्रदर्शनार्थमिदं **वश्यः** पतिर्भवति भार्यायाः, न भार्या भर्तुरिति ॥७॥
 इदं स्पष्टम् । वश्य इति पुल्लिङ्गनिर्देशात् वधूरिह यजमाना ॥७॥
 
 अस्या अधिकारान्तरसंयोगमाह—
-</details>
-
-वश्यो भवति।
 
 ## ०९ ०८ सपत्नीबाधनञ्च 
 
+**वि॰प्र॰ - ०९.०८**—
 सपत्नीबाधनं च।  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 8. By this (rite) also (a wife) overcomes her co-wives.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 न केवलमुभयोर्हृदयसंसर्गसाधनमेवैतत्कर्म, किं तर्हि? **सपत्नीबाधनञ्च** सपत्न्यप्यनेन बाधितुं शक्येत्यर्थः ।
 अस्मिन्नपि पक्षे
 औपासन एवाग्निः योऽस्या विवाहेन सम्पादितः या सप्तनीं बाधते ।
@@ -7063,57 +6281,41 @@ ______________
 यथा बाध्यमाना सपत्नी न जानाति ।
 केचित् पूर्वस्मिन्नेवाग्नौ द्वितीयं विवाहमिच्छन्ति ।
 तेषामपि तस्मिन्नेव कर्म ॥८॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 सपत्नी बाध्यते येन तत् **सपत्नीबाधनम्** ।
 एतत्कर्म सपत्नीबाधनमपि भवति ।
 अधिकारान्तरं च युक्तम्; य एकया संसृष्टहृदयोऽप्यन्यां तत्सपत्नीं भार्यां तदधीनधर्मादावपि लोभान्न बाधते सोऽपि कथं नु नाम तदधीनधर्माद्युपेक्षयापि तां बाधेतैवेत्येवमर्थत्वादस्य कर्मणः ॥८॥
-</details>
-
-सपत्नीबाधनञ्च ।
 
 ## ०९ ०९ एतेनैव कामेनोत्तरेणानुवाकेन
 
+**वि॰प्र॰ - ०९.०९**—
 एतेनैव कामेनोत्तरेणानुवाकेन +++("उदसौ सूर्यो अगात्")+++ सदादित्यमुपतिष्ठते ९
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 9. For this same purpose she worships the sun daily with the next Anuvāka (M. I, 16).
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 अथान्यदपि सपत्नीबाधनमाह—
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **एतेनैव** सपत्नीबाधनेन **कामेन उत्तरेणानुवाकेन** "उदसौ सूर्यो अगात्" इत्यनेन **सदा** अहरहः **आदित्यमुपतिष्ठते ।**
 सदार्थक एवकारः पौनर्वाचनिकः ॥९॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 एतस्मिन्नेव कामे वधूः "उदसौ सूर्यो अगात्" इत्यनुवाकेन प्राग्भोजनादहरहरादित्यमुपतिष्ठते ।
 सदेति वचनं च सिद्धेऽपि सपत्नीबाधने, यावदविधवा तावन्नित्यमिदमुपस्थानमित्येवमर्थम् ।
 केचित्—इदमुपस्थानं पूर्वाधिकारशेषो वा, सपत्नीबाधनकामे कर्मान्तरं वेति ॥९॥
-</details>
-
-एतेनैव कामेनोत्तरेणानुवाकेन सदादित्यमुपतिष्ठते ।
 
 ## ०९ १० यक्ष्मगृहीतामन्यां वा
 
+**वि॰प्र॰ - ०९.१०**—
 यक्ष्मगृहीतामन्यां +++(मातृप्रभृतिं)+++ वा ब्रह्मचर्ययुक्तः पुष्करसंवर्तमूलैरुत्तरैर् +++("अक्षीभ्यां ते नासिकाभ्यां")+++ यथालिङ्गमङ्गानि संमृश्य प्रतीचीनं निरस्येत् +++(प्रतिमन्त्रं सम्मर्शनं निरसनं च ।)+++ १०   
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 10. If a wife is affected with consumption or is otherwise sick, one who has to observe chastity, should rub her limbs with young lotus leaves which are still rolled up, and with lotus roots, with the next (formulas, limb by limb) according to the characteristics (contained in those formulas; M. I, 17, 1-6), and should throw away (the leaves and roots) towards the west.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **यक्ष्मा** राजयक्ष्मा क्षयरोगः ।
 तेन गृहीतां **भार्या अन्यां वा** स्वां स्त्रियं मातृप्रभृतिं ज्ञात्वा भैषज्यमिदं कर्तव्यम् ।
 किं तत्?
@@ -7126,28 +6328,21 @@ ______________
 एकैकेन मूलेन सम्मर्शनम्, बहुवचनस्य सर्वापेक्षत्वात् ।
 आन्त्रादीनामन्तर्गतत्वात्
 बहिस्तत्प्रदेशे सम्मार्जनम् ॥१०॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **राज्यक्ष्मणा गृहीतां, अन्यां वा** राजयक्ष्मणोऽन्यैः कुष्ठादिभिर्गृहीतां वा वधूं तद्धितैषी उक्तलक्षणब्रह्मचर्ययुक्तः **पुष्करस्य** पद्मस्य **संवर्तिकाभिर्** दलैर्मूलैश्च "अक्षीभ्यां ते" इत्याद्यृग्रूपैष्षड्भिर्मन्त्रैः **यथालिङ्गं** मन्त्रलिङ्गप्रतिपन्नानि भाष्ये व्याख्यातान्यक्ष्यादीन्य् **अङ्गानि संमृश्य** प्रतिमन्त्रं तानि **प्रतीचीनं निरस्येत्** ।
 एतेन भैषज्येनागदा स्यादिति तात्पर्यम् ॥
 केचित्— यक्ष्मगृहीतां भार्यां अन्यां वा मात्रादिं पुष्करस्य संवर्तैः परिमण्डलाकारैः मूलैरिति ॥१०॥
-</details>
-
-यक्ष्मगृहीतामन्यां वा ब्रह्मचर्ययुक्तः पुष्करसंवर्तमूलैरुत्तरैर्यथालिङ्गमङ्गानि सम्मृश्य प्रतीचीनं निरस्येत् ।
 
 ## ०९ ११ वधूवास उत्तराभिरेतद्विदे
 
+**वि॰प्र॰ - ०९.११**—
 वधूवास उत्तराभिर् +++("परा देही"त्यादयश्चतस्रः)+++ एतद्+++(मन्त्रकर्म-)+++विदे दद्यात् ११
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 11. With the next (verses; M. I, 17, 7-10) he should give the wife's garment (which she has worn at the wedding [?]) to (a Brāhmaṇa) who knows this (ceremony).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 विवाहकाले यत् **वासः** परिधापितं, तत् **एतद्विदे** ब्राह्मणाय दद्यात्, योऽस्मिन् प्रश्ने पठितान् मन्त्रान् सार्थान् वेद तस्मै ।
 केचित्–भैषज्यशेषमिदं मन्यन्ते ।
 आनन्तर्यात् ।
@@ -7158,10 +6353,8 @@ ______________
 तस्मात् भैषज्यशेषत्वमनुपपन्नम् ।
 यत् पुनरुक्तं आनन्तर्यादिति, तत्र कारणमुक्तमेव ।
 कथम्? एवमन्तं विवाहप्रकरणं स्यादिति ॥११॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 यस्या **वध्वा** इदं भैषज्यं क्रियते तस्या **वासः** ।
 **एतद्विदे** एतत्कर्म समन्त्रार्थं यो वेत्ति तस्मै "परा देहि" इत्यादिभिश्चतसृभिर्दद्यात् ।
 केचित्— विवाहकाले वध्वा यदाच्छादितं वासस्तद्विमुच्यासंस्पृशन्नेव पञ्चम्यां "परा देहि" इत्यादिभिश्चरितव्रताय **एतद्विदे** सूर्याविदे, य एतान् मन्त्रान् सार्थान् वेद तस्मै दद्यात् ।
@@ -7176,23 +6369,18 @@ ______________
 
 इति श्रीसुदर्शनाचार्यकृते गृह्यतात्पर्यदर्शने नवमः खण्डः ॥
 तृतीयश्च पटलः समाप्तः ॥
-</details>
-
-वधूवास उत्तराभिरेतद्विदे दद्यात् ॥
 
 # ०७ उपनयनप्रकरणम्
 
 ## १० ०१ उपनयनं व्याख्यास्यामः
 
+**वि॰प्र॰ - १०.०१**—
 उपनयनं व्याख्यास्यामः १  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 1. We shall explain the Upanayana (or initiation of the student).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 येन आचार्यकुलमुपनीयते कुमारः **तदुपनयनं** नाम कर्म श्रौतः पुरुषसंस्कारः ।
 "गर्भाष्टमेषु ब्राह्मणमुपनयीत" इति वक्ष्यमाणेनैवोपनयनाधिकारे सिद्धे प्रतिज्ञाकरणं प्राधान्यख्यापनार्थम् ।
 यथा "अग्न्याधेयं व्याख्यास्याम" (आप. श्रौ. ५.१.१.) इत्यादौ ।
@@ -7201,10 +6389,8 @@ ______________
 यत्र ब्रह्मचारिधर्माः सामयाचारिकेषु तत्रैवोपनयनेऽप्युच्यमाने सर्वचरणार्थता स्यात् ।
 इष्यते चास्मदीयानामेवायं कल्पः ।
 तस्मादत्रोपदेशः ॥१॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **उपनयन**मिति कर्मनामधेयम् ।
 कुमारस्याचार्यसमीपनयनमस्मिन् कर्मणीति, पङ्कजादिवत् ।
 विर्विस्तरार्थः ।
@@ -7216,21 +6402,16 @@ ______________
 न तूपनयनासंस्कृतस्य उत्तराणि श्रौतस्मार्तानीत्येवमुपनयनप्राधान्यज्ञापनार्था प्रतिज्ञा ।
 किञ्च गृह्योपदिष्टकर्मसु गृहस्थस्यैवाधिकारो न ब्रह्मचारिण इत्येवंरूपं विशेषं ज्ञापयितुमप्रतिज्ञं विवाहमुपदिश्य उपनयनकल्पोपदेशः सप्रतिज्ञः क्रियते ।
 अस्य च कल्पस्य धर्मशास्त्रे "उपनयनं विद्यार्थस्य" (आप.ध.१-१-९.) इत्य त्रानुपदेशः सर्वचरणार्थतां निवर्तयितुमिति ॥१॥
-</details>
-
-उपनयनं व्याख्यास्यामः।
 
 ## १० ०२ गर्भाष्टमेषु ब्राह्मणमुपनयीत
 
+**वि॰प्र॰ - १०.०२**—
 गर्भाष्टमेषु+++(=गर्भवर्षाद्य्-अष्टमं येषां तेषु [वर्षेषु])+++ ब्राह्मणम् उपनयीत २  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 2. Let him initiate a Brāhmaṇa in the eighth year after the conception,
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 यस्मिन् वर्षे गर्भो भूत्वा शेते तद्वर्षं गर्भशब्देनोच्यते तदष्टमं येषां तानीमानि **गर्भाष्टमानि** वर्षाणि ।
 बहुवचनं सौरादिभेदेन वर्षाणं भिन्नत्वात् ।
 
@@ -7250,10 +6431,8 @@ ______________
 उपनयीतेति पाठः श्रुत्य्-अनुसारेण शब्-विकरणस् तु धातुः ।
 राजन्य-वैश्ययोः विशेषोपदेशाद् एव गर्भाष्टम-विधेः ब्राह्मण-विषयत्वे सिद्धे ब्राह्मण-विधिः श्रुत्य्-अनुवाद एव ।
 पुनर् उपनयीतेत्य् अनुच्यमाने पूर्वम् उपनयन-ग्रहणम् अधिकारार्थम् एव स्यात्, तम् अर्थं न साधयेत् यस् तत्र साध्यः ॥२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **गर्भाष्टमेषु** वर्षेष्विति शेषः ।
 "गर्भादिस् सङ्ख्या वर्षाणाम्" (गौ.ध.२-७.) इति गौतमवचनात् ।
 गर्भ-शब्देन यस्मिन् वर्षे गर्भो वर्धते, तल् लक्ष्यते ।
@@ -7269,45 +6448,33 @@ ______________
 मैवम् ; उपनयनं श्रौतम् इति ज्ञापयितुम् । +++(यतः)+++ "अष्टवर्षं ब्राह्मणम् उपनयीत" इत्य् एतच् छ्रुत्य्-अनुकारित्वात् ।
 
 केचित्–गर्भाष्टम एव वर्षे, न तु षष्ठ-सप्तमयोः तयोर् गर्भाष्टमत्वाभावाद् इति । तन्न - बहुवचनानर्थक्यात् ॥२॥
-</details>
-
-गर्भाष्टमेषु ब्राह्मणमुपनयीत।
 
   
 
 ## १० ०३ गर्भैकादशेषु राजन्यम्
 
+**वि॰प्र॰ - १०.०३**—
 गर्भैकादशेषु राजन्यं  
 गर्भद्वादशेषु वैश्यम् ३  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 3. A Rājanya in the eleventh, a Vaiśya in the twelfth year after the conception.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 +++(सम्पादकटिप्पानी - "सूत्रमेतद् अग्रिमे व्याख्यातम्" )+++
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 +++(सम्पादकटिप्पानी - "सूत्रमेतद् अग्रिमे व्याख्यातम्" )+++
-</details>
-
-गर्भैकादशेषु राजन्यं गर्भद्वादशेषु वैश्यम्।
 
 ## १० ०४ वसन्तो ग्रीष्मश्
 
+**वि॰प्र॰ - १०.०४**—
 वसन्तो ग्रीष्मश् शरद् इत्य् ऋतवो वर्णानुपूर्व्येण ४
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 4. Spring, summer, autumn: these are the (fit) seasons (for the Upanayana), corresponding to the order of the castes.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 उदगयने वसन्त-नियमः ब्राह्मणस्य ।
 क्षत्रियस्यापवादो नियमो वा ।
 वैश्यापवादः पूर्वपक्षादयस्तु स्थिता एव ।
@@ -7316,10 +6483,8 @@ ______________
 तत्र सामयाचारिकेषु विधानं सर्व-चरणार्थम् ।
 इह विधानं वर्ण-नियमार्थम् ।
 शास्त्रान्तर-दृष्टानां कालान्तराणाम् इह प्रवृत्तिर् मा भूद् इत्य् एवं ब्रुवन्न् एतत् ज्ञापयति - चौलादिषु शास्त्रान्तर-दृष्टोऽपि कालः पक्षे भवतीति ॥४॥+++(5)+++
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 उभयत्रापि कपिञ्जलन्यायेन बहुवचनस्य त्रित्वम् एवार्थः ॥३॥
 
 **ऋतवो** वसन्तादयस्(१) त्रयो ब्राह्मणादि-वर्ण-क्रमेणोपनयनस्य काला भवन्ति ।
@@ -7329,34 +6494,30 @@ ______________
 धर्म-शास्त्रे तु "वसन्ते ब्राह्मणम्" (आप.ध. १-१-१९.) इत्यादिः "शिशिरे च वा सर्वान्" इति भरद्वाज-गृह्योक्त-शिशिर-प्रतिषेधार्थः ।
 
 "गर्भाष्टमेषु ब्राह्मणम्" इत्यादिस् तु "अथ काम्यानि" (आप.ध.१-१-२०.) इत्यादि विधातुम् अनुवादः ॥४॥
-</details>
-
-वसन्तो ग्रीष्मश् शरद् इत्य् ऋतवो वर्णानुपूर्व्येण।
 
 ## १० ०५ ब्राह्मणान् भोजयित्वाशिषो
 
+**वि॰प्र॰ - १०.०५**—
 ब्राह्मणान् भोजयित्वाशिषो वाचयित्वा कुमारं भोजयित्वा  
 +++(उपनयने - एवमन्तं पित्रादेः कर्म । अथाचार्यः उष्णाश्शीताश्चापः संसृजति।)+++  
 ऽनुवाकस्य प्रथमेन यजुषाऽपः +++("उष्णेनवाय" वित्येतेन)+++
 संसृज्योष्णाश् शीतास्व् आनीय +++(न शीता उष्णासु)+++  
 
-हरदत्तो [ऽत्र](https://archive.org/stream/EKAGNIKANDABHASHYAMSAMSKRUTHAM/EKAGNIKANDA%20BHASHYAM%20SAMSKRUTHAM#page/n89/mode/2up)[^lnk_4]।
+हरदत्तो [ऽत्र](https://archive.org/stream/EKAGNIKANDABHASHYAMSAMSKRUTHAM/EKAGNIKANDA%20BHASHYAM%20SAMSKRUTHAM#page/n89/mode/2up) [#lnk_4]।
 
-+++(उष्णा आपः शीतास्वानयति)+++ उ॒ष्णेन॑ वायवुद॒केनेह्य्, अदि॑तिः॒ केशान्॑ **वपतु** ।
++++(उष्णा आपः शीतास्वानयति)+++ उ॒ष्णे᳓न᳜ वायव् उद॒के᳓ने᳓ह्य्,  
+अ᳓दि᳜तिः॒ के᳓शा᳜न् **वपतु** ।
 
 उत्तरया +++(आप उन्दन्त्विऽत्येतया)+++ शिर उनत्ति ५  
 
-+++(शिरस उन्दनम् = आर्द्रीकरणम्)+++ आप॑ **उन्दन्तु** जी॒वसे॑  
-दीर्घायु॒त्वाय॒ वर्च॑से ।  
-ज्योक् च॒ सूर्यं॑ दृ॒शे ।
++++(शिरस उन्दनम् = आर्द्रीकरणम्)+++ आ᳓प᳜ **उन्दन्तु** जी॒व᳓से᳜  
+दीर्घायु॒त्वा᳓य॒ व᳓र्च᳜से ।  
+ज्यो᳓क् च॒ सू᳓र्यं᳜ दृ॒शे᳓ ।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 5. (The boy's father) serves food to Brāhmaṇas and causes them to pronounce auspicious wishes, and serves food to the boy. (The teacher?) pours together, with the first Yajus (of the next Anuvāka, warm and cold) water, pouring the warm water into the cold, and moistens (the boy's) head with the next (verse; M. II, 1, 2).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथोपनयनविधिः–पूर्वेद्युर्नान्दीश्राद्धम् ।
 ततः श्वोभूते ब्राह्मणान् भोजयित्वा तैराशिषो वाचयति–पुण्याहं स्वस्यृद्धं इति ।
 ततः कुमारं भोजयेत् ।
@@ -7371,10 +6532,8 @@ ______________
 उष्णाश्शीतास्वानीयेत्येव सिद्धे संसृज्येतिवचनं सर्वार्थत्वप्रदर्शनार्थम् ।
 अत्मनश्च नापितस्य च या उन्दनार्थास्ताः संसृजति तच्चान्येषां व्यक्तम्–नापितं शिष्यात्–शीतोष्णाभिरद्भिरबर्थं कुर्वाणोऽक्षण्वन् कुशलीकुर्विति ॥
 (आश्व.गृ.१-१७-१६.) ॥५॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 ब्राह्मणान् भोजयित्वेत्यनेन यच्छ्राद्धं धर्मशास्त्रे "शुचीन् मन्त्रवतस्सर्वकृत्येषु भोजयेत्" (आप.ध. २-१५.९.) इति विहितं, यदेव नान्दीश्राद्धमभ्युदयश्राद्धमिति प्रसिद्धं, तदेवोच्यते ।
 तच्च स्मृत्यन्तरप्रसिद्धविधिना कर्तव्यम् ।
 तस्य त्विह पुनः पाठः पाठक्रमेणानुष्ठानार्थः ।
@@ -7396,44 +6555,39 @@ ______________
 तत्प्रयोजनं चैते ब्रह्मयज्ञादिष्वध्येतव्या इत्युक्तम् ।
 ततस्ताभिरद्भिः "आप उन्दन्तु" इत्येतया कुमारस्य **शिर उनत्ति** ।
 प्रागारभ्य प्रदक्षिण**मुनत्ति** क्लेदयति ॥५॥
-</details>
-
-ब्राह्मणान् भोजयित्वाशिषो वाचयित्वा कुमारं भोजयित्वाऽनुवाकस्य प्रथमेन यजुषाऽपः संसृज्योष्णाश् शीतास्वानीयोत्तरया शिर उनत्ति।
 
 ## १० ०६ त्रींस्त्रीन्
 
+**वि॰प्र॰ - १०.०६**—
 त्रींस्त्रीन् दर्भान् अन्तर्धायोत्तराभिश् चतसृभिः +++("येनावपत्"इत्यादिभिः)+++ प्रतिमन्त्रं प्रतिदिशं प्रवपति ६  
 
-+++(प्राच्यान्दिशि)+++ **येनाव॑पत्** सवि॒ता क्षु॒रेण॒  
-सोम॑स्य॒ राज्ञो॒ वरु॑णस्य वि॒द्वान् ।  
-तेन॑ ब्रह्माणो! **वपते॒दम्** अ॒स्या-  
-ऽऽयु॑ष्मा॒ञ् जर॑दष्टि॒र् यथा **ऽस॑द्** अ॒यम्  
-अ॒सौ +++(←अत्रोहः)+++।
++++(प्राच्यान्दिशि)+++ **ये᳓ना᳓व᳜पत्** सवि॒ता᳓ क्षु॒रे᳓ण᳜  
+सो᳓म᳜स्य॒ रा᳓ज्ञो॒ व᳓रु᳜णस्य वि॒द्वा᳓न् ।  
+ते᳓न᳜ ब्रह्माणो! **वपते॒द᳓म्** अ॒स्या᳓-  
+ऽऽयुष्मा॒ञ् ज᳓र᳜दष्टि॒र् य᳓था᳓ **ऽस᳜द्** अ॒य᳓म्  
+अ॒सौ᳓ +++(←अत्रोहः)+++।
 
-+++(दक्षिणतः)+++ येन॑ पू॒षा बृह॒स्पते॑र् अ॒ग्नेर्  
-इन्द्र॑स्य॒ चाऽऽयु॒षे **ऽव॑पत्** ।  
-तेना॒स्याऽऽयु॑षे **वप॒**  
-सौश्लो॑क्याय स्व॒स्तये॑ ।
++++(दक्षिणतः)+++ ये᳓न᳜ पू॒षा᳓ बृ᳓ह॒स्प᳓ते᳜र् अ॒ग्ने᳓र्  
+इ᳓न्द्र᳜स्य॒ चा᳓ऽऽयु॒षे᳓ **ऽव᳜पत्** ।  
+ते᳓ना॒स्या᳓ऽऽयु᳜षे **वप**  
+सौ᳓श्लो᳜क्याय स्व॒स्त᳓ये᳜ ।
 
-+++(पश्चात्)+++ येन॒ भूय॒श् **चरा॑त्य्** अ॒यञ्,  
-ज्योक् च॒ **पश्या॑ति॒** सूर्य॑म् ।  
-तेना॒स्याऽऽयु॑षे **वप॒**  
-सौश्लो॑क्याय स्व॒स्तये॑ ।
++++(पश्चात्)+++ ये᳓न॒ भू᳓य॒श् **च᳓रा᳜त्य्** अ॒य᳓ञ्,  
+ज्यो᳓क् च॒ **प᳓श्या᳜ति॒** सू᳓र्य᳜म् ।  
+ते᳓ना॒स्या᳓ऽऽयु᳜षे **वप**  
+सौ᳓श्लो᳜क्याय स्व॒स्त᳓ये᳜ ।
 
-+++(उत्तरे)+++ येन॑ पू॒षा बृह॒स्पते॑र् अ॒ग्नेर्  
-इन्द्र॑स्य॒ चाऽऽयु॒षे **ऽव॑पत्** ।  
-तेन॑ ते **वपाम्य्** असा॒व्+++(←अत्रोहः)+++  
-आयु॑षा॒ वर्च॑सा॒ यथा॒ ज्योक् सु॒मना॒ **असाः॑** ।
++++(उत्तरे)+++ ये᳓न᳜ पू॒षा᳓ बृ᳓ह॒स्प᳓ते᳜र् अ॒ग्ने᳓र्  
+इ᳓न्द्र᳜स्य॒ चा᳓ऽऽयु॒षे᳓ **ऽव᳜पत्** ।  
+ते᳓न᳜ ते **वपाम्य्** असाव्+++(←अत्रोहः)+++  
+आ᳓यु᳜षा॒ व᳓र्च᳜सा॒ य᳓था॒ ज्यो᳓क् सु॒म᳓ना॒ **अ᳓साः᳜** ।
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+6. [#1]  Having put three Darbha blades into his hair (towards each of the four directions) (the teacher [?]) shaves his hair with the next four (verses; M. II, 1, 3-6) with the different Mantras, towards the different (four) directions.
 
-6. [f1]  Having put three Darbha blades into his hair (towards each of the four directions) (the teacher [?]) shaves his hair with the next four (verses; M. II, 1, 3-6) with the different Mantras, towards the different (four) directions.
+- #1 :   10, 6, 7. The difference which Haradatta makes between the teacher who begins to shave him (pravapati) and the barber who goes on with shaving (vapantam) seems too artificial.
 
-[f1]:  10, 6, 7. The difference which Haradatta makes between the teacher who begins to shave him (pravapati) and the barber who goes on with shaving (vapantam) seems too artificial.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **प्रवपति** प्रथमं वपति वपनं प्रारभत इत्यर्थः ।
 तेन पूर्वं मन्त्रवद् वपनं करोत्याचार्यः पश्चान् नापित इत्य् उक्तं भवति ।
 
@@ -7449,72 +6603,56 @@ ______________
 प्रतीच्यां "येन भूयः" इति ।  
 उदीच्यां "येन पूषे"ति ।  
 अत्र संबुध्या नामग्रहणं– "तेन ते वपामि यज्ञदत्तशर्म्मन्न् आयुषे"ति ॥६॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 ततो "येनावपत्" इत्य्-आदिभिश् चतसृभिः प्रतिमन्त्रं प्रतिदिशं त्रींस्त्रीन् दर्भान् अन्तर्धाय केशान् प्रवपति । प्रशब्दात् कुशली-करणम् अप्य् आचार्यस्यैव ।
 
 तत्र प्रथमे मन्त्रे असाव् इत्यस्य स्थाने विष्णुशर्मेति कुमारस्य नामग्रहणम् ।
 चतुर्थे तु सम्बुद्ध्या ॥६॥
-</details>
-
-त्रींस्त्रीन् दर्भानन्तर्धायोत्तराभिश् चतसृभिः प्रतिमन्त्रं प्रतिदिशं प्रवपति।
 
 ## १० ०७ वपन्तमुत्तरयानुमन्त्रयते
 
+**वि॰प्र॰ - १०.०७**—
 वपन्तम् उत्तरया +++("यत् क्षुरेण" इत्य् एतया)+++ ऽनुमन्त्रयते दक्षिणतो माता ब्रह्मचारी वा ७  
 
-+++(नापितम् अनुमन्त्रयति-)+++ यत् क्षु॒रेण॑ म॒र्चय॑ता +++(=तीक्ष्णेन)+++  
-सुपे॒शसा॒ वप्त्रा॒ **वप॑सि॒** केशान्॑ ।  
-**शुन्धि॒** शिरो॒, मास्यायुः॒ **प्रमो॑षीः** ।
++++(नापितम् अनुमन्त्रयति-)+++ य᳓त् क्षु॒रे᳓ण᳜ म॒र्च᳓य᳜ता +++(=तीक्ष्णेन)+++  
+सु॒पे᳓श᳜सा व॒प्त्रा᳓ **व᳓प᳜सि॒** के᳓शा᳜न् ।  
+**शु᳓न्धि॒** शि᳓रो᳜, मा᳓स्या᳓युः॒ **प्र᳓मो᳜षीः** ।
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+7. [#2]  With the following (verse, M. II, 1, 7, somebody) addresses him while he is shaving.
 
-7. [f2]  With the following (verse, M. II, 1, 7, somebody) addresses him while he is shaving.
+- #2 :   Haradatta: The teacher addresses the barber, &c. - Sudarśanārya: The mother of the boy or a Brahmacārin [comp. Sūtra 8] . . . addresses the teacher who shaves him.
 
-[f2]:  Haradatta: The teacher addresses the barber, &c. - Sudarśanārya: The mother of the boy or a Brahmacārin [comp. Sūtra 8] . . . addresses the teacher who shaves him.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 एवमाचार्येण प्रतिदिशं प्रवपने कृते नापितस् तस्य केशान् वपति संसृष्टाभिर् एवाद्भिर् अबर्थं कुर्वाणः ।
 तं नापितं **वपन्तमुत्तरयर्चा** "यत् क्षुरेणेत्येतया"**ऽनुमन्त्रयत** आचार्यः ॥७॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 दक्षिणत उपविश्य कुमारस्य **माता ब्रह्मचारी वा** कश्चित् "यत् क्षुरेण" इत्येतया **वपन्त**माचार्यम् अनुमन्त्रयते ।
 कस्मादेवं सूत्रच्छेदः? उच्यते ।
 अस्य कुमारस्यायुर् मा प्रमोषीरिति मध्यमपुरुषलिङ्गके ऽनुमन्त्रणे वपनव्यापृताचार्यकर्तृकत्वविरोधात् ।
 मातृब्रह्मचारिव्यतिरिक्तस्य प्रकृतस्याभावात् ॥७॥
-</details>
-
-वपन्तमुत्तरयानुमन्त्रयते दक्षिणतो माता ब्रह्मचारी वा।
 
 ## १० ०८ आनडुहे शकृत्पिण्डे
 
+**वि॰प्र॰ - १०.०८**—
 आनडुहे शकृत्पिण्डे यवान् निधाय तस्मिन् केशान् उपयम्योत्तरया +++("उप्त्वाय केशा"नित्येतया)+++ उम्बर-मूले दर्भ-स्तम्बे वा निदधाति ८  
 
-**उ॒प्त्वास्य॒** केशा॒न् वरु॑णस्य॒ राज्ञो॒,  
-बृह॒स्पति॑स् सवि॒ता सोमो॑ अ॒ग्निः ।  
-तेभ्यो॑ +++(=केशेभ्यः)+++ नि॒धानं॑ बहु॒धा **ऽन्व॑विन्दन्न्**  
-अन्त॒रा द्यावा॑पृथि॒वी अ॒पस् सुवः॑ ॥  
+**उ॒प्त्वा᳓स्य॒** के᳓शा॒न् व᳓रु᳜णस्य॒ रा᳓ज्ञो᳜,  
+बृ᳓ह॒स्प᳓ति᳜स् सवि॒ता᳓ सो᳓मो᳜ अ॒ग्निः᳓ ।  
+ते᳓भ्यो᳜ +++(=केशेभ्यः)+++ नि॒धा᳓नं᳜ बहु॒धा᳓ **ऽन्व᳜विन्दन्न्**  
+अन्त॒रा᳓ द्या᳓वा᳜पृथि॒वी᳓ अ॒प᳓स् सु᳓वः᳜ ॥  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 8. Towards the south, his mother or a Brahmacārin strews barley-grains on a lump of bull's dung; with this (dung) she catches up the hair (that is cut off), and puts it down with the next (verse; M. II, 1, 8) at the root of an Udumbara tree or in a tuft of Darbha grass.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ कुमारस्य **माता ब्रह्मचारी वा** कश्चित् तस्य दक्षिणत उपविश्य कस्मिश्चित् पात्रे आनडुहं शकृत्पिण्डं कृत्वा यवांश्च तस्मिन् पिण्डे निधाय तस्मिन् केशानुपयच्छति उपगृह्णाति यथा भूमौ न पतन्ति तथा सर्वानुपयम्य ततस् तान् केशान् उदुम्बरस्य वृक्षस्य मूले दर्भस्तम्बे वा निदधाति ।
 **उत्तरयर्चा** "उप्त्वाय केशा"नित्येतया ।
 यदि माता तामन्तो मन्त्रं वाचयति ॥८॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 उपनयनस्य प्रकृतत्वान् माता ब्रह्मचारी वा "उप्त्वाय केशान्" इत्येतया **आनडुहे शकृत्पिण्डे** इत्यादि यथोपदेशं करोति ।
 केचित्–आचार्यः पूर्वं वपनमारभते ।
 ततो नापितस् संसृष्टाभिरेवाद्भिर् अबर्थं कुर्वन् केशान् प्रवपति ।
@@ -7522,38 +6660,33 @@ ______________
 दक्षिणतो मातेत्युक्तार्थमेवेति ।
 तन्नैतद् वपनं नापितस् समापयतीत्यत्र वचनाभावात्, तत् कल्पनायां चानुपत्त्य् अभावात् ।
 प्रशब्दस्य निपातस्य प्रमाणान्तरावगतार्थद्योतकत्वात्, उक्तसूत्रभेदेन स्ववाक्योक्तस्यैव मात्रादेरनुमन्त्रणकर्तृत्वोपपत्तेश्च ॥८॥
-</details>
-
-आनडुहे शकृत्पिण्डे यवान्निधाय तस्मिन् केशानुपयम्योत्तरयोदुम्बरमूले दर्भस्तम्बे वा निदधाति।
 
 ## १० ०९ स्नातम् अग्नेर्
 
+**वि॰प्र॰ - १०.०९**—
 स्नातम् +++(शुचि-वाससं बद्ध-शिखं यज्ञोपवीतिनम्)+++ अग्नेर् उपसमाधानाद्य् आज्य-भागान्ते +++(शम्याः परिध्यर्थे, सकृत्पात्रप्रयोगः)+++  
 पालाशीं समिधम् उत्तरया +++("आयुर्दा देव"इत्येतया ऽऽचार्योक्तया)+++ ऽऽधाप्य  
 
-आ॒यु॒र्दा दे॑व ज॒रसं॑ गृणा॒नो  
-घृ॒त+++(√ क्षरणदीप्त्यो)+++-प्र॑तीको+++(=अवयवो)+++ घृ॒त-पृ॑ष्ठो अग्ने ।  
-घृ॒तं पिब॑न्न् अ॒मृत॒ञ् चारु॒ गव्यं॑  
-पि॒तेव॑ पु॒त्रञ् ज॒रसे॑ नये॒मम् ।
+आयु॒र्दा᳓ दे᳜व ज॒र᳓सं᳜ **गृणा॒नो᳓**  
+घृ॒त᳓+++(√ क्षरणदीप्त्यो)+++-प्रतीको+++(=अवयवो)+++ घृ॒त᳓-पृ᳜ष्ठो अग्ने ।  
+घृ॒तं᳓ **पि᳓ब᳜न्न्** अ॒मृ᳓त॒ञ् चा᳓रु॒ ग᳓व्यं᳜  
+पि॒ते᳓व᳜ पु॒त्र᳓ञ् ज॒र᳓से᳜ **नये॒म᳓म्** ।
   
 
 उत्तरेण अग्निं, दक्षिणेन पदा ऽश्मानम् आस्थापयत्य् - आतिष्ठेति ९  
 +++(तत्रैव चावस्थापनं यावत् तिष्ठति। )+++
 
-आति॑ष्ठे॒मम् अश्मा॑न॒म्  
-अश्मे॑व॒ त्वँ स्थि॒रा+++(रो पुंसि)+++ भ॑व ।  
-अ॒भिति॑ष्ठ पृतन्य॒तस्+++(=पृतनाकामान्)+++  
-सह॑स्व पृतनाय॒तः+++(=पृतनाकामान्)+++ ।+++(र५)+++  
+आ᳓ति᳜ष्ठे॒म᳓म् अ᳓श्मा᳜नम्  
+अ᳓श्मे᳜व॒ त्वँ᳓ स्थि॒रा᳓+++(रो पुंसि)+++ भव ।  
+अ॒भि᳓ति᳜ष्ठ पृतन्य॒त᳓स्+++(=पृतनाकामान्)+++  
+स᳓ह᳜स्व पृतनाय॒तः᳓+++(=पृतनाकामान्)+++ ।+++(र५)+++  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+9. [#3]  After (the boy) has bathed, and (the ceremonies) from the putting (of wood) on (the fire) down to the Ājyabhāga oblations (have been performed), he causes him to put a piece of Palāśa wood on the fire with the next (verse; M. II, 2, 1), and makes him tread with his right foot on a stone to the north of the fire, with (the verse), 'Tread' (M. II, 2, 2).
 
-9. [f3]  After (the boy) has bathed, and (the ceremonies) from the putting (of wood) on (the fire) down to the Ājyabhāga oblations (have been performed), he causes him to put a piece of Palāśa wood on the fire with the next (verse; M. II, 2, 1), and makes him tread with his right foot on a stone to the north of the fire, with (the verse), 'Tread' (M. II, 2, 2).
+- #3 :   Comp. above, II, 4, 3.
 
-[f3]:  Comp. above, II, 4, 3.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 "स्नातं कुमारं शुचिवाससं बद्धशिखं यज्ञोपवीतम् आसञ्जति– (१)यज्ञोपवीतं परमं पवित्रमिति ।
 ततस् तं यज्ञोपवीतिनं देवयजनम् उदानयती" (बौगृ.२-५.)ति बौधायनः ।
 तस्य सर्वस्योपलक्षणं स्नातवचनम् ।
@@ -7570,10 +6703,8 @@ ______________
 आधाप्य समिधम् **उत्तरेणाग्निं अश्मानं** प्रतिष्ठितम् अनेना **ऽऽस्थापयति दक्षिणेन पदा** "आतिष्ठेमम्" इति मन्त्रेण ।
 अयं मन्त्र आचार्यस्यैव, कुमारस्याभिधेयत्वात् ।
 तेनाचार्यो मन्त्रमुक्तत्वा धत्रिणं पादं हस्ताभ्यां गृहीत्वा ऽश्मनि निधापयति ॥९॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अथ **अग्नेरुपसमाधानादि** तन्त्रं प्रतिपद्यते ।
 पात्रसादनकाले अश्मवासोमेखलाजिनदण्डकुशकूर्चाश्च सहैव सादयति ।
 केचित् दर्व्यादीन्य् अपि सहैवेति ।
@@ -7584,59 +6715,54 @@ ______________
 केचिद् आधानमन्त्र-वाचयीताचार्य इति । तेषां "जरसे नयेमम्" इति मन्त्रालिङ्गविरोधः । अथाधापनार्थे मन्त्रे अश्मास्थापन-मन्त्रवत् कुमाराभिधानार्थम् उच्चारणं स्यात्, न देवताभिधानार्थम्- सकृद् उच्चरितस्योभयाभिधानाशक्तिर् इति चेत्, न- "घृतपृष्टो अग्ने" इतीह देवताया एवाभिधेयत्वात् ।
 अत एवोक्तं "मन्त्रमुक्त्वा"ऽऽधेहि जुहुधीति ब्रूयात्" इति ।
 शेषं व्यक्तम् ॥९॥
-</details>
-
-स्नातम् अग्नेर् उपसमाधानाद्य्-आज्यभागान्ते पालाशीं समिधम् उत्तरया ऽऽधाप्योत्तरेणाग्निं दक्षिणेन पदाऽश्मानम् आस्थापयत्य् आतिष्ठेति।
 
 ## १० १० वासः
 
+**वि॰प्र॰ - १०.१०**—
 वासः सद्यःकृत्तोतम् +++(=सद्यः कृत्तम् ऊतं च - विनूतनम्)+++ उत्तराभ्याम् +++("रेवतीस्त्वे"त्येताभ्यां)+++ अभिमन्त्र्य  
 
-+++(नक्षत्रेषु)+++ रे॒वती॑स् त्वा॒ **व्य॑क्ष्ण॒न्**+++(=व्यध्वंसयन् [मेषादिभ्यः])+++  
-कृत्ति॑का॒श् **चाकृ॑न्तँस्** त्वा ।  
-धियो॑ **ऽवय॒न्न्**, अव॒ ग्न+++(=देवता)+++ **आ॑वृञ्जन्त्**+++(=अच्छिन्दन्)+++  
-स॒हस्र॒म् अन्ताँ॑+++(=दशासूत्राणि)+++ अ॒भितो॑ **अयच्छन्** ।  
++++(नक्षत्रेषु)+++ रे॒व᳓ती᳜स् त्वा॒ **व्य᳙क्ष्णन्**+++(=व्यध्वंसयन् [मेषादिभ्यः])+++  
+कृ᳓त्ति᳜काश् **चाकृन्तँस्** त्वा ।  
+धि᳓यो᳜ **ऽवयन्न्**, अ᳓व॒ ग्ना᳓+++(=देवता)+++ **अवृञ्जन्त्**+++(=अच्छिन्दन्)+++  
+स॒ह᳓स्र॒म् अ᳓न्ताँ᳜+++(=दशासूत्राणि)+++ अ॒भि᳓तो᳜ **अयच्छन्** ।
 
-दे॒वीर् दे॒वाय॑ +++(वस्त्र)+++परि॒धी+++(धौ)+++ स॑वि॒त्रे ।  
-म॒हत् तद् आ॑साम् **अभवन्** महित्व॒नम्+++(=महत्वम्)+++ ।+++(र४)+++  
+दे॒वी᳓र् दे॒वा᳓य᳜ +++(वस्त्र)+++परि॒धी᳓+++(धौ)+++ सवि॒त्रे᳓ ।  
+म॒ह᳓त् त᳓द् आ᳜साम् **अभवन्** महित्व॒न᳓म्+++(=महत्वम्)+++ ।+++(र४)+++
   
 
-###### वासः-परिधापनम्
+**वासः-परिधापनम्**
 उत्तराभिस्तिसृभिः +++("या अकृन्त"न्नित्येताभिः)+++ परिधाप्य  
 
 +++(पूर्वमन्त्रस्योल्लेखो ऽत्र)+++  
 
-या **अकृ॑न्त॒न्न् अव॑य॒न्** या **अत॑न्वत॒**  
-याश् च॑ दे॒वीर् +++(वस्त्रस्य)+++ अन्ता॑न् अ॒भितो॑ **ऽददन्त**+++(←दद् दाने)+++ ।  
-तास् त्वा॑ दे॒वीर् ज॒रसे॒ **संव्य॑य॒न्त्व्**  
-आयु॑ष्मान् इ॒दं **परि॑धत्स्व॒** वासः॑ ।  
+या᳓ **अ᳓कृ᳜न्त॒न्न् अ᳓व᳜य॒न्** या᳓ **अ᳓त᳜न्वत**  
+या᳓श् च᳜ दे॒वी᳓र् +++(वस्त्रस्य)+++ अ᳓न्ता᳜न् अ॒भि᳓तो᳓ **ऽद᳜दन्त**+++(←दद् दाने)+++ ।  
+ता᳓स् त्वा᳜ दे॒वी᳓र् ज॒र᳓से॒ **सं᳓व्य᳜यन्त्व्**  
+आ᳓यु᳜ष्मान् इ॒दं᳓ **प᳓रि᳜धत्स्व॒** वा᳓सः᳜ ।  
 
-**परि॑धत्त धत्त॒** वास॑सैनँ  
-श॒तायु॑षं **कृणुत** दी॒र्घम् आयुः॑ ।  
-बृह॒स्पतिः॒ **प्राय॑च्छ॒द्** वास॑ ए॒तत्  
-सोमा॑य॒ राज्ञे॒ **परि॑धात॒वा** उ॑ ।  
+**प᳓रि᳜धत्त धत्त॒** वा᳓स᳜सैनँ  
+श॒ता᳓यु᳜षं **कृणुत** दी॒र्घ᳓म् आ᳓युः᳜ ।  
+बृ᳓ह॒स्प᳓तिः॒ **प्रा᳓य᳜च्छ॒द्** वा᳓स᳜ ए॒त᳓त्  
+सो᳓मा᳜य॒ रा᳓ज्ञे॒ **प᳓रि᳜धात॒वा᳓** उ᳜ ।  
 
-ज॒रां **ग॑च्छासि॒, परि॑धत्स्व॒** वासो॒  
-**भवा॑** कृष्टी॒नाम्+++(=मनुष्याणां)+++ अ॑भिशस्ति॒-पावा॑+++(ता)+++ ।  
-श॒तञ् च॑ **जीव** श॒रद॑स् सु॒वर्चा॑  
-रा॒यश् च॒ पोष॒म् उप॒ **संव्य॑यस्व** +++(वासो यथा रायस्पोषं भवति तथा)+++।  
+ज॒रां᳓ **ग᳜च्छासि, प᳓रि᳜धत्स्व॒** वा᳓सो᳜  
+**भ᳓वा᳜** कृष्टी॒ना᳓म्+++(=मनुष्याणां)+++ अभिशस्ति॒-पा᳓वा᳜+++(ता)+++ ।  
+श॒त᳓ञ् च᳜ **जीव** श॒र᳓द᳜स् सु॒व᳓र्चा᳜  
+रा॒य᳓श् च॒ पो᳓ष॒म् उ᳓प॒ **सं᳓व्य᳜यस्व** +++(वासो यथा रायस्पोषं भवति तथा)+++।  
 
 परिहितम् उत्तरयानुमन्त्रयते +++("परीदं वास")+++ १०  
 
 +++(परिहितवन्तं कुमारम् उत्तरयानुमन्त्रयते)+++  
 
-परी॒दं वासो॒ **अधि॑+++(+अ)+++धास्** स्व॒स्तये  
-**ऽभू॑र्** आपी॒नाम्+++(=आप्तानां)+++ अ॑भिशस्ति॒-पावा॑+++(ता!)+++ ।  
-श॒तञ् च॑ **जीव** श॒रदः॑ पुरू॒चीर्+++(=बहुगतीः)+++  
-वसू॑नि चा॒र्यो **वि॑भजासि॒+++(←स्वरः??)+++ जीव॑न्** ।  
+प᳓री॒दं᳓ वा᳓सो॒ **अ᳓धि᳜+++(+अ)+++धास्** स्व॒स्त᳓ये᳜  
++**अ᳓भू᳜र्** आपी॒ना᳓म्+++(=आप्तानां)+++ अभिशस्ति॒-पा᳓वा᳜+++(ता!)+++ ।  
+श॒त᳓ञ् च᳜ **जीव** श॒र᳓दः᳜ पुरू॒ची᳓र्+++(=बहुगतीः)+++  
+व᳓सू᳜नि चा॒र्यो᳓ **वि᳓भ᳜जासि+++(~~विभजासि~~)+++ जी᳓व᳜न्** ।  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 10. Having recited the next two (verses; M. II. 2, 3. 4) over a garment that has been spun and woven on one day, and has caused him, with the next three (verses; M. II. 2, 5-7), to put it on, he recites over him, after he has put it on, the next (verse; M. II, 2, 8).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 एकस्मिन्न् एवाहनि तन्तु-क्रिया वयनक्रिया च यस्य तत् **सद्यःकृत्तोतं** ।
 
 एवंभूतं **वास उत्तराभ्यां** ऋग्भ्यां"रेवतीस्त्वे"त्येताभ्यां अभिमन्त्रयेत ।
@@ -7644,57 +6770,48 @@ ______________
 आचार्यस्यैव मन्त्राः ।
 वचनादेकमिति तिसृणामन्ते परिधापनम् ।
 ततः तं परिहितवन्तं कुमारं आचार्यः **उत्तरया"** **परीदं** वास" इत्येतया **अनुमन्त्रयते** ॥१०॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **वासः ** यच्छाण्यादि धर्मशास्त्रे विहितं ** तत्सद्यःकृत्तोतं** सद्य एव छिन्नोतं, नान्यस्मिन्नहनि प्रशस्तेऽपि ।
 
 केचितेकस्मिन्न् एवाहनि तन्तुक्रिया वयनक्रिया च यस्य, तत् सद्यःकृत्तोतम् इति ।
 
 एवंभूतं"रेवतीस्त्वा" इति द्वाभ्यामभिमन्त्र्य"या अकृन्तन्" इत्येताभिस् **तिसृभिः परिधाप्य परिहितं** कुमारं "परीदं वासः" (२)इत्यनया**ऽनुमन्त्रयते** ॥१०॥
-</details>
-
-वासः सद्यःकृत्तोतमुत्तराभ्यामभिमन्त्र्योत्तराभिस्तिसृभिः परिधाप्य परिहितमुत्तरयाऽनुमन्त्रयते।
 
 ## १० ११ मौञ्जीम् मेखलाम्
 
-###### मौञ्जी
+**वि॰प्र॰ - १०.११**—
+**मौञ्जी**
 मौञ्जीं मेखलां त्रिवृतां+++(तं)+++ त्रिःप्रदक्षिणम् उत्तराभ्यां +++("इयं दुरुक्ता"दित्येताभ्यां कुमारोक्ताभ्यां)+++ परिवीय  
 
-इ॒यं दुरु॑क्तात् **परि॒बाध॑माना॒**  
-शर्म॒ वरू॑थं+++(=वरणीयं)+++ **पुन॒ती** न॒ **आगा॑त्** ।  
-प्रा॒णा॒पा॒नाभ्यां॒ बल॑म् **आ॒भर॑न्ती**  
-प्रि॒या दे॒वानाँ॑ सु॒भगा॒ मेख॑ले॒यम् ।  
+इ॒यं᳓ दु᳜रु॒क्ता᳓त् **प᳜रि॒बा᳓ध᳜माना**  
+श᳓र्म॒ व᳓रू᳜थं+++(=वरणीयं)+++ **पुन॒ती᳓** न॒ **आ᳓गा᳜त्** ।  
+प्राणापा॒ना᳓भ्यां॒ ब᳓ल᳜म् **आ॒भ᳓र᳜न्ती**  
+प्रि॒या᳓ दे॒वा᳓नाँ᳜ सु॒भ᳓गा॒ मे᳓ख᳜ले॒य᳓म् ।  
 
-ऋ॒तस्य॑ **गो॒प्त्री**, तप॑सः **पर॒स्+++(=प्र)+++पी**+++(=पात्री)+++  
-घ्न॒ती रक्ष॒स् **सह॑माना॒** अरा॑तीः ।  
-सा न॑स् सम॒न्तम् अनु॒ **परी॑हि** भ॒द्रया॑  
-भ॒र्तार॑स्+++(=बिभ्राणाः)+++ ते मेखले॒ मा रि॑षाम ।
+ऋ॒त᳓स्य᳜ **गो॒प्त्री᳓**, त᳓प᳜सः **परस्+++(=प्र)+++पी᳓**+++(=पात्री)+++  
+घ्न॒ती᳓ र᳓क्ष॒स् **स᳓ह᳜माना॒** अ᳓रा᳜तीः ।  
+सा᳓ न᳜स् सम॒न्त᳓म् अ᳓नु॒ **प᳓री᳜हि** भ॒द्र᳓या᳜  
+भ॒र्ता᳓र᳜स्+++(=बिभ्राणाः)+++ ते मेखले॒ मा᳓ रि᳜षाम ।
 
   
 
-###### अजिनमन्त्रः
+**अजिनमन्त्रः**
 +अजिनम् उत्तरमुत्तरया +++(मित्रस्य चक्षुरित्येतया कुमारोक्तया)+++ ११
 
 +++(धर्मसूत्रेषु - "क्षत्र-वृद्धिम् इच्छन् वस्त्राण्य्, एवोभय-वृद्धिम् इच्छन्न् उभयमिति हि ब्राह्मणम् ९" इत्यादि विकल्पा उक्ताः। तस्मिन् पक्षे ऽजिनप्रतिनिधित्वेन प्रायेण ग्राह्यं वस्त्रम्। )+++
 
-###### ११ मित्रस्य चक्षुर्धरुणम्
+मि॒त्र᳓स्य॒ च᳓क्षु᳜र्, ध॒रु᳓णं॒ ब᳓ली᳜यस्  
+ते᳓जो᳜ यश॒स्वि᳓ स्थ᳓वि᳜रँ॒ स᳓मि᳜द्धम् ।  
+अनाहन॒स्यं᳓+++(=अधूर्तयोग्यं)+++ व᳓स᳜नञ् जरि॒ष्णु᳓  
+प᳓री॒दं᳓ वा᳜ज्य्+++(=अन्नवत्)+++ अ᳓जि᳓न᳜न् **दधे॒** ऽह᳓म् ॥ (२)
 
-मि॒त्रस्य॒ चक्षु॒र्, धरु॑णं॒ बली॑य॒स्  
-तेजो॑ यश॒स्वि स्थवि॑रँ॒ समि॑द्धम् ।  
-अ॒ना॒ह॒न॒स्यं+++(=अधूर्तयोग्यं)+++ वस॑नञ् जरि॒ष्णु  
-परी॒दं वा॒ज्य्+++(=अन्नवत्)+++ अजिन॑न् **दधे॒** ऽहम् ॥ (२)
+**Oldenberg**—
+11. [#4]  He ties thrice around him, from left to right, a threefold-twisted girdle of Muñja grass with the next two (verses; M. II. 2, 9. 10), and (gives him) a skin as his outer garment with the next (verse; II, 2, 11).
 
-<details open=><summary>Oldenberg</summary>
+- #4 :   Comp. Āpast. Dharma-sūtra I, I, 2, 33; I, 3, 3 seq.
 
-11. [f4]  He ties thrice around him, from left to right, a threefold-twisted girdle of Muñja grass with the next two (verses; M. II. 2, 9. 10), and (gives him) a skin as his outer garment with the next (verse; II, 2, 11).
-
-[f4]:  Comp. Āpast. Dharma-sūtra I, I, 2, 33; I, 3, 3 seq.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ **मेखलाम्** उत्तराभ्यामृग्भ्यां "इयं दुरुक्ताद्" इत्येताभ्यां त्रिः प्रदक्षिणं परिव्ययति कुमारम् ।
 स्वयमेव मन्त्रमुक्त्वा तं वाचयत्याचार्यः ।
 मन्त्रलिङ्गात् त्रिवृत् मेखला **मौञ्जी** मुञ्जतृणैः कल्पिता ।
@@ -7706,10 +6823,8 @@ ______________
 सामयाचारिकेषु वर्णविशिष्टा मेखलाविशेषाश्चोदिताः ।
 इदं तु सर्ववर्णानां मौञ्जीप्राप्त्यर्थं वचनम् ।
 अजिनविशेषास्तु सामयाचारिका इहापि प्रत्येतव्याः"कृष्णं ब्राह्मणस्ये"त्यादयः॥११॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **मौञ्जीं**मुञ्जैः कल्पिताम् ।
 **त्रिवृतां** त्रिवृतम् ।
 दीर्घश्छान्दसः ।
@@ -7717,83 +6832,97 @@ ______________
 त्रिवृतामिति च "शक्तिविषये दक्षिणावृत्तानाम् ।
 ज्या राजन्यस्य"(आप.ध.१-२-३३,३४.) इत्यादीनां प्रदर्शनार्थम् ।
 **अजिनं**"कृष्णं ब्राह्मणस्य" (आप.ध.१-३-३) इत्यादि धर्मशास्त्रे विहितम् **उत्तरं वासः** करोति "मित्रस्य चक्षुः" इत्येतया ॥११॥
-</details>
-
-मौञ्जीं मेखलां त्रिवृतां त्रिः प्रदक्षिणमुत्तराभ्यां परिवीयाजिनमुत्तरमुत्तरया।
 
 ## १० १२ उत्तरेणाग्निन् दर्भान्
 
+**वि॰प्र॰ - १०.१२**—
 उदकाञ्जलिम् अस्मा अञ्जलाव् +++(प्रोक्षणार्थम्)+++ आनीयोत्तरया +++("समुद्रादूर्मि"रित्येतया)+++ त्रिः प्रोक्ष्य  +++(कुमार-कृत्यम् एतत्। आचार्यः प्रोक्षति तत इति विश्वासः। सकृत् मन्त्रेण, द्विस्तूष्णीम् ।)+++
 
 +++(प्रोक्षणमन्त्रः)+++  
 
-स॒मु॒द्राद् ऊ॒र्मिर् मधु॑माँ॒ **उदा॑रद्** +++(=उदागमद् [एतैः प्रोक्षणबिन्दुभिः])+++  
-उपाँ॒शुना॒+++(=उपांशैः →अंशुनिभैः)+++ सम् अ॑मृत॒त्वम् **अ॑श्याम्** ।  
-इ॒मे नु ते र॒श्मय॒स् सूर्य॑स्य॒  
-येभि॑स् सपि॒त्वं+++(=समानपानं)+++ पि॒तरो॑ न॒ **आय॑न्** ।  
+समु॒द्रा᳓द् ऊ॒र्मि᳓र् म᳓धु᳜माँ॒ **उ᳓दा᳜रद्** +++(=उदागमद् [एतैः प्रोक्षणबिन्दुभिः])+++  
+उपाँ॒शु᳓ना᳜+++(=उपांशैः →अंशुनिभैः)+++ स᳓म् अ᳜मृत॒त्व᳓म् **अ᳜श्याम्** ।  
+इ॒मे᳓ नु᳓ ते᳓ र॒श्म᳓य॒स् सू᳓र्य᳜स्य  
+ये᳓भि᳜स् सपि॒त्वं᳓+++(=समानपानं)+++ पि॒त᳓रो᳜ न॒ **आ᳓य᳜न्** ।  
 
 +++(यैः रश्मिभिस् सह वामदेवस्य पितरो सोमपानं कृतवन्तः , तत्कारणका बिन्दवो मयि पतिताः )+++
 
-###### हस्तग्रहणम्
+**हस्तग्रहणम्**
 उत्तरैर् +++(अग्निष्टे हस्तमग्रमीदित्यादिभिः)+++ दक्षिणे हस्ते गृहीत्वा +++(- प्रतिमन्त्रं ग्रहणावृत्तिः)+++  
 
-अ॒ग्निष् टे॒ हस्त॑म् **अग्रभी+++(ही)+++त्**।  
-सोम॑स् ते॒ हस्त॑म् **अग्रभीत्**।  
-स॒वि॒ता ते॒ हस्त॑म् **अग्रभीत्।**  
-सर॑स्वती ते॒ हस्त॑म् **अग्रभीत्।**  
-पू॒षा ते॒ हस्त॑म् **अग्रभीत्।**  
-अ॒र्य॒मा ते॒ हस्त॑म् **अग्रभीत्।**  
-अँशु॑स् ते॒ हस्त॑म् **अग्रभीत्।**  
-भग॑स् ते॒ हस्त॑म् **अग्रभीत्।**  
-मि॒त्रस् ते॒ हस्त॑म् **अग्रभीत्।**  
-मि॒त्रस् त्वम् **अ॑सि॒** धर्म॑णा॒,  
-ऽग्निर् आ॑चा॒र्यस् तव॑ ।+++(५)+++ 
+अ॒ग्नि᳓ष् टे॒ ह᳓स्त᳜म् **अग्रभी+++(ही)+++त्**।
+
+सो᳓म᳜स् ते॒ ह᳓स्त᳜म् **अग्रभीत्**।
+
+सवि॒ता᳓ ते॒ ह᳓स्त᳜म् **अग्रभीत्।**
+
+स᳓र᳜स्वती ते॒ ह᳓स्त᳜म् **अग्रभीत्।**
+
+पू॒षा᳓ ते॒ ह᳓स्त᳜म् **अग्रभीत्।**
+
+अर्य॒मा᳓ ते॒ ह᳓स्त᳜म् **अग्रभीत्।**
+
+अँ॒शु᳓स् ते॒ ह᳓स्त᳜म् **अग्रभीत्।**
+
+भ᳓ग᳜स् ते॒ ह᳓स्त᳜म् **अग्रभीत्।**
+
+मि॒त्र᳓स् ते॒ ह᳓स्त᳜म् **अग्रभीत्।**
+
+मि॒त्र᳓स् त्व᳓म् **अ᳜सि॒** ध᳓र्म᳜णा,  
+ऽग्नि᳓र् आ॒चा᳓र्य॒स् त᳓व᳜ ।+++(५)+++
 
 +++(कीदृशश्च सः? मित्रं देवा अब्रुवन्त - सोमं राजानं हनामेति। सो ऽब्रवीन् - नाहं सर्वस्य वा अहं मित्रम् अस्मि ।)+++
 
-###### परिदानम्
+**परिदानम्**
 उत्तरैर् +++("अग्नये त्वा परिददामी"त्यादिभिः)+++ देवताभ्यः परीदाय  
 
 +++(असौशब्दस्य स्थाने माणवकस्य नाम निर्देशः संबुद्ध्या ॥)+++  
 
-+++(असौशब्दस्य स्थाने माणवकस्य नाम निर्देशः संबुद्ध्या, स्वरं विना ॥)+++  
++++(असौशब्दस्य स्थाने माणवकस्य नाम निर्देशः संबुद्ध्या, स्वरं विना ॥)+++
 
-अ॒ग्नये॑ त्वा॒ परि॑ददाम्य्+++(→रक्षार्थे दानं परिदानम्)+++ असौ।  
-सोमा॑य त्वा॒ परि॑ददाम्य् असौ।  
-स॒वि॒त्रे त्वा॒ परि॑ददाम्य् असौ।  
-सर॑स्वत्यै त्वा॒ परि॑ददाम्य् असौ।  
-मृ॒त्यवे॑ त्वा॒ परि॑ददाम्य् असौ।  
-य॒माय॑ त्वा॒ परि॑ददाम्य् असौ।  
-ग॒दाय॑ त्वा॒ परि॑ददाम्य् असौ।  
-अन्त॑काय त्वा॒ परि॑ददाम्य् असौ।  
-अ॒द्भ्यस् त्वा॒ परि॑ददाम्य् असौ।  
-ओष॑धीभ्यस् त्वा॒ परि॑ददाम्य् असौ।  
-पृ॒थि॒व्यै त्वा॒ सवै॑श्वान॒रायै॒+++(←उदात्तद्वयम्??)+++ परि॑ददाम्य् असौ ।  
+अ॒ग्न᳓ये᳜ त्वा॒ प᳓रि᳜ददाम्य्+++(→रक्षार्थे दानं परिदानम्)+++ असौ।
 
-##### उपनयनम्
+सो᳓मा᳜य त्वा॒ प᳓रि᳜ददाम्य् असौ।
+
+सवि॒त्रे᳓ त्वा॒ प᳓रि᳜ददाम्य् असौ।
+
+स᳓र᳜स्वत्यै त्वा॒ प᳓रि᳜ददाम्य् असौ।
+
+मृ॒त्य᳓वे᳜ त्वा॒ प᳓रि᳜ददाम्य् असौ।
+
+य॒मा᳓य᳜ त्वा॒ प᳓रि᳜ददाम्य् असौ।
+
+ग॒दा᳓य᳜ त्वा॒ प᳓रि᳜ददाम्य् असौ।
+
+अ᳓न्त᳜काय त्वा॒ प᳓रि᳜ददाम्य् असौ।
+
+अ॒द्भ्य᳓स् त्वा॒ प᳓रि᳜ददाम्य् असौ।
+
+ओ᳓ष᳜धीभ्यस् त्वा॒ प᳓रि᳜ददाम्य् असौ।
+
+पृथि॒व्यै᳓ त्वा॒ स᳓वै᳜श्वानरायै॒ प᳓रि᳜ददाम्य् असौ ।
+
+**उपनयनम्**
 उत्तरेण यजुषा +++("देवस्य त्वा सवितुः" इत्येतेन स्वसमीपं)+++ +उपनीय  
 
-दे॒वस्य॑ त्वा सवि॒तुः प्र॑स॒व+++(=अनुज्ञायाम्)+++ उप॑नये॒ ऽसौ +++(←नामनिर्देशः पूर्ववत् । केचित्तु - अन्तोदात्तस्य पाठात् आचार्यस्य नाम्नः प्रथमया निर्देशं मन्यन्ते ॥ )+++ ।  
+दे॒व᳓स्य᳜ त्वा सवि॒तुः᳓ प्र᳜स॒व᳓+++(=अनुज्ञायाम्)+++ उ᳓प᳜नये॒ ऽसौ᳓ +++(←नामनिर्देशः पूर्ववत् । केचित्तु - अन्तोदात्तस्य पाठात् आचार्यस्य नाम्नः प्रथमया निर्देशं मन्यन्ते ॥ )+++ ।  
 
 सुप्रजा इति +++("सुपोषः पोषै"रित्येवमन्तम्)+++ दक्षिणे कर्णे जपति १२  
 
 +++(कर्णे जपः)+++
 
-सु॒प्र॒जाः प्र॒जया॑ **भूयास्**,  
-सु॒वीरो॑ वी॒रैस्,  
-सु॒वर्चा॒ वर्च॑सा,  
-सु॒पोषः॒ पोषैः॑ ।  
+सुप्र॒जाः᳓ प्र॒ज᳓या᳜ **भूयास्**,  
+सु॒वी᳓रो᳜ वी॒रै᳓स्,  
+सु॒व᳓र्चा॒ व᳓र्च᳜सा,  
+सु॒पो᳓षः॒ पो᳓षैः᳜ ।  
 +++(→सूपसर्ग-बहुव्रीहाव् उत्तरपदादिर् उदात्तः। )+++  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+12. [#5]  To the north of the fire (the teacher) spreads out Darbha grass; on that he causes (the boy) to station himself with the next (verse; M. II. 3, 1), pours his joined hands full of water into (the boy's) joined hands, makes him sprinkle himself three times with the next (verse; M. II, 3, 2), takes hold of his right hand with the next (formulas; M. II, 3, 3-12), gives him with the next (formulas; M. II, 3, 13-23) in charge to the deities (mentioned in those Mantras), initiates him with the next Yajus (M. II, 3, 24), and murmurs into his right ear the (Mantra), 'Blessed with offspring' (II, 3, 25).
 
-12. [f5]  To the north of the fire (the teacher) spreads out Darbha grass; on that he causes (the boy) to station himself with the next (verse; M. II. 3, 1), pours his joined hands full of water into (the boy's) joined hands, makes him sprinkle himself three times with the next (verse; M. II, 3, 2), takes hold of his right hand with the next (formulas; M. II, 3, 3-12), gives him with the next (formulas; M. II, 3, 13-23) in charge to the deities (mentioned in those Mantras), initiates him with the next Yajus (M. II, 3, 24), and murmurs into his right ear the (Mantra), 'Blessed with offspring' (II, 3, 25).
+- #5 :   As to the words, 'he initiates him' (upanayati), comp. Śāṅkhāyana II, 2, 11. 12; Āśvalāyana I, 20, 4 &c.
 
-[f5]:  As to the words, 'he initiates him' (upanayati), comp. Śāṅkhāyana II, 2, 11. 12; Āśvalāyana I, 20, 4 &c.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथाचार्यः **उत्तरेणाग्निं दर्भान्त् संस्तीर्य तेष्व् एनं** कुमारं **उत्तरया** "आगन्त्रा समगन्मही"त्येतया ऽवस्थापयति ।
 कुमारस्य मन्त्रः आचार्यो वाचयति  +++(मन्त्रलिङ्गविरोधो ऽस्मिन्न् अभिप्राये??)+++।
 
@@ -7814,10 +6943,8 @@ ______________
 केचित्–असाव् इत्य् अन्तोदात्तस्य पाठात् आचार्यस्य नाम प्रथमया निर्देश्यं मन्यन्ते ।
 एतत्-सम्बन्धात् समस्तम् एव कर्मोपनयनं, यथा पशु-बन्ध इति ।
 उपनीय **सुप्रजा इति दक्षिणे कर्णे जपति** । "सुपोषः पोषैर्" इत्येवमन्तो जपः ॥१२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **उत्तरया** "आगन्त्रा समगन्महि" इत्येतया ।
 अस्मा इति चतुर्थी षष्ठ्यर्थे ।
 
@@ -7833,51 +6960,39 @@ ______________
 केचित्– कुमारस् स्वाञ्जलाव् आचार्येणानीतम् उदकं सव्ये हस्ते धारयन्, दक्षिणेन हस्तेनात्मानं त्रिः प्रोक्षति । आचार्यस् तु प्रोक्षयति । णिचश्च लोपो द्रष्टव्यः । हस्त-ग्रहणं च प्रति-मन्त्रमित्य् अनेक-कल्पनासापेक्षं व्याचक्षते ॥१२॥
 
 इति श्रीसुदर्शनाचार्यविरचिते गृह्यतात्पर्यदर्शने दशमः खण्डः ॥
-</details>
-
-उत्तरेणाग्निं दर्भान् सँस्तीर्य तेष्व् एनम् उत्तरया ऽवस्थाप्योदकाञ्जलिम् अस्मा अञ्जलाव् आनीयोत्तरया त्रिः प्रोक्ष्योत्तरैर् दक्षिणे हस्ते गृहीत्वोत्तरैर् देवताभ्यः परीदायोत्तरेण यजुषोपनीय "सुप्रजा" इति दक्षिणे कर्णे जपति ॥
 
 ## ११ ०१ ब्रह्मचर्यमागामिति कुमार
 
+**वि॰प्र॰ - ११.०१**—
 "ब्रह्मचर्यम् आगाम्" इति +++(सवित्रा प्रसूत इत्येवमन्तो मन्त्रः)+++ कुमार आह १  
 
 +++(कुमारस्य मन्त्रः)+++  
 
-ब्र॒ह्म॒चर्य॒म् आगा॒म्, उप॒ माऽऽन॑यस्व, दे॒वेन॑ सवि॒त्रा प्रसू॑तः+++(=अनुज्ञातः)+++ ।  
+ब्रह्म॒च᳓र्य॒म् आ᳓गा᳜म्, उ᳓प॒ मा᳓ऽऽन᳜यस्व, दे॒वे᳓न᳜ सवि॒त्रा᳓ प्र᳓सू᳜तः+++(=अनुज्ञातः)+++ ।  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 1. The boy says, 'I am come to be a student' (II, 3, 26).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 सवित्रा प्रसूत इत्येवमन्तो मन्त्रः आहेति वचनं उच्चैः प्रयोगार्थम् ॥१॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 व्यक्तम् ॥१॥
-</details>
-
-ब्रह्मचर्यमागामिति कुमार आह।
 
 ## ११ ०२ प्रष्टम् परस्य
 
+**वि॰प्र॰ - ११.०२**—
 प्रष्टं परस्य प्रतिवचनं कुमारस्य २  
 
-+++(आचार्यः-)+++ को नामा॑सि?  
-+++(ब्रह्मचारी-)+++ अ॒सौ+++(←नामनिर्देशः प्रथमया)+++ नामा॑ऽस्मि।  
-+++(आचार्यः-)+++ कस्य॑ ब्रह्मचा॒र्य॑सि असौ+++(←नामनिर्देशस्संबुद्ध्या)+++?  
-+++(ब्रह्मचारी-)+++ "प्रा॒णस्य॑ ब्रह्मचा॒र्य् अ॑स्मि अ॒सौ"+++(←स्वनामनिर्देशः प्रथमया)+++।
++++(आचार्यः-)+++ को᳓ ना᳓मा᳜सि?  
++++(ब्रह्मचारी-)+++ अ॒सौ᳓+++(←नामनिर्देशः प्रथमया)+++ ना᳓मा᳜ऽस्मि।  
++++(आचार्यः-)+++ क᳓स्य᳜ ब्रह्मचा॒र्य᳙सि +असौ+++(←नामनिर्देशस्संबुद्ध्या)+++?  
++++(ब्रह्मचारी-)+++ "प्रा॒ण᳓स्य᳜ ब्रह्मचा॒र्य् अ᳙स्मि अ॒सौ᳓"+++(←स्वनामनिर्देशः प्रथमया)+++।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 2. The other (i.e. the teacher) has to ask; the boy has to answer (II, 3, 27-30).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 "को नामासी"त्येवमादयः चत्वारो मन्त्राः पृष्टप्रतिवचनार्थाः ।
 तत्र यत्र पृष्टं तत आरभ्य कर्माचार्स्येत्यर्थः ।
 प्रष्टमिति संप्रसारणाभावश्छान्दसः, अपपाठो वा ।
@@ -7888,10 +7003,8 @@ ______________
 (१)यज्ञशर्मनामास्मीति कुमारः ।
 कस्य ब्रह्मचार्यसि (२)श्रीयज्ञशर्मन् इत्याचार्यः, प्राणस्य ब्रह्मचार्यस्मि यज्ञशर्मेति कुमारः ।
 (२)आहेत्यनुवृत्तेरुच्चैः प्रयोगः ॥२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **प्रष्टं** प्रश्न इत्यर्थः ।
 रूपं तु छान्दसम् ।
 "को नामासी"त्यादिषु प्रश्नप्रतिवचनार्थेषु चतुर्षु मन्त्रेषु प्रष्टं परस्याचार्यस्य, प्रतिवचनं तु कुमारस्य ।
@@ -7900,172 +7013,142 @@ ______________
 तथा
 "कस्य ब्रह्मचार्यसि विष्णुशर्मन्?" इत्याचार्यः ।
 "प्राणस्य ब्रह्मचार्यस्मि" इति कुमारः ॥२॥
-</details>
-
-प्रष्टं परस्य प्रतिवचनं कुमारस्य।
 
 ## ११ ०३ शेषम् परो
 
+**वि॰प्र॰ - ११.०३**—
 शेषं +++("एष ते देव सूर्ये")+++ परो +++(आचार्यः)+++ जपति ३  
 
-+++(आचार्यः-)+++ ए॒ष ते॑ देव सूर्य ब्रह्मचा॒री।  
-तं गो॑पाय, स॒ मा मृ॑त।  
-ए॒ष ते॑ सूर्य पु॒त्रस्, स दी॑र्घा॒युस्, स॒ मा मृ॑त ।  
-याँ स्व॒स्तिम् अ॒ग्निर् वा॒युस् सूर्य॑श् च॒न्द्रमा॒ आपो ऽनु॑ **स॒ञ्चर॑न्ति॒**,  
-ताँ स्व॒स्तिम् अनु॒ **सञ्च॑रासौ**+++(←नामनिर्देशस्संबुद्ध्या)+++ ।
++++(आचार्यः-)+++ ए॒ष᳓ ते᳜ देव सूर्य ब्रह्मचा॒री᳓।  
+तं᳓ गो᳜पाय, स᳓ मा᳓ मृ᳜त।  
+ए॒ष᳓ ते᳜ सूर्य पु॒त्र᳓स्,  
+स᳓ दी॒र्घा᳓यु᳜स्, स᳓ मा᳓ मृ᳜त ।  
+याँ᳓ स्व॒स्ति᳓म् अ॒ग्नि᳓र् वा॒यु᳓स् सू᳓र्य᳜श् च॒न्द्र᳓मा॒ आ᳓पो᳓ ऽनु᳜ **स॒ञ्च᳓र᳜न्ति**,  
+ताँ᳓ स्व॒स्ति᳓म् अ᳓नु॒ **स᳓ञ्च᳜रासौ**+++(←नामनिर्देशस्संबुद्ध्या)+++ ।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 3. The other murmurs the rest (of the Anuvāka),
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 पृष्टप्रतिवचनादूर्ध्वं अनुवाकस्य **यश् शेषः** तं "एष ते देव सूर्ये"त्यादिकं **पर** आचार्यो जपति ॥३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **शेषम्** अनुवाकशेषैकदेशं "विष्णुशर्मैष ते देव" इत्यादि "अनुसञ्चर विष्णुशर्मन्" इत्येवमन्तमाचार्यो जपति ।
 "अध्वनामध्वपते" इत्यस्य प्रत्यगाशिषो वाचनविधानात् ॥३॥
-</details>
-
-शेषं परो जपति।
 
 ## ११ ०४ प्रत्यगाशिषञ् चैनम्
 
+**वि॰प्र॰ - ११.०४**—
 प्रत्यगाशिषं +++(आत्मगाम्याशीःफलं यस्मिन्मन्त्रे,अध्वनामित्यारभ्य आ उपनयनसमाप्तेर्ये प्रत्यगाशिषो मन्त्राः"योगे"इत्यादयः )+++ चैनं वाचयति ४  
 
-+++(ब्रह्मचारी सूर्यम् प्रति-)+++ अध्व॑नाम् अध्वपते॒ +++(सूर्य)+++ श्रेष्ठ॒स्याऽध्व॑नः॒ +++(ब्रह्मचर्यामार्गस्य)+++ पा॒रम् अ॑शीय ॥ (3)
++++(ब्रह्मचारी सूर्यम् प्रति-)+++ अ᳓ध्व᳜नाम् अध्वपते +++(सूर्य)+++ श्रे᳓ष्ठ॒स्या᳓ऽध्व᳜नः +++(ब्रह्मचर्यामार्गस्य)+++ पा॒र᳓म् अ᳜शीय ॥ (3)
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 4. And causes the boy to repeat (the Mantra) which contains wishes for himself (II, 3, 32).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 तत्रैव शेषे या **प्रत्यगाशीः** "अध्वनामध्वपत" "इत्येवमाद्या" ताम् **एनं** कुमारं वाचयति ॥४॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 आत्मगाम्याशीःफलं यस्मिन् मन्त्रे स **प्रत्यगाशीः** ।
 जात्यभिप्रायमेकवचनम् ।
 अध्वनामित्यारभ्य आ उपनयनसमाप्तेर् ये प्रत्यगाशिषो मन्त्राः"योगे योगे" इत्यादयः, तान् सर्वान् कुमारं **वाचयति** ॥४॥
-</details>
-
-प्रत्यगाशिषं चैनं वाचयति।
 
 ## ११ ०५ उक्तमाज्यभागान्तम्
 
-उक्तम् आज्यभागान्तम् +++("आ॒यु॒र्दा दे॑व …" इति समिदाधाने)+++ ५  
+**वि॰प्र॰ - ११.०५**—
+उक्तम् आज्यभागान्तम् +++("आयुर्दा᳓ देव …" इति समिदाधाने)+++ ५  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+5. [#1]  (The rites) down to the Ājyabhāgas have been prescribed.
 
-5. [f1]  (The rites) down to the Ājyabhāgas have been prescribed.
+- #1 :   11, 5. See above, Section 10, Sūtra 9.
 
-[f1]:  11, 5. See above, Section 10, Sūtra 9.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 +++(सम्पादकटिप्पनी - "सूत्रमेतद् अग्रिमे सूत्रे व्याख्यातम्" )+++
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 +++(सम्पादकटिप्पनी - "सूत्रमेतद् अग्रिमे सूत्रे व्याख्यातम्" )+++
-</details>
-
-उक्तमाज्यभागान्तम्।
 
 ## ११ ०६ अत्रैनमुत्तरा आहुतीर्हावयित्वा
 
+**वि॰प्र॰ - ११.०६**—
 अत्रैनम् उत्तरा +++("योगे योगे" इत्येकादर्शचः)+++ आहुतीर् हावयित्वा जयादि प्रतिपद्यते ६  
 
-+++(तत्र द्वितीयचतुर्थौ "इममग्न आयुषे" "अग्निष् ट आयुः प्रतराम्" इति लिङ्गविरोधात् "आयुर्दा देव जरसम्" इतिवत् स्वयमेव ब्रूयात्, नैनं वाचयति । प्रधान-होमेषु हावयित्वेति वचनाद् उपहोमेष्व् आचार्य एव कर्ता।)+++  
+**विश्वास-टिप्पनी**—
+तत्र द्वितीयचतुर्थौ "इममग्न आयुषे" "अग्निष् ट आयुः प्रतराम्" इति लिङ्गविरोधात् "आयुर्दा देव जरसम्" इतिवत् स्वयमेव ब्रूयात्, नैनं वाचयति । प्रधान-होमेषु हावयित्वेति वचनाद् उपहोमेष्व् आचार्य एव कर्ता।  
 
-+++(ते च सर्वे माणवकस्यैव । द्वितीयचतुर्थाव् आचार्यस्येत्येके ।)+++
+ते च सर्वे माणवकस्यैव । द्वितीयचतुर्थाव् आचार्यस्येत्येके ।
 
-######## ०७ योगेयोगे तवस्तरं
++++(रथादि)+++यो᳓गे᳜योगे त॒व᳓स्+++(=गति[वत्])+++तरव्ँ  
+वा᳓जे᳜वाजे हवामहे ।  
++++(वयं स्तोतृत्वेन)+++ स᳓खा᳜य+++(ः)+++ इ᳓न्द्र᳜म् ऊ॒त᳓ये᳜ ।+++(५)+++
 
-+++(रथादि)+++यो᳓गेयोगे तव᳓स्+++(=गति[वत्])+++तरव्ँ  
-वा᳓जेवाजे हवामहे ।  
-+++(वयं स्तोतृत्वेन)+++ स᳓खाय+++(ः)+++ इ᳓न्द्रम् ऊत᳓ये ।+++(५)+++
+इ॒म᳓म् अ᳜ग्न॒ आ᳓यु᳜षे॒ व᳓र्च᳜से **कृधि**  
+प्रि॒यँ᳓ रे᳓तो᳜ वरुण सोम राजन् ।  
+मा॒ते᳓वा᳜स्मा अदिते॒ श᳓र्म᳜ **यच्छ**  
+वि᳓श्वे᳜ देवा॒ ज᳓र᳜-दष्टि॒र् **य᳓था᳓ऽस᳜त्** ।
 
-####### ०२ इममग्न आयुषे
+श॒त᳓म् इ᳓न् नु᳓ श॒र᳓दो॒ अ᳓न्ति᳜+++(कं)+++ देवा,  
+य᳓त्रा᳜ नश् **च॒क्रा᳓**+++(क्रुः)+++ ज॒र᳓स᳜न् त॒नू᳓ना᳜म् ।  
+पु॒त्रा᳓सो॒ य᳓त्र᳜ पि॒त᳓रो॒ **भ᳓व᳜न्ति**  
++++(तादृशे काले)+++ **मा᳓** नो᳜ म॒ध्या᳓ **री᳜रिष॒ता᳓ऽऽयु᳜र्** +++(आ स्वतो)+++ग᳓न्तोः᳜+++(=गमनात्)+++ ।+++(४)+++  
 
-इ॒मम् अ॑ग्न॒ आयु॑षे॒ वर्च॑से **कृधि**  
-ति॒ग्मम् ओजो॑ वरुण॒ **सँशि॑शाधि** ।  
-मा॒तेवा॑स्मा अदिते॒ शर्म॑ **यच्छ॒**  
-विश्वे॑ देवा॒ जर॑दष्टि॒र् यथा **ऽस॑त्** +++(जनः)+++॥ 
+(दे॒वे᳓भ्यः॒ इ᳓द॒न्न᳓ म᳓म᳜ । )
 
-(अग्नि-वरुण-सोमादिति-विश्वेभ्यः देवेभ्यः इदन्न मम ।)
+अ॒ग्नि᳓ष् ट॒ आ᳓युः᳜ प्र+++(कृष्ट)+++त॒रां᳓ **द᳜धात्व्**  
+अ॒ग्नि᳓ष् टे॒ पु᳓ष्टिं᳜ प्रत॒रां᳓ **कृ᳜णोतु** ।  
+इ᳓न्द्रो᳜ म॒रु᳓द्भि᳜र् ऋतु॒-धा᳓ +++(पुष्टिं)+++ **कृणोत्व्**  
+आदि॒त्यै᳓स् ते॒ व᳓सु᳜भि॒र् **आ᳓ द᳜धातु** ।  
 
-शत᳓म् इ᳓न् नु᳓ शर᳓दो अ᳓न्ति+++(कं)+++ देवा,  
-य᳓त्रा नश् **चक्रा᳓**+++(क्रुः)+++ जर᳓सन् तनू᳓नाम् ।  
-पुत्रा᳓सो य᳓त्र पित᳓रो **भ᳓वन्ति**  
-+++(तादृशे काले)+++ **मा᳓** नो मध्या᳓ **रीरिषता᳓ऽऽयुर्** +++(आ स्वतो)+++ग᳓न्तोः+++(=गमनात्)+++ ।+++(४)+++  
++++(अग्नीन्द्र-मरुद्-आदित्य-वसुभ्य इदन्न मम ।)+++
 
-(दे॒वेभ्यः॒ इद॒न्न मम॑ । )
+मे॒धां᳓ म᳓ह्य॒म् अ᳓ङ्गि᳜रसो  
+मे॒धाँ᳓ स᳜प्तऋ॒ष᳓यो᳜ **ददुः** ।  
+मे॒धां᳓ म᳓ह्यं᳜ प्र॒जा᳓प᳜तिर्  
+मे॒धा᳓म् अ॒ग्नि᳓र् **द᳜दातु** मे ।  
 
-अ॒ग्निष् ट॒ आयुः॑ प्र+++(कृष्ट)+++त॒रां **द॑धात्व्**  
-अ॒ग्निष् टे॒ पुष्टिं॑ प्रत॒रां **कृ॑णोतु** ।  
-इन्द्रो॑ म॒रुद्भि॑र् ऋतु॒-धा +++(पुष्टिं)+++ **कृ॑णोत्व्**  
-आदि॒त्यैस् ते॒ वसु॑भि॒र् **आ द॑धातु** ।  
++++(अङ्गिरस्-सप्तर्षि-प्रजापति+अग्निभ्यः इदन्न मम । )+++
 
-(अग्नीन्द्र-मरुद्-आदित्य-वसुभ्य इदन्न मम ।)
+अप्स॒रा᳓सु॒ या᳓ मे॒धा᳓  
+गन्ध॒र्वे᳓षु᳜ च॒ य᳓द् य᳓शः᳜ ।  
+दै᳓वी॒ या᳓ मा᳓नु᳜षी मे॒धा᳓  
+सा᳓ मा᳓मा᳓ वि᳜शताद् इ॒ह᳓ ।  
 
-मे॒धां मह्य॒म् अङ्गि॑रसो  
-मे॒धाँ स॑प्तऋ॒षयो॑ **ददुः** ।  
-मे॒धां मह्यं॑ प्र॒जाप॑तिर्  
-मे॒धाम् अ॒ग्निर् **द॑दातु** मे ।  
++++(मेधायशोभ्याम् इदन्न मम ।)+++
 
-(अङ्गिरस्-सप्तर्षि-प्रजापति+अग्निभ्यः इदन्न मम । )
+इ॒मं᳓ मे᳜ वरुण **श्रुधी** +++(=श्रुणु)+++  
+ह᳓व᳜म्+++(=आह्वानम्)+++ अ॒द्या᳓ च᳜ **मृळय** +++(=सुखय)+++।  
+त्वा᳓म् अ᳜व॒स्यु᳓र् आ᳓ **च᳜के** +++(=अवदन्)+++॥  
 
-अ॒प्स॒रासु॒ या मे॒धा  
-ग॑न्ध॒र्वेषु॑ च॒ यद् यशः॑ ।  
-दैवी॒ या मा॑नु॒षी मे॒धा  
-सा मामा वि॑शतादि॒ह ।  
+त᳓त् त्वा᳜ **यामि॒** ब्र᳓ह्म᳜णा॒ **व᳓न्द᳜मानस्**  
+त᳓द् **आ᳓ शा᳜स्ते॒** य᳓ज᳜मानो ह॒वि᳓र्भिः᳜ ।  
+अ᳓हे᳜ळमानो +++(=अक्रुध्यन्)+++ वरुणे॒ह᳓ **बो॒ध्य्** उ᳓रु᳜शंस  
+मा᳓ न॒ आ᳓युः॒ **प्र᳓ मो᳜षीः** ॥
 
-(मेधायशोभ्याम् इदन्न मम ।)
-इमं᳓ मे वरुण श्रुधी +++(=श्रुणु)+++  
-ह᳓वम्+++(=आह्वानम्)+++ अद्या᳓ च मृळय +++(=सुखय)+++।  
-त्वा᳓म् अवस्यु᳓र् आ᳓ चके +++(=अवदन्)+++॥  
-
-त᳓त् त्वा **यामि** ब्र᳓ह्मणा **व᳓न्दमानस्**  
-त᳓द् **आ᳓ शास्ते** य᳓जमानो हवि᳓र्भिः ।  
-अ᳓हेळमानो +++(=अक्रुध्यन्)+++ वरुणेह᳓ **बोध्य्** उ᳓रुशंस  
-मा᳓ न आ᳓युः **प्र᳓ मोषीः** ॥
-
-त्व᳓न् नो अग्ने व᳓रुणस्य विद्वा᳓न्  
-देव᳓स्य हे᳓डो᳓+++(=क्रोधो )+++ ऽव यासिसीष्ठाः+++(=यक्षीष्ठाः)+++ ।  
-य᳓जिष्ठो +++(हविर्)+++व᳓ह्नितमश् शो᳓शुचानो+++(=देदीप्यमानः)+++  
-वि᳓श्वा द्वे᳓षाँसि प्र᳓ मुमुग्ध्य् अस्म᳓त् ।
+त्व᳓न् नो᳜ अग्ने॒ व᳓रु᳜णस्य वि॒द्वा᳓न्  
+दे॒व᳓स्य॒ हे᳓डो᳓+++(=क्रोधो )+++ ऽव यासिसीष्ठाः+++(=यक्षीष्ठाः)+++ ।  
+य᳓जि᳜ष्ठो +++(हविर्)+++व᳓ह्नि᳜तम॒श् शो᳓शु᳜चानो+++(=देदीप्यमानः)+++  
+वि᳓श्वा॒ द्वे᳓षाँ᳜सि॒ प्र᳓ मु᳜मुग्ध्य् अ॒स्म᳓त् ।
 
 +++(अग्नीवरुणाभ्याम् इदं न मम)+++
-स᳓ त्व᳓न् नो अग्ने ऽवमो᳓+++(=मूलभूतो)+++ **भव**+ऊती᳓+++(त्या)+++  
+स᳓ त्व᳓न् नो᳜ अग्ने ऽव॒मो᳓+++(=मूलभूतो)+++ **भव**+ऊ॒ती᳓+++(त्या)+++  
 +++(“अग्निरवमो देवतानां विष्णुः परमः” इति ब्राह्मणम्)+++  
-ने᳓दिष्ठो+++(=अन्तिकतमो)+++ अस्या᳓ उष᳓सो व्यु᳙ष्टौ+++(=व्युष्टायाम्)+++ ।  
-**अ᳓व यक्ष्व** नो व᳓रुणँ, **र᳓राणो**  
-**वीहि᳓**+++(=खाद)+++ मृडीकँ᳓+++(=सुखयितारं [हविः])+++ सुह᳓वो न **एधि** ।
+ने᳓दि᳜ष्ठो+++(=अन्तिकतमो)+++ अ॒स्या᳓ उ॒ष᳓सो॒ व्यु᳙ष्टौ+++(=व्युष्टायाम्)+++ ।  
+**अ᳓व᳜ यक्ष्व** नो॒ व᳓रु᳜णँ, **र᳓रा᳜णो**  
+**वी॒हि᳓**+++(=खाद)+++ मृडी॒कँ᳓+++(=सुखयितारं [हविः])+++ सु॒ह᳓वो᳜ न **एधि** ।
 
 +++(अग्नीवरुणाभ्याम् इदं न मम)+++
-###### १६ त्वमग्ने अयाऽस्यया
 
-त्वम् अ॑ग्ने अ॒या+++(=एतव्यः/ प्रत्येता)+++ **ऽस्य्**  
-अ॒या **सन्** मन॑सा **हि॒तः** ।  
-अ॒या **सन्** ह॒व्यम् **ऊ॑हिषे॒**  
-ऽया नो॑ **धेहि** भेष॒जम् ॥ (4)
+त्व᳓म् अ᳜ग्ने अ॒या᳓+++(=एतव्यः/ प्रत्येता)+++ **ऽस्य्**  
+अ॒या᳓ **स᳓न्** म᳓न᳜सा **हि॒तः᳓** ।  
+अ॒या᳓ **स᳓न्** ह॒व्य᳓म् **ऊ᳜हिषे**  
+ऽया᳓ नो᳜ **धेहि** भेष॒ज᳓म् ॥ (4)
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 6. Having then caused him to sacrifice the oblations (indicated in the) next (Mantras; M. II, 4, 1-11), he enters upon (the performance) of the Jaya and following oblations.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **आज्यभागान्तं** तन्त्रं प्रागेवोक्तम् ।
 अत्रेदानीम् एनं कुमारं **उत्तरा** एकादश प्रधानाहुतीर् **हावयति** "योगे योगे" इत्येवमाद्याः ।
 
@@ -8075,10 +7158,8 @@ ______________
 
 अपर आह– लिङ्गविरोधाद् आचार्यो वक्ता कुमारस् तु (१)होतेति ।
 प्रधानहोमेषु हावयित्वेति वचनात्(२) उपहोमेष्वाचार्य एव कर्ता ॥६॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 इदम् अनुवाद-मात्रं मा भूद् इति साध्याहारं व्याख्यायते ।
 न केवलम् अध्वनाम् इत्यारभ्य प्रत्यगाशिषो मन्त्रान् वाचयति ।
 आज्यभागान्तम् उक्त्वा ये पश्चात् प्रत्यग्-आशिषो मन्त्राः मेखला-परिव्ययणादिषूक्ताः "इयं दुरुक्ताद्"-इत्याद्यास् तानपि(३) स्वयम् उक्त्वा वाचयति । **उक्तम्** इति जात्यभिप्रायम् ।
@@ -8097,25 +7178,21 @@ ______________
 ततो "जयाभ्यातानान् राष्ट्रभृत" इति सामान्यविधिप्रसिद्धमेवाचार्यो **जयादि प्रतिपद्यते** ।
 ततश्च अग्निर्भूतानामधिपतिस्समावतु" इत्यादीनां प्रत्यगाशिषामपि वाचनं न भवति ।
 नैव च हावनम् ॥६॥
-</details>
-
-अत्रैनमुत्तरा आहुतीर्हावयित्वा जयादि प्रतिपद्यते।
 
 ## ११ ०७ परिषेचनान्तङ्
 
+**वि॰प्र॰ - ११.०७**—
 परिषेचनान्तं कृत्वा  
 ऽपरेणाग्निम् उदग्-अग्रं कूर्चं निधाय  
 तस्मिन्न् उत्तरेण +++("राष्ट्रभृदसि"इत्यनेन)+++ यजुषोपनेता +++(आचार्यः)+++ +उपविशति ७  
 
-+++(हे कूर्च!)+++ रा॒ष्ट्र॒भृद् अ॑स्य् आचार्याऽऽस॒न्दी, मा त्वद्+++(तः)+++ यो॑षम्+++(←यौतिः पृथग्भावे)+++ । 
++++(हे कूर्च!)+++ राष्ट्र॒भृ᳓द् अ᳜स्य् आचार्याऽऽस॒न्दी᳓,  
+मा᳓ त्व᳓द्+++(तः)+++ योषम्+++(←यौतिः पृथग्भावे)+++ । 
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 7. Having performed (the rites) down to the sprinkling (of water) round (the fire), he puts down, to the west of the fire, a bunch of northward-pointed grass; on that (the teacher) who performs the initiation, sits down with the next Yajus (M. II, 4, 12).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **उत्तरेण यजुषा** राष्ट्रभृदसीत्येतेन ।
 परिषेचनान्तवचनमानन्तर्यार्थम् ।
 केचित् सावित्रं नाम व्रतमस्मिन् काल उपाकुर्वन्ति । केचित् त्रिरात्रान्ते सावित्रीमनुब्रुवते ।
@@ -8124,85 +7201,56 @@ ______________
 अधिकारादेव सिद्धे उपनेतेति वचनमुत्तरार्थम् ।
 पुरस्तात् प्रत्यङ्ङासीन इत्यत्र उपनेतुः पुरस्तात् यथा स्यात् अग्नेः पुरस्तात् मा भूत् इति ।
 तथा दक्षिणेन पाणिना दक्षिणं पादमित्यत्रोपनेतुः पादो न माणवकस्य ॥७॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **कूर्चं** दर्भमयमासनम् ।
 उत्तरेण यजुषा "राष्ट्रभृदसि" इत्यनेन ।
 **उपनेता** आचार्यः ।
 शेषं व्यक्तम् ॥७॥
-</details>
-
-परिषेचनान्तं कृत्वापरेणाग्निमुदगग्रं कूर्चं निधाय तस्मिन्नुत्तरेण यजुषोपनेतोपविशति।
 
 ## ११ ०८ पुरस्तात्प्रत्यङ्ङासीनः कुमारो
 
+**वि॰प्र॰ - ११.०८**—
 पुरस्तात् प्रत्यङ्ङ् आसीनः कुमारो दक्षिणेन पाणिना दक्षिणं पादम् अन्वारभ्य +++(=उपसंगृह्य)+++ आह "सावित्रीं भो अनुब्रूहि" इति ८
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 8. The boy, sitting to the east (of him), facing the west, seizes with his right hand (the teacher's) right foot and says, 'Recite the Sāvitrī, Sir!'
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 दर्भेष्वासीन इति गृह्यान्तरे ।
 दक्षिणेनेति वचनमुभाभ्यामेवोभावित्ययं पक्षोऽत्र मा भूदिति ।
 तेन सकुष्ठिकमुपसङ्गृह्णीयादित्ययं विशेषः प्रवर्तते ॥८॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 उपनेतुः **पुरस्तात् प्रायङ्मुखः** **आसीनः कुमारो दक्षिणेन पाणिना** उपनेतुर् **दक्षिणं पादं अन्वारभ्य** उपसंगृह्य **"सावित्रीं भो । अनुब्रूहि"** इति प्रार्थयते ॥८॥
-</details>
-
-पुरस्तात्प्रत्यङ्ङासीनः कुमारो दक्षिणेन पाणिना दक्षिणं पादमन्वारभ्याह"सावित्रीं भो अनुब्रूहि" इति ॥
 
 ## ११ ०९ तस्मा अन्वाह
 
+**वि॰प्र॰ - ११.०९**—
 तस्मा अन्वाह - "तत् सवितुर्" इति ९  
 
-त᳓त् सवितु᳓र् व᳓रेण्य᳓+++(णिय)+++म्  
-भ᳓र्गो+++(=भर्जनम्)+++ देव᳓स्य धीमहि+++(←धा धारणे/ ध्यै ध्याने / धी आराधने)+++ ।  
-धि᳓यो यो᳓ नः प्रचोद᳓यात् ॥  
-(परो᳓-रजसे ऽसा᳓वद् ओ᳓३म् ॥)
+त᳓त् स᳜वि॒तु᳓र् व᳓रे᳜ण्य+++(णिय)+++म्  
+भ᳓र्गो᳜+++(=भर्जनम्)+++ दे॒व᳓स्य᳜ धीमहि+++(←धा धारणे/ ध्यै ध्याने / धी आराधने)+++ ।  
+धि᳓यो॒ यो᳓ नः᳜ प्रचो॒द᳓या᳜त् ॥  
 
-<details open=><summary>प्र᳓चो᳓द᳓या᳓त्-स्व᳓रः᳓</summary>
-
-प्र᳓ + चु᳓द् + णि᳓च् उ᳓दा᳓त्तः᳓ + श᳓प् अ᳓नु᳓दा᳓त्तः᳓ पि᳓त्त्वा᳓त् + [ले᳓ट् → आ᳓ट् + ति᳓प् अ᳓नु᳓दा᳓त्तः᳓ पि᳓त्त्वा᳓त्]।  
-
-प्रा᳓नु᳓दा᳓त्त᳓त्वं᳓ ति᳓ङ᳓न्त᳓स्यो᳓दा᳓त्त᳓व᳓त्त्वा᳓त्। त᳓च्च᳓ य᳓त्का᳓र᳓स᳓द्भा᳓वा᳓त्।
-</details>
-
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 9. He recites (the Sāvitrī) to him, 'That (glorious splendour) of Savitṛ' (Taitt. Saṃh. I, 5, 6, 4; M. 4, 13);
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 +++(सम्पादकटिप्पनी - "सूत्रमेतद् अग्रिमे सूत्रे व्याख्यातम्" )+++
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 +++(सम्पादकटिप्पनी - "सूत्रमेतद् अग्रिमे सूत्रे व्याख्यातम्" )+++
-</details>
-
-तस्मा अन्वाह तत्सवितुरिति।
 
 ## ११ १० पच्छोऽर्धर्चशस्ततस्सर्वाम्
 
+**वि॰प्र॰ - ११.१०**—
 पच्छो ऽर्धर्चशस् ततस् सर्वाम् १०
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 10. Pāda by Pāda, hemistich by hemistich, and the whole (verse).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **तस्मा** इति वचनात् कुमारस्य ग्रहणार्थमनुवचनम् ।
 तेन त्रिष्वपि वचनेषु कुमारस्यानुग्रहणं भवति ।
 अनुशब्दोऽनुग्रह द्योतनार्थः ।
@@ -8214,10 +7262,8 @@ ______________
 यस्याः कस्याश्चित् सवितृदेवत्याया मा भूदित्येवमर्थम् ।
 तत इति वचनादेतावदेवास्मिन्नहन्यनुवचनम् ।
 एतैर्वचनैरग्रहणे कालान्तरेऽध्यापनम् ॥१०॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **तस्मै** कुमाराय ग्रहणार्थं "तत्सवितुर्वरेण्यम्" इत्येतामृचमाचार्यो**ऽन्वाह** ।
 तत्र च सवितृदेवत्यामृचमनुब्रूहीत्यविशेषेण प्रार्थनायां कृतायामपि योयं "तत्सवितुरित्यन्वाह" इति नियमः स ज्ञापयति– धेनुपङ्कजादिशब्दवत् सावित्रीशब्दस्य यौगिकस्यापि "तत्सवितुर्वरेण्यम्" इत्यस्यामेव प्रयोगो नियतः, न तु "आसत्येन रजसा" इत्यादिष्वपीति ।
 ततश्च धर्मशास्त्रे "सावित्रीं प्राणायामशः" (आप.ध.१-२६-१५.) सावित्र्या समित्सहस्रमादध्यात्"(आप.ध.१-२७-१.) इत्यादिष्वस्या एवर्चस्सम्प्रत्ययो नान्यस्या अपीति ॥९॥
@@ -8227,67 +7273,44 @@ ______________
 **अर्धर्चशः** अर्धचे अवसाय ।
 **ततः सर्वां** समस्तां अनवसानामित्यर्थः ।
 अत्र च सर्वानुवचनस्यादृष्टार्थत्वात्, ग्रहीतुमसमर्थस्यापि कुमारस्य सर्वा निगद्यते ॥१०॥
-</details>
-
-पच्छोऽर्धर्चशस्ततस्सर्वाम्।
 
 ## ११ ११ व्याहृतीर्विहृताः
 
+**वि॰प्र॰ - ११.११**—
 व्याहृतीर् विहृताः - पादादिष्व् अन्तेषु वा, तथार्धर्चयोर्, उत्तमां कृत्स्नायाम् ११
 
 (आद्युच्चारणपक्षे)
 
-###### पादशः
-ओं भूस् तत् सवि॒तुर् वरे॑ण्य+++(णिय)+++म्।  
-ओं भुव॒र् +++(पापादि)+++भर्गो॑+++(=भर्जनम्)+++ दे॒वस्य॑ धीमहि+++(←ध्यै ध्याने / धी आराधने)+++ ।  
-ओं सुव॒र् धियो॒ यो नः॑ प्रचो॒दया॑त् ॥  
+**पादशः**
+ओ᳓म् भू᳓स् त᳓त् स᳜वि॒तु᳓र्व᳓रे᳜ण्य+++(णिय)+++म्।  
+ओ᳓म् भु᳓व᳜र् +++(पापादि)+++भ᳓र्गो᳜+++(=भर्जनम्)+++ दे॒व᳓स्य᳜ धीमहि+++(←ध्यै ध्याने / धी आराधने)+++ ।  
+ओ᳓म् सु᳓व॒र् धि᳓यो॒ यो᳓ नः᳜ प्रचो॒द᳓या᳜त् ॥  
 
-###### अर्धशः पूर्णश्श्च
-ओं भूस् तत् सवि॒तुर् वरे॑ण्य+++(णिय)+++म् +++(पापादि)+++भर्गो॑+++(=भर्जनम्)+++ दे॒वस्य॑ धीमहि+++(←ध्यै ध्याने / धी आराधने)+++ ।  
-ओं भुव॒र् धियो॒ यो नः॑ प्रचो॒दया॑त् ॥  
+**अर्धशः पूर्णश्श्च**
+ओ᳓म् भू᳓स् त᳓त् स᳜वि॒तु᳓र्व᳓रे᳜ण्य+++(णिय)+++म् +++(पापादि)+++भ᳓र्गो᳜+++(=भर्जनम्)+++ दे॒व᳓स्य᳜ धीमहि+++(←ध्यै ध्याने / धी आराधने)+++ ।  
+ओ᳓म् भु᳓व॒र् धि᳓यो॒ यो᳓ नः᳜ प्रचो॒द᳓या᳜त् ॥  
 
-ओं सुव॒स्
+ओ᳓म् सु᳓व᳜स्
 
-त᳓त् सवितु᳓र् व᳓रेण्य᳓+++(णिय)+++म्  
-भ᳓र्गो+++(=भर्जनम्)+++ देव᳓स्य धीमहि+++(←धा धारणे/ ध्यै ध्याने / धी आराधने)+++ ।  
-धि᳓यो यो᳓ नः प्रचोद᳓यात् ॥  
-(परो᳓-रजसे ऽसा᳓वद् ओ᳓३म् ॥)
+त᳓त् स᳜वि॒तु᳓र् व᳓रे᳜ण्य+++(णिय)+++म्  
+भ᳓र्गो᳜+++(=भर्जनम्)+++ दे॒व᳓स्य᳜ धीमहि+++(←धा धारणे/ ध्यै ध्याने / धी आराधने)+++ ।  
+धि᳓यो॒ यो᳓ नः᳜ प्रचो॒द᳓या᳜त् ॥  
 
-<details open=><summary>प्र᳓चो᳓द᳓या᳓त्-स्व᳓रः᳓</summary>
+**पुनः पूर्णोच्यते कैश्चित्**
+ॐ भू᳓र् भु᳓व॒स् सु᳓व᳜स्
 
-प्र᳓ + चु᳓द् + णि᳓च् उ᳓दा᳓त्तः᳓ + श᳓प् अ᳓नु᳓दा᳓त्तः᳓ पि᳓त्त्वा᳓त् + [ले᳓ट् → आ᳓ट् + ति᳓प् अ᳓नु᳓दा᳓त्तः᳓ पि᳓त्त्वा᳓त्]।  
+त᳓त् स᳜वि॒तु᳓र् व᳓रे᳜ण्य+++(णिय)+++म्  
+भ᳓र्गो᳜+++(=भर्जनम्)+++ दे॒व᳓स्य᳜ धीमहि+++(←धा धारणे/ ध्यै ध्याने / धी आराधने)+++ ।  
+धि᳓यो॒ यो᳓ नः᳜ प्रचो॒द᳓या᳜त् ॥  
 
-प्रा᳓नु᳓दा᳓त्त᳓त्वं᳓ ति᳓ङ᳓न्त᳓स्यो᳓दा᳓त्त᳓व᳓त्त्वा᳓त्। त᳓च्च᳓ य᳓त्का᳓र᳓स᳓द्भा᳓वा᳓त्।
-</details>
-
-###### पुनः पूर्णोच्यते कैश्चित्
-ॐ भूर्-भुव॒स्-सुव॒स्
-
-त᳓त् सवितु᳓र् व᳓रेण्य᳓+++(णिय)+++म्  
-भ᳓र्गो+++(=भर्जनम्)+++ देव᳓स्य धीमहि+++(←धा धारणे/ ध्यै ध्याने / धी आराधने)+++ ।  
-धि᳓यो यो᳓ नः प्रचोद᳓यात् ॥  
-(परो᳓-रजसे ऽसा᳓वद् ओ᳓३म् ॥)
-
-<details open=><summary>प्र᳓चो᳓द᳓या᳓त्-स्व᳓रः᳓</summary>
-
-प्र᳓ + चु᳓द् + णि᳓च् उ᳓दा᳓त्तः᳓ + श᳓प् अ᳓नु᳓दा᳓त्तः᳓ पि᳓त्त्वा᳓त् + [ले᳓ट् → आ᳓ट् + ति᳓प् अ᳓नु᳓दा᳓त्तः᳓ पि᳓त्त्वा᳓त्]।  
-
-प्रा᳓नु᳓दा᳓त्त᳓त्वं᳓ ति᳓ङ᳓न्त᳓स्यो᳓दा᳓त्त᳓व᳓त्त्वा᳓त्। त᳓च्च᳓ य᳓त्का᳓र᳓स᳓द्भा᳓वा᳓त्।
-</details>
-
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 11. (When repeating the Sāvitrī Pāda by Pāda, he pronounces) the Vyāhṛtis singly at the beginning or at the end of the Pādas;
 12. In the same way (the first and the second Vyāhṛti at the beginning or at the end) of the hemistichs; the last (Vyāhṛti, when he repeats) the whole verse.
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 अथ तस्मिन्नेवानुवचने विशेषमाह—
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 तत्रैवानुवचने विशेषः – प्रथमे वचने पादानां त्रयाणां आदिष्वन्तेषु वा तिस्त्रो व्याहृतयः क्रमेण वक्तव्याः ॥९॥
 द्वितीय वचने अर्धचयोरादितः अन्ततो वा द्वे व्याहृती क्रमेण वक्तव्ये ।
 तत उत्तमा शिष्यते सुवरिति ।
@@ -8300,10 +7323,8 @@ ______________
 ओं भूः तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि ।
 ओं भुवः धियो यो नः प्रचोदयात् ।
 ओं सुवः तत्सवितुर्वेण्यं भर्गो देवस्य धीमहि धियो यो नः प्रचोदयात् ॥११॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **विहृताः** व्याहृतीः त्रिष्वपि पादादिष्वेकैकामन्वाह ।
 अथवा पादानामन्तेषु ।
 तथार्धर्चेऽवसाय प्रयोगेऽपि प्रत्यर्धर्चमादावन्ते वैकैकामन्वाह ।
@@ -8321,113 +7342,85 @@ ______________
 ओं तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि भूः ।
 ओं धियो यो नः प्रचोदयात् भुवः ॥
 ओं तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि धियो यो नः प्रचोदयात् सुवः" इति ॥११॥
-</details>
-
-व्याहृतीर्विहृताः पादादिष्वन्तेषु वा तथार्धर्चयोरुत्तमां कृत्स्नायाम्।
 
 ## ११ १२ कुमार उत्तरेण
 
+**वि॰प्र॰ - ११.१२**—
 कुमार उत्तरेण +++("वृधमसौ सोभ्ये"त्यनेन, असावित्यनेन प्राणोऽभिधीयते)+++ मन्त्रेणोत्तरमोष्ठम् उपस्पृशते १२  
 
-+++(सावित्रीग्रहणात्)+++ अवृ॑धम् अ॒सौ+++(←प्राण-सम्बोधने)+++ सौ॑म्य प्रा॒ण, स्वं मे॑ गोपाय ।+++(५)+++
++++(सावित्रीग्रहणात्)+++ अ᳓वृ᳜धम् असौ+++(←प्राण-सम्बोधने)+++ सौम्य प्राण, स्वं᳓ मे᳜ गोपाय ।+++(५)+++
 
-+++(सम्बोधने स्वरः कथम्??)+++
-
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 13. With the next Mantra (M. II, 4, 14) the boy touches his upper lip;
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ तत्रैवासीनः **कुमारः उत्तरेण** मन्त्रेणा"वृधमसौ सोम्ये"त्यनेन स्वयम्**उत्तरमोष्ठमुपस्पृशते ।**
 अप उपस्पृशति ।
 ओष्ठयो र्द्वित्वात् उत्तरमिति विशेषणम् ।
 मन्त्रग्रहणमुत्तरशब्दस्य दिग्वाचिताशङ्का मा भूदित्येवमर्थम् ।
 मन्त्रे असावित्यनेन प्राणोऽभिधीयते नाचार्यो नापि (१)माणवकः ।
 तेन नामनिर्देशो न कर्त्तव्यः ॥११॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 आचार्यवाचितेन "अवृधमसौ सोम्य" इत्यनेन **मन्त्रेण कुमारः स्वमुत्तरमोष्ठम्** उपस्पृशति ।
 छान्दसमात्मनेपदम् ।
 असावित्यत्र च नास्ति नामग्रहणम्, प्राणाभिधानत्वात् ।
 "श्यावान्तपर्यन्तावोष्ठावुपस्पृश्याचामेत्" (आप.ध.१-१६-१०.) इति वचनात्
 आचमनं तु कर्तव्यम् ॥१२॥
-</details>
-
-कुमार उत्तरेण मन्त्रेणोत्तरमोष्टमुपस्पृशते।
 
 ## ११ १३ कर्णावुत्तरेण 
 
+**वि॰प्र॰ - ११.१३**—
 कर्णावुत्तरेण +++("ब्रह्मण आणी स्थ"इत्यनेन)+++ १३  
 
-+++(सावित्री)+++ब्रह्म॑ण+++(=मन्त्रस्य)+++ आ॒णी+++(=कीले)+++ स्थः॑ ॥+++(५)+++
++++(सावित्री)+++ब्र᳓ह्म᳜ण+++(=मन्त्रस्य)+++ आ॒णी᳓+++(=कीले)+++ स्थः ॥+++(५)+++
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 14. With the next (II, 4, 15) both his ears;
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **उत्तरेण** मन्त्रेण "ब्रह्मण आणी स्थ" इत्यनेन ।
 सकृन्मन्त्रः ।
 कर्णाविति द्विवचनयोगात् क्रमेणोपस्पर्शनम् ॥१३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 स एव युगपद्धस्तद्वयेन स्वीयौ **कर्णौ** स्पृशति ।
 **उत्तरेण** "ब्रह्मण आणी स्थः" इति द्विवचनलिङ्गेन ॥१३॥
-</details>
-
-कर्णावुत्तरेण ।
 
 ## ११ १४ दण्डमुत्तरेणाऽऽदत्ते
 
+**वि॰प्र॰ - ११.१४**—
 +++(पलाश-)+++दण्डमुत्तरेणाऽऽदत्ते +++("सुश्रवस्सुश्रवस"मित्यनेन)+++१४  
 
  
-सु॒श्रव॑स् +++(पलाश!)+++ सु॒श्रव॑सं मा कुरु।+++(५)+++  
-यथा॒ त्वँ सु॒श्रव॑स् सु॒श्रवा॑ अस्य्,  
-ए॒वम् अ॒हँ सु॒श्रव॑स् सु॒श्रवा॑ भूयासम्॥  
-यथा॒ त्वँ सु॒श्रव॑स्! सु॒श्रवो॑! दे॒वानां॑ निधिगो॒पो॑ ऽस्य्,  
-ए॒वम॒हं ब्रा॑ह्म॒णानां॒ ब्रह्म॑णो निधि-गो॒पो भू॑यासम् ।+++(५)+++  
+सु᳓श्र᳜वस् +++(पलाश!)+++ सु॒श्र᳓व᳜सं मा कुरु।+++(५)+++  
+य᳓था॒ त्वँ᳓ सु᳜श्रवस् सु॒श्र᳓वा॒ अ᳓स्य्,  
+ए॒व᳓म् अ॒हँ᳓ सु᳜श्रवस् सु॒श्र᳓वा᳜ भूयासम्॥  
+य᳓था॒ त्वँ᳓ सु᳜श्रवस्! सुश्रवो! दे॒वा᳓नां᳜ निधिगो॒पो᳓ ऽस्य्,  
+ए॒व᳓म् अ॒हं᳓ ब्रा᳜ह्म॒णा᳓नां॒ ब्र᳓ह्म᳜णो निधि-गो॒पो᳓ भू᳜यासम् ।+++(५)+++  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 15. With the next (II, 5, 1) he takes up the staff.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **उत्तरेण** मन्त्रेण "सुश्रवस्सुश्रवसम्" इत्यनेन ॥१४॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **उत्तरेण** "सुश्रवः" इत्यनेन ॥१४॥
-</details>
-
-दण्डमुत्तरेणाऽऽदत्ते।
 
 ## ११ १५ पालाशो दण्डो
 
+**वि॰प्र॰ - ११.१५**—
 पालाशो दण्डो ब्राह्मणस्य  
 नैय्यग्रोधस् स्कन्धजो ऽवाङ्ग्रो+++(=अवाञग्रः)+++ राजन्यस्य  
 बादर औदुम्बरो वा वैश्यस्य १५  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+16. [#2]  The staff of a Brāhmaṇa is made of Palāśa wood, that of a Rājanya of a branch of the Nyagrodha tree, so that the downward-turned end (of the branch) forms the tip (of the staff), that of a Vaiśya of Bādara or Udumbara wood.
 
-16. [f2]  The staff of a Brāhmaṇa is made of Palāśa wood, that of a Rājanya of a branch of the Nyagrodha tree, so that the downward-turned end (of the branch) forms the tip (of the staff), that of a Vaiśya of Bādara or Udumbara wood.
+- #2 :   16, 17. These Sūtras are identical with Dharma-sūtra I, 1, 2, 38 (S.B.E., vol. ii, p. 9).
 
-[f2]:  16, 17. These Sūtras are identical with Dharma-sūtra I, 1, 2, 38 (S.B.E., vol. ii, p. 9).
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 राजन्यवैश्ययोः विशेषविधानादेव सिद्धे ब्राह्मणग्रहणं अयमपि विधिर्वणसंयुक्तो यथा स्यादिति ।
 तेन "वार्क्षो दण्ड" इत्ययं विकल्पो ब्राह्मणस्यापि भवति ।
 इतरथा राजन्यवैश्ययोरेव स्यात् तयोरेव वर्णसंयुक्त विधानमिति कृत्वा ॥१४॥
@@ -8436,29 +7429,22 @@ ______________
 अवाचीनाग्रः **अबाङग्रः** ।
 ङकारपाठश्छान्दसः ॥१५॥
 बदर्या विकारो **बादरः** । वृक्षप्रकरमात् उदुम्बरो वृक्षः, न ताम्रम् ॥१६॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **पालाशः** पलाशवृक्षस्य विकारः ।
 एवमुत्तरेष्वपि विग्रहः ।
 स्कन्धे जातः **स्कन्धजः ।
 अवाङग्रः** अवाचीनमग्रं यस्य दण्डस्य ॥१५॥
-</details>
-
-पालाशो दण्डो ब्राह्मणस्य नैय्यग्रोधस्स्कन्धजोऽवाङ्ग्रो राजन्यस्य बादर औदुम्बरो वा वैश्यस्य।
 
 ## ११ १६ वार्क्षो दण्ड
 
+**वि॰प्र॰ - ११.१६**—
 वार्क्षो दण्ड इत्य् अवर्ण-संयोगेनैक उपदिशन्ति १६+++(5)+++
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 17. Some state (only), without any reference to caste, that the staff should be made of the wood of a tree:
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 वृक्षस्य विकारो **वार्क्षः ।**
 यज्ञियस्य वृक्षस्य इति कल्पान्तरे ।
 पूर्वो विधिर्वणसंयुक्तः, अयं तु सर्वसाधारणो न केनचित्
@@ -8467,72 +7453,76 @@ ______________
 अन्यथा पालाशस्यैव मन्त्रेणादानं स्यात् तूष्णीमन्येषाम् ।
 "सुश्रवः" इत्यस्य पालाशाभिधानत्वात् ।
 "देवा वै ब्रह्मन्नवदन्त तत् पर्ण उपाशृणोत् सुश्रवा वै नामेति"(तै.सं.३-५-७.) वार्क्षो दण्ड इत्वेतावतैव सिद्धे अवर्णसंयोगेनेति वचने कल्पान्तरयोरसंभेददर्शनार्थम्–यदि वर्णसंयुक्तः कल्पः प्रक्रान्तः स एवासमावर्तनात् कर्तव्य इति ॥१६॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **वार्क्षः** वृक्षस्य यज्ञियस्य विकारः, न तु वेणुवेत्रादेः ।
 **अवर्णसंयोगेन** सर्ववर्णानामविशेषेण **इत्येवा उपदिशन्ति** ।
 अत्र यद्यपि "तत् पर्ण उपाश्रृणोत् सुश्रवा वै नाम" (तै.सं.३-५-७) इत्यर्थवादेन मन्त्रस्थसुश्रवश्शब्दस्य पालाशाभिधानलिङ्गत्वात् अनेन मन्त्रेण नैय्यग्रोधादिदण्डानामप्युपादाने लिङ्गविरोधः तथापि "दण्डमुत्तरेणादत्ते" इति श्रुतिप्राबल्यात् लिङ्गं बाधित्वाऽनेनैव सर्वदण्डानामुपादानम् ।
 धर्मशास्त्रे "पालाशो दण्डो ब्राह्मणस्य" (आप.ध.१.२.३८)इत्यादि पुनर्विधानं च "त्रैविद्यकं ब्रह्मचर्यं चरेत्" (आप.ध.१.१.२८) इत्युपनयनकालातिपत्तिप्रायश्चित्तानुष्ठानेऽपि तत्तद्वर्णेन तत्तद्दण्डधारणार्थम् ।
 केचित्–तत्रैव सर्वचरणार्थं विहितानां दण्डानां गृह्येऽनुवादः सर्वेषामुपादानेऽपि श्रुत्यैतन्मन्त्रविधानार्थ इति ॥१६॥
-</details>
-
-वार्क्षो दण्ड इत्यवर्णसंयोगेनैक उपदिशन्ति।
 
 ## ११ १७ स्मृतञ् च
 
+**वि॰प्र॰ - ११.१७**—
 "स्मृतं च म" इत्य् एतद्वाचयित्वा
 
-स्मृ॒तञ् च॒ मे, ऽस्मृ॑तञ्च मे॒ - तन् म॑ उ॒भयं॑ व्र॒तं,  
-नि॒न्दा च॒ मे ऽनि॑न्दा च मे॒ - तन् म॑ उ॒भयं॑ व्र॒तँ,  
-श्र॒द्धा च॒ मे ऽश्र॑द्धा च मे॒ - तन् म॑ उ॒भयं॑ व्र॒तं,  
-वि॒द्या च॒ मे ऽवि॑द्या च मे॒ - तन् म॑ उ॒भयं॑ व्र॒तँ,  
-श्रु॒तञ् च॒ मे ऽश्रु॑तञ्च मे॒ - तन् म॑ उ॒भयं॑ व्र॒तँ,  
-स॒त्यञ् च॒ मे ऽनृ॑तञ्च मे॒ - तन् म॑ उ॒भयं॑ व्र॒तं,  
-तप॑श् च॒ मे ऽत॑पश्च मे॒ - तन् म॑ उ॒भयं॑ व्र॒तं,  
-व्र॒तञ् च॒ मे ऽव्र॑तञ्च मे॒ - तन् म॑ उ॒भयं॑ व्र॒तं,  
+स्मृ॒त᳓ञ् च᳜ मे, अ᳓स्मृ᳜तञ् च मे॒ - त᳓न् म᳜ उ॒भ᳓यं᳜ व्र॒त᳓म्,
 
-यद् ब्रा॑ह्म॒णानां॒ ब्रह्म॑णि+++(=वेदविषये)+++ व्र॒तम्,  
-यद् अ॒ग्नेस् +++(→यातृत्वं)+++ सेन्द्र॑स्य॒ +++(→प्राधान्यम्)+++ सप्र॑जापतिकस्य॒ +++(→स्रष्टृत्वं)+++ सदे॑वस्य॒ +++(→दातृत्वादि)+++ सदे॑वराजस्य॒ सम॑नुष्यस्य॒ +++(→प्रियवचनादि)+++ सम॑नुष्यराजस्य॒ +++(→प्रजारक्षणम्)+++ सपि॑तृकस्य॒ +++(→पुत्रोत्पत्ति)+++ सपि॑तृराजस्य॒ +++(यमस्य → सर्वसमत्वं)+++ सग॑न्धर्वाप्सर॒स्कस्य॑ +++(→परिचरणकौशलम्, उदात्तद्वयम्?? )+++,  
-यन् म॑ आ॒त्मन॑ आ॒त्मनि॑ व्र॒तन्,  
-तेना॒हँ सर्व॑व्रतो भूयासम् ।  
+नि॒न्दा᳓ च᳜ मे, अ᳓नि᳜न्दा च मे॒ - त᳓न् म᳜ उ॒भ᳓यं᳜ व्र॒त᳓म्,
 
-##### वरदानम्
+श्र॒द्धा᳓ च᳜ मे, अ᳓श्र᳜द्धा च मे॒ - त᳓न् म᳜ उ॒भ᳓यं᳜ व्र॒त᳓म्,
+
+वि॒द्या᳓ च᳜ मे, अ᳓वि᳜द्या च मे॒ - त᳓न् म᳜ उ॒भ᳓यं᳜ व्र॒त᳓म्,
+
+श्रु॒त᳓ञ् च᳜ मे, अ᳓श्रु᳜तञ्च मे॒ - त᳓न् म᳜ उ॒भ᳓यं᳜ व्र॒त᳓म्,
+
+स॒त्य᳓ञ् च᳜ मे, अ᳓नृ᳜तञ्च मे॒ - त᳓न् म᳜ उ॒भ᳓यं᳜ व्र॒त᳓म्,
+
+त᳓प᳜श् च मे, अ᳓त᳜पश्च मे॒ - त᳓न् म᳜ उ॒भ᳓यं᳜ व्र॒त᳓म्,
+
+व्र॒त᳓ञ् च᳜ मे, अ᳓व्र᳜तञ्च मे॒ - त᳓न् म᳜ उ॒भ᳓यं᳜ व्र॒त᳓म्,
+
+य᳓द् ब्रा᳜ह्म॒णा᳓नां॒ ब्र᳓ह्म᳜णि+++(=वेदविषये)+++ व्र॒त᳓म्,  
+य᳓द् अ॒ग्ने᳓स् +++(→यातृत्वं)+++ से᳓न्द्र᳜स्य +++(→प्राधान्यम्)+++ स᳓प्र᳜जापतिकस्य +++(→स्रष्टृत्वं)+++  
+स᳓दे᳜वस्य +++(→दातृत्वादि)+++ स᳓दे᳜वराजस्य  
+स᳓म᳜नुष्यस्य +++(→प्रियवचनादि)+++ स᳓म᳜नुष्यराजस्य +++(→प्रजारक्षणम्)+++  
+स᳓पि᳜तृकस्य +++(→पुत्रोत्पत्ति)+++ स᳓पि᳜तृराजस्य +++(यमस्य → सर्वसमत्वं)+++  
+स᳓ग᳜न्धर्वाप्सरस्कस्य +++(→परिचरणकौशलम्)+++,  
+य᳓न् म᳜ आ॒त्म᳓न᳜ आ॒त्म᳓नि᳜ व्र॒त᳓न्,  
+ते᳓ना॒हँ᳓ स᳓र्व᳜व्रतो भूयासम् ।
+
+**वरदानम्**
 गुरवे वरं +++(अग्न्याधाने "गौर्वै वरः"(आप.श्रौ.४११४))+++ दत्त्वा  
 
-###### उत्थापनमन्त्रः  
+**उत्थापनमन्त्रः**
 +उदायुषेत्य् उत्थाप्य
 
 +++(कुमारो वदति -)+++  
 
-उद् आयु॑षा स्वा॒युषा,  
-+उद् ओष॑धीनाँ॒ रसे॑न॒+,  
-+उत् प॒र्जन्य॑स्य॒ शुष्मे॑ण+++(=बलेन)++++  
-+उद् अ॑स्थाम्,  
-अ॒मृताँ॒+++(=देवान्)+++ अनु॑ ।  
+उ᳓द् आ᳓यु᳜षा स्वा॒यु᳓षा᳜,  
++उ᳓द् ओ᳓ष᳜धीनाँ॒ र᳓से᳜न+,  
++उ᳓त् प॒र्ज᳓न्य᳜स्य॒ शु᳓ष्मे᳜ण+++(=बलेन)++++  
++उ᳓द् अ᳜स्थाम्,  
+अ॒मृ᳓ताँ᳜+++(=देवान्)+++ अ᳓नु᳜ ।  
 
-##### आदित्योपस्थानम्
+**आदित्योपस्थानम्**
 उत्तरैर् +++("तच्चक्षुर्देव हितम्")+++ आदित्यम् उपतिष्ठते १७  
 
-+++(सूर्यस्)+++ तच् चक्षु॑र् दे॒व+++(नि)+++हि॑तं पु॒रस्ता॑च् छु॒क्र+++(द्ध)+++म् उ॒च्चर॑त् -  
-पश्ये॑म श॒रद॑श् श॒तं  
-जीवे॑म श॒रद॑श् श॒तं  
-नन्दा॑म श॒रद॑श् श॒तं  
-मोदा॑म श॒रद॑श् श॒तं  
-भवा॑म श॒रद॑श् श॒तँ  
-शृ॒णवा॑म श॒रद॑श् श॒तं  
-प्रब्र॑वाम श॒रद॑श् श॒तम्  
-अजी॑ताः स्याम श॒रद॑श् श॒तं  
-ज्योक्+++(=दीर्घकालं)+++ च॒ सूर्य॑न् दृ॒शे ।  
++++(सूर्यस्)+++ त᳓च् च᳓क्षु᳜र् दे॒व᳓+++(नि)+++हितं पु॒र᳓स्ता᳜च् छु॒क्र᳓+++(द्ध)+++म् उ॒च्च᳓र᳜त् -  
+प᳓श्ये᳜म श॒र᳓द᳜श् श॒तं᳓  
+जी᳓वे᳜म श॒र᳓द᳜श् श॒तं᳓  
+न᳓न्दा᳜म श॒र᳓द᳜श् श॒तं᳓  
+मो᳓दा᳜म श॒र᳓द᳜श् श॒तं᳓  
+भ᳓वा᳜म श॒र᳓द᳜श् श॒तँ᳓  
+शृ॒ण᳓वा᳜म श॒र᳓द᳜श् श॒तं᳓  
+प्र᳓ब्र᳜वाम श॒र᳓द᳜श् श॒त᳓म्  
+अ᳓जी᳜ताः स्याम श॒र᳓द᳜श् श॒तं᳓  
+ज्यो᳓क्+++(=दीर्घकालं)+++ च॒ सू᳓र्य᳜न् दृ॒शे᳓ ।  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 18. After (the teacher) has made him repeat (the formula), 'My memory' (M. II, 5, 2), and he has bestowed an optional gift on his teacher, and (the teacher) has made him arise with (the formula, M. II, 5, 3), 'Up, with life!' (the student) worships the sun with the next (Mantras; II, 5, 4).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ दण्डमादाय तत्रैवासीनः कुमारः **स्मृतञ्च म इत्येतत्** व्रतसंकीर्तनमाह ।
 ततो **गुरवे वरं** ददाति ।
 तत **उदायुषेति** मन्त्रेणोत्तिष्ठेत् **उत्तरैर्मन्त्रैरादित्यमुपतिष्ठते** "तच्छक्षुर्" इत्यादिभिः "सूर्यं दृशे" इत्यवमन्तैः ।
@@ -8540,10 +7530,8 @@ ______________
 हेत्वभिधानं तूभयत्राविवक्षितं-वाचयित्वोत्थाप्येति च ।
 विवक्षिते तु तस्मिन् वरदाने उपस्थाने चाऽऽचार्य एव कर्ता स्यात् ।
 तस्मादर्थप्राप्तस्य हेतुव्यापारस्यानुवादः ॥१७॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अथाचार्यः"स्मतं च मे" इत्येतन्मन्त्रजातं कुमारं वाचयति ।
 तत्राष्टौ मन्त्रास्समानोदर्काश्शेषो नवमः ।
 तेषां प्रत्यगाशिष्ट्वादेव वाचने प्राप्ते वाचयित्वेति पुनर्वचनं वाचनवरदानयोः नैरन्तर्यार्थम् ।
@@ -8558,149 +7546,124 @@ ______________
 कुमारस्तु गुरवे वरं दत्वोत्तरैरादित्यमुपतिष्ठते ।
 केचित्–स्मृतसङ्कीर्तनादि पदार्थचतुष्टयमपि कुमारकर्तृकम् ।
 वाचयित्वोत्थाप्येति तु णिजर्थो हेतुरविवक्षितः, अन्यथा त्वसमानकर्तृकत्वात् वरदानमुपस्थानं चाचार्यकर्तृकं स्यात् तथा गुरुग्रहणं चौलादौ ब्रह्मणे वरदानार्थमिति ॥१७॥
-</details>
-
-स्मृतं च म इत्येतद्वाचयित्वा गुरवे वरं दत्त्वोदायुषेत्युत्थाप्योत्तरैरादित्यमुपतिष्ठते।
 
 ## ११ १८ यङ् कामयेत
 
+**वि॰प्र॰ - ११.१८**—
 यं कामयेत +++(मत्)+++ नायमाच्छिद्येतेति, तम् उत्तरया +++("यस्मिन् भूतमि"त्येतया)+++ दक्षिणे हस्ते गृह्णीयात् १८  
 
-यस्मि॑न् भू॒तञ् च॒ भव्य॑ञ् च॒  
-सर्वे॑ लो॒कास् स॒माहि॑ताः ।  
-तेन॑ गृह्णामि त्वाम् अ॒हं,  
-मह्यं॑ गृह्णामि त्वाम् अ॒हं  
-प्र॒जाप॑तिना त्वा॒ मह्यं॑ गृह्णाम्य् असौ+++(→नामनिर्देशः)+++ ॥
+य᳓स्मि᳜न् भू॒त᳓ञ् च॒ भ᳓व्य᳜ञ् च  
+स᳓र्वे᳜ लो॒का᳓स् स॒मा᳓हि᳜ताः ।  
+ते᳓न᳜ गृह्णामि॒ त्वा᳓म् अ॒हं᳓,  
+म᳓ह्यं᳜ गृह्णामि॒ त्वा᳓म् अ॒हं᳓  
+प्र॒जा᳓प᳜तिना त्वा॒ म᳓ह्यं᳜ गृह्णाम्य् असौ+++(→नामनिर्देशः)+++ ॥
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 19. If (the teacher) wishes, 'May this (student) not be estranged from me,' let him take (the student) by the right hand with the next (verse; II, 5, 6).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **यं** कुमारं उपनेता **कामयेत** गुरुः, किमिति? अयं मत्तो **न छिद्येत** न वियुज्येत मदधीन एव स्यादासमावर्तनादिति तमेतस्मिन् काले दक्षिणे हस्ते गृह्णीयात् **उत्तरया** ऋचा "यस्मिन् भूतम्" इत्येतया ।
 नामनिर्देशः सम्बुध्या ।
 काम्योऽयं विधिः न नित्यः ।
 एतदेव ज्ञापकमासमावर्तनात् नोपनेतुरेव समीपे वर्तितव्यमिति ॥१८॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **यं** कुमारं **अयम्** आसमावर्तनान्मत्तो **न** च्छिद्येत न वियुज्येतेति **कामयेत, तमुत्तरया** "यस्मिन् भूतम्" इत्यनयर्चा सम्बुद्ध्या च नाम गृहीत्वा **दक्षिणे हस्ते गृह्णीयात्** यद्यमाचार्यश्चतुर्वेदी सर्वशास्त्रवित् अध्यापयितुं व्याख्यातुं च शक्नोति ॥१८॥
-</details>
-
-यं कामयेत नायमाच्छिद्येतेति तमुत्तरया दक्षिणे हस्ते गृह्णीयात्।
 
 ## ११ १९ त्र्यहमेतमग्निन् धारयन्ति
 
+**वि॰प्र॰ - ११.१९**—
 +++(पित्रादयः)+++ त्र्यहम् एतम् अग्निं धारयन्ति १९   
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 20. They keep that fire (used at the Upanayana) three days,
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 एतमुपनयनाग्निं **त्र्यहं धारयन्ति** - अविनाशिनं कुर्वन्ति पित्रादयः ॥१९॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 स्पष्टमेतत् ॥१९॥
-</details>
-
-त्र्यहमेतमग्निं धारयन्ति।
 
 ## ११ २० क्षारलवणवर्जनञ् च
 
+**वि॰प्र॰ - ११.२०**—
 +++(त्र्यहम्)+++ क्षार-लवण-वर्जनं च २०
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 21. And (during that time) salted and pungent food should be avoided.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 क्षार-लवणयोर् वर्जनं भवति भोजने त्र्यहम् ।
 अस्य ब्रह्मचारिणः सामयाचारिकः प्रतिषेधः सार्वकालिकः ।
 
 अयं तु त्र्यहसम्बन्धः । तयोर् विकल्पः ।
 मध्वादि-प्रतिषेधस् तु सामयाचारिको नित्यम् एव भवति ॥२०॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 त्र्यहं क्षारलवणयोर् वर्जनं च भवति ।
 अत्र च त्र्यहम् इति नियमाद् धर्मशास्त्रे "यथा क्षार-लवण-मधु-मांसानि" (आप.१-४-६.) " इत्यनेन क्षार-लवणयोर् द्वयोर् निषेधः ।
 त्र्यहाद् ऊर्ध्वं पाक्षिकः । मध्वादेस् तु नित्य एव ॥२०॥
-</details>
-
-क्षारलवणवर्जनं च।
 
 ## ११ २१ 'परित्वे' ति
 
+**वि॰प्र॰ - ११.२१**—
 परि त्वेति परिमृज्य  
 
-प᳓रि त्वाऽग्ने प᳓रिमृजाम्य् आ᳓युषा च ध᳓नेन च ।  
-सुप्रजाः᳓ प्रज᳓या भूयासँ,  
-सुवी᳓रो वीरै᳓स्, सुव᳓र्चा व᳓र्चसा, सुपो᳓षः पो᳓षैस्, सुगृ᳓हो गृहै᳓स्, सुप᳓तिः प᳓त्या+++(→आचार्येण)+++, सुमेधा᳓ मेध᳓या, सुब्र᳓ह्मा +++(स)+++ब्रह्मचारि᳓भिः ।  
+प᳓रि᳜ त्वाऽग्ने॒ प᳓रि᳜मृजा॒म्य् आ᳓यु᳜षा च॒ ध᳓ने᳜न च ।  
+सुप्र॒जाः᳓ प्र॒ज᳓या᳜ भूयासँ,  
+सु॒वी᳓रो᳜ वी॒रै᳓स्, सु॒व᳓र्चा॒ व᳓र्च᳜सा, सु॒पो᳓षः॒ पो᳓षै᳜स्, सुगृ॒हो᳓ गृ॒है᳓स्, सु॒प᳓तिः॒ प᳓त्या᳜+++(→आचार्येण)+++, सुमे॒धा᳓ मे॒ध᳓या᳜, सु॒ब्र᳓ह्मा᳜ +++(स)+++ब्रह्मचा॒रि᳓भिः᳜ ।  
 
-##### समिदाधानम्
+**समिदाधानम्**
 तस्मिन्न् उत्तरैर् मन्त्रैस् +++("अग्नये समिध"मित्यादिभिः द्वादशभिः प्रतिमन्त्रं)+++ समिध आदध्यात् २१  
 
-अग्न᳓ये समि᳓धम् आ᳓हार्षं  
-बृहते᳓ जात᳓-वेदसे ।  
-य᳓था त्व᳓म् अग्ने समि᳓धा समिद्ध्य᳓स,  
-एवं᳓ मा᳓म् आ᳓युषा व᳓र्चसा सन्या᳓  +++(=लाभेन)+++ मेध᳓या प्रज᳓या पशु᳓भिर् ब्रह्मवर्चसे᳓नान्ना᳓द्येन+++(=अन्नादनेन)+++  
-स᳓मेधय स्वा᳓हा ।
+अ॒ग्न᳓ये᳜ स॒मि᳓ध॒म् आ᳓हा᳜र्षं  
+बृह॒ते᳓ जा॒त᳓-वे᳜दसे ।  
+य᳓था॒ त्व᳓म् अ᳜ग्ने स॒मि᳓धा᳜ समि॒ध्य᳓स᳜,  
+ए॒वं᳓ मा᳓म् आ᳓यु᳜षा॒ व᳓र्च᳜सा स॒न्या᳓  +++(=लाभेन)+++  
+मे॒ध᳓या᳜ प्र॒ज᳓या᳜ प॒शु᳓भि᳜र् ब्रह्मवर्च॒से᳓ना॒न्ना᳓द्ये᳜न+++(=अन्नादनेन)+++  
+स᳓मे᳜धय॒ स्वा᳓हा᳜ ।
 
-+++(हे समित्, अग्नेर्)+++ ए᳓धो+++(←इन्धी दीप्तौ)+++ ऽस्य्,  
-एधिषीम᳓हि स्वा᳓हा ।  
++++(हे समित्, अग्नेर्)+++ ए᳓धो᳜+++(←इन्धी दीप्तौ)+++ ऽस्य्,  
+एधिषी॒म᳓हि॒ स्वा᳓हा᳜ ।  
 
-समि᳓द् असि,  
-समेधिषीम᳓हि +++(अग्निं)+++ स्वा᳓हा ।  
+स॒मि᳓द् अ᳜सि,  
+स᳓मे᳜धिषीमहि +++(अग्निं)+++ स्वा᳓हा᳜ ।  
 
-ते᳓जोसि,  
-ते᳓जो म᳓यि धेहि स्वा᳓हा ।+++(५)+++ 
+ते᳓जो᳜ ऽसि,  
+ते᳓जो॒ म᳓यि᳜ धेहि॒ स्वा᳓हा᳜ ।+++(५)+++ 
 
-**अ᳓पो**+++(=कर्म)+++ अद्य᳓ +**अ᳓न्वचारिषँ**  
-+++(श्रद्धा)+++**र᳓सेन स᳓मसृक्ष्महि**+++(=संसृष्टो भवेयम्। समगन्महीति शाकले)+++ ।  
-प᳓यस्वाँ+++(→हविष्मान्)+++ अग्न आ᳓गमन्  
-तं᳓ मा सँ᳓सृज व᳓र्चसा स्वा᳓हा ।  
+**अ᳓पो᳜**+++(=कर्म)+++ अ॒द्य᳓ +**अ᳓न्व᳜चारिषँ**  
++++(श्रद्धा)+++**र᳓से᳜न॒ स᳓म᳜सृक्ष्महि**+++(=संसृष्टो भवेयम्। समगन्महीति शाकले)+++ ।  
+प᳓य᳜स्वाँ+++(→हविष्मान्)+++ अग्न॒ आ᳓ग᳜मन्  
+तं᳓ मा॒ सँ᳓सृ᳜ज॒ व᳓र्च᳜सा॒ स्वा᳓हा᳜ ।  
 
-सं᳓ माऽग्ने व᳓र्चसा सृज  
-प्रज᳓या च ध᳓नेन च स्वा᳓हा ।  
+सं᳓ मा᳜ऽग्ने॒ व᳓र्च᳜सा सृज  
+प्र॒ज᳓या᳜ च॒ ध᳓ने᳜न च॒ स्वा᳓हा᳜ ।  
 
-विद्यु᳓न्+++(र्)+++ मे अस्य देवा᳓  
-इ᳓न्द्रो विद्या᳓त् सह᳓र्षिभिः स्वा᳓हा ।+++(५)+++  
+**वि॒द्यु᳓न्**+++(र्)+++ मे अस्य दे॒वा᳓  
+इ᳓न्द्रो᳜ **विद्यात्** स॒ह᳓र्षि᳜भिः॒ स्वा᳓हा᳜ ।+++(५)+++  
 
-अग्न᳓ये बृहते᳓ ना᳓काय स्वा᳓हा ।  
+अ॒ग्न᳓ये᳜ बृह॒ते᳓ ना᳓का᳜य॒ स्वा᳓हा᳜ ।  
 +++(दिविनाको नामाग्निः इति ब्राह्मणम् ।)+++
 
-द्या᳓वापृथिवी᳓भ्याँ स्वा᳓हा ।  
+द्या᳓वा᳜पृथि॒वी᳓भ्याँ॒ स्वा᳓हा᳜ ।  
 
-एषा᳓ ते अग्ने समि᳓त्,  
-त᳓या व᳓र्द्धस्व चा᳓प्यायस्व च,  
-त᳓याऽहं᳓ व᳓र्धमानो भूयासम्, आप्या᳓यमानश्च स्वा᳓हा ।  
+ए॒षा᳓ ते᳜ अग्ने स॒मि᳓त्,  
+त᳓या॒ व᳓र्ध᳜स्व॒ चा᳓प्या᳜यस्व च,  
+त᳓या॒ऽहं᳓ व᳓र्ध᳜मानो भूयासम्, आ॒प्या᳓य᳜मानश्च॒ स्वा᳓हा᳜ ।  
 
-यो᳓ माऽग्ने भागि᳓नँ सन्त᳓म्  
-अ᳓थाभाग᳓ञ् चि᳓कीर्षति ।  
-अभाग᳓म्+++("नञ्सुभ्याम्")+++ अग्ने तं᳓ कुरु  
-मा᳓म् अग्ने भागि᳓नं कुरु स्वा᳓हा ।+++(५)+++  
+यो᳓ मा᳜ऽग्ने भा॒गि᳓नँ॒ स᳓न्त᳜म्  
+अ᳓था᳜भा॒ग᳓ञ् चि᳓की᳜र्षति ।  
+अभा॒ग᳓म्+++(←"नञ्सुभ्याम्")+++ अग्ने॒ तं᳓ कु᳜रु  
+मा᳓म् अ᳜ग्ने भा॒गि᳓नं᳜ कुरु॒ स्वा᳓हा᳜ ।+++(५)+++  
 
-समि᳓धम् आधा᳓याग्ने  
-स᳓र्वव्रतो भूयासँ स्वा᳓हा ।  
+स॒मि᳓ध᳜म् आ॒धा᳓या᳜ग्ने  
+स᳓र्व᳜व्रतो भूयासँ॒ स्वा᳓हा᳜ ।  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 22. Having wiped (with his hand wet) around (the fire) with (the formula), 'Around thee' (M. II, 6, 1), he should put (twelve) pieces of wood on that (fire) with the next Mantras (II, 6, 2-13).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 तमुपनयनाग्निं "परि त्वे"त्यनेन मन्त्रेण **परिमृज्य** सर्वतो मार्जनमुदकेन कृत्वा **उत्तरैर्मन्त्रैः** "अग्नये समिधम्" इत्यादिभिः द्वादशभिः प्रतिमन्त्रं समिधो नित्यमादध्यात् ब्रह्मचारी ।
 "सायं प्रातर्" (आप.ध.१४-१६) इति विशेषः सामयाचारिकः प्रत्येतव्यः ।
 "सायमेवाग्निपूजेत्येके" (आप.ध.१-४-१७.) इति च ।
@@ -8713,10 +7676,8 @@ ______________
 व्याहृतिभिरप्यन्ते चतस्रस्समिध आदधाति ।
 तत्त्प्रायश्चित्तत्वेन द्रष्टव्यम्, (२)कल्पान्तरदर्शनाच्च ।
 "यत्ते अग्ने तेजः" इत्यादिभिरुपस्थानं समाचाराद्भसितधारणम् ॥२१॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 "परित्वाग्ने" इत्यग्निं **परिमृज्य** परिसमूह्य, तस्मिन् उपनयनाग्नौ यावद्धारणम् **उत्तरैर्मन्त्रैर्** द्वादशभिः "अग्नये समिधमाहार्षं" इत्यादिभिः प्रतिमन्त्रमेकैकां समिधमादध्यात् ।
 (३)पुनश्चान्ते तूष्णीं परिसमूहनम् ।
 (४)अनन्तरमुभयस्तूष्णीं समन्तं परिषेचनं, स्मृत्यन्तराद्
@@ -8725,22 +7686,17 @@ ______________
 इति वचनात् ।
 परिसमूहनस्य "परित्वेति परिमृज्य" इति विधिः ।
 तथा धर्मशास्त्रे तु "समिद्धमग्निं पाणिना परिसमूहेन्न समूहन्या" (आप.ध.१-४-१८) इति गुणार्थोऽनुवादः ॥२१॥
-</details>
-
-'परित्वे' ति परिमृज्य तस्मिन्नुत्तरैर्मन्त्रैस्समिध आदध्यात् ॥
 
 ## ११ २२ एवमन्यस्मिन्नपि
 
+**वि॰प्र॰ - ११.२२**—
 एवम् अन्यस्मिन्न् अपि +++(अग्नौ, तस्मिन्न् एव वा धार्यमाणे -)+++ सदा ऽरण्याद् +++(न ग्राम्यात् फलवतः)+++ एधान् आहृत्य +++(समिदाधानं कुर्यात्)+++२२ +++(नात्र पलाशनियमः!)+++ 
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 23. In the same way also on another (fire, when the Upanayana fire is kept no longer),  
 24. Fetching fuel regularly from the forest.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 यथा ऽस्योपनयनाग्नेः नित्य-धारण-पक्षे समिधादानं नित्यत्वेन चोदितं,  
 **एवं** त्र्यहं धारणपक्षे त्र्यहाद् ऊर्ध्वं **अन्यस्मिन्नप्य्** अग्नाव् इदं कर्म कर्तव्यमित्यर्थः ॥२३॥
 
@@ -8750,10 +7706,8 @@ ______________
 **एधाः** काष्ठानि ।
 एध-ग्रहणम् अग्नेर् आहरण-शङ्का-निवृत्त्य्-अर्थम् ।
 सामयाचारिकेषु विधिः - गुर्वर्थं ब्रह्मचारिणस् समिद्-आहरणं विधत्ते । इदं त्व् आत्मार्थम् ॥२२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **एवम्** उक्तेन विधिना सदा उपनयन-प्रभृत्यासमावर्तनात् अहर् अहस् सायं प्रातः, सायमेव वा समिदाधानं कर्तव्यम् ।  
 एतच् च **त्र्यहाद् ऊर्ध्वम् अन्यस्मिन्न् अपि** लौकिकेऽग्नौ भवति ।
 न तूपनयनाग्निर् नष्ट इति नित्यस्य समिदाधानस्य लोपः ।
@@ -8768,40 +7722,35 @@ ______________
 सायम् एवेति पक्षे तु सायम् एवोपक्रमो नान्यत्र ।
 तत्र यथा-कामी प्रक्रमेत ।
 तथा तस्मिन्न् "अन्यस्मिन्न् अपी"त्यारम्भात् उपनयनाग्नेस् त्र्यहाद् ऊर्ध्वम् अपि विकल्पेन धारणं, तत्रैव समिदाधानं चेति ॥२२॥+++(5)+++
-</details>
-
-एवमन्यस्मिन्नपि सदारण्यादेधानाहृत्य।
 
 ## ११ २३ उत्तरया सँशास्ति
 
+**वि॰प्र॰ - ११.२३**—
 उत्तरया +++("ब्रह्मचार्यसी"त्येतया)+++ सँशास्ति २३ +++(बाढमिति प्रतिवचनम् ।)+++  
 
-ब्रह्मचार्य् अ᳙सि।   
-(वटुः - बाढ᳓म्।) 
+ब्रह्मचा॒र्य् अ᳙सि।   
+(वटुः - बा॒ढ᳓म्।) 
 
-अ᳓पोऽशान +++(नानिवेदितम् अन्नम्)+++।  
-(वटुः - बाढ᳓म्।) 
+अ॒पो᳙ऽशान +++(नानिवेदितम् अन्नम्)+++।  
+(वटुः - बा॒ढ᳓म्।) 
 
-क᳓र्म कुरु।  
-(वटुः - बाढ᳓म्।) 
+क᳓र्म᳜ कुरु।  
+(वटुः - बा॒ढ᳓म्।) 
 
-मा᳓ सु᳓षुप्थाः।  
+मा᳓ सु᳜षुप्थाः।  
 +++(अथ यः पूर्वोत्थायी जघन्यसंवेशी तमाहुर्न स्वपितीति एवंविधो वा स्वापाभावः ।)+++  
-(वटुः - बाढ᳓म्।) 
+(वटुः - बा॒ढ᳓म्।) 
 
-भिक्षाचर्य᳙ञ् चर।
-(वटुः - बाढ᳓म्।) 
+भिक्षाच॒र्य᳙ञ् चर।
+(वटुः - बा॒ढ᳓म्।) 
 
-आचार्याधीनो᳓ भव ।  
-(वटुः - बाढ᳓म्।) 
+आचार्या॒धी᳓नो᳜ भव ।  
+(वटुः - बा॒ढ᳓म्।) 
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 25. With the next (formula - M. II, 6, 14 - the teacher) instructs (the student in his duties).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथं तं **उत्तरयर्चा** "ब्रह्मचार्यसी"त्येतया **संशास्ति** गुरुः संशिक्षयतीत्यर्थः यथापाठामृचा संशासनं अर्थं च कथयति ।
 **ब्रह्मचार्यसि** ब्रह्मचर्याश्रमं प्राप्तोऽसि ।
 तस्मात् कामचारवादभक्षो मा भूः ।
@@ -8819,10 +7768,8 @@ ______________
 अत्र बोधायनः–"अथास्मा अरिक्तं पात्रं प्रयच्छान्नाह मातरमेवाग्रे भिक्षस्वेति" ।
 (भौ.गृ.२-७.)
 आश्वलायनस्तु"अप्रत्याख्यायिनमग्रे भिक्षेताप्रत्याख्यायिनीं वा" (आश्व.गृ.१-२२-७) इति ॥२३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 "ब्रह्मचार्यसि" इत्यनया कुमारं **संशास्ति** शिक्षयति ।
 (१)अथ संशासनार्थज्ञापनाय मन्त्रार्थ उत्यते ।
 **ब्रह्मचार्यसि** (२)कामचारवादभक्षो मा भूः ।
@@ -8834,30 +7781,25 @@ ______________
 संशासनेषु च सर्वेषु कुमारो **'बाढम्'** "एवं करोमि" इति प्रतिवचनं(४) दाप्यः ।
 संशासनान्ते च भिक्षाचरणम् ।
 अथास्मा अरिक्तं पात्रं प्रयच्छन्नाह — मातरमेवाग्रे भिक्षस्वेति (बौ.गृ.२-५-४०.) इति बौधायनगृह्यात् ।
-</details>
-
-उत्तरया सँशास्ति।
 
 ## ११ २४ वासश्चतुर्थीमुत्तरयादत्तेऽन्यत्परिधाप्य 
 
+**वि॰प्र॰ - ११.२४**—
 +++(त्र्यहं मन्त्रवत्-परिहितमेव)+++ वासश् चतुर्थीम्+++(चतुर्थाहोरात्रे अहन्येव)+++ उत्तरया +++("यस्य ते प्रथमवास्य"मित्येतया)+++ ऽऽदत्ते +++(=स्वीकरोति)+++  
 
-य᳓स्य ते प्रथमवास्यँ᳙+++(=प्रथमाच्छादितं)+++ **ह᳓रामस्**  
-तं᳓ त्वा वि᳓श्वे **अवन्तु** देवाः᳓ ।  
-त᳓न् त्वा भ्रा᳓तरस् **सुवृ᳓धो** व᳓र्धमानम्  
-अ᳓नु **जायन्तां** बह᳓वस् सु᳓जातम् ॥
+य᳓स्य᳜ ते प्रथमवा॒स्यँ᳙+++(=प्रथमाच्छादितं)+++ **ह᳓रा᳜मस्**  
+तं᳓ त्वा॒ वि᳓श्वे᳜ **अवन्तु** दे॒वाः᳓ ।  
+त᳓न् त्वा॒ भ्रा᳓त᳜रस् **सु॒वृ᳓धो॒** व᳓र्ध᳜मानम्  
+अ᳓नु᳜ **जायन्तां** ब॒ह᳓व॒स् सु᳓जा᳜तम् ॥
 
 ऽन्यत् परिधाप्य २४
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+26. [#3]  On the fourth day (after the Upanayana the teacher) takes the garment (of the student) for himself with the next (verse; M. II, 6, 15), having made him put on another (garment).
 
-26. [f3]  On the fourth day (after the Upanayana the teacher) takes the garment (of the student) for himself with the next (verse; M. II, 6, 15), having made him put on another (garment).
+- #3 :   The garment which the teacher takes for himself is that mentioned above, IV, 10, 10.
 
-[f3]:  The garment which the teacher takes for himself is that mentioned above, IV, 10, 10.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ त्रिरात्रे(५) निवृत्ते **चतुर्थी** रात्रिं सप्तम्यर्थे द्वितीया ।
 चतुर्थ्यामित्यर्थः ।
 तत्र किम्? **यद्वासः** कुमारस्य धार्यं सद्यःकृत्तोतं परिधापितं तदाचार्य आदत्ते **उत्तरया** ऋर्चा "यस्य ते प्रथमवास्य"मित्येतया ।
@@ -8868,10 +7810,8 @@ ______________
 तत्राहन्यवादानं वाससः "उदगयनपूर्वपक्षाहः" इति नियमात् ।
 मेखलामजिनं दण्डमुपवीतं कमण्डलुम् ।
 अप्सु प्रास्य विनष्टानि (१)धार्याण्यन्यानि मन्त्रवत् ॥२४॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **चतुर्थीम्** इति सप्तम्यर्थे द्वितीया ।
 चतुर्थ्या रात्रौ चतुर्थाहोरात्रे अहन्येव "उदगयनपूर्वपक्षाहः" (आप.गृ.१-२.) इति नियमात् ।
 **वासः**
@@ -8896,52 +7836,44 @@ ______________
 अतोऽनुकम्प्या विद्वद्भिः मन्दबुद्धिश्रुता वयम् ॥
 इति श्रीसुदर्शनाचार्यकृतौ गृह्यसूत्रतात्पर्यदर्शने एकादशः खण्डः ॥
 समाप्तश्चतुर्थः पटलः ॥
-</details>
-
-वासश्चतुर्थीमुत्तरयादत्तेऽन्यत्परिधाप्य ।
 
 # ०८ उपाकर्मोत्सर्जनप्रकरणम्
 
 ## ११उ ०१
 
+**वि॰प्र॰ - ११उ.०१**—
 अथात उपाकरणोत्सर्जने व्याख्यास्यामः १   
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथात उपाकरणोत्सर्जने व्याख्यास्यामः ॥१॥
 अथ शब्दः आदौ मङ्गलार्थः प्रकरणान्तरत्वात् ।
 अतश्शब्दो हेतौ ।
 यस्मादेतयोर्व्याख्यानमन्तरेण प्रयोगो न शक्यते कर्तुं अत एते व्याख्यास्यामः इति ॥१॥
-</details>
-
-अथात उपाकरणोत्सर्जने व्याख्यास्यामः।  
 
   
 
 ## ११उ ०२
 
+**वि॰प्र॰ - ११उ.०२**—
 +++(आर्तव)+++श्रवणा+++(पूर्व)+++पक्ष  
 ओषधीषु जातासु  
 हस्तेन पौर्णमास्यां वा ऽध्यायोपाकर्म २  
 
-<details open=><summary>विश्वास-टिप्पनी</summary>
-
-वर्षऋताव् एव प्ररोहन्ति धन्याः।
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **श्रवणापक्षे**श्रवणस्य मासस्य पूर्वपक्ष इत्यर्थः ।
 **ओषधीषु जातासु** प्रवर्षणाद् रूढासु **हस्तेन नक्षत्रेण पौर्णमास्यां** वा श्रावणस्य कर्तव्यमित्यर्थः ।
 अध्यायस्योपाकरणं **अध्यायोपाकर्मप्रारम्भ** इत्यर्थः ।
 ओषधीषु जातास्विति वचनादाजातास्वोषधीषु प्रोष्ठपद्यां भवति ।
 तथा च कल्पान्तरं-श्रावण्यां पौर्णमास्यां प्रोष्ठपद्यामाषाढ्यां वेति ॥२॥
-</details>
 
-श्रवणापक्ष ओषधीषु जातासु हस्तेन पौर्णमास्यां वाध्यायोपाकर्म ॥२॥
+**विश्वास-टिप्पनी**—
+वर्षऋताव् एव प्ररोहन्ति धन्याः।  
+मध्यदेशे Jun 22 परिसरे हि वर्षामेघाः प्राप्नुवन्ति।  
+अतो श्रवणोल्लेखः यातयामत्वेन सद्यो ज्यैष्ठत्वेन ग्राह्यः। 
 
 ## ११उ ०३
 
+**वि॰प्र॰ - ११उ.०३**—
 +++(शिष्टाचारानुसारेण मध्याह्नात् परं)+++  
 अग्नेर् उपसमाधानाद्य्-आज्यभागान्ते  
 ऽन्वारब्धेषु +++(शिष्येषु)+++ काण्ड-ऋषिभ्यो जुहोति,  
@@ -8950,20 +7882,11 @@ ______________
 उपहोमो +++(= सांहितीभ्यो, याज्ञिकीभ्यो, वारुणीभ्यो, ब्रह्मणे स्वयंभुवे इति सुदर्शनसूरिः। हरदत्तस्तु जयादय इति।)+++,  
 वेदाहुतीनाम् उपरिष्टात् सदसस्पतिम् इत्येके ३
 
-######## ०८ सदसस्पतिमद्भुतम् प्रियमिन्द्रस्य
+स᳓द᳜स॒स्प᳓ति॒म् अ᳓द्भु᳜तं  
+प्रि॒य᳓म् इ᳓न्द्र᳜स्य॒ का᳓म्य᳜म् ।  
+स॒निं᳓ +++(=दानरूपम्)+++ मे॒धा᳓म् अ᳜यासिषम् ६
 
-स᳓दसस्प᳓तिम् अ᳓द्भुतं  
-प्रिय᳓म् इ᳓न्द्रस्य का᳓म्यम् ।  
-सनिं᳓ +++(=दानरूपम्)+++ मेधा᳓म् अयासिषम् ६
-
-<details open=><summary>विश्वास-टिप्पनी</summary>
-
-होम-स्थाने तर्पणम् बहुधा क्रियते।  
-होमाङ्गत्वेनाध्ययनम् इच्छन्ति केचित्। 
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 एवमुपाकरणस्य काल उक्तः ।
 
 अथ प्रयोगः– अग्नेरुपसमाधानादि तन्त्रं प्रतिपद्यते ।
@@ -8980,44 +7903,38 @@ ______________
 तत उपहोमाः ।
 जयादि प्रतिपद्यते इत्यर्थः ।
 एक आचार्या वेदाहुतीनामुपरिष्टात् सदसस्पतिं होतव्यं मन्यन्ते ॥३॥
-</details>
 
-अग्नेरुपसमाधानाद्याज्यभागान्तेऽन्वारब्धेषु काण्डऋषिभ्यो जुहोति सदसस्पतये सावित्र्या ऋग्वेदाय यजुर्वेदाय सामवेदायाथर्वणवेदायेति हुत्वा
-उपहोमो वेदाहुतीनामुपरिष्टात्सदसस्पतिमित्येके ॥३॥
+**विश्वास-टिप्पनी**—
+होम-स्थाने तर्पणम् बहुधा क्रियते।  
+होमाङ्गत्वेनाध्ययनम् इच्छन्ति केचित्। 
 
 ## ११उ ०४
 
+**वि॰प्र॰ - ११उ.०४**—
 परिषेचनान्तं कृत्वा  
 
 त्रीन् अनुवाकान् आदितो ऽधीयीरन् ४  
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 तन्त्रशेषं समाप्य वेदस्य **आदितः त्रीननुवाकानधीयीरन्**(१) "इषे त्वोर्जेत्वा" (२)"आप उन्दन्तु" (३)"उद्धन्यमानं" (४)"अनुमत्यै पुरोडाशमष्टाकपालं निर्वपति धेनुर्दक्षिणा" ।
 एते प्राजापत्यसौम्याग्नेयवैश्वदेवानामादितश्चत्वारोऽनुवाकाः ।
 (५)"सह वै देवानां चासुराणां च" इति स्वयंभुवः ।
 एतेषां वा पञ्चानां अनुवाकानां अध्ययनम् ॥४॥
-</details>
-
-परिषेचनान्तं कृत्वा त्रीननुवकानादितोऽधीयीरन् ॥४॥
 
 ## ११उ ०५
 
+**वि॰प्र॰ - ११उ.०५**—
 प्रथमोत्तमाव् अनुवाकौ वा ५  
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 यदि वा वेदस्य प्रथमोत्तमौ अनुवाकावधीयीरन् "इषे त्वा" (६)"भृगुर्वैवारुणिर्" इति ॥५॥
-</details>
-
-प्रथमोत्तमावनुवाकौ वा ॥५॥
 
 ## ११उ ०६
 
+**वि॰प्र॰ - ११उ.०६**—
 त्र्यहम् एकाहं वा क्षम्याधीयीरन् ६  
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 यस्मिन्न् अहन्न्य् उपाकरणं कृतं  
 तत आरभ्य **त्र्यहमेकाहं वा क्षम्य** विरम्याधीयीरन् ।  
 उपाकृते त्र्यहम् एकाहं वानध्याय इत्यर्थः ।  
@@ -9025,31 +7942,25 @@ ______________
 पारायणोपाकरणे त्र्यहः ।  
 अधीयीरन्न् इति वचनं  
 उपाकृत्य त्र्यहाद् ऊर्ध्वं नियमेनाध्ययनं यथा स्याद् इति ॥६॥
-</details>
-
-त्र्यहमेकाहं वा क्षम्याधीयीरन् ॥६॥
 
 ## ११उ ०७
 
+**वि॰प्र॰ - ११उ.०७**—
 यथोपाकरणमध्यायः +++(नाम त्रीनध्यायान् अधीयीरन्, प्रथमोत्तमौ वा)+++ ७  
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 येन प्रकारेणोपाकरणं कृतं तथाऽध्ययनं कर्तव्यम् ।
 यदि सर्वेभ्यः काण्डऋषिभ्यो हुत्वा वेदादौ त्रयाणामनुवाकानामारम्भः कृतः प्रथमोत्तमयोर्वा तथा सति यथाध्यायमध्ययनं कर्तव्यम् ।
 यदि तु काण्डादीनां सर्वेषामारम्भः तथा सति यथाकाण्डमध्येतव्यम् ।
 यस्तु कृत्स्नं वेदमरण्येऽनुवाक्यानि परिहाप्य प्रागुत्सर्जनादध्येतुं न शक्नोति तस्य पृथक्काण्डोपाकरणम् ।
 तत्र तस्यैव काण्डस्यैक ऋषिः सदसस्पतिः सावित्री वेदाहुतय उपहोमाः परिष्चनान्ते तस्यैव काण्डस्यानुवाकं एकाहमनध्यायः तस्यैव काण्डस्याध्ययनम् ॥
-</details>
-
-यथोपाकरणमध्यायः ॥७॥
 
 ## ११उ ०८
 
+**वि॰प्र॰ - ११उ.०८**—
 तैषी+++(=पौष)+++-पक्षस्य रोहिण्यां पौर्णमास्यां वोत्सर्गः ८  
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 एवम् उपाकृत्य, 
 अनध्याय-वर्जं  
 वेदं काण्डं वा ऽरण्ये ऽनुवाक्यानि परिहाप्य  
@@ -9061,12 +7972,10 @@ ______________
 उपाकरणवद् गृहे हुत्वैव  
 क्षम्यमाणं कर्म प्रतिपद्यते ।  
 हिरण्य-केशिनां तु तर्पणाद् ऊर्ध्वं उदकान्ते होमः ॥८॥
-</details>
-
-तैषीपक्षस्य रोहिण्यां पौर्णमास्यां वोत्सर्गः ॥८॥
 
 ## ११उ ०९
 
+**वि॰प्र॰ - ११उ.०९**—
 प्राचीमुदीचीं वा सगणो दिशम् **उपनिष्क्रम्य**  
 यत्रापः पुरस्तात् सुखाः सुखावगाहा अवकिन्यः +++(=तीरतृणवत्यः)+++ शङ्खिन्यः, तासाम् **अन्तं गत्वा**
 **ऽभिषेकान् कृत्वा**  
@@ -9076,172 +7985,170 @@ ______________
 **दर्भान्** अन्योन्यस्मै **सम्प्रदाय**  
 शुचौ देशे प्राक्-कूलैर् दर्भैर् **आसनानि कल्पयन्ति** ९
 
-##### मन्त्राः
-######### ०६ दधिक्राव्णो अकारिषं
+**मन्त्राः**
 
-+++(pegasus-प्रोष्ठपदासु)+++ दधि-क्रा᳓व्णो **अकारिषं**  
-जिष्णो᳓र् अ᳓श्वस्य वाजि᳓नः ।  
-**सुरभि᳓** नो मु᳓खा **करत्**  
-प्र᳓ ण **आ᳓यूँषि तारिषत्** ।
++++(pegasus-प्रोष्ठपदासु)+++ दधि॒-क्रा᳓व्णो᳜ **अकारिषं**  
+जि॒ष्णो᳓र् अ᳓श्व᳜स्य वा॒जि᳓नः᳜ ।  
+**सुर॒भि᳓** नो॒ मु᳓खा᳜ **करत्**  
+प्र᳓ ण॒ **आ᳓यूँ᳜षि तारिषत्** ।
 
-######### आपो हि ष्ठा
+**आपो हि ष्ठा**—
+आ᳓पो॒ हि᳓ ष्ठा᳓ म᳜यो॒-भु᳓व᳜स्  
+ता᳓ न᳜ ऊ॒र्जे᳓+++(जाः)+++ दधातन ।  
+म॒हे᳓ र᳓णा᳜य+++(=रमणीयाय)+++ च᳓क्ष᳜से+++(=दर्शनाय)+++ ॥
 
-आ᳓पो हि᳓ ष्ठा᳓ मयो-भु᳓वस्  
-ता᳓ न ऊर्जे᳓+++(जाः)+++ दधातन ।  
-महे᳓ र᳓णाय+++(=रमणीयाय)+++ च᳓क्षसे+++(=दर्शनाय)+++ ॥
+यो᳓ वः᳜ शि॒व᳓त᳜मो॒ र᳓स᳜स्  
+त᳓स्य᳜ भाजयते॒ह᳓ नः᳜ ।  
+उश॒ती᳓र्+++(=कामयमाना)+++ इव मा॒त᳓रः᳜ ॥
 
-यो᳓ वः शिव᳓तमो र᳓सस्  
-त᳓स्य भाजयतेह᳓ नः ।  
-उशती᳓र्+++(=कामयमाना)+++ इव मात᳓रः ॥
-
-+++(रसाय)+++ त᳓स्मा अ᳓रं+++(=शीघ्रम्)+++ **गमाम** वो  
-यस्य +++(प्रभावेण)+++ **क्ष᳓याय**+++(=निवासाय)+++ **जि᳓न्वथ**+++(=प्रीणयथ)+++ ।  
-आ᳓पो +++(प्रजा)+++ **जन᳓यथा** च नः ॥  
++++(रसाय)+++ त᳓स्मा॒ अ᳓रं᳜+++(=शीघ्रम्)+++ **गमाम** वो  
+य᳓स्य᳜ +++(प्रभावेण)+++ **क्ष᳓या᳜य**+++(=निवासाय)+++ **जि᳓न्व᳜थ**+++(=प्रीणयथ)+++ ।  
+आ᳓पो᳜ +++(प्रजा)+++ **ज॒न᳓य᳜था** च नः ॥  
 +++(`चादिषु` च इति न स्वर-निघातः। )+++
 
-######### वारुण्यः
+**वारुण्यः**—
+अ᳓व᳜ ते॒ **हे᳓ळो᳜**+++(←हेड् अवज्ञायां)+++ वरुण॒ न᳓मो᳜भिर्  
+**अ᳓व᳜** य॒ज्ञे᳓भि᳜र् **ईमहे**+++(→नयामः)+++ ह॒वि᳓र्भिः᳜ ।  
+**क्ष᳓य᳜न्न्**+++(=निवसन्)+++ अ॒स्म᳓भ्य᳜म् असुर प्रचेता  
+रा᳓ज॒न्न् **ए᳓नां᳜सि शिश्रथः**+++(=शिथिलीकुरु)+++ कृ॒ता᳓नि᳜ ॥
 
-अ᳓व ते **हे᳓ळो**+++(←हेड् अवज्ञायां)+++ वरुण न᳓मोभिर्  
-**अ᳓व** यज्ञे᳓भिर् **ईमहे**+++(→नयामः)+++ हवि᳓र्भिः ।  
-**क्ष᳓यन्न्**+++(=निवसन्)+++ अस्म᳓भ्यम् असुर प्रचेता  
-रा᳓जन्न् **ए᳓नांसि शिश्रथः**+++(=शिथिलीकुरु)+++ कृता᳓नि ॥
+उ᳓द् उ᳜त्त॒मं᳓ व᳜रुण॒ पा᳓श᳜म् अ॒स्म᳓द्  
+अ᳓वा᳜ध॒मं᳓ वि᳓ म᳜ध्य॒मं᳓ श्र᳜थाय  
+अ᳓था᳜ व॒य᳓म् आ᳜दितिय व्र॒ते᳓ त᳓व᳜  
+अ᳓ना᳜गसो॒ अ᳓दि᳜तये सियाम
+इ॒मं᳓ मे᳜ वरुण **श्रुधी** +++(=श्रुणु)+++  
+ह᳓व᳜म्+++(=आह्वानम्)+++ अ॒द्या᳓ च᳜ **मृळय** +++(=सुखय)+++।  
+त्वा᳓म् अ᳜व॒स्यु᳓र् आ᳓ **च᳜के** +++(=अवदन्)+++॥  
 
-उ᳓द् उत्तमं᳓ वरुण पा᳓शम् अस्म᳓द्  
-अ᳓वाधमं᳓ वि᳓ मध्यमं᳓ श्रथाय  
-अ᳓था वय᳓म् आदितिय व्रते᳓ त᳓व  
-अ᳓नागसो अ᳓दितये सियाम
-इमं᳓ मे वरुण श्रुधी +++(=श्रुणु)+++  
-ह᳓वम्+++(=आह्वानम्)+++ अद्या᳓ च मृळय +++(=सुखय)+++।  
-त्वा᳓म् अवस्यु᳓र् आ᳓ चके +++(=अवदन्)+++॥  
+त᳓त् त्वा᳜ **यामि॒** ब्र᳓ह्म᳜णा॒ **व᳓न्द᳜मानस्**  
+त᳓द् **आ᳓ शा᳜स्ते॒** य᳓ज᳜मानो ह॒वि᳓र्भिः᳜ ।  
+अ᳓हे᳜ळमानो +++(=अक्रुध्यन्)+++ वरुणे॒ह᳓ **बो॒ध्य्** उ᳓रु᳜शंस  
+मा᳓ न॒ आ᳓युः॒ **प्र᳓ मो᳜षीः** ॥
 
-त᳓त् त्वा **यामि** ब्र᳓ह्मणा **व᳓न्दमानस्**  
-त᳓द् **आ᳓ शास्ते** य᳓जमानो हवि᳓र्भिः ।  
-अ᳓हेळमानो +++(=अक्रुध्यन्)+++ वरुणेह᳓ **बोध्य्** उ᳓रुशंस  
-मा᳓ न आ᳓युः **प्र᳓ मोषीः** ॥
+**हिरण्यवर्णाश् शुचयः**—
+हि᳓र᳜ण्य-वर्णा॒श् शु᳓च᳜यः पाव॒का᳓  
+या᳓सु᳜ जा॒तः᳓ क॒श्य᳓पो॒ या᳓स्व् इ᳓न्द्रः᳜ ।  
+अ॒ग्नि᳓य्ँ या᳓ ग᳓र्भ᳜न् **दधि॒रे᳓**, वि᳓रू᳜पास् -  
+ता᳓स् त॒ आ᳓प॒श् शँ᳓ स्यो॒ना᳓ +++(=सुखा)+++ भवन्तु ।+++(५)+++
 
-######### हिरण्यवर्णाश् शुचयः
+या᳓साँ॒ रा᳓जा॒ व᳓रु᳜णो॒ **या᳓ति॒** म᳓ध्ये᳜,  
+सत्यानृ॒ते᳓ **अ᳜व॒प᳓श्य॒ञ्** ज᳓ना᳜नाम् ।  
+मधु॒श्-**चु᳓त॒श्** शु᳓च᳜यो॒ याᳶ᳓ पा᳜व॒का᳓स् -  
+ता᳓ न॒ आ᳓प॒श् शँ᳓ स्यो॒ना᳓ **भ᳜वन्तु** ।
 
-हिर॑ण्यवर्णा॒श् शुच॑यᳶ पाव॒का,  
-यासु॑ **जा॒तᳵ** क॒श्यपो॒, यास्व् इन्द्रः॑ ।  
-अ॒ग्निय्ँ या गर्भ॑न् **दधि॒रे**, विरू॑पा॒स् -  
-ता न॒ आप॒श् शँ स्यो॒ना **भ॑वन्तु** ।
-यासाँ॒ राजा॒ वरु॑णो॒ **याति॒** मध्ये॑,  
-सत्यानृ॒ते **अ॑व॒पश्य॒ञ्** जना॑नाम् ।  
-म॒धु॒श्-**चुत॒श्** शुच॑यो॒ याᳶ पा॑व॒कास् -  
-ता न॒ आप॒श् शँ स्यो॒ना **भ॑वन्तु** ।
-यासा॑न् दे॒वा दि॒वि **कृ॒ण्वन्ति॑** भ॒क्षय्ँ -  
-या अ॒न्तरि॑क्षे बहु॒धा **भव॑न्ति** ।  
-याᳶ पृ॑थि॒वीम् **पय॑सो॒न्दन्ति॑** शु॒क्रास् -  
-ता न॒ आप॒श् शँ स्यो॒ना **भ॑वन्तु** ।
-शि॒वेन॑ मा॒ चक्षु॑षा **पश्यतापश्** -  
-शि॒वया॑ त॒नुवोप॑ **स्पृशत॒** त्वच॑म् मे ।  
-सर्वाँ॑ अ॒ग्नीँर् अ॑प्सु॒-षदो॑ **हुवे** वो॒,  
-मयि॒ वर्चो॒ बल॒म् ओजो॒ **नि ध॑त्त** ।  
+या᳓सा᳜न् दे॒वा᳓ दि॒वि᳓ **कृ॒ण्व᳓न्ति᳜** भ॒क्षय्ँ᳓ -  
+या᳓ अ॒न्त᳓रि᳜क्षे बहु॒धा᳓ **भ᳓व᳜न्ति** ।  
+याᳶ᳓ पृ᳜थि॒वी᳓म् **प᳓य᳜सो॒न्द᳓न्ति᳜** शु॒क्रा᳓स् -  
+ता᳓ न॒ आ᳓प॒श् शँ᳓ स्यो॒ना᳓ **भ᳜वन्तु** ।
 
-_____________________________
-पव॑मान॒स् सुव॒र्-जनः॑ ।  
-प॒वित्रे॑ण॒ +++(नाना-विषयेषु)+++ विच॑र्षणिः ।  
-यᳶ पोता॒ स **पु॑नातु** मा ।  
+शि॒वे᳓न᳜ मा॒ च᳓क्षु᳜षा **पश्यतापश्** -  
+शि॒व᳓या᳜ त॒नु᳓वो᳓प᳜ **स्पृशत॒** त्व᳓च᳜म् मे ।  
+स᳓र्वाँ᳜ अ॒ग्नीँ᳓र् अ᳜प्सु॒-ष᳓दो᳜ **हुवे** वो,  
+म᳓यि॒ व᳓र्चो॒ ब᳓ल॒म् ओ᳓जो॒ **नि᳓ ध᳜त्त** ।
 
-**पु॒नन्तु॑** मा **देवज॒नाः** ।  
-पु॒नन्तु॒ **मन॑वो** धि॒या ।  
-पु॒नन्तु॒ **विश्व॑ आ॒यवः॑**+++(=मनुष्याः)+++ ।  
-
-जात॑वेदᳶ प॒वित्र॑वत् ।  
-प॒वित्रे॑ण **पुनाहि**+++(=पुनीहि)+++ मा ।  
-शु॒क्रेण॑ देव॒ **दीद्य॑त्** ।  
-**अग्ने॒** क्रत्वा॒+++(=प्रज्ञया)+++ क्रतूँ॒र् अनु॑ ॥46॥  
-
-यत् ते॑ **प॒वित्र॑म् अ॒र्चिषि॑** ।  
-अग्ने॒ वित॑तम् अन्त॒रा ।  
-ब्रह्म॒ तेन॑ **पुनीमहे** ।  
-
-उ॒भाभ्या॑न् देव **सवितः** ।  
-प॒वित्रे॑ण स॒वेन॑ च ।  
-इ॒दम् ब्रह्म॑ **पुनीमहे** ।+++(5)+++  
-
-वै॒श्व॒दे॒वी **पु॑न॒ती** दे॒व्य् **आगा॑त्**+++(=आगच्छतु)+++ ।  
-यस्यै॑ ब॒ह्वीस् त॒नुवो॑ वी॒त-पृ॑ष्ठाः+++(=कान्त-स्तुतयः)+++ ।  
-तया॒ **मद॑न्तस्** सध॒-माद्ये॑षु +++(=सह माद्यन्ति येषु सवनेषु)+++ ।  
-व॒यँ **स्या॑म॒** पत॑यो रयी॒णाम् ॥47॥  
-
-**वै॒श्वा॒न॒रो** र॒श्मिभि॑र् मा **पुनातु** ।   
-**वात॑ᳶ** प्रा॒णेने॑षि॒रो+++(←इष गतौ)+++ म॑यो॒भूः ।  
-**द्यावा॑पृथि॒वी** पय॑सा॒ पयो॑भिः +++(इति क्रमशः)+++ ।   
-ऋ॒ताव॑री+++(=ऋतवत्यौ)+++ य॒ज्ञिये॑ मा **पुनीताम्** ।  
-
-बृ॒हद्भि॑स् सवित॒स् तृभिः॑+++(=त्रिभिः [लोकगणनया]/ तृप्यतेः करणे क्विप्)+++ ।   
-वर्षि॑ष्ठैर्+++(=प्रवृद्ध-धर्मैः)+++ देव॒ मन्म॑भिः+++(=मननीयैः)+++ ।  
-अग्ने॒ दक्षै॑ᳶ **पुनाहि** मा ।  
-
-येन॑ दे॒वा **अपु॑नत** ।   
-येनापो॑ दि॒व्यङ् **कशः॑**+++(←कशेर् गतिकर्मणो ऽसुन्)+++ ।  
-तेन॑ दि॒व्येन॒ ब्रह्म॑णा ॥48॥  
-इ॒दम् ब्रह्म॑ **पुनीमहे** ।  
-
-यᳶ पा॑वमा॒नीर् **अ॒ध्येति॑** ।  
-**ऋषि॑भि॒स् सम्भृ॑तँ॒** रस॑म् ।  
-सर्वँ॒ स पू॒तम् **अ॑श्ञाति** ।   
-**स्व॒दि॒तम्**+++(=स्वादुकृतं)+++ मा॑त॒रिश्व॑ना+++(=वायुना)+++ ।   
-
-पा॒व॒मा॒नीर् यो **अ॒ध्येति॑** ।   
-ऋषि॑भि॒स् **सम्भृ॑तँ॒** रस॑म् ।  
-तस्मै॒ सर॑स्वती **दुहे** ।   
-क्षी॒रँ स॒र्पिर् मधू॑द॒कम् ।
-
-पा॒व॒मा॒नीस् **स्व॒स्त्य्-अय॑नीः** ॥49॥   
-सु॒-दुघा॒ हि पय॑स्वतीः ।  
-ऋषि॑भि॒स् **सम्भृ॑तो॒** रसः॑ ।  
-ब्रा॒ह्म॒णेष्व् अ॒मृतँ॑ **हि॒तम्** ।  
-
-पा॒व॒मा॒नीर् **दि॑शन्तु** नः ।  
-इ॒मल्ँ लो॒कम् अथो॑ अ॒मुम् ।  
-कामा॒न्त् **सम॑र्धयन्तु** नः ।  
-दे॒वीर् दे॒वैस् **स॒माभृ॑ताः** ।           
-
-पा॒व॒मा॒नीस् **स्व॒स्त्य्-अय॑नीः** ।  
-सु॒-दुघा॒ हि घृ॑त॒श्-**चुतः॑**+++(=क्षारयित्र्यः)+++ ।  
-ऋषि॑भि॒स् **सम्भृ॑तो॒** रसः॑ ॥50॥  
-ब्रा॒ह्म॒णेष्व् अ॒मृतँ॑ **हि॒तम्** ।
-
-येन॑ दे॒वाᳶ प॒वित्रे॑ण ।  
-आ॒त्मान॑म् **पु॒नते॒** सदा॑ ।  
-तेन॑ स॒हस्र॑-धारेण ।   
-पा॒व॒मा॒न्यᳶ **पु॑नन्तु** मा ।            
-
-प्रा॒जा॒प॒त्यम् प॒वित्र॑म् ।  
-श॒तोद्या॑मँ हिर॒ण्मय॑म् ।  
-तेन॑ ब्रह्म॒-विदो॑ व॒यम् ।  
-**पू॒तम्** +++(यथा तथा स्वीयम्)+++ ब्रह्म॑ **पुनीमहे** ।  
-
-**इन्द्र॑स्** सुनी॒ती+++(त्या)+++ स॒ह मा॑ पुनातु ।  
-**सोम॑स्** स्व॒स्त्या **वरु॑णस्** स॒मीच्या॑+++(=सम्यगञ्चनया)+++ ।  
-**य॒मो** राजा॑ प्रमृ॒णाभि॑ᳶ+++(=प्रमारिकाभिः)+++ पुनातु मा ।   
-**जा॒तवे॑दा** मा+ऊ॒र्जय॑न्त्या पुनातु ॥51॥  
+  
 
 _____________________________
+प᳓व᳜मान॒स् सु᳓व॒र्-ज᳓नः᳜ ।  
+प॒वि᳓त्रे᳜ण +++(नाना-विषयेषु)+++ वि᳓च᳜र्षणिः ।  
+यᳶ᳓ पो᳓ता॒ स᳓ **पु᳜नातु** मा ।  
 
-<details open=><summary>विस्तारः (द्रष्टुं नोद्यम्)</summary>
+**पु॒न᳓न्तु᳜** मा **देवज॒नाः᳓** ।  
+पु॒न᳓न्तु॒ **म᳓न᳜वो** धि॒या᳓ ।  
+पु॒न᳓न्तु॒ **वि᳓श्व᳜ आ॒य᳓वः᳜**+++(=मनुष्याः)+++ ।  
 
+जा᳓त᳜वेदᳶ प॒वि᳓त्र᳜वत् ।  
+प॒वि᳓त्रे᳜ण **पुनाहि**+++(=पुनीहि)+++ मा ।  
+शु॒क्रे᳓ण᳜ देव॒ **दी᳓द्य᳜त्** ।  
+**अ᳓ग्ने॒** क्र᳓त्वा᳜+++(=प्रज्ञया)+++ क्र᳓तूँ॒र् अ᳓नु᳜ ॥46॥  
+
+य᳓त् ते᳜ **प॒वि᳓त्र᳜म् अ॒र्चि᳓षि᳜** ।  
+अ᳓ग्ने॒ वि᳓त᳜तम् अन्त॒रा᳓ ।  
+ब्र᳓ह्म॒ ते᳓न᳜ **पुनीमहे** ।  
+
+उ॒भा᳓भ्या᳜न् देव **सवितः** ।  
+प॒वि᳓त्रे᳜ण स॒वे᳓न᳜ च ।  
+इ॒द᳓म् ब्र᳓ह्म᳜ **पुनीमहे** ।+++(5)+++  
+
+वैश्वदे॒वी᳓ **पु᳜न॒ती᳓** दे॒व्य् **आ᳓गा᳜त्**+++(=आगच्छतु)+++ ।  
+य᳓स्यै᳜ ब॒ह्वी᳓स् त॒नु᳓वो᳜ वी॒त᳓-पृ᳜ष्ठाः+++(=कान्त-स्तुतयः)+++ ।  
+त᳓या॒ **म᳓द᳜न्तस्** सध॒-मा᳓द्ये᳜षु +++(=सह माद्यन्ति येषु सवनेषु)+++ ।  
+व॒यँ᳓ **स्या᳜म॒** प᳓त᳜यो रयी॒णा᳓म् ॥47॥  
+
+**वैश्वान॒रो᳓** र॒श्मि᳓भि᳜र् मा **पुनातु** ।   
+**वा᳓तᳶ᳜** प्रा॒णे᳓ने᳜षि॒रो᳓+++(←इष गतौ)+++ मयो॒भूः᳓ ।  
+**द्या᳓वा᳜पृथि॒वी᳓** प᳓य᳜सा॒ प᳓यो᳜भिः +++(इति क्रमशः)+++ ।   
+ऋ॒ता᳓व᳜री+++(=ऋतवत्यौ)+++ य॒ज्ञि᳓ये᳜ मा **पुनीताम्** ।  
+
+बृ॒ह᳓द्भि᳜स् सवित॒स् तृ᳓भिः᳜+++(=त्रिभिः [लोकगणनया]/ तृप्यतेः करणे क्विप्)+++ ।   
+व᳓र्षि᳜ष्ठैर्+++(=प्रवृद्ध-धर्मैः)+++ देव॒ म᳓न्म᳜भिः+++(=मननीयैः)+++ ।  
+अ᳓ग्ने॒ द᳓क्षैᳶ᳜ **पुनाहि** मा ।  
+
+ये᳓न᳜ दे॒वा᳓ **अ᳓पु᳜नत** ।   
+ये᳓ना᳓पो᳜ दि॒व्य᳓ङ् **क᳓शः᳜**+++(←कशेर् गतिकर्मणो ऽसुन्)+++ ।  
+ते᳓न᳜ दि॒व्ये᳓न॒ ब्र᳓ह्म᳜णा ॥48॥  
+इ॒द᳓म् ब्र᳓ह्म᳜ **पुनीमहे** ।  
+
+यᳶ᳓ पा᳜वमा॒नी᳓र् **अ॒ध्ये᳓ति᳜** ।  
+**ऋ᳓षि᳜भि॒स् स᳓म्भृ᳜तँ॒** र᳓स᳜म् ।  
+स᳓र्वँ॒ स᳓ पू॒त᳓म् **अ᳜श्ञाति** ।   
+**स्वदि॒त᳓म्**+++(=स्वादुकृतं)+++ मात॒रि᳓श्व᳜ना+++(=वायुना)+++ ।   
+
+पावमा॒नी᳓र् यो᳓ **अ॒ध्ये᳓ति᳜** ।   
+ऋ᳓षि᳜भि॒स् **स᳓म्भृ᳜तँ॒** र᳓स᳜म् ।  
+त᳓स्मै॒ स᳓र᳜स्वती **दुहे** ।   
+क्षी॒रँ᳓ स॒र्पि᳓र् म᳓धू᳜द॒क᳓म् ।
+
+पावमा॒नी᳓स् **स्व॒स्त्य्-अ᳓य᳜नीः** ॥49॥   
+सु॒-दु᳓घा॒ हि᳓ प᳓य᳜स्वतीः ।  
+ऋ᳓षि᳜भि॒स् **स᳓म्भृ᳜तो॒** र᳓सः᳜ ।  
+ब्राह्म॒णे᳓ष्व् अ॒मृ᳓तँ᳜ **हि॒त᳓म्** ।  
+
+पावमा॒नी᳓र् **दि᳜शन्तु** नः ।  
+इ॒मल्ँ᳓ लो॒क᳓म् अ᳓थो᳜ अ॒मु᳓म् ।  
+का᳓मा॒न्त् **स᳓म᳜र्धयन्तु** नः ।  
+दे॒वी᳓र् दे॒वै᳓स् **स॒मा᳓भृ᳜ताः** ।           
+
+पावमा॒नी᳓स् **स्व॒स्त्य्-अ᳓य᳜नीः** ।  
+सु॒-दु᳓घा॒ हि᳓ घृ᳜त॒श्-**चु᳓तः᳜**+++(=क्षारयित्र्यः)+++ ।  
+ऋ᳓षि᳜भि॒स् **स᳓म्भृ᳜तो॒** र᳓सः᳜ ॥50॥  
+ब्राह्म॒णे᳓ष्व् अ॒मृ᳓तँ᳜ **हि॒त᳓म्** ।
+
+ये᳓न᳜ दे॒वाᳶ᳓ प॒वि᳓त्रे᳜ण ।  
+आ॒त्मा᳓न᳜म् **पु॒न᳓ते॒** स᳓दा᳜ ।  
+ते᳓न᳜ स॒ह᳓स्र᳜-धारेण ।   
+पावमा॒न्यᳶ᳓ **पु᳜नन्तु** मा ।            
+
+प्राजाप॒त्य᳓म् प॒वि᳓त्र᳜म् ।  
+श॒तो᳓द्या᳜मँ हिर॒ण्म᳓य᳜म् ।  
+ते᳓न᳜ ब्रह्म॒-वि᳓दो᳜ व॒य᳓म् ।  
+**पू॒त᳓म्** +++(यथा तथा स्वीयम्)+++ ब्र᳓ह्म᳜ **पुनीमहे** ।  
+
+**इ᳓न्द्र᳜स्** सुनी॒ती᳓+++(त्या)+++ स॒ह᳓ मा᳜ पुनातु ।  
+**सो᳓म᳜स्** स्व॒स्त्या᳓ **व᳓रु᳜णस्** स॒मी᳓च्या᳜+++(=सम्यगञ्चनया)+++ ।  
+**य॒मो᳓** रा᳓जा᳜ प्रमृ॒णा᳓भिᳶ᳜+++(=प्रमारिकाभिः)+++ पुनातु मा ।   
+**जा॒त᳓वे᳜दा** मा+ऊ॒र्ज᳓य᳜न्त्या पुनातु ॥51॥  
+
+_____________________________
+
+**विस्तारः**—
 जले निमज्जने विनियोग आपस्तम्बगृह्यसूत्र उक्तः।
-</details>
 
-ऋतं᳓ च सत्यं᳓ चाभी᳙द्धात्  
-त᳓पसो᳓ ऽध्यजायत ।  
-त᳓तो रा᳓त्रिर् +++(रात्र्य् इति शाकले)+++ अजायत  
-त᳓तः समुद्रो᳓ अर्णवः᳓+++(←अर्णः = जलम्)+++ ॥
+ऋ॒तं᳓ च᳜ स॒त्यं᳓ चा॒भी᳙द्धात्  
+त᳓प॒सो᳓ ऽध्य᳜जायत ।  
+त᳓तो॒ रा᳓त्रि᳜र् +++(रात्र्य् इति शाकले)+++ अजायत  
+त᳓तः᳜ समु॒द्रो᳓ अ᳜र्ण॒वः᳓+++(←अर्णः = जलम्)+++ ॥
 
-समुद्रा᳓द् अर्णवा᳓द्+++(←अर्णः = जलम्)+++ अ᳓धि  
-संवत्सरो᳓ अजायत ।  
-अहो-रात्रा᳓णि विद᳓धद्  
-वि᳓श्वस्य +++(नेत्राभ्यां)+++ मिषतो᳓ +++(प्राणिजातस्य)+++ वशी᳓ +++(प्रजापतिर् demiurge)+++॥
+समु॒द्रा᳓द् अ᳜र्ण॒वा᳓द्+++(←अर्णः = जलम्)+++ अ᳓धि᳜  
+संवत्स॒रो᳓ अ᳜जायत ।  
+अहो-रा॒त्रा᳓णि᳜ वि॒द᳓ध᳜द्  
+वि᳓श्व᳜स्य +++(नेत्राभ्यां)+++ मिष॒तो᳓ +++(प्राणिजातस्य)+++ व॒शी᳓ +++(प्रजापतिर् demiurge)+++॥
 
-सूर्या-चन्द्रम᳓सौ धाता᳓  
-यथा-पूर्व᳓म् अकल्पयत् ।  
-दि᳓वं च पृथिवीं᳓ चान्त᳓रिक्षम् अ᳓थो स्वः᳙+++(=लोक-विशेषम्)+++ ॥
+सूर्या-चन्द्र॒म᳓सौ᳜ धा॒ता᳓  
+यथा-पू॒र्व᳓म् अ᳜कल्पयत् ।  
+दि᳓वं᳜ च पृथि॒वीं᳓ चा॒न्त᳓रि᳜क्ष॒म् अ᳓थो॒ स्वः᳙+++(=लोक-विशेषम्)+++ ॥
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **सगण** सशिष्यः **यत्रापः पुरस्तादिति** यत्र देशे पूर्वस्यां दिशि अपः पश्यतीत्यर्थः ।
 **सुखाः** सुखस्पर्शाः ।
 **सुखावगाहाः** सुतीर्थाः
@@ -9271,12 +8178,10 @@ _____________________________
 दर्भैः प्रागग्रैः **आसनानि कल्पयन्ति** ॥९॥
 
 केभ्यः? देवेभ्यः पितृभ्यः ऋषिभ्यश्च ।
-</details>
-
-प्राचीमुदीचीं वा सगणो दिशमुपनिष्क्रम्य यत्रापः पुरस्तात् सुखाः सुखावगाहा अवकिन्यः शङ्खिन्यः तासामन्तं गत्वाभिषेकान् कृत्वा सुरभिमत्याब्लिङ्गाभिर्वारुणीभिर्हिरण्यवर्णाभिः पावमानीभिरिति मार्जयित्वाऽन्तर्जलगतोऽघमर्षणेन त्रीन् प्राणायामान् धारायित्वोत्तीर्याचम्योपोत्थाय दर्भानन्योन्यस्मै सम्प्रदाय शुचौ देशे प्राक्कूलैर्दर्भैरासनानि कल्पयन्ति ॥९॥
 
 ## ११उ १०
 
+**वि॰प्र॰ - ११उ.१०**—
 ब्रह्मणे, प्रजा-पतये, बृहस्-पतये,  
 ऽग्नये, वायवे, सूर्याय,  
 चन्द्रमसे, नक्षत्रेभ्यः,  
@@ -9287,8 +8192,7 @@ _____________________________
 मरुद्भ्य, ऋभुभ्यो,  
 भृगुभ्यो, ऽङ्गिरोभ्य, +++(कल्पयामि)+++ इति +++(२४)+++ देवगणानाम् +++(स्थापन-क्रमेण +उदग्-अपवर्गाण्य् आसनानि दर्भैः प्रागग्रैः कल्पयति।)+++ १०
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **देवगण इति** देवानां च तद्गणानां चेत्यर्थः ।
 अत्र ब्रह्मादि दश देवताः ।
 इन्द्रादयः पञ्च राजानः ।
@@ -9297,30 +8201,37 @@ _____________________________
 ब्रह्मणे कल्पयामि प्रजापतये कल्पयामीति ।
 एतानि पञ्चविंशतिरासनान्युदगपवर्गाणि ।
 तर्पणं चैषां दैवेन तीर्थेन भवति ॥१०॥
-</details>
-
-ब्रह्मणे प्रजापतये बृहस्पतयेऽग्नये वायवे सूर्याय चन्द्रमसे नक्षत्रेभ्यः ऋतुभ्यस्संवत्सराय इन्द्राय राज्ञे सोमाय राज्ञे यमाय राज्ञे वैश्रवणाय राज्ञे वसुभ्यो रुद्रेभ्य आदित्येभ्यो विश्वेभ्यो देवेभ्यस्साध्येभ्यो मरुद्भ्य ऋभुभ्यो भृगुभ्योऽङ्गिरोभ्य इति देवगणानाम् ॥१०॥
 
 ## ११उ ११
 
+**वि॰प्र॰ - ११उ.११**—
 अथर्षयः -  
 विश्वामित्रो जमदग्निर् भरद्वाजो गौतमो ऽत्रिर् वसिष्ठः +++(अरुन्धत्याः कल्पान्तर-दर्शनात्)+++ कश्यप इत्य् एते **सप्तर्षयः**।  
 सप्तर्षिभ्यः +++(देवानाम् उत्तरत आसनानि दर्भैः)+++ कल्पयित्वा, दक्षिणतो +++(प्राचीन-प्रवणे)+++  ऽगस्त्याय **कल्पयन्ति** ११  
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 देवानाम् उत्तरतः सप्तर्षीणामासनानि, दक्षिणतोऽगस्त्याय, कश्यपाद् ऊर्ध्वम् अरुन्धत्याः+++(5)+++, (१)गृह्यान्तरदर्शनात् ॥११॥
-</details>
-
-अथर्षयः — विश्वामित्रो जमदग्निर्भरद्वाजो गौतमोऽत्रिर्वसिष्ठः कश्यप इत्येते सप्तर्षयः सप्तर्षिभ्यः कल्पयित्वा दक्षिणतोऽगस्त्याय कल्पयन्ति ॥११॥
 
 ## ११उ १२
 
+**वि॰प्र॰ - ११उ.१२**—
 +++(निवीतिन उत्तरत उदीचीनप्रवण उदगग्रैर्दर्भैः प्राग्-अपवर्गाण्य् आसनानि)+++  
 ततो यावद् +++(सप्तर्षिभिः)+++ एक-वैद्य्-अन्तैः कल्पयन्ति १२  
 
-<details open><summary>विश्वास-टिप्पनी</summary>
+**हरदत्तः**—
+**ततः** अनन्तरं, यावन्तः **एकवेद्यन्ताः** समान-वेद्य्-अन्ताः  
+कैः? सप्तर्षिभिः,  
+तेभ्यः **कल्पयन्ति** ।
 
+के पुनस्ते? कृष्णद्वैपायनादय ऋषयः ।
+एतदुक्तं भवति – कृष्ण-द्वैपायनाय जातूकर्ण्याय तरुक्षाय तृणबिन्दवे सोम-शुष्मिणे सोम-शुष्काय वर्मिणे सनद्-वाजाय बृहद्-उक्थाय वामदेवाय वाच+++(ज?)+++रत्नाय हरित-यज्वन उद-मयाय गौतमाय ऋणञ्-जयाय कृतञ्-जयाय बभ्रवे त्र्य्-अरुणाय त्रिधातवे त्रिवर्षाय शिबिन्ताय पराशराय कृतञ्-जयायन्द्राय मृत्यवे कर्त्रे त्वष्ट्रे धात्रे सवित्रे भृत-श्रवसे सावित्र्यै वेदेभ्यश् चेति पृथक् ।
+
+एते कृष्णद्वैपायनादयश् चतुस्त्रिंशद् ऋषयः ।
+वेदाश् चत्वार इत्य् अष्टात्रिंशद् एकवेद्यन्ताः सप्तर्षिभिः ।
+
+केचिद् अथर्वाङ्गिरस इतिहास-पुराणानि सर्प-देवजनान् सर्व-भूतानीत्य् एतेषामपि वेदग्रहणेन ग्रहणमिच्छन्ति;  कल्पान्तरे तथा दर्शनात् ॥१२॥
+
+**विश्वास-टिप्पनी**—
 हिरन्यकेश्यनुसारेण -  
 
 - कृष्ण-द्वैपायनाय जीतू-कर्ण्याय तरुक्षाय तृणी-बिन्दवे
@@ -9336,27 +8247,10 @@ _____________________________
 - सवित्रे सावित्र्यै
 - वेदेभ्यश्च पृथक्
 - पृथग् ऋग्वेदाय यजुर्वेदाय सामवेदायाथर्ववेदायेतिहासपुराणायेति ६
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
-**ततः** अनन्तरं, यावन्तः **एकवेद्यन्ताः** समान-वेद्य्-अन्ताः  
-कैः? सप्तर्षिभिः,  
-तेभ्यः **कल्पयन्ति** ।
-
-के पुनस्ते? कृष्णद्वैपायनादय ऋषयः ।
-एतदुक्तं भवति – कृष्ण-द्वैपायनाय जातूकर्ण्याय तरुक्षाय तृणबिन्दवे सोम-शुष्मिणे सोम-शुष्काय वर्मिणे सनद्-वाजाय बृहद्-उक्थाय वामदेवाय वाच+++(ज?)+++रत्नाय हरित-यज्वन उद-मयाय गौतमाय ऋणञ्-जयाय कृतञ्-जयाय बभ्रवे त्र्य्-अरुणाय त्रिधातवे त्रिवर्षाय शिबिन्ताय पराशराय कृतञ्-जयायन्द्राय मृत्यवे कर्त्रे त्वष्ट्रे धात्रे सवित्रे भृत-श्रवसे सावित्र्यै वेदेभ्यश् चेति पृथक् ।
-
-एते कृष्णद्वैपायनादयश् चतुस्त्रिंशद् ऋषयः ।
-वेदाश् चत्वार इत्य् अष्टात्रिंशद् एकवेद्यन्ताः सप्तर्षिभिः ।
-
-केचिद् अथर्वाङ्गिरस इतिहास-पुराणानि सर्प-देवजनान् सर्व-भूतानीत्य् एतेषामपि वेदग्रहणेन ग्रहणमिच्छन्ति;  कल्पान्तरे तथा दर्शनात् ॥१२॥
-</details>
-
-ततो यावदेकवैद्यन्तैः कल्पयन्ति ॥१२॥
 
 ## ११उ १३
 
+**वि॰प्र॰ - ११उ.१३**—
 प्राचीनावीतानि कृत्वा  
 +++(देवानाम् अगस्त्यस्य च दक्षिणा-प्रवणदेशे दक्षिणाग्रैः प्रत्यग्-अपवर्गम्)+++ दक्षिणतो  
 वैशम्पायनाय, पैङ्गये, तित्तिरये, उखाय,  
@@ -9365,51 +8259,41 @@ _____________________________
 आचार्येभ्य ऊर्ध्व-रेतोभ्य, एकपत्नीभ्यो वानप्रस्थेभ्यः  
 कल्पयामीति +++(दर्भैर् आसनानि कल्पयति)+++ ॥ १३
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 ततः सर्वे **प्राचीनावीतानि कृत्वा** वैशम्पायनादिभ्यो द्वादशभ्य आसानानि कल्पयन्ति **दक्षिणतो** देवानाम् अगस्त्यस्य च ।
 तत्र दक्षिणा-प्रवणदेशे दक्षिणाग्रैः प्रत्यगपवर्गम्(स.गृ.२.१९-७.) इति कल्पान्तरम् ॥१३॥
-</details>
-
-प्राचीनावीतानि कृत्वा दक्षिणतो वैशम्पायनाय पैङ्गये तित्तिरये उखायात्रेयाय पदकाराय, कौण्डिन्याय वृत्तिकाराय, बौधायनाय प्रवचनकाराय, आपस्तम्बाय सूत्रकाराय, भरद्वाजाय सूत्रकाराय, सत्याषाढाय हिरण्यकेशाय, आचार्येभ्य ऊर्ध्वरेतोभ्य, एकपत्नीभ्यो वानप्रस्थेभ्यः कल्पयामीति ॥१३॥
 
 ## ११उ १४
 
+**वि॰प्र॰ - ११उ.१४**—
 अथ यथास्वं +++(=जीवपितृकत्वं परिगणय्य)+++ पितृभ्यः कल्पयन्ति  
 मातामहेभ्यश् च पृथक् १४
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **यथास्वं** यस्य ये पितरः पितामहाः प्रपितामहा मातामहाश्च मातुर्ये पितृपितामहप्रपितामहाः सर्वेभ्य उभयेभ्यः कल्पयन्तीत्यर्थः ।
 प्राचीनावीतानि कृत्वा दक्षिणत इति चानुवर्तते ।
 तत्र यथास्वं पित्रादीनां नामभिः कल्पनं–रुद्रशर्मणे विष्णुशर्मण इति ।
 अन्ये पितृभ्य इत्येव कल्पयन्ति ।
 किमर्थं तर्हि यथास्वमिति? जीवपितृकाणामिहापि पिण्डदानवदुपायविशेषप्रतीत्यर्थः ॥१४॥
-</details>
-
-अथ यथास्वं पितृभ्यः कल्पयन्ति मातामहेभ्यश्च पृथक् ॥१४॥
 
 ## ११उ १५
 
+**वि॰प्र॰ - ११उ.१५**—
 यज्ञोपवीतानि कृत्वा  
 तेष्व् एव देशेषु, तथैवानुपूर्व्या, तैर् एव नामभिर्,  
 देवान् ऋषींश् च **तर्पयन्ति**।  
 वैशम्पायन-प्रभृतींस् तु मातुः प्रपितामह-पर्यन्तान् **प्राचीनावीतिनस् तर्पयन्ति**।  
 "अमुं तर्पयाम्य्, अमुं तर्पयाम्य्, अमुं तर्पयामी"ति १५  
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ कल्पान्तरे दृष्टो विशेषः–अमुष्मै नमोऽमुष्मै नम इति गन्धपुष्पधूपदीपैः, अमुष्मै स्वाहामुष्मै स्वाहेत्यन्नेन, अमुं तर्पयाम्यमुं तर्पयामीति फलोदकेनेति(भा.गृ.३-११) (स.गृ.२-२०-५,६,७) ॥१५॥
-</details>
-
-यज्ञोपवीतानि कृत्वा तेष्वेव देशेषु तयैवानुपूर्व्या तैरेव नामाभिर्देवानृषींश्च तर्पयन्ति वैशम्पायनप्रभृतींस्तु मातुः प्रपितामहपर्यन्तान् प्राचीनावीतिनस्तर्पयन्ति – अमुं तर्पयाम्यमुं तर्पयाम्यमुं तर्पयामीति ॥१५॥
 
 ## ११उ १६
 
+**वि॰प्र॰ - ११उ.१६**—
 अभिप्यन्ते +++(=प्रार्थयन्ते [स्नानादिकं सहैव कर्तुं])+++ वान्योन्यम् १६
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 आप्नोतेरेतद्रूपम् ।
 अभिप्या प्रार्थना ।
 इहोत्सर्जने कर्मणि शिष्याणामुपाध्यायस्य च स्नानादिषु कर्मसु सह प्रवृत्तिश्चोदिता ।
@@ -9418,108 +8302,84 @@ _____________________________
 अधीत्सन्त इति पाठे ऋध्यतेरेतद्रूपम् ।
 उपसर्गवशाच्च स एवार्थः ।
 ये त्वधिशब्दात् परं तकारमेवाधीयते न ररेफमपि तेषां धातुर्मग्यार्थ एव ॥१६॥
-</details>
-
-अभिप्यन्ते वान्योन्यम् ॥१६॥
 
 ## ११उ १७
 
+**वि॰प्र॰ - ११उ.१७**—
 यज्ञोपवीतानि कृत्वा त्रीनादितोऽनुवाकानधीयीरन् १७
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अध्ययनप्रकार उपाकरणे व्याख्यातः ॥१७॥
-</details>
-
-यज्ञोपर्वातानि कृत्वा त्रीनादितोऽनुवाकानधीयीरन् ॥१७॥
 
 ## ११उ १८
 
+**वि॰प्र॰ - ११उ.१८**—
 काण्डादीन्प्रथमोत्तमौ वा १८
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अयमपि विकल्प उपाकरणे व्याख्यातः ॥१८॥
-</details>
-
-काण्डादीन् प्रथमोत्तमौ वा ॥१८॥
 
 ## ११उ १९
 
+**वि॰प्र॰ - ११उ.१९**—
 "काण्डात् काण्डात् प्ररोहन्ती"ति द्वाभ्यामुपोदके दूर्वा रोपयन्ति ॥१९॥
 
-काण्डा॑त्-काण्डात् **प्र॒रोह॑न्ती॒**  
-परु॑षᳶपरुष॒ᳶ+++(=पर्वणः पर्वणः)+++ परि॑ ।  
-ए॒वा नो॑ दूर्वे॒ **प्र त॑नु**  
-स॒हस्रे॑ण श॒तेन॑ च ।  
+का᳓ण्डा᳜त्-काण्डात् **प्र॒रो᳓ह᳜न्ती**  
+प᳓रु᳜षᳶपरुषᳶ+++(=पर्वणः पर्वणः)+++ प᳓रि᳜ ।  
+ए॒वा᳓ नो᳜ दूर्वे॒ **प्र᳓ त᳜नु**  
+स॒ह᳓स्रे᳜ण श॒ते᳓न᳜ च ।  
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ समूलं दूर्वास्तम्बमाहृत्य तमुदकस्य समीपे **रोपयति** । यथा दूर्वा प्ररोहति तथा निखनन्ति "काण्डात् काण्डात् प्ररोहन्ती"ति द्वाभ्यामृग्भ्याम् ।
 तत्र दूर्वां इत्येकवचनश्रवणात् एक एव मुख्यो निखनति तमितरेऽन्वारभेरन् ।
 अन्ये प्रतिपूरुषमिच्छन्ति ॥ १९ ॥
-</details>
-
-"काण्डात् काण्डात् प्ररोहन्ती"ति द्वाभ्यामुपोदके दूर्वा रोपयन्ति ॥१९॥
 
 ## ११उ २०
 
+**वि॰प्र॰ - ११उ.२०**—
 अपः प्रगाह्योदधिं कुर्वन्ति +++(=क्षोभयन्ति)+++ २०
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **अथापः** प्रविश्य **तत्रोदधिं कुर्वन्ति ।** उदधिः समुद्रः तमिव क्षोभयन्तीत्यर्थः ॥२०॥
 कथं तदित्याह–
-</details>
-
-अपः प्रगाह्योदधिं कुर्वन्ति ॥२०॥
 
 ## ११उ २१
 
+**वि॰प्र॰ - ११उ.२१**—
 सर्वतः परिवार्योर्मिमन्तः कुर्वन्ति २१
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 बहुभिः **परिवार्य सर्वतस्** सन्निरुध्य यथोर्मयस्तत्रोत्पद्यन्ते तथा कुर्वन्तीत्यर्थः ।
 एवं त्रिः कुर्वन्ति ॥२१॥
-</details>
-
-सर्वतः परिवार्योर्मिमन्तः कुर्वन्ति ॥२१॥
 
 ## ११उ २२
 
+**वि॰प्र॰ - ११उ.२२**—
 उद्गाह्य +आतमितोर् +++(=श्रमं यावत्)+++ आजिं +++(प्राचीमुदीचीं वा)+++ धावन्ति २२
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **उद्गाह्य** उत्तीर्य **आतमितोः** आश्रमजननात् **आजिं** धावन्ति ।
 प्राचीमुदीचीं वा दिशमभिधावन्ति ।
 तथापवर्गः ॥२२॥
-</details>
-
-उद्गाह्याऽतमितोराजिं धावन्ति ॥२२॥
 
 ## ११उ २३
 
+**वि॰प्र॰ - ११उ.२३**—
 **प्रत्येत्य**  
 +अभिदानानि+++(=??)+++ सक्तुभिर् ओदनेनेति  
 ब्राह्मणान् **भोजयित्वा वाचयति** २३
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **प्रत्येत्य** गृहान् प्रविश्येत्यर्थः ।
 आशिषः पुण्याहाद्याः पुण्याहं स्वस्त्यृध्यतामिति वाचयित्वेति ॥२३॥
-</details>
-
-प्रत्येत्याभिदानादि सक्तुभिरोदनेनेति ब्राह्मणान् भोजयित्वा वाचयति ॥२३॥
 
 ## ११उ २४
 
+**वि॰प्र॰ - ११उ.२४**—
 एवं पारायण+++(=यथारुच्यध्ययनमिति केचित्)+++समाप्तौ च -  
 काण्डादि+++(-अध्ययन)+++-दूर्वारोपणोदधि-धावनवर्जम् २४
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 यथास्मिन् वार्षिके ऽप्य् अध्याये समाप्ते  
 उत्सर्गश् चोदितः  
 एवम् एव **पारायण-समाप्ताव्** अपि कर्तव्यम् ।
@@ -9531,27 +8391,21 @@ _____________________________
 अन्ये तु काण्डादि-ग्रहणस्योपलक्षणत्वात्  
 सर्व-प्रकारस्यानुवाकाध्ययनस्य प्रतिषेधः ।
 पारायणे च यथारुच्यध्ययनामित्याहुः ॥२५॥
-</details>
-
-एवं पारायणसमाप्तौ च काण्डादि दूर्वारोपणोदधिधावनवर्जम् ॥२४॥
 
 ## ११उ २५
 
+**वि॰प्र॰ - ११उ.२५**—
 +++(पारायण-समाप्तौ)+++ प्रत्येत्य ब्राह्मण-भोजनादि कर्म प्रतिपद्यते २५
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 MISSING??
-</details>
-
-प्रत्येत्य ब्राह्मणभोजनादि कर्म प्रतिपद्यते ॥२५॥
 
 ## ११उ २६
 
+**वि॰प्र॰ - ११उ.२६**—
 एवम् एवाद्भिर् +++(एवासनादिवर्जम्)+++ अहरहर् देवान् ऋषीन् पितॄंश् च **तर्पयेत्** ॥२६॥
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अद्भिर् इति वचनात्  
 अहरहस् तर्पणम् अद्भिर् एव ।
 तेनोत्सर्गकर्मणि पूर्वोक्तानां गन्धादीनामपि प्रवृत्तिः ।
@@ -9560,23 +8414,18 @@ MISSING??
 कल्पान्तरे दर्शनात् ॥२६॥
 
 इति गृह्यसूत्रावृत्तावनाकुलायां उपाकर्मोत्सर्जनपटलः ॥
-</details>
-
-एवम् एवाद्भिर् अहर्-अहर् देवान् ऋषीन् पितॄंश्च तर्पयेत् ॥२६॥
 
 # ०९ समावर्तनम्
 
 ## १२ ०१ वेदमधीत्य स्नास्यन्
 
+**वि॰प्र॰ - १२.०१**—
 वेदमधीत्य स्नास्यन् प्राग् उदयाद् व्रजं प्रविश्यान्तर्लोम्ना चर्मणा द्वारम् अपिधायास्ते १  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 1. Having studied the Veda, when going to take the bath (which signifies the end of his studentship), he enters a cow-shed before sunrise, hangs over its door a skin with the hair inside, and sits there.
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 पूर्वत्रोपनयनं व्याख्यातम् ।
 उपनीतस्य च धर्मशास्त्रे "अथ ब्रह्मचर्यविधिः" (आप.ध.१-२-१८.) इत्यारभ्य धर्मा उपदिष्टाः ।
 अध्यायकाण्डव्रतानामुपाकरणसमापनयोर्विधिश्च "उपाकरणे समापने च ऋषिर्यः प्रज्ञायते" (आप.गृ. ८-१०.) इत्यत्र सम्पूर्णमेव व्याख्यातः ।
@@ -9586,10 +8435,8 @@ MISSING??
 केचित् "उपाकरणे समापने च" (आप.गृ.८-१) इत्यत्रैतयोः कल्पस्याप्रसिद्धत्वात्, अवश्यमन्यत्र प्रसिद्ध आश्रयितव्य इति वदन्तः
 "अथात उपाकरणोत्सर्जने व्याख्यास्यामः, इत्यादिकं व्रतपटलं नाम उपनयनानन्तरं व्याचक्षते ।
 नैतत् ; "उपाकरणे समापने च" (आप.गृ.८-१.) इत्यत्रैवानयोर्विध्योर्भाष्यकारेण सम्पूर्णमेव व्याख्यातत्वात्, व्रतपटलाध्ययनस्य च विप्रतिपन्नत्वात्, भाष्ये प्रसङ्गभावाच्च ॥
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 एवमुपनीतश्चरितब्रह्मचर्योऽधीतवेदषडङ्गो यद्याचार्यकुलादन्यमाश्रमं प्रेप्सुर्भवति तस्य स्नानं नाम कर्मोपदिश्यते। यस्मिन् कर्मणि नियमेन विशिष्टं स्नानं विधिवत् भवति तदेतत् स्नानमित्युच्यते ।
 स्नानं समावर्तनं तत् करिष्यन्नित्यर्थः ।
 **प्रागुदयाद्** इत्यादित्योदयो गृह्यते ।
@@ -9601,10 +8448,8 @@ MISSING??
 **वेदम्** इत्यविवक्षितमेकवचनम् ।
 वेदं वेदौ वेदान् वा **अधीत्य** पाठतश्चार्थतश्चाधिगम्येत्यर्थः ।
 स्नास्यन्निति वचनं नैष्ठिकस्य उत्तरं कर्म मा भूदिति ॥१॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 वेदं मन्त्रब्राह्मणलक्षणम् ।
 एकवचनं जात्यभिप्रायम् ; "वेदानधीत्य वेदौ वा वेदं वापि यथाक्रमम्" ॥
 (म.स्मृ.३-२)
@@ -9615,50 +8460,38 @@ MISSING??
 इत्यस्य प्रदर्शनार्थः ।
 **स्नास्यन्** स्नानाख्यं कर्म करिष्यमाणः **प्रागुदयात्** प्रागादित्योदयात् ।
 **व्रजं** गोशालां परिश्रितां **प्रविश्ये**त्त्यादि व्यक्तार्थम् ॥१॥
-</details>
-
-वेदमधीत्य स्नास्यन् प्रगुदयाद्व्रजं प्रविश्यान्तर्लोम्ना चर्मणा द्वारमपरिधायास्ते ॥
 
 ## १२ ०२ नैनमेतदहरादित्योऽभितपेत्
 
+**वि॰प्र॰ - १२.०२**—
 नैनमेतदहरादित्यो ऽभितपेत् २  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 2. On that day the sun should not shine upon him.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **एनं** एतत्कर्म कुर्वाणम् ।
 **एतदहः**एतस्मिन्नहनि कदाचिदपि **नाभितपेदादित्यः** ।
 तेन मूत्रपुरीषादिकमपि तत्रैव व्रजे छायायामपि कर्तव्यम् ।
 आदित्यग्रहणादग्नितापस्य न प्रतिषेधः ॥२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अस्मिन्नहनि यावदस्तमयं मूत्रपुरीषोत्सर्जनार्थमप्यसौ मण्डपाद्बहिर्न निर्गच्छेतित्यर्थः ॥२॥
-</details>
-
-नैनमेतदहरादित्योऽभितपेत्।
 
 ## १२ ०३ मध्यन्दिनेऽग्नेरुपसमाधानाद्याज्यभागान्ते
 
+**वि॰प्र॰ - १२.०३**—
 मध्यन्दिने ऽग्नेरुपसमाधानाद्याज्यभागान्ते +++(शम्याः परिधिः, सकृत्पात्राणि मानुषाणि, स्नातक एव कर्ता)+++  
 पालाशीं समिधमुत्तरया +++("इमं स्तोम"मित्येतया)+++ ऽऽधाय  
 अपरेणाग्निं कट एरकायां +++(कटप्रकृतिभूते तृणे)+++ वोपविश्य  
 उत्तरया +++("त्र्यायुष"मित्येतया)+++ क्षुरमभिमन्त्र्योत्तरेण यजुषा +++("शिवो नामासी"त्यनेन)+++ वप्त्रे प्रदायापां संसर्जनाद्याकेशनिधानात् समानम् ३  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+3. [#1]  At noon, after (the ceremonies) from the putting (of wood) on the fire down to the Ājyabhāga oblations (have been performed), he puts a piece of Palāśa wood on (the fire) with the next (verse; M. II, 7, 1), sits down to the west of the fire on a mat or on erakā grass, recites the next (verse, II, 7, 2) over a razor, and hands it over to the barber with the next Yajus (II, 7, 3). (The rites) beginning with the pouring together of (warm and cold) water down to the burying of the hair are the same as above (comp. M. II, 7, 4).
 
-3. [f1]  At noon, after (the ceremonies) from the putting (of wood) on the fire down to the Ājyabhāga oblations (have been performed), he puts a piece of Palāśa wood on (the fire) with the next (verse; M. II, 7, 1), sits down to the west of the fire on a mat or on erakā grass, recites the next (verse, II, 7, 2) over a razor, and hands it over to the barber with the next Yajus (II, 7, 3). (The rites) beginning with the pouring together of (warm and cold) water down to the burying of the hair are the same as above (comp. M. II, 7, 4).
+- #1 :   12, 3. See above, IV, 10, 5-8.
 
-[f1]:  12, 3. See above, IV, 10, 5-8.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ तस्मिन्नहनि मध्यन्दिने कर्म प्रतिपद्यते ।
 अग्नेरुपसमाधानादि ।
 शम्याः ।
@@ -9682,10 +8515,8 @@ MISSING??
 अन्ये त्वाचार्यकुल एव समावर्तनमिच्छन्ति ।
 तत्राचार्यस्संसर्जनोन्दने कृत्वा क्षुरं नापितादपादाय प्रतिदिशं प्रवाप्य पुनस्तस्मै प्रदाय तं च वपन्तमुत्तरयानुमन्त्रयते ।
 एवमन्तमाचार्यकर्म ॥३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 यथा मध्यन्दिने प्रधानहोमा भवन्ति तथा कर्म कुर्यात् ।
 अत्र तु तन्त्रोपदेशोऽस्याज्यप्रधान हविष्ट्वात् ।
 "आज्यभागान्ते" इति च क्रमार्थम् ।
@@ -9702,80 +8533,59 @@ MISSING??
 तदयुक्तम्- इहाचार्यस्यैवाभावात्, नापितस्यामन्त्रज्ञत्वाच्च ।
 "अथानुवाकस्य प्रथमेन यजुषा" इत्यारभ्य "तस्मिन् केशानुपयम्योत्तरयोदुम्बरमूले दर्भस्तम्बे वा निदधाति" (आप.गृ.१०-८)
 इत्येवमन्तमुपनयनेन **समानं**, भवतीति शेषः ॥३॥
-</details>
-
-मध्यन्दिनेऽग्नेरुपसमाधानाद्याज्यभागान्ते पालाशीं समिधमुत्तरयाऽऽधायापरेणाग्निं कट एरकायां वोपविश्योत्तरया क्षुरमभिमन्त्र्योत्तरेण यजुषा वप्त्रे प्रदायापाँ सँसर्जनाद्या केशनिधानात् समानम् ॥
 
 ## १२ ०४ जघनार्धे व्रजस्योपविश्य
 
+**वि॰प्र॰ - १२.०४**—
 जघनार्धे+++(=पश्चार्धे)+++ व्रजस्योपविश्य विस्रस्य मेखलां ब्रह्मचारिणे प्रयच्छति ४
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 4. He sits down behind the cow-shed, takes the girdle off, and hands it over to a Brahmacārin.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथोप्तकेशश्मश्रुनखो व्रजस्य **जघनार्धे** पश्चार्धे **उपविश्य** मेखलां **विस्रस्य** विमुच्य, कस्मैचित् **ब्रह्मचारिणे प्रयच्छति** ॥४॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अथोप्तकेशादिको **व्रजस्य जघनार्धे** पश्चार्धे **उपविश्येत्यादि** करोति ॥४॥
-</details>
-
-जघनार्धे व्रजस्योपविश्य विस्त्रस्य मेखलां ब्रह्मचारिणे प्रयच्छति ॥
 
 ## १२ ०५ तां स
 
+**वि॰प्र॰ - १२.०५**—
 तां स उत्तरेण +++("इदमहममुष्यामुष्ये"त्यादिना)+++ यजुषोदौम्बरमूले दर्भस्तम्बे वोपगूहति ५
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 5. The (Brahmacārin) hides it with the next Yajus (II, 7, 5) at the root of an Udumbara tree or in a tuft of Darbha grass.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **प्रच्छादयति ।
 उत्तरेण यजुषा** "इदमहममुष्यामुष्ये"त्यादिना तत्रादश्शब्देषु नामग्रहणम्- इदमहं यज्ञशर्मणो गार्ग्यस्य पाप्मानमपगूहाम्युत्तरो यज्ञशर्मा द्विषद्भ्य इति ।
 अथ यदि वा स्यात् यज्ञशर्मणो गार्ग्यायणेति ।
 दण्डाजिनयोरप्यस्मिन् काले त्यागः ।
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 स तु ब्रह्मचारी **तां** मेखलां सूत्रोक्तदेशे उपगूहति अप्रकाशां करोति "इदमहं विष्णुशर्मणो गौतमस्य पाप्मानमुपगूहाम्युत्तरो विष्णुशर्मा द्विषद्भ्यः" इत्यनेन यजुषा ।
 अत्र च स्नातुर्नामगोत्रे ग्राह्ये ॥५॥
-</details>
-
-तां स उत्तरेण यजुषोदौम्बरमूले दर्भस्तम्बे वोपगूहति।
 
 ## १२ ०६ एवं
 
+**वि॰प्र॰ - १२.०६**—
 एवं विहिताभिर्+++(पूर्ववत्संसृष्टाभिः शीतोष्णाभिः)+++ एवाद्भिरुत्तराभिष् षड्भिस् +++(आपोहिष्ठीयाभिः हिरण्यवर्णीयाभिश्च)+++ स्नात्वा  
 उत्तरया+++("अन्नाद्याय व्यूहध्वम्"इत्यनया)+++ उदुम्बरेण दतो+++(दन्तान्)+++ धावते ६
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+6. [#2]  With water of the description stated above he bathes with the six next (verses; II, 7, 6-11), and with the next (II, 7, 12) he cleanses his teeth with a stick of Udumbara wood.
 
-6. [f2]  With water of the description stated above he bathes with the six next (verses; II, 7, 6-11), and with the next (II, 7, 12) he cleanses his teeth with a stick of Udumbara wood.
+- #2 :   See IV, 10, 5.
 
-[f2]:  See IV, 10, 5.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **एवंविहिताभिः** पूर्ववत्संसृष्टाभिः शीतोष्णाभिरित्यर्थः ।
 तत्र संसर्जने मन्त्रस्य लोपः वपनलिङ्गविरोधात्। एवकारः पौनर्वाचनिकः। **उत्तराभिष्षड्भिः** ऋग्भिः आपोहिष्ठीयाभिः हिरण्यवर्णीयाभिश्च ।
 तत्र "यासु जात" इत्यासां ग्रहणम् ।
 प्रतिमन्त्रं चाभिषेकः ।
 **दतो धावते** दन्तेभ्यो मलमपनयति ।
 **उत्तरया** ऋचा "अन्नाद्याय व्यूहध्वम्" इत्येतया ॥६॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **एवंविहिताभिस्** तूष्णीं मिश्रिताभिश्शीतोष्णाभिर् **अद्भिः** ।
 "केशान् वपतु" इति मन्त्रलिङ्गविरोधात् एवकाराच्च न मिश्रणमन्त्रः ।
 **उत्तराभिष्षड्भिः** "आपो हि ष्ठा" इति तिसृभिः, "हिरण्यवर्णाः" इति तिसृभिश्च ।
@@ -9784,46 +8594,34 @@ MISSING??
 केचित्– प्रत्यृचमिति ।
 तन्न ; गुणार्थं प्रधानाभ्यासकल्पनमयुक्तमित्युक्त्वात् ।
 **अथोदुम्बरेण** काष्ठेन दन्तेभ्यो मलं "अन्नाद्याय व्यूहध्वम्" इत्यनया अपनयति ॥६॥
-</details>
-
-एवं विहिताभिरेवाद्भिरुत्तराभिष्षड्भिस्स्नात्वोत्तरयोदुम्बरेण दतो धावते।
 
 ## १२ ०७ स्नानीयोच्छादितस्स्नातः
 
+**वि॰प्र॰ - १२.०७**—
 स्नानीयाच्छादितस् स्नातः ७
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 7. Having bathed and shampooed his body with such ingredients as are used in bathing, (aromatic powder, &c.),
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 +++(सम्पादकटिप्पनी - इदं सूत्रम् अग्रिमे व्याख्यातम्)+++
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 +++(सम्पादकटिप्पनी - इदं सूत्रम् अग्रिमे व्याख्यातम्)+++
-</details>
-
-स्नानीयोच्छादितस्स्नातः।
 
 ## १२ ०८ उत्तरेन यजुषाऽहतमन्तरम्
 
+**वि॰प्र॰ - १२.०८**—
 उत्तरेण यजुषाऽहतमन्तरं वासः परिधाय  
 सार्वसुरभिणा चन्दनेनोत्तरैर् देशताभ्यः प्रदायोत्तरयानुलिप्य  
 मणिं सौवर्णं सोपधानं सूत्रोतम् उत्तरयोदपात्रे त्रिः प्रदक्षिणं परिप्लाव्य  
 +उत्तरया ग्रीवास्व् आबध्यैवम् एव बादरं मणिं मन्त्रवर्जं सव्ये पाणाव् आबध्य  
 +अहतम् उत्तरं वासो रेवतीस्त्वेति समानम् ८  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 8. He puts on with the next Yajus (M. II, 7, 13) a fresh under garment, and anoints himself, after having given the salve in charge of the deities with the next (Mantras, II, 7, 14), with the next (verse, II, 7, 15) with sandal salve which is scented with all kinds of perfumes. With the next (verse, II, 7, 16) he moves about a gold pellet with its setting, which is strung on a string, three times from left to right in a water-pot; with the next (verse, II, 7, 17) he ties the (pellet) to his neck; in the same way, without Mantras, he ties a pellet of Bādara wood to his left hand, and repeats the rites stated above with a fresh upper garment, with the (verses), 'May the rich' (comp. above, IV, 10, 10; M. II, 7, 18).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 ततः **स्नानीयैः** स्नानार्हैः क्लीतकादिभिः **उच्छादितः** उद्वर्तितः अपकृष्टमलः पुनरपि ताभिरेवाद्भिः **स्नातः उत्तरेण यजुषा** "सोमस्य तनूरसि" इत्यनेन **अहतमन्तरं वासः** येन कटिः प्रच्छाद्यते तदन्तरमित्युच्यते ।
 येन बहिर्नीवि प्रच्छादनं उपवीतं वा क्रियते तदुत्तरमिति ।
 तयोरन्तरं वासः **परिधाय** चतुर्थ्यानुलेपनं करोति ।
@@ -9854,10 +8652,8 @@ MISSING??
 तत्र रेवतीस्त्वेत्येवमादि कर्म समानमुपनयनेनैव प्रत्येतव्यम् ।
 रेवतीस्त्वेत्येताभिरिति वा उत्तराभिरित्येव वा सिद्धे समानवचनमुपनयनवत् प्रयोगार्थम् ।
 तेन उत्तराभ्यामभिमन्त्रयेत्यादि परिहितानुमन्त्रणान्तं गुरोः कर्म ॥७॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 स्नानोपकरणैः क्लीतकमधूकचूर्णादिभिः उद्वर्तितदेहः आमल कपिष्टादिभिः स्नानीयैस्स्नातश्च भवति ॥७॥
 "सोमस्य तनूरसि" इत्यनेन **यजुषा अहतमन्तरं वासः** अन्तर्वासोऽन्तरीयमित्यर्थः ।
 तत् परिदधाति ।
@@ -9884,22 +8680,17 @@ MISSING??
 तन्न; परिधाप्य,परिहितम्" इत्यनुपपत्तेरेव ।
 तथा आचार्यकुलान्निवृत्तेनेदं स्नानं क्रियते ।
 तत्राचार्यकर्तृकत्वाप्रसक्तिरेव ॥८॥
-</details>
-
-उत्तरेन यजुषाऽहतमन्तरं वासः परिधाय सार्वसुरभिणा चन्दनेनोत्तरैर्देशताभ्यः प्रदायोत्तरयानुलिप्य मणिं सौवर्णं सोपधानं सूत्रोतमुत्तरयोदपात्रे त्रिः प्रदक्षिणं परिप्लाव्योत्तरया ग्रीवास्वाबध्यैवमेव बादरं मणिं मन्त्रवर्जं सव्ये पाणावाबध्याहतमुत्तरं वासो रेवतीस्त्वेति समानम्।
 
 ## १२ ०९ तस्य दशायाम्
 
+**वि॰प्र॰ - १२.०९**—
 तस्य दशायां प्रवर्तौ+++(=कर्णालङ्कारौ सौवर्णौ)+++ प्रबध्य  
 दर्व्याम् आधायाज्येनाभ्यानायन्न् उत्तरा आहुतीर्हुत्वा जयादि प्रतिपद्यते ९
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 9. To the skirt (of that garment) he ties two earrings, puts them into the (sacrificial spoon called) Darvi, offers the oblations (indicated by the) next (Mantras; M. II, 8, 1-8), pouring the Ājya over (the ear-rings), and enters upon (the performance of) the Jaya and following oblations.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **तस्यो**त्तरस्य वाससो **दशायां प्रवर्तौ** कर्णालङ्कारौ सौवर्णौ **प्रबध्य दर्व्यामाधायाज्येन** उत्तरा अष्टौ प्रधानाहुतीर् जुहोति ।
 **अभ्यानायन्** प्रवर्तयोरुपर्याज्येनानयनं कारयन्नित्यर्थः ।
 अभ्यानयन् इति वा पाठः ।
@@ -9908,10 +8699,8 @@ MISSING??
 अभ्यानीयाभ्यानीयेत्यर्थः ।
 सर्वथा प्रवर्तयोरुपर्यासिक्तेनाज्येन प्रधानहोमः ।
 जयादिवचनं प्रवर्तावपनीय यथासिद्धं प्रतिपद्येतेत्येवमर्थम् ॥९॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **तस्य अनन्तरप्रकृतस्य वाससो **दशायां प्रवर्तौ **कुण्डले सौवर्णे **प्रबध्य** तावुपायेन दर्व्या अग्रे स्थापयित्वा ।
 **आज्येन** इति परिभाषाप्राप्तानुवादोभ्यानयनाविधानार्थः ।
 अभ्यानायमिति णमुलन्तोऽर्थपाठः ।
@@ -9920,31 +8709,24 @@ MISSING??
 सूचनात् सूत्रमिति निर्वचनाच्च सूत्रे सर्वत्रानेकार्थविधिनिबन्धनो ।
 वाक्यभेदोऽपि नैव दोष इत्युक्तम् "अग्निमिध्वा" (आप.गृ.१-१२.) इत्यत्र ।
 केचित् – सव्येन हस्तेन अभ्यानायन्नन्येन वाभ्यानायन्निति पाठेन भवितव्यमित्याचक्षते ॥९॥
-</details>
-
-तस्य दशायां प्रवर्तौ प्रबध्य दर्व्यामाधायाज्येनाभ्यानायन्नुत्तरा आहुतीर्हुत्वा जयादि प्रतिपद्यते।
 
 ## १२ १० परिषेचनान्तङ् कृत्वताभिरेव
 
+**वि॰प्र॰ - १२.१०**—
 परिषेचनान्तं कृत्वा +एताभिर्+++(→"आयुष्यं वर्चस्यम्")+++ एव दक्षिणे कर्ण आबध्नीतैताभिस् सव्ये १०
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 10. Having performed (the ceremonies) down to the sprinkling (of water) round (the fire), he should tie (one of the ear-rings) with the same (verses) to his right ear, and with the same (verses one) to his left ear.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 परिषेचनान्तवचनमानन्तर्यार्थम् ।
 तेनास्याहनि भोजनं न भवति ।
 एताभिरेवाहुतिभिः आहुत्यर्थैर्मन्त्रैरित्यर्थः ।
 वचनादेकं कर्म बहुमन्त्रं स्वाहाकारवांश्च मन्त्रः प्रयोज्यः ।
 सव्ये चेत्युच्माने मन्त्राणां विभज्य विनियोगः स्यात् ।
 तस्मात् पुनरेताभिरित्त्युक्तम् ॥१०॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 परिषेचनान्तरमेव **एताभिरेव** "आयुष्यं वर्चस्यम्" इत्यष्टाभिरेव **दक्षिणे कर्णे** प्रवर्तयोरेकं **आबध्रीत** प्रतिमुञ्चेत् ।
 तथान्यम्
 **एताभिरेव सव्ये** कर्णे ।
@@ -9954,12 +8736,10 @@ MISSING??
 "पुरोडाशकपालेन तुषानुपवपति" इत्यादिवदधिष्ठानलक्षणया विनियुक्ताकारमतिरोधायापि विनियोगोपपत्तेः, ऋङ्मन्त्रविषये त्वनेकार्थत्वमपि नायुक्तमित्याग्नेय्यधिकरणे उक्तत्वाच्च ।
 केचित् – एताभिरित्यनेन प्रकृताहुतिपरामर्शादाहुत्यर्था मन्त्रा लक्ष्यन्ते "पितॄणां याज्यानुवाक्याभिरुपतिष्ठते" इतिवदिति ।
 मैवम्– यतः पूर्वत्रोत्तराहुतीरिति लक्षणया प्रकृतानां मन्त्राणामपि परामर्शो वरम्; नत्विहापि वाक्ये लक्षणा ॥१०॥
-</details>
-
-परिषेचनान्तं कृत्वताभिरेव दक्षिणे कर्ण आबध्नीतैताभिस्सव्ये।
 
 ## १२ ११ एवमुत्तरैर्यथालिङ्गं
 
+**वि॰प्र॰ - १२.११**—
 एवमुत्तरैर् यथालिङ्गं -
 स्रजश् शिरस्य्  
 आञ्जनम्  
@@ -9968,13 +8748,10 @@ MISSING??
 छत्रं  
 दण्डमिति ११  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 11. In the same way he should with the following (formulas, M. II, 8, 9-9, 5), according to the characteristics (contained in them), (put) a wreath on his head, anoint (his eyes), look into a mirror, (put on) shoes, (and should take) a parasol and a staff.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 एवमुत्तरैरपि मन्त्रैर्यथालिङ्गं स्रगादीनि षट्द्रव्याण्युपयुञ्जीत यथार्हम् ।
 तत्र "शुभिके शिर" इति द्वाभ्यां स्रजश्शिरसि बन्धनम् ।
 यथालिङ्गवचनात् (द्वाभ्याम् "इमां तामपिनह्ये" इति) । स्रज इति षष्ठ्येकवचनम्, न प्रथमाया द्वितीयाया वा बहुवचनम् ।
@@ -9997,10 +8774,8 @@ MISSING??
 देवस्य त्वेति यजुषा दण्डमादत्ते ।
 वैणवमित्याश्वलायनः ॥
 (आश्व.गृ.३-८-१५.) ॥११॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 यथा कर्ममध्ये समन्त्रकं प्रवर्त्तौ हि बद्धौ, **एवमुत्तरैर्मन्त्रैर्यथालिङ्गं** मन्त्रलिङ्गानुसारेण स्रगादिषट्कं आबध्नीत कर्तव्यमित्यादि यथार्हं वाक्यशेषः ।
 तत्र "शुभिके शिरः" इत्यनयैकयैव शिरसि स्रजमाबध्नीत ।
 "यामाहरत्" इत्येषा विकल्पार्था ; "एकमन्त्रणि कर्माणि" ।
@@ -10024,102 +8799,74 @@ MISSING??
 तदसत् ; "एकमन्त्राणि" (आप.प.१-४१) इत्यादिपरिभाषाविरुद्धत्वात् ।
 "एवमुत्तरैर्यथालिङ्गम्" इत्यस्य च पूर्वव्याख्यानेऽप्युपपत्तेः ।
 "मयि पर्वत पूरुषम्" इत्यत्र पाठे प्रश्लिष्टेऽपि विभागे निराकाङ्क्षत्वात्, वाक्यभेदावगतेश्च ॥११॥
-</details>
-
-एवमुत्तरैर्यथालिङ्गं स्रजश्शिरस्याञ्जनमादर्शावेक्षणमुपानहौ छत्रं दण्डमिति ॥
 
 ## १२ १२ वाचं यच्छत्यानक्षत्रेभ्यः
 
+**वि॰प्र॰ - १२.१२**—
 वाचं यच्छत्य् आनक्षत्रेभ्यः १२
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 12. He keeps silence until the stars appear.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 +++(सम्पादकटिप्पनी - इदं सूत्रम् अग्रिमे व्याख्यातम् ।)+++
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 +++(सम्पादकटिप्पनी - इदं सूत्रम् अग्रिमे व्याख्यातम् ।)+++
-</details>
-
-वाचं यच्छत्यानक्षत्रेभ्यः।
 
 ## १२ १३ उदितेषु नक्षत्रेषु
 
+**वि॰प्र॰ - १२.१३**—
 उदितेषु नक्षत्रेषु प्राचीम् उदीचीं वा दिशम् उपनिष्क्रम्योत्तरेणार्धर्चेन दिश उपस्थाय  
 +उत्तरेण नक्षत्राणि चन्द्रमसम् इति १३  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 13. When the stars have appeared, he goes away towards the east or north, worships the quarters (of the horizon) with the next hemistich, and the stars and the moon with the next (M. II, 9, 6).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 ततः उत्तरेणार्धर्चेन "देवीष्षडुर्वीर्" इत्यनेन प्राङ्मुखः प्राञ्जलिः सर्वा दिशो मनसि कृत्वा मन्त्रान्तेन प्रदक्षिणमावृत्य समनुवीक्षते ।
 षडेव दिशः। षडुर्वीरिति लिङ्गात् ।
 प्राच्याद्याश्चतस्रः ऊर्ध्वा अधरा चेति ।
 तत **डत्तरेणा**र्धचेन "मा हास्मही"त्यनेन **नक्षत्राणि चन्द्रमसं** च सहोपतिष्ठते ॥१३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 इदं च व्याख्यातम् ॥१२॥
 **उत्तरेणार्धचेन** "देवाष्षडुर्वीः" इत्यनेन **दिशः** अवाचीषष्ठा **उपस्थाय, उत्तरेण** "मा हास्महि" इत्यर्र्धचेन **नक्षत्राणि चन्द्रमसं** चोपतिष्ठते ।
 श्रुतिबलाच्च "मा हास्महि" इत्यत्र नक्षत्राणीत्यध्याहृत्य तानि प्रकाश्यान्येव ॥१३॥
-</details>
-
-उदितेषु नक्षत्रेषु प्राचीमुदीचीं वा दिशमुपनिष्क्रम्योत्तरेणार्धर्चेन दिश उपस्थायोत्तरेण नक्षत्राणि चन्द्रमसमिति।
 
 ## १२ १४ रातिना सम्भाष्य
 
+**वि॰प्र॰ - १२.१४**—
 रातिना सम्भाष्य यथार्थं गच्छति १४
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 14. Having spoken with a friend he may go where he likes.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **रातिना** बन्धुना **संभाष्य** किं मया कर्तव्यम्? क आश्रमः प्रतिपत्तव्यः? इति संभाषणं कृत्वा तेन रातिना सह **गच्छति** अवधृतमाश्रम प्रतिपद्यत इत्यर्थ ।
 "बुद्ध्वा कर्माणि यत् कामयेत तदारभेत" (आप.ध.२-२१-५.) इत्यनेनैव सिद्धे पुनर्वचनं प्रव्रजतोऽपि संभाषणान्तं स्नानकर्म यथा स्यादिति ॥१४॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **रातिः** मित्रं; रमयतीति व्युत्पत्या ।
 तेन सह विस्रब्धस्सम्भाष्य आत्मशक्त्याद्यनुरूपं धर्मादिकं विचार्य निश्चित्य ।
 यथार्थं गच्छति तेन रातिना सह योऽर्थो धर्मो मोक्षो वा साध्यत्वेनावधृत, तदनुरूपमाश्रमं गार्हस्थ्यं मौनं वा प्रतिपद्यते ।
 एवं च ब्रह्मचर्यादेव प्रव्रजतोऽपि सम्भाषणान्तं स्नानं कृत्वैव प्रव्रज्यात् ॥१४॥
 इति श्रीसुदर्शनाचार्याविरचिते गृह्यतात्पर्यदर्शने द्वादशः खण्डः समाप्तः ॥
-</details>
-
-रातिना सम्भाष्य यथार्थं गच्छति।
 
 # १० मधुपर्कः
 
 ## १३ ०१ अथैतदपरन् तूष्णीमेव
 
+**वि॰प्र॰ - १३.०१**—
 अथैतदपरं तूष्णीमेव तीर्थे स्नात्वा तूष्णीं समिधमादधाति ।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 1. Now this (is) another (way for performing the Samāvartana). He bathes silently at a bathing-place and puts silently a piece of wood on (the fire).
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 एवं स्नानस्य मुख्यकल्पं विधायानुकल्पं विदधाति–
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 व्याख्यातं स्नानकर्म गरीयश्च मुख्यं च ।
 अथेदानीमेतदपरं स्नानविधानं लघीयश्च गौणं च व्याख्यायते ।
 किं तत्? तूष्णीमेव तीर्थे भूमिष्ठे जले स्नाति ।
@@ -10131,10 +8878,8 @@ MISSING??
 नान्यत् किञ्चित् "प्रागुदयात् व्रजम्" इत्यादिकम् ।
 वपनादि तु लौकिकमधर्मकं भवति ।
 तत्र प्रयोगः–केशश्मश्रुनखलोमानि वापयित्वा मेखलादण्डमजिनमित्यपनीय तूष्णीमेव तीर्थे स्नात्वा दन्तधावनमौदुम्बरेण काष्ठेन कृत्वा स्नानीयाच्छादितः पुनः स्नात्वा अहते वाससी परिधायाचम्याग्निमुपसमाधाय संपरिस्तीर्य पालाशीं समिधमग्निं मनसा ध्यायन्नाधाय मणिप्रभृतीन्यलङ्करणानि यथोपपादमुपादत्ते तूष्णीमेव सर्वम् ॥१॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **अथापरमेतद्** विधानम् ।
 उच्यते इति शेषः ।
 **तीर्थे** पुण्यनद्यादौ ।
@@ -10146,23 +8891,18 @@ MISSING??
 एवमेव "अथैतदपरं दध्न एवाञ्जलिना जुहोति (आप. गृ.२२-१०.) इत्यस्यापि व्याख्यानम् ।
 प्रयोगस्तु—ब्रह्मचारिलिङ्गानि मेखलादीनि त्यक्त्वा तीर्थे तूष्णीं स्नात्वा, वासोऽन्तरपरिधानादि कृत्वा, श्रोत्रियागारादग्निमाहृत्य "यत्र क्व चाग्निम्" इति विधिनोपसमाधाय, तत्र प्रजापतिं मनसा ध्यायन् तूष्णीमेव समिधमादधाति ।
 केचित्–केशश्मश्रु वपनादिकमन्यदप्यविरोधि तूष्णीमेव करोतीति ॥१॥
-</details>
-
-अथैतदपरं तूष्णीमेव तीर्थे स्नात्वा तूष्णीं समिधमादधाति ।
 
 ## १३ ०२ यत्रास्मा अपचितिम्
 
+**वि॰प्र॰ - १३.०२**—
 यत्रास्मा अपचितिं कुर्वन्ति तत्कूर्च उपविशति यथापुरस्तात्।
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+2. [#1]  He sits down on a bunch of grass, as stated above (comp. M. II, 9, 7), at a place where they are going to honour him (with the Argha reception).
 
-2. [f1]  He sits down on a bunch of grass, as stated above (comp. M. II, 9, 7), at a place where they are going to honour him (with the Argha reception).
+- #1 :   13, 2. See above, IV, II, 7.
 
-[f1]:  13, 2. See above, IV, II, 7.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 उक्तयोरन्यतरेण स्नातको भवति ।
 तस्यास्मिन् काले बन्धुभिरपचितिः कार्या; गोमधुपर्कार्हो वेदाध्याय इति वचनात् ।
 आवेद्यार्घ्यं दद्याद् (बौ.गृ.१-२-१) इति कल्पान्तरम् ।
@@ -10170,30 +8910,23 @@ MISSING??
 "विष्टरं पाद्यमर्घ्यमाचमनीयं मधुपर्को गौरित्येतेषां त्रिस्त्रिरेकैकं वेदयन्ते" (आश्व. गृ. १-२१-६.) इत्याश्वलायनः ।
 तत्र **यत्र** देशे**ऽस्मै अपचितिं कुर्वन्ति** बान्धवाः, तत्र तैर्दत्ते **कूर्चे उपविशति यथापुरस्ताद् **उपनयने आचार्यः ।
 कूर्च प्रत्तमुपादायोदगग्रं निधाय तस्मिन् "राष्ट्रभृदसी"त्यनेनोपविशतीत्यर्थः ॥२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **यत्र** यस्मिन् स्वधर्मयुक्तस्य कुटुम्बिनो गृहे आतिथ्यार्थमागताय **अस्मै** स्नातकाय **अपचितिं** पूजां मधुपर्काख्यां कुर्वते कुटुम्बिनः ।
 बहुवचनं चानुपादेयगतत्वादविवक्षितम् ।
 अत एवोत्तरत्र प्राहेत्येकवचनम् ।
 तत् तत्र गृहे तैर्दत्ते कूर्च उपविशति ।
 **यथापुरस्तात्** उपनयने आचार्यः "राष्ट्रभृदसि" इति यजुषा उपविशति तथा उपविशेदित्यर्थः ॥२॥
-</details>
-
-यत्रास्मा अपचितिं कुर्वन्ति तत्कूर्च उपविशति यथापुरस्तात्।
 
 ## १३ ०३ एवमुत्तराभ्यां यथालिङ्गम्
 
+**वि॰प्र॰ - १३.०३**—
 एवमुत्तराभ्यां यथालिङ्गं राजा स्थपतिश्च ।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 3. A king and a chieftain (sit down) in the same way (as a Brāhmaṇa), with the next two (formulas, M. II, 9, 8. 9), according to the characteristics (contained in them).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **एवं राजा स्थपतिश्** च यथा ब्राह्मणः स्नातकः कूर्चे उपविशति ।
 यथालिङ्गमाचार्यासन्दीति ।
 एवं राजा स्थपतिश्च पूज्यमानौ **उत्तराभ्यां** यजुर्भ्यां यथालिङ्गमुपविशतः ।
@@ -10208,10 +8941,8 @@ MISSING??
 तेन क्षत्रियवैश्ययोः तूष्णीमुपवेशनम् ।
 तत्र "आचार्यायर्त्विजे श्वशुराय राज्ञ"इति राज्ञोऽपचितिः ।
 अधिपतेस्तु श्वशुरत्वेनापचितिः ॥३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 यथा ब्राह्मणः पूज्यो मन्त्रेणोपविष्टः, एवं **राजा स्थपतिश्चोत्तराभ्यां** यथालिङ्गं "राष्ट्रभृदसि सम्राडासन्दी" इति राजा, "राष्ट्रभृदस्याधिपत्न्यासन्दी" इति स्थपतिश्चोपविशेदित्यर्थः ।
 राजा च क्षत्रिय एव, न तु प्रजापालनकर्ता ऽन्यवर्णोऽपि ।
 ननु क्षत्रिये राजशब्दप्रयोग आन्ध्राणां, आर्याणां तु प्रजापालनादिकर्तर्येव, तत्कथं बलवदार्यप्रयोगबाधेन राजा क्षत्रिय एवेति? मैवम् ।
@@ -10219,46 +8950,34 @@ MISSING??
 स्थपतिश्च महदाधिपत्यं प्राप्तोऽन्यवर्णोऽपि ।
 अन्ये–वैश्यः स्थपतिरिति ।
 केचित्तु–क्षत्रिय एव राज्याभिषिक्त इति ॥३॥
-</details>
-
-एवमुत्तराभ्यां यथालिङ्गं राजा स्थपतिश्च ।
 
 ## १३ ०४ आपः पाद्या
 
+**वि॰प्र॰ - १३.०४**—
 आपः पाद्या इति प्राह ।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 4. (The host) announces (to the guest), 'The water for washing the feet!'
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ मधुपर्कप्रदाता पादप्रक्षालनार्थं अप उपसंगृह्य "आपः पाद्या" इति प्राह ॥४॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अथ अपचेता पादप्रक्षालनार्था अप उपसङ्गृह्य "आपः पाद्याः" इति प्राह ।
 एतच्च सम्वादवचनं अनन्तरं यत्कर्तव्यं तत्कुर्वित्येवमर्थम् ।
 एवमेव प्रयोजनं "अर्हणीया आपः" इत्यादिष्वपि ॥४॥
-</details>
-
-आपः पाद्या इति प्राह ।
 
 ## १३ ०५ उत्तरयाऽभिमन्त्र्य दक्षिणम्
 
+**वि॰प्र॰ - १३.०५**—
 उत्तरयाऽभिमन्त्र्य दक्षिणं पादं पूर्वं ब्राह्मणाय प्रयच्छेत्सव्यँ शूद्राय।
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+5. [#2]  (The guest) should recite the next (verse, II, 9, 10) over (that water) and should stretch out the right foot first to a Brāhmaṇa, the left to a Śūdra.
 
-5. [f2]  (The guest) should recite the next (verse, II, 9, 10) over (that water) and should stretch out the right foot first to a Brāhmaṇa, the left to a Śūdra.
+- #2 :   Comp. Āśvalāyana-Gṛhya I, 24, 11. 12.
 
-[f2]:  Comp. Āśvalāyana-Gṛhya I, 24, 11. 12.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ पूज्यमानस्ता अपः उत्तरयर्चा "आपः पादावनेजनी"रित्येतयाऽभिमन्त्र्य प्रक्षालयित्रे **"ब्राह्मणाय"** दक्षिणं पादं पूर्वं **प्रयच्छेत्** प्रसारयेत् ।
 **सव्यं शूद्राय** क्षत्रियवैश्याभ्यामनियमः ।
 पुंलिङ्गस्याविवक्षितत्वात् ।
@@ -10268,199 +8987,143 @@ MISSING??
 पत्नीयजमानौ जङ्घे धावत इति यज्ञे विशेषः ।
 आपः पाद्या इति प्रकरणादेव सिद्धे पादग्रहणमुत्तरत्र पादप्रत्ययो माभूदित्येवमर्थम् ।
 तेन प्रक्षालयित्रुपस्पर्शनं पादे न भवति ॥५॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अथ पूज्यस्ता अपः "आपः पादावनेजनीः" इत्येतयाऽभिमन्त्र्य प्रथमं **दक्षिणं पादं ब्राह्मणाय** प्रक्षालयित्रे **प्रयच्छेत्** ।
 शूद्राय तु पूर्वं सव्यम् ।
 अत्र ब्राह्मणशूद्रावेव प्रक्षालयितारौ, न तु राजन्यवैश्यौ; तयोरनभिधानात् ।
 अन्ये तु– क्षत्रियवैश्याभ्यां अनियमेन पूर्वं पादं प्रयच्छेदिति ॥५॥
-</details>
-
-उत्तरयाऽभिमन्त्र्य दक्षिणं पादं पूर्वं ब्राह्मणाय प्रयच्छेत्सव्यँ शूद्राय।
 
 ## १३ ०६ प्रक्षालयितारमुपस्पृश्योत्तरेण
 
+**वि॰प्र॰ - १३.०६**—
 प्रक्षालयितारमुपस्पृश्योत्तरेण यजुषाऽऽत्मानं प्रत्यभिमृशेत् ।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 6. Having touched the person who washes him, he should touch himself (i.e. his own heart) with the next (formula, M. II, 9, II).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 तथा स्वेन हस्तेनावनेक्तुः पाणी संस्पृशेद् (बौ.गृ.१-२.) इति कल्पान्तरम् ।
 **उत्तरेण यजुषा** "मयि महः" इत्यनेन प्रतीचीनमभिमर्शनम् ।
 तच्च हृदयदेशे भवति ।
 आत्मनः स्थानं हि तत् ॥६॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 ततः प्रक्षालितपादस्तं प्रक्षालयितारं पाणावुपस्पृश्य "मयि महः" इति यजुषा आत्मानं हृदयदेशे प्रत्यभिमृशेत् प्रतिलोमेन पाणिना स्पृशेत् ।
 ततोऽपामुपस्पर्शनम् ॥६॥
-</details>
-
-प्रक्षालयितारमुपस्पृश्योत्तरेण यजुषाऽऽत्मानं प्रत्यभिमृशेत् ।
 
 ## १३ ०७ कूर्चाभ्याम् परिगृह्य
 
+**वि॰प्र॰ - १३.०७**—
 कूर्चाभ्यां परिगृह्य मृन्मयेना'र्हणीया आप' इति प्राह ।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 7. (The host, taking the Argha water) in an earthen vessel which he holds with two bunches of grass, announces (to the guest), 'The Argha water!'
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 ततः प्रदाता मृण्मये पात्रे उपनीता अपः **कूर्चाभ्याम्** अधस्तादुपरिष्टाच्च **परिगृह्य "अर्हणीया आप" इति प्राह** निवेदयति ।
 पुष्पाक्षतैस्संयुक्ता इति कल्पान्तरम् ॥७॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अथार्हयिता मृन्मये पात्र अर्हणार्थाः पुष्पाक्षतसंयुक्ताः अप आनीय, कूर्चाभ्यामधस्तादुपरिष्टाच्च **परिगृह्य** "अर्हणीया आपः" इति प्राह ॥७॥
-</details>
-
-कूर्चाभ्यां परिगृह्य मृन्मयेना'र्हणीया आप' इति प्राह ।
 
 ## १३ ०८ उत्तरयाऽभिमन्त्र्याञ्जलावेकदेश
 
+**वि॰प्र॰ - १३.०८**—
 उत्तरयाऽभिमन्त्र्याञ्जलावेकदेश आनीयमान उत्तरं यजुर्जपेत् ।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 8. (The guest) should recite the next (formula, II, 9, 12) over (that water) and should murmur the next Yajus (II, 9, 13), while a part (of the water) is poured over his joined hands.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अर्हणीया अपः निवेदिता **उत्तरया** "आमाग"न्नित्येतया अभिमन्त्रयते ।
 पूज्यमानस्ततोऽञ्जलिं कृत्वा हस्तेन ततस् **तस्याञ्जलौ**
 एतासामेकदेशमानयति प्रदाता ।
 तस्मिन्न् **आनीयमाने उत्तरं यजुः** "विराजो दोहोऽसी"त्येतत् **जपेत्** पूज्यमानः ॥८॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अथ पूज्यस्ता अपः "आमागन्" इत्येतया**ऽभिमन्त्र्य** तासामेकदेशे स्तोके स्वाञ्जलौ दात्रा **आनीयमाने** "विराजो दोहोऽसि" इति **यजुर्जपेत्** ॥८॥
-</details>
-
-उत्तरयाऽभिमन्त्र्याञ्जलावेकदेश आनीयमान उत्तरं यजुर्जपेत् ।
 
 ## १३ ०९ शेषम्
 
+**वि॰प्र॰ - १३.०९**—
 शेषं पुरस्तान्निनीयमानमुत्तरयाऽनुमन्त्रयते ।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 9. Over the rest (of the water) which is poured out towards the east, he recites the next (verse, M. II, 9, 14).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ तासामपां शेषं पूर्वस्यां दिशि नयति प्रदाता ।
 तत् निनीयमानं **उत्तरयर्चा** "समुद्रं व" इत्येतया**ऽभिमन्त्रयते** पूज्यमानः ।
 एतस्मिन् काले वस्त्रयुगलं कुण्डलयुगं गां स्रजं यच्चान्यदलङ्करणार्थं तत्सर्वं दद्यात् ।
 भोजनान्त इत्यन्ये ।
 तत्सर्वमपचितिशब्देन चोदितं द्रष्टव्यम् ॥९॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अथ तासां शेषं दात्रा नीयमानं पूज्यः "समुद्रं वः" इत्येतया अनुमन्त्रयते ।
 केचित्— अस्मिन् काले भोजनान्ते वा पूज्याय वस्त्रकुण्डलयुगाद्यलङ्करणं दातव्यम् ; अन्यथाऽयं पूजित एव न भवति ।
 एतच्चापचितिशब्देनास्माकमपि चोदितमेवेति ॥९॥
-</details>
-
-शेषं पुरस्तान्निनीयमानमुत्तरयाऽनुमन्त्रयते ।
 
 ## १३ १० दधि मध्विति
 
+**वि॰प्र॰ - १३.१०**—
 दधि मध्विति संसृज्य कांस्येन वर्षीयसा पिधाय कूर्चाभ्यां परिगृह्य "मधुपर्क" इति प्राह ।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 10. (The host) pours together curds and honey in a brass vessel, covers it with a larger (brass cover), takes hold of it with two bunches of grass, and announces (to the guest), 'The honey-mixture!'
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **वर्षीयसा** बृहता **कांस्येन** पात्रेण मधुपर्कं प्राह ।
 कांस्येन वर्षीयसा पिधायेत्येवमपि सम्बन्धः ।
 तेनोभयोः पात्रयोः कांस्यनियमः सिद्धो भवति ।
 इतिशब्दः प्रकारे–दधि मध्विति वा पयो मध्विति वेति ॥१०॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 दधि मध्वित्येतद् द्वयं नियमविधानात् कस्मिंश्चित्पात्रे संसृज्य, ततो वर्षीयसा बृहता कांस्येन पात्रेण पिधाय ।
 शेषं व्यक्तम् ।
 अन्ये तु अपिधानं कांस्यं प्रदर्शनार्थम्, तेनेतरदपि कांस्यमेवेति ॥१०॥
-</details>
-
-दधि मध्विति संसृज्य कांस्येन वर्षीयसा पिधाय कूर्चाभ्यां परिगृह्य "मधुपर्क" इति प्राह ।
 
 ## १३ ११ त्रिवृतमेके घृतम्
 
+**वि॰प्र॰ - १३.११**—
 त्रिवृतमेके घृतं च ।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 11. Some take three substances, (those stated before) and ghee.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 त्रयाणां द्रव्याणां समुदायः **त्रिवृत्** ।
 पूर्वोक्ते द्वे दधि मध्विति वा पयो मध्विति वा, घृतञ्च तृतीयम् ॥११॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 त्रयाणां द्रव्याणां समाहारस्त्रिवृच्छब्देनोच्यते ।
 तस्मिन् पक्षे पूर्वोक्ते दधिमधुनी घृतं च संसर्जनीयानि ॥११॥
-</details>
-
-त्रिवृतमेके घृतं च ।
 
 ## १३ १२ पाङ्क्तमेके धानास्सक्तूंश्च
 
+**वि॰प्र॰ - १३.१२**—
 पाङ्क्तमेके धानास्सक्तूंश्च।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 12. Some take five, (the three stated before), and grains, and flour.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 पञ्चानां द्रव्याणां समुदायः **पाङ्क्तम् ।**
 दधि मधु घृतं धानास्सक्तवः इति ॥१२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 इहापि पञ्चानां समुदायः पाङ्क्तः ।
 शेषं पूर्ववत् ॥१२॥
-</details>
-
-पाङ्क्तमेके धानास्सक्तूंश्च।
 
 ## १३ १३ उत्तराभ्यामभिमन्त्र्य
 
+**वि॰प्र॰ - १३.१३**—
 उत्तराभ्यामभिमन्त्र्य यजुर्भ्यामप आचामति पुरस्तादुपरिष्टाच्चोत्तरया त्रिः प्राश्यानुकम्प्याय प्रयच्छेत् ।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 13. The guest recites the next two (formulas, M. II, 10, 1. 2) over (the honey-mixture) and sips water with the two Yajus (II, 10, 3. 4) before (eating) and afterwards; with the next (verse, II, 10, 5) he should partake three times (of the food) and should give the remainder to a person towards whom he is kindly disposed.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ तं मधुपर्कम् **उत्तराभ्याम्** ऋग्भ्यां "त्रय्यै विद्यायै, "आमागन्न्" इत्येताभ्यामभिमन्त्र्य पूज्यमानः प्रतिगृह्णाति ।
 पाद्यादीनामभिमन्त्र्य प्रतिग्रहदर्शनात् मधुपर्कस्याभिमन्त्र्य प्रतिग्रहः, न प्रतिगृह्याभिमन्त्रणम् ।
 ततस्तं "यन्मधुन" इत्येतया त्रिः प्राश्नाति ।
@@ -10471,10 +9134,8 @@ MISSING??
 **शेषं** मधुपर्कप्राशनशेषं **अनुकम्प्याय** अनुग्राह्याय पुत्राय भ्रात्रे वा समावृत्तायैव प्रयच्छेत् ।
 सोऽपि तं प्राश्नाति ।
 सोमभक्षणे मधुपर्कप्राशने भोजने च मध्ये नोच्छिष्टतेति शिष्टाः स्मरन्ति ॥१३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अथ पूज्यस्तं मधुपर्कं प्रतिगृह्यापिधानपात्रमपनीय "त्रय्यै विद्यायै" "आमागन् यशसा" इति द्वाभ्यामभिमन्त्र्य ।
 "अमृतोपस्तरणमसि" इति यजुषा **पुरस्तात्** प्राशनादपः पिबति ।
 तत आचम्य "यन्मधुनो मधव्यम्" इत्यनया त्रिः प्राश्नाति ।
@@ -10498,75 +9159,56 @@ MISSING??
 मैवम् ; यतोऽस्माकमपि "यजुर्भ्यामप आचामति" इति शब्दान्तरेणाचमनयोः पृथगेवोपदेशः ।
 अस्मादेव पृथगुपदेशात्तदर्थानामपामावेदनं चाक्षेप्यम् ।
 अतोऽस्माकं तेषां चोपदेशे वैषम्याभावात्तुल्ययोगक्षेममेवाचमनम् ॥१३॥
-</details>
-
-उत्तराभ्यामभिमन्त्र्य यजुर्भ्यामप आचामति पुरस्तादुपरिष्टाच्चोत्तरया त्रिः प्राश्यानुकम्प्याय प्रयच्छेत् ।
 
 ## १३ १४ प्रतिगृह्यैव राजा
 
+**वि॰प्र॰ - १३.१४**—
 प्रतिगृह्यैव राजा स्थपतिर्वा पुरोहिताय ।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 14. A king or a chieftain should only accept it and (give it) to his Purohita.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 एवकारात् प्राशनमकृत्वा पुरोहिताय प्रदानम् ।
 स विधिवत् प्राश्नाति ॥१४॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **राजा स्थपतिश्च** मधुपर्कं **प्रतिगृह्यैव पुरोहिताय** प्रयच्छेत् ।
 एवकारादभिमन्त्रणमकृत्वा ।
 अभिमन्त्रणादि तु प्रशनान्तं पुरोहितस्यैव ।
 पुनश्चोत्तरं कर्म राजादेरेव ॥१४॥
-</details>
-
-प्रतिगृह्यैव राजा स्थपतिर्वा पुरोहिताय ।
 
 ## १३ १५ गौरिति गाम्
 
+**वि॰प्र॰ - १३.१५**—
 गौरिति गां प्राह ।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 15. (The host) announces the cow with (the word), 'The cow!'
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथाचाम्योपविष्टाय **गां** निवेदयते गौरिति ।
 स्त्री च गौर्भवति, गौर्धेनुभव्येति दर्शनात् ।
 यद्वा पुमानपि भवति ।
 श्रूयते हि—
 "तद्यथैवादो मनुष्यराज आगतेऽन्यस्मिन् वार्हति उक्षाणं वेहतं वा क्षदन्ते" इति ।
 (ऐ. ब्रा. १-३-४.) एवमर्थमेवात्र गामित्युक्तं गोजातिमात्रस्य निवेदनं यथा स्यात् । अन्यथा गौरिति प्राहेत्येतावता सिद्धं यथा पाद्यदिषु ॥१५॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 प्राशने कृते दाता **"गौः" इति गां प्राह** कथयति ।
 गौश्च स्त्री, "गौर्धेनुभव्या" इति स्त्रीलिङ्गनिर्देशात् ।
 एतच्च कथनं, किमियं गौस्संज्ञप्यतामुत्सृज्यतां वा? इति पूज्याभिप्रायनिश्चयार्थम् ।
 स च स्वाभिप्रायं दातुर्ब्रूयात् ॥१५॥
-</details>
-
-गौरिति गां प्राह ।
 
 ## १३ १६ उत्तरयाभिमन्त्र्य तस्यै
 
+**वि॰प्र॰ - १३.१६**—
 उत्तरयाभिमन्त्र्य तस्यै वपाँ श्रपयित्वोपस्तीर्णाभिघारितां मध्यमेनान्तमेन वा पलाशपर्णेनोत्तरया जुहोति ।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 16. After the guest has recited the next (formula, M. II, 10, 6) over (the cow, the host) cools its omentum, and having performed the 'spreading under' and the sprinkling over (of Ājya), he sacrifices it with the next (verse, M. II, 10, 7) with a Palāśa leaf from the middle or the end (of the stalk).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अनुजानीयादित्यध्याहारः ।
 कल्पान्तरे तथा दर्शनात् ।
 ओं कुरुतेति कारयिष्यन् अनुजानीयादिति ।
@@ -10581,10 +9223,8 @@ MISSING??
 "अविकृतमातिथ्यम्" इति वचनात् उपस्तरणाभिघारणयोरप्रसङ्गे वचनम् ।
 पलाशपर्णेनेत्येव सिद्धे मध्यमेनान्तमेनेति वचनं द्विपर्णस्य पलाशवृन्तस्य पर्णेन होमो मा भूदिति ।
 अभावविकल्पार्थं वापूर्वं मध्यमेन तदभावे अन्तमेनेति ॥१७॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 यदि प्रतिगृहीता संज्ञपनमिच्छेत्, तदा "गौरस्यपहतपाप्मा" इत्येतयाऽनवसानया गामभिमन्त्रयते ।
 अमुष्येत्यस्य स्थाने चार्हयितुर्नाम विष्णुशर्मण इति गृह्णाति ।
 ततस्सुखमासीत् ।
@@ -10594,21 +9234,16 @@ MISSING??
 तत्र च मध्यमेनान्तमेन वेति वचनं द्विपर्णप्रतिषेधार्थमभावविकल्पार्थं वा ।
 शिष्टैश्चावदानैस्संस्कृतैस्सहान्नं भोजयेत् ।
 अयं च संज्ञपनपक्षः कलियुगानाचारेषु पठितत्वादिदानीं त्याज्य एव ॥१६॥
-</details>
-
-उत्तरयाभिमन्त्र्य तस्यै वपाँ श्रपयित्वोपस्तीर्णाभिघारितां मध्यमेनान्तमेन वा पलाशपर्णेनोत्तरया जुहोति ।
 
 ## १३ १७ यद्युत्सृजेदुपांशूत्तराञ्
 
+**वि॰प्र॰ - १३.१७**—
 यद्युत्सृजेदुपांशूत्तरां जपित्वोमुत्सृजतेत्युच्चैः ।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 17. If the guest chooses to let (the cow) loose, he murmurs the next (formulas, II, 10, 8-11) in a low voice (and says) loudly, 'Om! Let it loose!' (II, 10, 12).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ यदि गामुत्सृजत्ययं पूज्यमानः स गौरिति प्रोक्ते मन्त्रानुत्तरांश्चतुरो "यज्ञो वर्धताम्" इत्युपांशु जपति ।
 जपित्वा "ओमुत्सृजते" **त्युच्चैः** प्रसौति ।
 प्रदाता च तामुत्त्सृज्यान्यत् मांसं कल्पयति, "नामांसो मधुपर्को भवति" (आश्व. गृ.१९-२८.) इति कल्पान्तरात् ।
@@ -10620,40 +9255,31 @@ MISSING??
 प्रणवाद्युच्चैः, ऊर्ध्वं वा प्रणवात् इति ।
 तेन ब्रह्मणः एवैष विकल्पः सिद्धो भवति ।
 इह प्रसवविधेरभावेऽपि उच्चैरिति वचनादेव प्रसौतिर्द्रष्टव्यः ॥१८॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 यदि पूज्यो गामुत्सृज्यमानामिच्छेत् ।
 अयं च कामप्रवेदने लिङ् ।
 तदोत्तरान् त्रीन् मन्त्रान् "यज्ञो वर्धताम्" इत्यादिकान्  **"उपांशु जपित्वा ओमुत्सृजत" इत्युच्चैः**, प्रब्रूयादिति शेषः ।
 केचित्– यज्ञ इत्यादिकाश्चत्वारो मन्त्रा इति ।
 इयं च गौरुत्सर्जनपक्षेऽपि भोक्तुरेव ॥१७॥
-</details>
-
-यद्युत्सृजेदुपांशूत्तरां जपित्वोमुत्सृजतेत्युच्चैः ।
 
 ## १३ १८ अन्नम्
 
+**वि॰प्र॰ - १३.१८**—
 अन्नं प्रोक्तमुपांशूत्तरैरभिमन्त्र्यों कल्पयतेत्युच्चैः ।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 18. (In this case) he recites the next (formulas, M. II, 10, 13-17) in a low voice over the food which is announced to him (instead of the cow), (and says) loudly, 'Om! Make it ready!' (II, 10, 18).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथान्नं सामिषं समाहृत्य तस्मे प्राह– भूतमिति ।
 सिद्धेऽन्ने भूतमिति प्राह (बौ.गृ. १-२-५५.) इति कल्पान्तरम् ।
 अस्माकं च वैश्वदेवे ।
 तस्मात् भूतमित्येव निवेदनम् ।
 तदन्नं प्रोक्तमुत्तरैः पञ्चभिर्मन्त्रैर्भूतमित्यादिभिः भोक्तोपांश्वभिमन्त्र्य ओंकल्पयतेत्युच्चैः प्रसौति ।
 प्रसूताः परिवेष्टारः परिवेविषन्ति चतुरो नानागोत्रान् ब्राह्मणान् भोजयतेति ब्रूयात्तेषु भुक्तवत्स्वन्नमस्मा उपाहरन्तीति (बौ. गृ. १-२.) कल्पान्तरम् ॥१९॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अथ दाता सिद्धमन्नं "भूतं" इति मन्त्रेण पूज्याय प्रब्रूयान्निवेदयेत् ।
 कुत एतत्? "सिद्धेऽन्ने तिष्ठन् भूतमिति स्वामिने प्रब्रूयात्" (आप. ध.२-३-१०.) इति वैश्वदेवे दर्शनात् ।
 मधुपर्कप्रकरण एव "सिद्धेन्ने तिष्ठन् भूतमिति प्राह" इति कल्पान्तराच्च ।
@@ -10661,21 +9287,16 @@ MISSING??
 उत्तरैर्मन्त्रैः "सुभूतम्" इत्यादिभिः पञ्चभिरभिमन्त्र्य, **ॐ कल्पयतेत्युच्चैः** ।
 अत्राप्यनुजानीयादिति शेषः ।
 ततो भोजनं ; अन्ननिवेदनस्य दृष्टार्थत्वात्, आचाराच्च ॥१८॥
-</details>
-
-अन्नं प्रोक्तमुपांशूत्तरैरभिमन्त्र्यों कल्पयतेत्युच्चैः ।
 
 ## १३ १९ आचार्यायर्त्विजे श्वशुराय
 
+**वि॰प्र॰ - १३.१९**—
 आचार्यायर्त्विजे श्वशुराय राज्ञ इति परिसंवत्सरादुपतिष्ठद्भ्य एतत्कार्यम् ।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 19. For his teacher, for a Ṛtvij, for his father-in-law, for a king he ought to perform this (Arghya ceremony) as often as they visit his house, if at least one year has elapsed (since they came last).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 आचार्यादयः प्रसिद्धाः ।
 तेभ्यश्चतुर्भ्यः परिसंवत्सरं विप्रेष्योपतिष्ठद्भ्यः गृहमातिथ्येनागतेभ्यः एतदपचितिकर्म कूर्चादि भोजनान्तं कर्तव्यम् ।
 केन? गृहस्थेन ।
@@ -10687,10 +9308,8 @@ MISSING??
 तेन विवाहादनन्तरं आचार्यश्वशुराभ्यां निमन्त्र्यापचितिः कर्तव्या ।
 ऋत्विजे च कर्मणि, राज्ञे चाभिषेकानन्तरम् ।
 अथ तेभ्य एव संवत्सरं विप्रोष्योपगतेभ्यश्च कर्तव्यमिति ॥२०॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 यदेतदर्हणं कूर्चादि भोजनान्तं गृहस्थेन स्नातकाय स्नानदिवस एवागताय कर्तव्यमिति विहितं, तदाचार्यादिभ्यः परि**संवत्सरात्** संवत्सरादूर्ध्वं गृहमुपतिष्ठद्भ्यः उपागतेभ्यः पुनः पुनः कार्यं; न तु स्नातकवत्सकृत् ।
 न चाप्यर्वाक्संवत्सरात् ।
 अत्र चेतिशन्दश्चार्थः ।
@@ -10701,27 +9320,20 @@ MISSING??
 अभाव उदकम्, (आप.ध.२-८-५...९.) इति स्नातकायाचार्यायर्त्विजे उपाध्यायाय श्वशुराय राज्ञे च दक्षिणार्थगवा सह मधुपर्को विहितः ।
 किमर्थमिह पुनर्विधीयते? उत्यते इह विकल्पेन विहितस्य त्रिवृतः पाङ्क्तस्य च तस्मिन् गोमधुपर्के अवेदाध्यायाय श्वशुराय च दीयमाने च प्राप्त्यर्थम् ।
 यत्तु तत्रैव "गौर्मधुपर्कश्च" इति पुनर्वचनं, तदाचार्यर्त्विदाध्यायश्वशुरराजभ्य एव परिसंवत्सरादुपतिष्ठद्भ्यः पुनः पुनः कार्यम्, स्नातकवेदाध्यायतिथिभ्यस्तु सकृदेवेत्येवमर्थम् ॥१९॥
-</details>
-
-आचार्यायर्त्विजे श्वशुराय राज्ञ इति परिसंवत्सरादुपतिष्ठद्भ्य एतत्कार्यम् ।
 
 ## १३ २० सकृत्प्रवक्त्रे चित्राय
 
+**वि॰प्र॰ - १३.२०**—
 सकृत्प्रवक्त्रे चित्राय।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 20. For a renowned teacher (of the Veda the ceremony should be performed) once.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 सकृत्न प्रतिवतसरं कलौ गोरालम्भ्स्य न्षेधाद्रौरित्युत्त्का यज्ञो वर्धतामित्यादि जपेत्मध्यमन्त्रलोपः)प्रवक्त्रे वेदस्य वेदार्थस्य च चित्राय प्रसिद्धाय भिन्नसंशयायेत्यर्थः ।
 एवं भूतायोपस्थिताय सकृदेतदपचितिकर्म कर्तव्यं, न प्रतिसंवत्सरमिति ॥२१॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 प्रवक्ता यः पदवाक्यप्रमाणाभ्यां प्रकर्षेण वक्ति साधुशब्दानामुच्चारयिता, प्रमाणोपपन्नं व्याख्याता चेत्यर्थः ।
 चित्रः प्रकाशः लोके प्रसिद्ध इत्यर्थः । इदं प्रवक्तुरेव विशेषणम् ।
 तस्मै सकृदेवैतत् गार्ह्यगेरहितं कार्यम् ।
@@ -10756,29 +9368,22 @@ MISSING??
 तच्चिन्त्यम् ॥२०॥
 इति श्रीसुदर्शनाचार्यकृते गृह्यतात्पर्यदर्शने त्रयोदशः खण्डः ॥
 पञ्चमश्च पटलस्समाप्तः ॥
-</details>
-
-सकृत्प्रवक्त्रे चित्राय।
 
 # ११ सीमन्तोन्नयनम्
 
 ## १४ ०१ सीमन्तोन्नयनम् प्रथमे
 
+**वि॰प्र॰ - १४.०१**—
 सीमन्तोन्नयनं प्रथमे गर्भे चतुर्थे मासि ॥ आपस्तम्बगृह्यसूत्र १४.१ ॥   
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 1. The Sīmantonnayana (or parting of the pregnant wife's hair, is performed) in her first pregnancy, in the fourth month.
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 मन्त्राम्नानक्रमेण विवाहादयस् संस्कारा व्याख्याताः ।
 अनन्तरं तत्-क्रमेणैव सीमन्तादयो व्याख्यायन्ते—
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 सीमन्तो नाम केश-मध्ये रेखाविशेषः ।
 स उन्नीयते यस्मिन् कर्मणि तत् **सामन्तोन्नयनन्नाम** कर्म गर्भसंस्कारः ।
 
@@ -10786,10 +9391,8 @@ MISSING??
 प्रथम-नियमाद् आधार-संस्कारो ऽयम् ।
 
 आधारे च संस्कृते तत्राहिताः सर्व एव गर्भाः संस्कृता भवन्ति ॥१॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **सीमन्तोन्नयनम्** इति कर्म-नाम-धेयम्।  
 यस्मिन् कर्मणि गर्भिण्यास् सीमन्त उन्नीयते तत् व्याख्यास्याम इति शेषः ।
 
@@ -10799,12 +9402,10 @@ MISSING??
 
 **चतुर्थे मासि** चतुर्थे मासे ।
 अल्लोपश्छान्दसः, "छन्दोवत्सूत्राणि भवन्ति" इति स्मृतेः ॥१॥
-</details>
-
-सीमन्तोन्नयनं प्रथमे गर्भे चतुर्थे मासि ।
 
 ## १४ ०२ ब्राह्मणान् भोजयित्वाऽऽशिषो
 
+**वि॰प्र॰ - १४.०२**—
 ब्राह्मणान् भोजयित्वा ऽशिषो वाचयित्वा,  
 अग्नेर् उपसमाधानाद्य्-आज्यभागान्ते  
 ऽन्वारब्धायाम् +++(चौले - अन्वारब्धे)+++  
@@ -10813,78 +9414,67 @@ MISSING??
 परिषेचनान्तं कृत्वा  
    
 
-धा॒ता द॑दातु नो र॒यिम्  
-ईशा॑नो॒ जग॑त॒स्+++(!)+++पतिः॑ ।  
-स नः॑ पू॒र्णेन॑ वावनत् ।
+धा॒ता᳓ द᳜दातु नो र॒यि᳓मी᳓शा᳜नो॒ ज᳓ग᳜त॒स्प᳓तिः᳜ ।  
+स᳓ नᳶ᳜ पू॒र्णे᳓न᳜ वावनत् ॥
 
-धा॒ता प्र॒जाया॑ उ॒त रा॒य ई॑शे +++(=ईष्टे)+++   
-धा॒तेदं विश्व॒म् भुव॑नं जजान ।   
-धा॒ता पु॒त्रं यज॑मानाय॒ दाता॑  
-तस्मा॑ उ ह॒व्यं घृ॒तव॑द् विधेम ।  
+धा॒ता᳓ प्र॒जा᳓या᳜ उ॒त᳓ रा॒य᳓ **ई᳜शे** +++(=ईष्टे)+++   
+धा॒ते᳓दं᳓ वि᳓श्व॒म् भु᳓व᳜नं **जजान** ।   
+धा॒ता᳓ पु॒त्रं᳓ य᳓ज᳜मानाय॒ दा᳓ता᳜+++(→तृन्-स्वरः)+++  
+त᳓स्मा᳜ उ ह॒व्यं᳓ घृ॒त᳓व᳜द् **विधेम** ।  
 
-धा॒ता द॑दातु नो र॒यिम्  
-प्राचीं॑ जी॒वातु॒म् अक्षि॑ताम् ।  
-व॒यं दे॒वस्य॑ धीमहि  
-सुम॒तिँ स॒त्य-रा॑धसः+++(=धनस्य)+++ ।
+धा॒ता᳓ **द᳜दातु** नो र॒यि᳓म्  
+प्रा᳓चीं᳜ जी॒वा᳓तु॒म् अ᳓क्षि᳜ताम् ।  
+व॒यं᳓ दे॒व᳓स्य᳜ **धीमहि**  
+सुम॒तिँ᳓ स॒त्य᳓-रा᳜धसः+++(=धनस्य)+++ ।
 
-धा॒ता द॑दातु दा॒शुषे॒ वसू॑नि  
-प्र॒जाका॑माय मी॒ढुषे॑ +++(=सेक्त्रे)+++ दुरो॒णे +++(=दारेषु)+++ ।  
-तस्मै॑ दे॒वा अ॒मृताः॒ सं व्य॑यन्तां॒ +++(=ददतु)+++  
-विश्वे॑ दे॒वासो॒ अदि॑तिः स॒जोषाः॑ ।
+धा॒ता᳓ **द᳜दातु** दा॒शु᳓षे॒ व᳓सू᳜नि  
+प्र॒जा᳓का᳜माय **मी॒ढु᳓षे᳜** +++(=सेक्त्रे)+++ दुरो॒णे᳓ +++(=दारेषु)+++ ।  
+त᳓स्मै᳜ दे॒वा᳓ अ॒मृ᳓ताः॒ सं᳓ **व्य᳜यन्तां** +++(=ददतु)+++  
+वि᳓श्वे᳜ दे॒वा᳓सो॒ अ᳓दि᳜तिः स॒जो᳓षाः᳜ ।
 
-य᳓स् **त्वा** हृदा᳓ कीरि᳓णा +++(=स्तोत्रिणा)+++ म᳓न्यमानो᳓  
-ऽमर्त्यं म᳓र्त्यो **जो᳓हवीमि** ।  
-जा᳓तवेदो **य᳓शो** अस्मा᳓सु **धेहि**  
-प्रजा᳓भिर् अग्ने **अमृतत्व᳓म् अश्याम्** ॥
+य᳓स् **त्वा᳜** हृ॒दा᳓ की॒रि᳓णा᳜ +++(=स्तोत्रिणा)+++ म᳓न्य᳜मानो  
+अ᳓म᳜र्त्यं॒ म᳓र्त्यो॒ **जो᳓ह᳜वीमि** ।  
+जा᳓त᳜वेदो॒ **य᳓शो᳜** अ॒स्मा᳓सु᳜ **धेहि**  
+प्र॒जा᳓भि᳜र् अग्ने **अमृत॒त्व᳓म् अ᳜श्याम्** ॥
 
-य᳓स्मै त्वँ᳓ सुकृ᳓ते जातवेद उ᳓  
-लोक᳓म् अग्ने कृण᳓वः +++(=कुर्याः)+++ स्योन᳓म् +++(सुखमयम्)+++।  
-अश्वि᳓नँ स᳓ पुत्रि᳓णं वीर᳓वन्तं  
-गो᳓मन्तँ रयिं᳓ नशते +++(=प्राप्नोति)+++ स्वस्ति᳓ ॥
+य᳓स्मै॒ त्वँ᳓ सु॒कृ᳓ते᳜ जातवेद॒ उ᳓  
+लो॒क᳓म् अ᳜ग्ने **कृ॒ण᳓वः᳜** +++(=कुर्याः)+++ स्यो॒न᳓म् +++(सुखमयम्)+++।  
+अ॒श्वि᳓नँ॒ स᳓ पु॒त्रि᳓णं᳜ वी॒र᳓व᳜न्तं  
+गो᳓म᳜न्तँ र॒यिं᳓ **न᳜शते** +++(=प्राप्नोति)+++ स्व॒स्ति᳓ ॥
 
-त्वे᳓ सु᳓ पुत्त्र +++(आमन्त्रिताङ्गत्वाद् अनुदात्तः←)+++शवसो᳓  
-ऽवृत्रन् +++(=अवर्तन्त)+++ का᳓म-कातयः +++(=काम-कामनाः [सुतयः])+++ ।  
-न᳓ त्वा᳓म् इन्द्रा᳓ति रिच्यते ।।
+त्वे᳓ सु᳓ पु᳜त्त्र +++(आमन्त्रिताङ्गत्वाद् अनुदात्तः←)+++शव॒सो᳓  
+ऽवृत्रन् +++(=अवर्तन्त)+++ का᳓म᳜-कातयः +++(=काम-कामनाः [सुतयः])+++ ।  
+न᳓ त्वा᳓म् इ॒न्द्रा᳓ति᳜ रिच्यते ।।
 
-उक्थ᳓उक्थे सो᳓म इ᳓न्द्रं ममाद  
-नीथे᳓नीथे +++(समाप्ते समाप्ते)+++ मघ᳓वानँ सुता᳓सः ।  
-य᳓द् ईँ᳓ सबा᳓धः पित᳓रं न᳓ पुत्राः᳓  
-समान᳓-दक्षा +++(=समानबलाः)+++ अ᳓वसे ह᳓वन्ते ।
+उ॒क्थ᳓उ᳜क्थे॒ सो᳓म॒ इ᳓न्द्रं᳜ ममाद  
+नी॒थे᳓नी᳜थे +++(समाप्ते समाप्ते)+++ म॒घ᳓वा᳜नँ सु॒ता᳓सः᳜ ।  
+य᳓द् ईँ᳓ स॒बा᳓धः᳜ पि॒त᳓रं॒ न᳓ पु॒त्राः᳓  
+समा॒न᳓-द᳜क्षा +++(=समानबलाः)+++ अ᳓व᳜से॒ ह᳓व᳜न्ते ।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 2. (The husband) serves food to Brāhmaṇas and causes them to pronounce auspicious wishes; then, after (the ceremonies) from the putting (of wood) on the fire down to the Ājyabhāga oblations (have been performed), he offers the oblations (indicated in the) next (Mantras, M. II, 11, 1-8), while (the wife) takes hold of him, and enters upon the (performance) of the Jaya and following oblations.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 तत्र पूर्वेद्युर् नान्दीश्राद्धम् ।
 अथ तस्मिन्न् अहनि **ब्राह्मणान् भोजयित्वा** तैर् भुक्तवद्भिर् **आशिषो वाचयित्वा** अग्नेर् उपसमाधानादि प्रतिपद्यते सकृत्-पात्राणि शलल्य्-आदयश् च, सह शम्याः ॥२॥
 अष्टौ प्रधानाहुतयो "धाता ददातु नो रयिम्" इति चतस्रो "यस्त्वाहृदा कीरिणे"ति चतस्रः ॥३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 इह ब्राह्मण-भोजनाशीर्वचनयोर् विधानं उपनयनवत् क्रमार्थम् ।
 पात्रासादन-काले तु यथार्थं शलल्यादीनि सकृद् एवासाद्यानि ।
 शम्याश् च परिध्यर्थे ।
 **उत्तराः** "धाता ददातु नो रयिम्" इति चतस्रो "यस्त्वा हृदा कीरिणा" इति चतस्र इत्यष्टौ ।
 शेषं सुगमम् ॥२॥
-</details>
-
-ब्राह्मणान् भोजयित्वाऽऽशिषो वाचयित्वाऽग्नेर् उपसमाधानाद्य्-आज्य-भागान्ते ऽन्वारब्धायाम् उत्तरा आहुतीर् हुत्वा जयादि प्रतिपद्यते ।
 
 ## १४ ०३ परिषेचनान्तङ् कृत्वा
 
+**वि॰प्र॰ - १४.०३**—
 परिषेचनान्तं कृत्वा ऽपरेणाग्निं प्राचीम् उपवेश्य त्रेण्या शलल्या त्रिभिर् दर्भ-पुञ्जीलैश् शलालु-ग्लप्सेनेत्य् +++(→उदुम्बर-फल-सङ्घातेन)+++ ऊर्ध्वं सीमन्तम् उन्नयति व्याहृतीभिर् उत्तराभ्यां च ।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 3. Having performed (the rites) down to the sprinkling (of water) round (the fire), he makes her sit down to the west of the fire, facing the east, and parts her hair upwards (i.e. beginning from the front) with a porcupine's quill that has three white spots, with three Darbha blades, and with a bunch of unripe Udumbara fruits, with the Vyāhṛtis or with the two next (verses, II, 11, 9. 10).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **प्राचीं** प्राङ्-मुखीं स्वयं प्रत्यङ्-मुखः ।
 
 त्रिषु प्रदेशेषु एनी श्वेता **त्रेणी** ।
@@ -10909,10 +9499,8 @@ MISSING??
 तत्र पाठस्य प्रसिद्धत्वात् ।
 "राकामहं" "यास्ते राके" इत्येतयोश्च प्रधानाहुतित्वं विज्ञायेत, विशेषाभावात् ।
 तस्मादस्मादेव समाम्नायाद्ग्रहणं यथा स्यादिति व्याहृतीनामिह पाठः ॥३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **प्राचीं** प्राङ्मुखीम् ।
 स्वयं तु प्रत्यङ्मुखः ।
 **त्रेणी** त्रीण्येतानि शुक्लानि यस्यास्सा ।
@@ -10926,50 +9514,40 @@ MISSING??
 इत्येतैर्द्रव्यैर्युगपद्गृहीतैरूर्ध्वं **सीमन्तमुन्नयति** शिरसि मध्ये रेखामुदूहति ।
 कैर्मन्त्रैः ? "भूर्भुवस्सुवः" "राकामहं सुहवाम्" "यास्ते राके सुमतयः" इत्येतैर्मन्त्रैः ।
 चकारो बहुमन्त्रज्ञापनार्थः ॥३॥
-</details>
-
-परिषेचनान्तं कृत्वा ऽपरेणाग्निं प्राचीम् उपवेश्य त्रेण्या शलल्या त्रिभिर् दर्भ-पुञ्जीलैश् शलालु-ग्लप्सेनेत्य् ऊर्ध्वं सीमन्तम् उन्नयति व्याहृतीभिर् उत्तराभ्यां च ।
 
 ## १४ ०४ 'गायतम्' इति
 
+**वि॰प्र॰ - १४.०४**—
 गायतम् इति वीणा-गाथिनौ संशास्ति ॥
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 4. He says to two lute-players, 'Sing!'
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 वीणया यो गाथां गायति स **वीणगाथी** ।
 तावुभौ प्रागेवानीतौ भवतः ।
 तौ **संशास्ति** संप्रेष्येति– **गायतमिति** ।
 तौ गायतः ।
 तत्र ऋङ्नियमः ॥४॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 वीणया गाथां गायत इति **वीणागाथिनौ** ।
 तौ **गायतमिति संशास्ति** संप्रेष्यति ॥४॥
-</details>
-
-'गायतम्' इति वीणागाथिनौ सँशास्ति ॥
 
 ## १४ ०५ उत्तरयोः पूर्वा
 
+**वि॰प्र॰ - १४.०५**—
 उत्तरयोः पूर्वा साल्वानां ब्राह्मणानामितरा ।
 
-यौग॑न्धरिर् ए॒व नो॒ राजेति॒ साल्वी॑र् अवादिषुः ।  
-विवृ॑त्तचक्रा॒ आसी॑ना॒स् तीरे॑ण यमुने॒ तव॑ ।  
+यौ᳓ग᳜न्धरिर् ए॒व᳓ नो॒ रा᳓जे᳓ति᳜  
+सा᳓ल्वी᳜र् अवादिषुः ।  
+वि᳓वृ᳜त्त-चक्रा॒ आ᳓सी᳜नास्  
+ती᳓रे᳜ण यमुने॒ त᳓व᳜ ।  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 5. Of the next two (verses, II, 11, 11. 12) the first (is to be sung on this occasion) among the (people of the) Sālvas.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **उत्तरयोः** ऋचोः या **पूर्वा** "यौगन्धरिर्" इत्येषा ।
 सा **साल्वानां** सीमन्तकर्मणि गाथा साल्वदेशनिवासिनां अस्यामृचि गानं कर्तव्यमित्यर्थः ।
 स देशो यमुनातीरे भवति ।
@@ -10977,10 +9555,8 @@ MISSING??
 तेषामेव राजा यौगन्धरिः ॥६॥
 **इतरा** "सोम एव नो राजा" इत्येषा ।
 न सर्वेषां ब्राह्मणानामपि तु साल्वानाम् ॥५॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **उत्तरयोः** ऋचोः वीणागाथिनौ गायेताम् ।
 केषां कतरा गाथा? इत्यत आह **पूर्वेति** ।
 **पूर्वा** "यौगन्धरिः"इत्येषा ।
@@ -10990,28 +9566,23 @@ MISSING??
 न तु गानाभावः ।
 गायतमित्यविशेषेण संशासनविधानात् ।
 केचित्—साल्वानामपि ब्राह्मणानामितरेति ॥५॥
-</details>
-
-उत्तरयोः पूर्वा साल्वानां ब्राह्मणानामितरा ।
 
 ## १४ ०६ नदीनिर्देशश्च यस्याम्
 
+**वि॰प्र॰ - १४.०६**—
 +++(अन्येषाम् - "सोम एव नो राजा" इत्येषा।)+++ नदी-निर्देशश्च यस्यां वसन्ति ॥  
 
-सोम॑ ए॒व नो॒ राजेत्य्  
-आ॑हुर्ब्राह्म॒णीः प्र॒जाः ।  
-विवृ॑त्त-चक्रा॒ आसी॑ना॒स्  
-तीरे॑णासौ॒+++(→उपजीव्यनदीनाम)+++ तव॑ ।  
+सो᳓म᳜ ए॒व᳓ नो॒ रा᳓जे᳓त्य्  
+आहुर् ब्राह्म॒णीः᳓ प्र॒जाः᳓ ।  
+वि᳓वृ᳜त्त-चक्रा॒ आ᳓सी᳜नास्  
+ती᳓रे᳜णासौ+++(→उपजीव्यनदीनाम)+++ त᳓व᳜ ।  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+6. [#1]  The second (is to be used) for Brāhmaṇas; and the river near which they dwell is to be named.
 
-6. [f1]  The second (is to be used) for Brāhmaṇas; and the river near which they dwell is to be named.
+- #1 :   Āśvalāyana I, 14, 7; Pāraskara I, 15, 8. Comp. Zeitschrift der D. M. Gesellschaft, XXXIX, 88.
 
-[f1]:  Āśvalāyana I, 14, 7; Pāraskara I, 15, 8. Comp. Zeitschrift der D. M. Gesellschaft, XXXIX, 88.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 द्वितीये मन्त्रे असौ शब्दस्य स्थाने नद्या नाम संबुध्या निर्देष्टव्यम् ।
 यस्यां वसन्ति यामुपजीवन्तीत्यर्थः ।
 यथा–तीरेण कावेरि तवेति ।
@@ -11019,88 +9590,67 @@ MISSING??
 "सोम एव नो राजेत्याहुर्मानुषीः प्रजाः ।
 विवृत्तचक्रा आसीना" इति ।
 अत्रापि नदीनिर्देशस्सम्बुध्या ॥६॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 "सोम एव नो राजा" इत्यस्वां असावित्यस्य स्थाने "कावेरि" "वेगवति" इति सम्बुध्या **नदीनिर्देशश्च** भवति ।
 कस्या नद्याः? इति चेत् **यस्यां वसन्ति"** समीपसप्तमी चेयम् ।
 यस्यास्समीपे वसन्ति तस्या निर्देश इत्यर्थः ॥६॥
-</details>
-
-नदीनिर्देशश्च यस्यां वसन्ति ।
 
 ## १४ ०७ यवान् विरूढानाबध्य
 
+**वि॰प्र॰ - १४.०७**—
 +++(पूर्वमेवैतदर्थम् उप्तान्)+++ यवान् विरूढान् +++(शिरसि वध्वाः)+++ आबध्य,  
 +++(वधूर्)+++ वाचं यच्छत्य् आनक्षत्रेभ्यः ॥  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+7. [#2]  He ties barley-grains with young shoots (to the head of the wife); then she keeps silence until the stars appear.
 
-7. [f2]  He ties barley-grains with young shoots (to the head of the wife); then she keeps silence until the stars appear.
+- #2 :   7, 8. Sudarśanārya mentions that instead of the singular, 'She keeps silence, she breaks her silence,' some read the dual, so that the husband and his wife are referred to.
 
-[f2]:  7, 8. Sudarśanārya mentions that instead of the singular, 'She keeps silence, she breaks her silence,' some read the dual, so that the husband and his wife are referred to.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **विरूढान्** अङ्कुरितान् सूत्र-बद्धान् आबध्नाति शिरसि वध्वाः ।
 सैव वाचं यच्छति ।
 एवम् उपदेशो भोजनञ् चास्यास्मिन्न् अहनि नेच्छन्ति ।
 यवाश् च प्रागेव वप्तव्याः यथास्मिन् काले विरूढा भवन्ति ॥७॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अङ्कुरितान् सूत्र-ग्रथितान् **यवान्** वध्वाश् शिरस्याबध्नाति ।
 शिरसीति कुतः? आचारात् ॥७॥
-</details>
-
-यवान् विरूढानाबध्य वाचं यच्छत्यानक्षत्रेभ्यः ।
 
 ## १४ ०८ उदितेषु नक्षत्रेषु
 
+**वि॰प्र॰ - १४.०८**—
 उदितेषु नक्षत्रेषु प्राचीम् उदीचीं वा दिशम् उपनिष्क्रम्य  
 वत्सम् अन्वारभ्य  
 व्याहृतीश् च जपित्वा  
 वाचं विसृजेत् ॥  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 8. When the stars have appeared, he goes (with his wife) towards the east or north, touches a calf, and murmurs the Vyāhṛtis; then she breaks her silence.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **वत्सः** पुमान् गौश्च भवति ।
 व्याहृतयस्समस्ताः याजमानसमाम्नायात् प्रत्येतव्याः ॥८॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 विस्पष्टार्थम् ।
 इह केचिद् अध्येतारो "यच्छतो" "विसृजत" इति द्विवचने पठन्ति ।
 तस्मिन् पक्षे वाग्-यमनादि-पदार्थ-पञ्चकम् उभौ जायापती कुरुतः ।
 केचित्– यवाबन्धनादि सर्वं वधूर् एव ; न पतिर् इति ॥८॥
-</details>
-
-उदितेषु नक्षत्रेषु प्राचीमुदीचीं वा दिशमुपनिष्क्रम्य वत्समन्वारभ्य व्याहृतीश्च जपित्वा वाचं विसृजेत् ।
 
 # १२ पुंसुवनम्
 
 ## १४ ०९ पुँसवनं व्यक्ते
 
+**वि॰प्र॰ - १४.०९**—
 पुँसवनं व्यक्ते गर्भे तिष्येण ।
 
-पुँ॒ सु॒वन॑म् असि ।  
+पुँसु॒व᳓न᳜म् असि ।  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 9. The Puṃsavana (i.e. the ceremony to secure the birth of a male child) is performed when the pregnancy has become visible, under the constellation Tiṣya.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 पुमान् येन सूयते **तत्पुंसुवनं** नाम कर्म ।
 उवङादेशश्छान्दसः ।
 मन्त्रदर्शनात् पुंसुवनमसीति ।
@@ -11112,10 +9662,8 @@ MISSING??
 पश्चादुपदेशस्य तु प्रयोजनं वक्ष्यामः ।
 **तिष्येण** तच्च तिष्ये कर्तव्यम् ।
 "नक्षत्रे च लुपी"ति अधिकरणे तृतीया ॥९॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **पुंसुवनम्** इत्यपि कर्मनामधेयम्। येन कर्मणा निमित्तेन गर्भिणी पुमांसम् एव सूते तत् **पुंसवनम्** ।  
 व्याख्यायत इति शेषः ।
 
@@ -11134,21 +9682,16 @@ MISSING??
 
 **तिष्येण** - तिष्य-नक्षत्रे पुंसवनं कर्तव्ययम् इति व्यवहितेन सम्बन्धः ; "प्रकरणात् प्रधानस्य" इति न्यायात् ।
 शुङ्गाहरणे त्वनियमः ॥
-</details>
-
-पुँसवनं व्यक्ते गर्भे तिष्येण ।
 
 ## १४ १० न्यग्रोधस्य या
 
+**वि॰प्र॰ - १४.१०**—
 न्यग्रोधस्य या प्राच्युदीचीं वा शाखा ततस्सवृषणां शुङ्गामाहृत्य सीमन्तवदग्नेरुपसमाधानादि ॥
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 10. From a branch of a Nyagrodha tree, which points eastward or northward, he takes a shoot with two (fruits that look like) testicles. The putting (of wood) on the fire, &c., is performed as at the Sīmantonnayana (Sūtra 2).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **न्यग्रोधस्य** वृक्षस्य **या प्राची शाखोदीची वा** तस्याः **शुङ्गाम्** अग्राङ्कुरं **सवृषणां** फलं वृषणमिति व्यपदिश्यते सादृश्यादेव ।
 तद्वतीं शुङ्गामाहृत्य सीमन्तवदग्नेरुपसमाधानादि परिषेचनान्तं कर्म प्रतिपद्यते ।
 अग्नेरुपसमाधानादिवचनात्ततः पूर्वं ब्राह्मणभोजनमाशीर्वचनं च न भवति ।
@@ -11160,10 +9703,8 @@ MISSING??
 शुङ्गया सह परिधय एव, न शम्याः ।
 आज्यभागान्ते ऽन्वारब्धायां "धाता ददातु नो रयिम्" इति चतस्रो यस्त्वा हृदा कीरिणेति चतस्रः । जयादि प्रतिपद्यते ।
 परिषेचनान्ते ततो वक्ष्यमाणं कर्म ॥१०॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **सवृषणां** वृषणाकृतिकेन फलद्वयेन संयुक्तां, **शुङ्गां** अग्राङ्कुरम् ।
 व्यक्तमन्यत् ।
 अत्र च सीमन्तवदग्नेरुपसमाधानादीत्यतिदेशात् ब्राह्मणभोजमाशीर्वचनं च तन्त्रात् पुरस्तान्निवर्तते ।
@@ -11173,26 +9714,19 @@ MISSING??
 पात्रप्रयोगे च शुङ्गादीनां कर्मोपयुक्तानां सकृदेव सादनम् ।
 तथात्र परिधय एव, न तु शम्याः ; "शम्याः परिध्यर्थे" इति चौलगोदानग्रहणात् ।
 तथैव "सीमन्तवदग्नेरुपसमाधानादि" इत्यादिना परिषेचनान्तकल्पातिदेशस्य विवक्षितत्वादिहापि त एवाष्टौ प्रधानहोमाः ॥१०॥
-</details>
-
-न्यग्रोधस्य या प्राच्युदीची वा शाखा ततस्सवृषणां शुङ्गामाहृत्य सीमन्तवदग्नेरुपसमाधानादि ।
 
 ## १४ ११ अनवस्नातया कुमार्या
 
+**वि॰प्र॰ - १४.११**—
 अनवस्नातया कुमार्या दृषत्पुत्रे दृषत्पुत्रेण पेषयित्वा परिप्लाव्यापेरणाग्निं प्राचीमुत्तानां निपात्योत्तरेण यजुषाऽङ्गुष्ठेन दक्षिणे नासिकाच्छिद्रेऽपि नयति ।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 11. He causes a girl who has not yet attained maturity to pound (the Nyagrodha shoot) on an upper mill-stone with another upper mill-stone, and to pour water on it; then he makes his wife lie down on her back to the west of the fire, facing the east, and inserts (the pounded substance) with his thumb into her right nostril, with the next Yajus (II, 11, 13).
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 अथ समाप्ते तन्त्रशेषे कर्तव्यमाह—
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 यस्याः प्रादुर्भूतं रजः सा अवस्नाता ।
 तद्विपरीता **अनवस्नाता** ।
 एवंभूता कन्या कर्त्री पेषणस्य ।
@@ -11202,28 +9736,21 @@ MISSING??
 तत्र शुङ्गां पेषयित्वा वस्त्रेण परिप्लाव्य अपरेणाग्निं **प्राचीं** प्राङ्मुखीं **उत्तानां** ऊर्ध्वमुखीं, निपात्य शाययित्वा **उत्तरेण यजुषा** "पुंसुवनमसी"त्यनेन तं रसं अङ्गुष्ठेन तस्या नासिकाच्छिद्रे दक्षिणे **अपिनयति** अपिगमयति ।
 प्राङ्मुख एव ।
 (पिधाय नयनं स्वयं च प्राङ्मुखः) ॥११॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 स्नाननिमित्तस्य रजसोऽनुत्पन्नत्वात् या न स्नाता तया **अनवस्नातया** कन्यया दृषदर्थापन्ने **दुषत्पुत्रे** शुङ्गां निधाप्य **दृषत्पुत्रान्तरेण** पेषयित्वा तद्रसं वस्त्रेण **प्लावयित्वा** ततो जायामपरेणाग्निं **प्राचीं** प्राक्छिरसं **उत्तानाम्** ऊर्ध्वमूखीं, **निपात्य** शाययित्वा ।
 "पुंसुवनमसि" इति यजुषा **दक्षिण नासिकाछिद्रे अङ्गुष्ठेन** करणभूतेन तद्रसम् **अपिनयति** गर्भं प्रापयति ।
 सा रसं न निष्ठीवेदित्यर्थः ॥११॥
-</details>
-
-अनवस्नातया कुमार्या दृषत्पुत्रे दृषत्पुत्रेण पेषयित्वा परिप्लाव्यापेरणाग्निं प्राचीमुत्तानां निपात्योत्तरेण यजुषाऽङ्गुष्ठेन दक्षिणे नासिकाच्छिद्रेऽपि नयति ।
 
 ## १४ १२ पुमाँसञ् जनयति
 
+**वि॰प्र॰ - १४.१२**—
 पुमाँसं जनयति ।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 12. Then she will give birth to a son.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 एवमनेन कर्मणा संस्कृता स्त्री **पुमासं जनयति ।**
 
 केचिद् अर्थवादम् इदं मन्यन्ते । फलविधौ काम-संयोगेन क्रियाया अनित्यत्व-प्रसङ्गात् ।
@@ -11240,10 +9767,8 @@ MISSING??
 
 प्रथम-ग्रहणं च नानुवर्तते, पुनर्-गर्भ-ग्रहणात् ।
 पुंसवनस्य तु पश्चाद् उपदेशो यथा चतुर्थे मासि तत्क्रियते तस्य पश्चात् प्रयोगार्थ इति ॥१२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 कर्मणानेन संस्कृता अन्तर्वत्नी **पुमांसं जनयति** इत्य् अर्थवादः - नित्यत्वात् पुंसुवनस्य ।
 
 अथवा फलम् - सूत्रकारेणोपदिष्टत्वात् ; यथा - "सहस्रं तेन काम-दुघो ऽवरुन्धे" इति ।
@@ -11254,65 +9779,49 @@ MISSING??
 यस् त्व् अतिक्रान्त-चोदनः स्त्रीर् एव जनयेयम् इति कामयते तस्य सकृद् अपि न भवति । 
 
 अन्ये तु– पुमांसं जनयतीत्य् एतद्-वचनं गर्भे गर्भेऽस्य कर्तव्यता-परम् इति ॥१२॥
-</details>
-
-पुमाँसं जनयति ।
 
 ## १४ १३ क्षिप्रँ सुवनम्
 
+**वि॰प्र॰ - १४.१३**—
 क्षिप्रँ सुवनम् ।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 13. Here follows the ceremony to secure a quick deliverance.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 येन कर्मणा क्षिप्रं सूयते तत् **क्षिप्रंसुवनं** नाम कर्मोच्यते ॥१३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 येन **क्षिप्रं** शीघ्रं सूतेऽन्तर्वत्नी न चिरं कालं पीड्यते तत् **क्षिप्रंसुवनं** नाम इति कर्मोपदिश्यते ॥१३॥
-</details>
-
-क्षिप्रँ सुवनम् ।
 
 ## १४ १४ अनाप्रीतेन
 
+**वि॰प्र॰ - १४.१४**—
 अनाप्रीतेन शरावेणानुस्रोतसम् उदकम् आहृत्य, पत्तस् +++(=पादयोः)+++ तूर्यन्तीं +++(=ओषधिविशेषं)+++ निधाय, मूर्धञ् +शोष्यन्तीम् उत्तरेण यजुषा+++(आभिष्ट्वाहं दशभिरभिमृशामि)+++ ऽऽभिमृश्य+, एताभिर् अद्भिरुत्तराभिर्+++(यथैव सोमः पवते)+++ अवोक्षेत् ॥
 
-+++(अङ्गुलीभिर्)+++ आ॒भिष् ट्वा॒ ऽहं द॒शभि॑र् अ॒भिमृ॑शामि॒ - दश॒मास्या॑य॒ सूत॑वे ।+++(र४)+++  
++++(अङ्गुलीभिर्)+++ आ॒भि᳓ष् ट्वा॒ ऽहं᳓ द॒श᳓भि᳜र् अ॒भि᳓मृ᳜शामि -  
+द᳓श᳜-मास्याय +++(→स्वरः??)+++ सू᳓त᳜वे ।+++(र४)+++  
 
-###### मन्त्रः
+य᳓थै॒व᳓ सो᳓मः॒ **प᳓व᳜ते**+++(=कम्पते)+++  
+य᳓था᳜ समु॒द्र᳓ **ए᳓ज᳜ति** ।    
+ए॒व᳓न्ते᳜+++(←~~ते᳓~~)+++ ग᳓र्भ᳜ **एजतु**  
+स॒ह᳓ ज॒रा᳓यु᳜णा+++(=गर्भवेष्टनेन)+++ नि॒ष्क्र᳓म्य॒ प्र᳓ति᳜तिष्ठतु ।  
+आ᳓यु᳜षि ब्रह्म-वर्च॒सि᳓ य᳓श᳜सि वी॒र्ये᳙ ऽन्ना᳓द्ये᳜ ।  
 
--  यथै॒व सोमः॒ पव॑ते॒ यथा॑ समु॒द्र एज॑ति ।  
-   ए॒वन्ते गर्भ॒ एज॑तु स॒ह ज॒रायु॑णा नि॒ष्क्रम्य॒ प्रति॑तिष्ठतु ।  
-   आयु॑षि ब्रह्मवर्च॒सि य॒शसि॑ वी॒र्ये॑ऽन्नाद्ये॑ ।  
-   
+द᳓श᳜ मा॒सा᳓ञ् **छ᳓या᳜नो**  
+धा॒त्रा᳓ हि᳓ त᳓था᳜ **कृ॒त᳓म्** ।  
+**ऐ᳓तु॒** ग᳓र्भो॒ अ᳓क्षि᳜तो  
+जी॒वो᳓ जी᳓व᳜न्त्याः ।  
 
-यथै॒व सोमः॒ पव॑ते॒, यथा॑ समु॒द्र एज॑ति+++(=कम्पते)+++,  
-ए॒वन्ते गर्भ॒ एज॑तु।  
-स॒ह ज॒रायु॑णा+++(=गर्भवेष्टनेन)+++ नि॒ष्क्रम्य॒ प्रति॑तिष्ठतु - आयु॑षि ब्रह्मवर्च॒सि य॒शसि॑   ।  
+आ॒य᳓म᳜नीर् **यमयत॒** ग᳓र्भ᳜म्  
+आ᳓पो᳜ देवी॒स् स᳓र᳜स्वतीः ।  
+**ऐ᳓तु॒** ग᳓र्भो॒ अ᳓क्षि᳜तो  
+जी॒वो᳓ जी᳓व᳜न्त्याः ।  
 
-दश॒ मासा॒ञ् छश॑यानो  
-धा॒त्रा हि तथा॑ कृ॒तम् ।  
-ऐतु॒ गर्भो॒ अक्षि॑तो  
-जी॒वो जीव॑न्त्याः ।  
-
-आ॒यम॑नीर् यमयत॒ गर्भ॒म्  
-आपो॑ देवी॒स् सर॑स्वतीः ।  
-ऐतु॒ गर्भो॒ अक्षि॑तो  
-जी॒वो जीव॑न्त्याः ।  
-
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 14. With a shallow cup that has not been used before, he draws water in the direction of the river's current; at his wife s feet he lays down a Tūryantī plant; he should then touch his wife, who is soon to be delivered, on the head, with the next Yajus (II, 11, 14), and should sprinkle her with the water, with the next (three) verses (II, 11, 15-17).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **अनाप्रीतेना**स्पृष्टोदकेनानु**स्रोतसं** उदकस्य प्रस्रवतो न प्रतीपम् ।
 **पत्तः** पादयोरधस्तात् यस्याः श्वेतोपमानि पत्राणि पीतोपमानि पुष्पाणि या च मध्याह्ने पुष्यति सा तूर्यन्ती वनेषु जायते ।
 वेणुपत्रोपमानि च यस्याः पत्राणि रक्तोपमानि च पुष्पाणि यां चाग्निशिखेत्याहुः ।
@@ -11322,10 +9831,8 @@ MISSING??
 अथ **तामुत्तरेण यजुषा** "आभिष्ट्वाहं दशभिरभिमृशामि" इत्यनेनाभिमृशति ।
 दशभिरिति लिङ्गादुभाभ्यां पाणिभ्यामभिमर्शनम् अनुलोमं मुखादारभ्य तत एताभिराहृताभिरेवाद्भिस्तामवोक्षेत् ।
 उत्तराभिस्तिसृभिः ऋग्भिः "यथैव सोमः पर्वत" इत्येताभिः प्रतिमन्त्रमवोक्षणम् ॥१४॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **अनाप्रीतेन** अनुदकलिप्तेन अस्पृष्टोदकेनेत्यर्थः ।
 तथाभूतेन **शरावेण ।**
 **अनुस्रोतसं** स्रोतोऽनुलोमं न प्रतीपं गृहीतमुदकमाहृत्य ।
@@ -11349,34 +9856,29 @@ MISSING??
 सा भाष्यकारादप्याप्ततमप्रणीताभिधानकोशेषु शोष्यन्तीशब्दस्याग्निशिखापरपर्यायतया पाठाच्छाम्यति ।
 न च तथा दृश्यते ।
 तस्माद्वरं पूर्वोक्तमेव व्याख्यानमिति ॥१४॥
-</details>
-
-अनाप्रीतेन शरावेणानुस्रोतसमुदकमाहृत्य पत्तस्तूर्यन्तीं निधाय मूर्धञ्छोष्यन्तीमुत्तरेण यजुषाऽभिमृश्यैताभिरद्भिरुत्तराभिरवोक्षेत् ।
 
 ## १४ १५ यदि जरायु
 
+**वि॰प्र॰ - १४.१५**—
 यदि जरायु न पतेदेवंविहिताभिरेवाद्भिरुत्तराभ्यामवोक्षेत् ।
 
-तिल॒दे +++(जरायो!)+++ ऽव॑पद्यस्व॒+++(=अवपत)+++, न माँ॒सम् अ॑सि॒, नोदल॑+++(र)+++म् ।+++(र४)+++  
+ति᳓ल॒दे᳓ +++(जरायो!)+++ ऽवपद्यस्व+++(=अवपत)+++,  
+न᳓ माँ॒स᳓म् अ᳜सि,  
+नो᳓द᳓ल᳜+++(र)+++म् ।+++(र४)+++  
 
-स्थ॒वि॒त्र्य् अव॑पद्यस्व॒, न माँ॒सेषु॒, न स्नाव॑सु॒+++(=tendon)+++ न ब॒द्धम॑सि म॒ज्जसु॑ ।  
-निरै॑तु॒ पृश्नि॒+++(=स्वल्परूपं)+++ शेव॑+++(=सुख)+++लँ शु॒ने ज॒राय्व् अ॒त्तवे॑ ॥ (11)
+स्थवि॒त्र्य् अ᳓व᳜पद्यस्व, न᳓ माँ॒से᳓षु᳜, न᳓ स्ना᳓व᳜सु+++(=tendon)+++ न᳓ ब॒द्ध᳓म् अ᳜सि म॒ज्ज᳓सु᳜ ।  
+नि᳓रै᳜तु॒ पृ᳓श्नि᳜+++(=स्वल्परूपं)+++ शे᳓व᳜+++(=सुख)+++लँ शु॒ने᳓ ज॒रा᳓य्व् अ᳓त्त᳜वे ॥ (11)
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 15. Yadi jarāyu na pated evaṃvihitābhir evādbhir uttarābhyām (II, 11, 18. 19) avokṣet.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **जरायु** गर्भावेष्ठनं,** तद् **यदि न पतेत्**, तत उत्तरो विधिः कर्तव्यः ।
 कः पुनरसौ? क्षिप्रंसुवने यो विधिश्चोदितः "अनाप्रीतेन शरावेणे"त्यादि ( **एवं विहिताभिरद्भिः उत्तराभ्यां** मन्त्राभ्यां "तिलदेव पद्यस्व, निरै तु पृश्नि शेवलम्" इत्येताभ्यां प्रतिमन्त्रम् **अवोक्षेत्** ।
 एते च कर्मणी स्वभार्याविषयौ ) यक्ष्मगृहीतामन्यां वेति कर्मान्तरे यत्नकरणात् ।
 अन्ये पुनरविशेषेणेच्छन्ति ॥१५॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **यदि** प्रसूतायास्तस्या **जरायु** गर्भप्रावरणं **न पतेत्** तदा "अनाप्रीतेन शरावेण" इत्यादिविधिनाऽहृताभिर् **अद्भिः** "ऐतु गर्भो अक्षितः"
 इत्येताभ्यामृग्भ्यां ताम् **अवोक्षेत्** ।
 केचित्–प्रतिमन्त्रम् ।
@@ -11384,107 +9886,106 @@ MISSING??
 इह तु "तिलदेव पद्यदेव पद्यस्व" इत्येका ऋक्; "निरैतु पृश्नि" इत्यपरं यजुरिति ॥१५॥
 
 इति श्रीसुदर्शनाचार्यविरचिते गृह्यतात्पर्यदर्शने चतुर्दशः खण्डः समाप्तः ॥
-</details>
-
-यदि जरायु न पतेदेवंविहिताभिरेवाद्भिरुत्तराभ्यामवोक्षेत् ।
 
 # १३ जातकर्म
 
 ## १५ ०१ जातं वात्सप्रेणाभिमृश्योत्तरेण
 
+**वि॰प्र॰ - १५.०१**—
 जातं +++(=जातमात्रम्, "प्राङ्नाभिवर्धनात्पुंसो जातकर्म विधीयते")+++ वात्सप्रेण +++(=दिवसस्परीत्येषः)+++ +अभिमृश्य,  
 
-दिव᳓स् प᳓रि प्रथमं᳓ **जज्ञे** अग्नि᳓र्  
-अस्म᳓द् द्विती᳓यम् प᳓रि जात᳓वेदाः ।  
-तृती᳓यम् अप्सु᳓ नृ-म᳓णा अ᳓जस्रम्  
-इ᳓न्धान एनं **जरते**+++(=स्तौति)+++ स्वाधीः᳓+++(=सुप्रज्ञाता)+++ ।  
+दि॒व᳓स् प᳓रि᳜ प्रथ॒मं᳓ **ज᳜ज्ञे** अ॒ग्नि᳓र्  
+अ॒स्म᳓द् द्वि॒ती᳓य॒म् प᳓रि᳜ जा॒त᳓वे᳜दाः ।  
+तृ॒ती᳓य᳜म् अ॒प्सु᳓ नृ॒-म᳓णा॒ अ᳓ज᳜स्रम्  
+इ᳓न्धा᳜न एनं **जरते**+++(=स्तौति)+++ स्वा॒धीः᳓+++(=सुप्रज्ञाता)+++ ।  
 
 +++(प्रतिज्ञा+ऋक्। अग्रिमायाम् उत्तरम्।)+++  
-विद्मा᳓ ते अग्ने त्रेधा᳓ +++(रूपाणि अग्नि-विद्युत्-सूर्यास्)+++ त्रया᳓णि  
-विद्मा᳓ ते स᳓द्म +++(नानाकुण्डेषु)+++ वि᳓भृतम् पुरुत्रा᳓ +++(=बहुधा)+++।  
-विद्मा᳓ ते ना᳓म परमं᳓ गु᳓हा य᳓द्  
-विद्मा᳓ त᳓म् उ᳓त्सं +++(=fount)+++ य᳓त आजग᳓न्थ ।
+**वि॒द्मा᳓** ते᳜ अग्ने त्रे॒धा᳓ +++(रूपाणि अग्नि-विद्युत्-सूर्यास्)+++ त्र॒या᳓णि᳜  
+**वि॒द्मा᳓** ते॒ स᳓द्म᳜ +++(नानाकुण्डेषु)+++ वि᳓भृ᳜तम् पुरु॒त्रा᳓ +++(=बहुधा)+++।  
+**वि॒द्मा᳓** ते॒ ना᳓म᳜ पर॒मं᳓ गु᳓हा॒ य᳓द्  
+**वि॒द्मा᳓** त᳓म् उ᳓त्सं᳜ +++(=fount)+++ य᳓त᳜ आज॒ग᳓न्थ᳜ ।
 
 +++(प्राक्तनाया विस्तारः!)+++
-समुद्रे᳓ त्वा नृम᳓णा अप्सु᳓ अन्त᳓र्  
-नृच᳓क्षा +++(=नृद्रष्टा)+++ ईधे +++(=दीपयते)+++ दिवो᳓ अग्न ऊ᳓धन्न् +++(=उधस्स्थानीये मेघे)+++ ।  
-तृती᳓ये त्वा᳓ र᳓जसि +++(=लोके)+++ तस्थिवाँ᳓सम्  
-ऋत᳓स्य यो᳓नौ महिषा᳓ अहिन्वन्न् +++(=बुद्धवन्तः)+++ ।  
+समु॒द्रे᳓ त्वा᳜ नृ॒म᳓णा᳜ अ॒प्सु᳓ अ॒न्त᳓र्  
+नृ॒च᳓क्षा᳜ +++(=नृद्रष्टा)+++ **ईधे** +++(=दीपयते)+++ दि॒वो᳓ अ᳜ग्न॒ ऊ᳓ध᳜न्न् +++(=उधस्स्थानीये मेघे)+++ ।  
+तृ॒ती᳓ये॒ त्वा᳓ र᳓ज᳜सि +++(=लोके)+++ तस्थि॒वाँ᳓स᳜म्  
+ऋ॒त᳓स्य॒ यो᳓नौ᳜ महि॒षा᳓ **अ᳜हिन्वन्न्** +++(=बुद्धवन्तः)+++ ।  
 
-**अ᳓क्रन्दद्** अग्निः᳓ स्तन᳓यन्निव द्यौः᳓  
-क्षा᳓मा +++(=पृथिवीं)+++ **रे᳓रिहद्** +++(=आस्वादयन्)+++ वीरु᳓धः +++(={वृक्ष}गुल्मान्)+++ **समञ्ज᳓न्न्** ।  
-सद्यो᳓ **जज्ञानो᳓** +++(दावानलः)+++ वि᳓ ही᳓म् **इद्धो᳓**  
-**अ᳓ख्यद्** आ᳓ रो᳓दसी भानु᳓ना **भात्य्** अन्तः᳓ ।  
+**अ᳓क्र᳜न्दद्** अ॒ग्निः᳓ **स्त॒न᳓य᳜न्न्** इव॒ द्यौः᳓  
+क्षा᳓मा᳜ +++(=पृथिवीं)+++ **रे᳓रि᳜हद्** +++(=आस्वादयन्)+++ वी॒रु᳓धः᳜ +++(={वृक्ष}गुल्मान्)+++ **सम॒ञ्ज᳓न्न्** ।  
+स॒द्यो᳓ **ज᳜ज्ञा॒नो᳓** +++(दावानलः)+++ वि᳓ ही᳓म् **इ॒द्धो᳓**  
+**अ᳓ख्य॒द्** आ᳓ रो᳓द᳜सी भा॒नु᳓ना᳜ **भात्य्** अ॒न्तः᳓ ।  
 
-उशि᳓क् +++(=कामयिता)+++ पावको᳓ अरतिः᳓ +++(=गन्ता)+++ सुमेधा᳓  
-म᳓र्तेष्व् अग्नि᳓र् अमृ᳓तो नि᳓धायि ।  
-इ᳓यर्ति +++(=गमयति)+++ धूम᳓म् अरुष᳓म् +++(=महत्)+++ भ᳓रिभ्रद्  
-उ᳓च् छुक्रे᳓ण शोचि᳓षा द्या᳓म् इ᳓नक्षत् +++(=दीपयत्)+++।  
+उ॒शि᳓क् +++(=कामयिता)+++ पाव॒को᳓ अ᳜र॒तिः᳓ +++(=गन्ता)+++ सुमे॒धा᳓  
+म᳓र्ते᳜ष्व् अ॒ग्नि᳓र् अ॒मृ᳓तो॒ **नि᳓धा᳜यि** ।  
+**इ᳓य᳜र्ति** +++(=गमयति)+++ धू॒म᳓म् अ᳜रु॒ष᳓म् +++(=महत्)+++ **भ᳓रि᳜भ्रद्**  
+उ᳓च् छु॒क्रे᳓ण᳜ शो॒चि᳓षा॒ द्या᳓म् **इ᳓न᳜क्षत्** +++(=दीपयत्)+++।  
 
-वि᳓श्वस्य केतु᳓र् भु᳓वनस्य ग᳓र्भ  
-आ᳓ रो᳓दसी अपृणाज् +++(=अपूरयत्)+++ जा᳓यमानः ।  
-वीडुं᳓ +++(=दृढं)+++ चिद् अ᳓द्रिम् अभिनत् पराय᳓ञ् +++(=परागच्छन्)+++  
-ज᳓ना य᳓द् अग्नि᳓म् अ᳓यजन्त प᳓ञ्च ।
+वि᳓श्व᳜स्य के॒तु᳓र् भु᳓व᳜नस्य॒ ग᳓र्भ᳜  
+आ᳓ रो᳓द᳜सी **अपृणाज्** +++(=अपूरयत्)+++ जा᳓य᳜मानः ।  
+वी॒डुं᳓ +++(=दृढं)+++ चि॒द् अ᳓द्रि᳜म् **अभिनत्** परा॒य᳓ञ् +++(=परागच्छन्)+++  
+ज᳓ना॒ य᳓द् अ॒ग्नि᳓म् **अ᳓य᳜जन्त॒** प᳓ञ्च᳜ ।
 
-श्रीणा᳓म् उदारो᳓ **धरु᳓णो** रयीणा᳓म्  
-मनीषा᳓णाम् **प्रा᳓र्पणः** सो᳓म-गोपाः ।  
-व᳓सोः सूनुः᳓ स᳓हसो अप्सु᳓ **रा᳓जा** +++(=दीप्यमानः)+++  
-वि᳓ **भात्य्** अ᳓ग्र उष᳓साम् **इधानः᳓** ।
+श्री॒णा᳓म् उ᳜दा॒रो᳓ **ध॒रु᳓णो᳜** रयी॒णा᳓म्  
+मनी॒षा᳓णा॒म् **प्रा᳓र्प᳜णः॒** सो᳓म᳜-गोपाः ।  
+व᳓सोः᳜ सू॒नुः᳓ स᳓ह᳜सो अ॒प्सु᳓ **रा᳓जा᳜** +++(=दीप्यमानः)+++  
+वि᳓ **भा॒त्य्** अ᳓ग्र᳜ उ॒ष᳓सा᳜म् **इधा॒नः᳓** ।
 
-य᳓स् ते अद्य᳓ **कृण᳓वद्** भद्रशोचे  
-ऽपूपं᳓ देव घृत᳓वन्तम् अग्ने।  
-प्र᳓ तं᳓ **नय** प्रतरां᳓ +++(=नितरां)+++ व᳓स्यो +++(=वसीयः)+++  
-अ᳓च्छाभि᳓ द्युम्नं᳓ +++(=धनं)+++ देव᳓भक्तं यविष्ठ ।
+य᳓स् ते᳜ अ॒द्य᳓ **कृ॒ण᳓व᳜द्** भद्र-शोचे  
+अपू॒पं᳓ दे᳜व घृ॒त᳓व᳜न्तम् अग्ने।  
+प्र᳓ तं᳓ **न᳜य** प्रत॒रां᳓ +++(=नितरां)+++ व᳓स्यो᳜ +++(=वसीयः)+++  
+अ᳓च्छा॒भि᳓ द्यु॒म्नं᳓ +++(=धनं)+++ दे॒व᳓भ᳜क्तं यविष्ठ ।
 
-आ᳓ त᳓म् **भज** सौश्रवसे᳓ष्व् +++(स्वन्नेषु [यागेषु])+++ अग्न  
-उक्थ᳓-उक्थ आ᳓ **भज** शस्य᳓माने ।  
-प्रियः᳓ सू᳓र्ये प्रियो᳓ अग्ना᳓ **भवात्य्**  
-उ᳓ज् जाते᳓न +++(पुत्रादिना)+++ **भिन᳓दद्** +++(=उद्भिद्य प्रकाशताम्)+++ उ᳓ज्ज᳓नित्वैः +++(=जनिष्यमाणैः)+++।  
+आ᳓ त᳓म् **भ᳜ज** सौश्रव॒से᳓ष्व् +++(स्वन्नेषु [यागेषु])+++ अग्न  
+उ॒क्थ᳓-उ᳜क्थ॒ आ᳓ **भ᳜ज** श॒स्य᳓मा᳜ने ।  
+प्रि॒यः᳓ सू᳓र्ये᳜ प्रि॒यो᳓ अ॒ग्ना᳓ **भ᳜वात्य्**  
+उ᳓ज् जा॒ते᳓न᳜ +++(पुत्रादिना)+++ **भि॒न᳓द᳜द्** +++(=उद्भिद्य प्रकाशताम्)+++ उ᳓ज्ज᳓नि᳜त्वैः +++(=जनिष्यमाणैः)+++।  
 
-त्वा᳓म् अग्ने य᳓जमाना अ᳓नु द्यू᳓न्  
-वि᳓श्वा व᳓सूनि **दधिरे** वा᳓र्याणि +++(=वरणीयानि)+++ ।  
-त्व᳓या सह᳓ द्र᳓विणम् **इच्छ᳓माना**  
-व्रजं᳓ गो᳓मन्तम् उशि᳓जो +++(=मेधाविनो)+++ वि᳓ **वव्रुः** ।
+त्वा᳓म् अ᳜ग्ने॒ य᳓ज᳜माना॒ अ᳓नु॒ द्यू᳓न्  
+वि᳓श्वा॒ व᳓सू᳜नि **दधिरे॒** वा᳓र्या᳜णि +++(=वरणीयानि)+++ ।  
+त्व᳓या᳜ स॒ह᳓ द्र᳓वि᳜णम् **इ॒च्छ᳓मा᳜ना**  
+व्र॒जं᳓ गो᳓म᳜न्तम् उ॒शि᳓जो᳜ +++(=मेधाविनो)+++ वि᳓ **व᳜व्रुः** ।
 
-**दृशानो᳓** रुक्म᳓ +++(=रोचमानः)+++ उर्व्या᳓ +++(=महत्या)+++ **व्य᳓द्यौद्**,  
-दुर्म᳓र्षम् आ᳓युः श्रिये᳓ **रुचानः᳓** ।  
-अग्नि᳓र् अमृ᳓तो **अभवद्** व᳓योभिर्  
-य᳓द् एनं द्यौ᳓र् **अ᳓जनयत्** सुरे᳓ताः ॥  
+**दृशा॒नो᳓** रु॒क्म᳓ +++(=रोचमानः)+++ उ॒र्व्या᳓ +++(=महत्या)+++ **व्य᳓द्यौ᳜द्**,  
+दु॒र्म᳓र्ष॒म् आ᳓युः᳜ श्रि॒ये᳓ **रु᳜चा॒नः᳓** ।  
+अ॒ग्नि᳓र् अ॒मृ᳓तो᳜ **अभव॒द्** व᳓यो᳜भिर्  
+य᳓द् ए᳜नं॒ द्यौ᳓र् **अ᳓ज᳜नयत्** सु॒रे᳓ताः᳜ ॥  
 
-###### उपस्थ आधानम्  
+**उपस्थ आधानम्**
 उत्तरेण यजुषोपस्थ आधाय +++(="अस्मिन्नह"मित्यनेन)+++,  
 
-अ॒स्मिन्न॒हँस॒हस्रं॑ पुष्या॒म्येध॑मान॒स् स्वे वशे॑ ।
+अ॒स्मि᳓न्न् अ॒हँ᳓ स॒ह᳓स्रं᳜ **पुष्याम्य्**  
+**ए᳓ध᳜मान॒स्** स्वे᳓ व᳓शे᳜ ।
 
-######  अभिमन्त्रणम्  
+** अभिमन्त्रणम्**
 उत्तराभ्याम् +++("अङ्गादङ्गाद्" इति)+++ अभिमन्त्रणं ,  
 
-अङ्गा॑दङ्गा॒त्संभ॑वसि॒ हृद॑या॒दधि॑ जायसे ।  
-आ॒त्मा वै पुत्र॒नामा॑ऽसि॒ स जी॑व श॒रद॑श्श॒तम् ।
+अ᳓ङ्गा᳜द् अङ्गा॒त् **सं᳓भ᳜वसि**  
+हृ᳓द᳜या॒द् अ᳓धि᳜ **जायसे** ।  
+आ॒त्मा᳓ वै᳓ पु᳜त्र॒ ना᳓मा᳜ **ऽसि**  
+स᳓ **जी᳜व** श॒र᳓द᳜श् श॒त᳓म् ।
 
-###### मूर्धन्यवघ्राणम्  
+**मूर्धन्यवघ्राणम्**
 +++("अश्मा भवे"ति)+++  मूर्धन्यवघ्राणं,  
 
-अश्मा॑ भव पर॒शुर्भ॑व॒ हिर॑ण्य॒मस्तृ॑तं भव ।  
-प॒शू॒नान्त्वा॑ हिङ्का॒रेणा॒भि  जि॑घ्राम्य् असौ+++(→नामनिर्देशः)+++।
+अ᳓श्मा᳜ भव, पर॒शु᳓र् भ᳜व  
+हि᳓र᳜ण्य॒म् अ᳓स्तृ᳜तं भव ।  
+पशू॒ना᳓न् त्वा᳜ हिङ्का॒रे᳓णा॒भि᳓ जि᳜घ्राम्य् असौ+++(→नामनिर्देशः)+++।
 
-######  दक्षिणकर्णे-जपः  
+** दक्षिणकर्णे-जपः**
 +++("मेधां त" इति)+++ दक्षिणे कर्णे जापः १  
 
-मे॒धान् ते॑ दे॒वस् स॑वि॒ता  
-मे॒धान् दे॒वी सर॑स्वती ।  
-मे॒धान् ते॑ अ॒श्विनौ॑ दे॒वाव्  
-आध॑त्तां॒ पुष्क॑रस्रजा ।
+मे॒धा᳓न् ते᳜ दे॒व᳓स् स᳜वि॒ता᳓  
+मे॒धा᳓न् दे॒वी᳓ स᳓र᳜स्वती ।  
+मे॒धा᳓न् ते᳜ अ॒श्वि᳓नौ᳜ दे॒वा᳓व्  
+**आ᳓ध᳜त्तां॒** पु᳓ष्क᳜रस्रजा ।
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+1. [#1]  After he has touched the new-born child with the Vātsapra hymn (Taitt. Saṃh. IV, 2, 2; M. II, 11, 20), and has taken him on his lap with the next Yajus (M. II, II, 21), with the next (three) (verses - II, 11, 22; 12, 1. 2 - one by one) he addresses the child, kisses him on his head, and murmurs (the third verse) into his right ear.
 
-1. [f1]  After he has touched the new-born child with the Vātsapra hymn (Taitt. Saṃh. IV, 2, 2; M. II, 11, 20), and has taken him on his lap with the next Yajus (M. II, II, 21), with the next (three) (verses - II, 11, 22; 12, 1. 2 - one by one) he addresses the child, kisses him on his head, and murmurs (the third verse) into his right ear.
+- #1 :   15, 1. We ought to read uttarābhir, not uttarābhyām. Comp. below, Sūtra 12.
 
-[f1]:  15, 1. We ought to read uttarābhir, not uttarābhyām. Comp. below, Sūtra 12.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 जातमिति पुल्लिङ्गस्य विवक्षितत्वात् पुंस एवायं जातकर्माख्यः संस्कारः ।
 न स्त्रियाः ।
 वत्सप्रीर्नाम ऋषिः ।
@@ -11501,10 +10002,8 @@ MISSING??
 केचित्तु उत्तराभ्यामिति द्विवचनान्तपाठमाश्रित्य द्वयोर्मन्त्रयोः त्रिष्वपि कर्मसु विनियोगं मन्यन्ते ।
 तेषामवघ्राणलिङ्गेनाभिमन्त्रणं कर्णयोर्जपश्च प्राप्नोति ।
 आश्वलायनश्चाह– कर्णयोरुपनिधाय मेधाजननं जपति मेधां ते देवस्सवितेति (आश्व.श्रौ.१-१३-२.) ॥१॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **जातं** जातमात्रम्, प्राङ्नाभिवर्धनात् पुंसो जातकर्म विधीयते ॥
 (मनु.२-२९.) इति वचनात् ।
 एतच्चोपरिशोध्यते ।
@@ -11519,28 +10018,21 @@ MISSING??
 अत एवाश्वलायनः— "कर्णयोरुपनिधाय मेधाजननं जपति "मेधां ते देवस्सविता" इति" ।
 मधुघृतप्राशनं तु "त्वयि मेधाम्" इति यजुर्भिरेव त्रिभिरिति ।
 तन्न; अनधीयमानपाठाङ्गीकारे अतिप्रसङ्गात् ॥१॥
-</details>
-
-जातं वात्सप्रेणाभिमृश्योत्तरेण यजुषोपस्थ आधायोत्तराभ्यामभिमन्त्रणं मूर्धन्यवघ्राणं दक्षिणे कर्णे जापः ।
 
 ## १५ ०२ नक्षत्रनाम च
 
+**वि॰प्र॰ - १५.०२**—
 +++("अभिजिघ्राम्यसौ")+++ नक्षत्रनाम च निर्दिशति २
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 2. And he gives him a Nakṣatra name.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अभिजिघ्राम्यसौ इत्यत्रासौशब्दस्य स्थाने नक्षत्रनामनिर्देशः ।
 तत्संबुध्या निर्दिशेत्–पशूनां त्वा हिंकारेणाभिजिघ्राम्याश्वयुजेत्यादि ।
 तत्र नक्षत्रशब्देषु जातार्थे रूपनिर्णयार्थः श्लोकः—
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 कुमारस्व यन्नक्षत्रजननाद्यन्नाम तच्च रौहिण्येत्यादिसम्बुद्ध्या असौशब्दस्य स्थाने निर्दिशति । अत्र चायमशिक्षितव्याकरणशास्त्राणां रूपज्ञानाय सूत्रस्य श्लोकः—
 रोरेममृज्येचिषु वृद्धिरादौ ष्ठात्पे च वान्त्यश्रवशाश्वयुक्षु ।
 शेषेषु नाम्वोः कपरस्स्वरोऽन्त्यः स्वाप्वोरदीर्घस्सविसर्ग इष्टः ॥
@@ -11572,98 +10064,88 @@ MISSING??
 स्वातिः पुनर्वसुः ।
 एवं सर्वेषां नक्षत्रनाम्नां प्रथमया निर्देशः सूक्तवाके ।
 जातकर्मणि पुनस्सम्बुद्ध्या ॥२॥
-</details>
-
-नक्षत्रनाम च निर्दिशति ।
 
 ## १५ ०३ तद्रहस्यम् भवति
 
+**वि॰प्र॰ - १५.०३**—
 तद्रहस्यं भवति +++(सूक्र्तवाकाभिवादनादिष्वपि!)+++३
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 3. That is secret.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 नक्षत्रनाम **रहस्यं** भवति ।
 यथा परे न जानन्ति तथा वक्तव्यमित्यर्थः । सूक्तवाकादिष्वप्येवमेव ॥३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 नक्षत्रनाम च **रहस्यं** निर्देशेदिति सूत्रे प्रणेतव्ये सूत्रान्तरकरणात् यत् नामनक्षत्रनिबन्धनं, यच्च दशम्यां कृतं तदुभयं  सूक्तवाकान्नप्राशनाभिवादनादिषु नित्यं रहस्यमेव निर्देश्यं भवति ॥३॥
-</details>
-
-तद्रहस्यं भवति ।
 
 ## १५ ०४ मधु घृतमिति
 
+**वि॰प्र॰ - १५.०४**—
 मधु घृतम् इति संसृज्य  
 तस्मिन् दर्भेण हिरण्यं निष्टर्क्य +++(= शिखाबन्धनवत्सरन्ध्रेण ग्रन्थिना)+++,  
 बध्वा  
 ऽवदाय  
 +उत्तरैर् मन्त्रैः +++("त्वयि मेधाम्" इति)+++ कुमारं प्राशयित्वा,   
 
-त्वयि॑ मे॒धां त्वयि॑ प्र॒जां  
-त्वय्य् अ॒ग्निस् तेजो॑ दधातु ।  
-त्वयि॑ मे॒धां त्वयि॑ प्र॒जां  
-त्वयीन्द्र॑ इन्द्रि॒यं द॑धातु ।  
-त्वयि॑ मे॒धां त्वयि॑ प्र॒जां  
-त्वयि॒ सूर्यो॒ भ्राजो॑ दधातु ।
+त्व᳓यि᳜ मे॒धां᳓ त्व᳓यि᳜ प्र॒जां᳓  
+त्व᳓य्य् अ॒ग्नि᳓स् ते᳓जो᳜ **दधातु** ।  
 
-###### स्नापनम्  
-###### प्रतिज्ञा  
+त्व᳓यि᳜ मे॒धां᳓ त्व᳓यि᳜ प्र॒जां᳓  
+त्व᳓यी᳓न्द्र᳜ इन्द्रि॒यं᳓ **द᳜धातु** ।  
+
+त्व᳓यि᳜ मे॒धां᳓ त्व᳓यि᳜ प्र॒जां᳓  
+त्व᳓यि॒ सू᳓र्यो॒ भ्रा᳓जो᳜ **दधातु** ।
+
+**स्नापनम्**
+**प्रतिज्ञा**
 उत्तराभिः पञ्चभिस् +++(="ऽक्षेत्रियै त्वे"त्यादिभिः)+++ स्नापयित्वा,  
 
-क्षे॒त्रि॒यै +++(=अचिकित्स्यव्याधेः)+++ त्वा॒ निर्ऋ॑त्यै त्वा..  
-द्रु॒हो मु॑ञ्चामि॒ वरु॑णस्य॒ पाशा॑त् ।  
-अ॒ना॒गसं॒ ब्रह्म॑णे त्वा करोमि  
-शि॒वे ते॒ द्यावा॑पृथि॒वी उ॒भे इ॒मे ।
+क्षेत्रि॒यै᳓ +++(=अचिकित्स्यव्याधेः)+++ त्वा॒ नि᳓रृ᳜त्यै त्वा..  
+द्रु॒हो᳓ **मु᳜ञ्चामि॒** व᳓रु᳜णस्य॒ पा᳓शा᳜त् ।  
+अना॒ग᳓सं॒ ब्र᳓ह्म᳜णे त्वा **करोमि**  
+शि॒वे᳓ ते॒ द्या᳓वा᳜-पृथि॒वी᳓ उ॒भे᳓ इ॒मे᳓ ।
 
-###### शान्तिवचनम्  
+**शान्तिवचनम्**
 
-शन् ते॑ अ॒ग्निस् स॒हाद्भिर् अ॑स्तु॒  
-शं द्यावा॑पृथि॒वी स॒हौष॑धीभिः ।  
-शम् अ॒न्तरि॑क्षँ स॒ह वाते॑न ते॒  
-शन् ते॒ चत॑स्रः प्र॒दिशो॑ भवन्तु।
+श᳓न् ते᳜ अ॒ग्नि᳓स् स॒हा᳓द्भि᳓र् **अ᳜स्तु**  
+शं᳓ द्या᳓वा᳜पृथि॒वी᳓ स॒हौ᳓ष᳜धीभिः ।  
+श᳓म् अ॒न्त᳓रि᳜क्षँ स॒ह᳓ वा᳓ते᳜न ते  
+श᳓न् ते॒ च᳓त᳜स्रः प्र॒दि᳓शो᳜ **भवन्तु**।
 
-या दैवी॒श् चत॑स्रः प्र॒दिशो॒ वात॑-पत्नीर्,  
-अ॒भि सूर्यो॑ विच॒ष्टे +++(=विपश्यति)+++ ।  
-तासा॑न् त्वा ऽऽज॒रस॒ आ द॑धामि॒।  
-प्र यक्ष्म॑ एतु॒ निर्ऋ॑तिं परा॒चैः +++(=प्राङ्मुखः)+++ ।
+या᳓ दै᳓वी॒श् च᳓त᳜स्रः प्र॒दि᳓शो॒ वा᳓त᳜-पत्नीर्,  
+अ॒भि᳓ सू᳓र्यो᳜ **वि॒च᳓ष्टे᳜** +++(=विपश्यति)+++ ।  
+ता᳓सा᳜न् त्वा ऽऽज॒र᳓स॒ **आ᳓ द᳜धामि**।  
+प्र᳓ य᳓क्ष्म᳜ एतु॒ नि᳓रृ᳜तिं परा॒चैः᳓ +++(=प्राङ्मुखः)+++ ।
 
-###### अवर्तिनिवारणम्  
+**अवर्तिनिवारणम्**
 
-अमो॑चि॒ यक्ष्मा॑द् दुरि॒ताद् अव॑र्त्यै +++(=आपत्तः)+++।  
-द्रु॒हः पाशा॒न् निर्ऋ॑त्यै॒ च+उद॑मोचि ।  
-अहा॒ +++(=अहासीत्)+++ अव॑र्ति॒म् +++(=दारिद्र्यम्)+++, अवि॑दत् स्यो॒नम् +++(=सुस्वम्)+++।  
-अप्य॑भूद् भ॒द्रे सु॑कृ॒तस्य॑ लो॒के ।  
+**अ᳓मो᳜चि॒** य᳓क्ष्मा᳜द् दुरि॒ता᳓द् अ᳓व᳜र्त्यै +++(=आपत्तः)+++।  
+द्रु॒हः᳓ पा᳓शा॒न् नि᳓रृ᳜त्यै च॒+उ᳓द् **अ᳜मोचि** ।  
+**अ᳓हा᳜** +++(=अहासीत्)+++ अ᳓व᳜र्तिम् +++(=दारिद्र्यम्)+++, **अविदत्** स्यो॒न᳓म् +++(=सुस्वम्)+++।  
+अ᳓प्य् **अ᳜भूद्** भ॒द्रे᳓ सु᳜कृ॒त᳓स्य᳜ लो॒के᳓ ।  
 
-###### सूर्यग्रहणमोक्षनिदर्शनम्  
+**सूर्यग्रहणमोक्षनिदर्शनम्**
 
-![/devaH/lokAntaram/images/solar_eclipse_receeding.jpg](https://vishvAsa.github.io/devaH/lokAntaram/images/solar_eclipse_receeding.jpg)[^lnk_5]
+![/devaH/lokAntaram/images/solar_eclipse_receeding.jpg](https://vishvAsa.github.io/devaH/lokAntaram/images/solar_eclipse_receeding.jpg) [#lnk_5]
 
-सूर्य॑म् ऋ॒तन् +++(=प्राप्तम्)+++ तम॑सो॒ ग्राह्या॒  
-यद् दे॒वा अमु॑ञ्च॒न्नसृ॑ज॒न् व्ये॑नसः +++(=व्यसृजन् एनसः)+++ ।  
+सू᳓र्य᳜म् ऋ॒त᳓न् +++(=प्राप्तम्)+++ त᳓म᳜सो॒ ग्रा᳓ह्या᳜  
+य᳓द् दे॒वा᳓ अ᳓मु᳜ञ्च॒न्न् अ᳓सृ᳜ज॒न् व्ये᳙नसः +++(=व्यसृजन् एनसः)+++ ।  
 
 +++(प्रतिज्ञापूर्तिः- )+++  
-ए॒वम् अ॒हम् इ॒मं क्षे॑त्रि॒याज् +++(=आनुवंशिकाद् [रोगात्])+++ जा॑मिशँ॒साद् +++(=बन्धूक्ताद्)+++  
-द्रु॒हो मु॑ञ्चामि॒ वरु॑णस्य॒ पाशा॑त् ।  
+ए॒व᳓म् अ॒ह᳓म् इ॒मं᳓ क्षे᳜त्रि॒या᳓ज् +++(=आनुवंशिकाद् [रोगात्])+++ जामिशँ॒सा᳓द् +++(=बन्धूक्ताद्)+++  
+द्रु॒हो᳓ **मु᳜ञ्चामि॒** व᳓रु᳜णस्य॒ पा᳓शा᳜त् ।  
 
-###### दधि-घृत-प्राशनम्  
+**दधि-घृत-प्राशनम्**
 दधि घृतमिति संसृज्य कांस्येन पृषदाज्यं व्याहृतीभिरोङ्कारचतुर्थाभिः +++("भूः स्वाहेत्यादिभिः प्रतिमन्त्रम्")+++ कुमारं प्राशयित्वा, अद्भिश् शेषं संसृज्य गोष्ठे निनयेत् ४  
 
-भूस्स्वाहा॒ भुव॒स्स्वाहा॒ सुव॒स्स्वाहा। ॐ स्वाहा॑ ॥  
+भू᳓स् स्वा᳓हा᳜, भु᳓व॒स् स्वा᳓हा᳜, सु᳓व॒स् स्वा᳓हा᳜। ॐ᳓ स्वा᳓हा᳜ ॥  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 4. He pours together honey and ghee; into this (mixture) he dips a piece of gold which he has tied with a noose to a Darbha blade. With the next (three) formulas (II, 12, 3-5) he gives the boy (by means of the piece of gold, some of the mixture) to eat. With the next five (verses, II, 12, 6-10) he bathes him. Then he pours curds and ghee together and gives him this (mixture which is called) 'sprinkled butter' (pṛṣadājya) to eat out of a brass vessel, with the Vyāhṛtis to which the syllable 'Om' is added as the fourth (II, 12, 11-14). The remainder he should mix with water and pour out in a cow-stable.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 मधुघृतमित्येतद्वयं विषमपरिमाणं कांस्यपात्रे संसृज्य तस्मिन् हिरण्यं दर्भेण, निष्टर्क्यं बध्वा ऽऽदधाति ।
 निष्टर्क्यमिति बन्धनविशेषो लोकप्रसिद्धः ।
 तथा बद्धेन हिरण्येन तद्रसद्वयमादाय तेनैव कुमारं प्राशयेत् ।
@@ -11674,10 +10156,8 @@ MISSING??
 ततश् **शेषद्वयमद्भिस्संसृज्य गोष्ठे निनयेत्** ।
 कुमारग्रहणं असमर्थस्यापि कुमारस्यैव प्राशनमुपायेन यथा स्यादिति ।
 तेन यत्नाभावे "धानाः कुमारान् प्राशयन्ति" "क्षैत्रपत्त्यं च प्राशयन्ति" इत्यादौ प्राशनमसमर्थानां न भवति ॥४॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **निष्टकर्यं** शिखाबन्धनवत् सरन्ध्रेण ग्रन्थिना निष्टर्क्यं बध्नाति; "प्रजानां प्रजननाय" इति लिङ्गात् ।
 **उत्तरैर्मन्त्रैः** "मेधां ते देवस्सविता" इत्यृचा, "त्वयि मेधान्" इति चतुर्भिर्यजुर्भिः ।
 प्राशनं चतुर्णामन्ते सकृदेव हिरण्येन गृहीत्वा ।
@@ -11692,55 +10172,55 @@ MISSING??
 प्राशित**शेषमद्भिस्संसृज्य गोष्ठे** अधिकरणेऽन्यो **निनयेत् ।**
 केचित्—मधृघृतसंसर्गोऽपि कांस्ये नियतः ।
 प्राशनद्वयं स्नापनं च प्रतिमन्त्रमिति ॥४॥
-</details>
-
-मधु घृतमिति सँसृज्य तस्मिन् दर्भेण हिरण्यं निष्टर्क्यं बध्वावदायोत्तरैर्मन्त्रैः कुमारं प्राशयित्वोत्तराभिः पञ्चभिस्स्नापयित्वा दधि घृतमिति सँसृज्य काँस्येन पृषदाज्यं व्याहृतीभिरोङ्कारचतुर्थाभिः कुमारं प्राशयित्वाद्भिः शेषँ सँसृज्य गोष्ठे निनयेत् ।
 
 ## १५ ०५ उत्तरया मातुरुपस्थ
 
+**वि॰प्र॰ - १५.०५**—
 उत्तरया +++(="मा ते कुमारम्")+++ मातुरुपस्थ आधाय,  
 
-मा ते॑ कुमा॒रँ रक्षो॑वधी॒न्  
-मा धे॒नुर॑त्यासा॒रिणी॑ ।  
-प्रि॒या धन॑स्य भूया॒  
-एध॑माना॒ स्वे गृ॒हे ।  
+मा᳓ ते᳜ कुमा॒रँ᳓ र᳓क्षो᳜ ऽवधीन्  
+मा᳓ धे॒नु᳓र् अ᳜त्य्-आसा॒रि᳓णी᳜ ।  
+प्रि॒या᳓ ध᳓न᳜स्य **भूया**  
+**ए᳓ध᳜माना॒** स्वे᳓ गृ॒हे᳓ ।  
 
-###### दक्षिणे स्तने प्रतिधाप्य  
+**दक्षिणे स्तने प्रतिधाप्य**
 उत्तरया +++(="अयं कुमारः")+++ दक्षिणं स्तनं प्रतिधाप्य,  
 
-अ॒यं कु॑मा॒रो ज॒रां ध॑यतु दी॒र्घमायुः॑ ।  
-यस्मै॒ त्व२ँ स्तन॒! प्रप्या॒य +++(=प्रक्षर)+++  
-+आयु॒र्वर्चो॒ यशो॒ बल॑म् ।  
+अ॒यं᳓ कु᳜मा॒रो᳓ ज॒रां᳓ **ध᳜यतु** दी॒र्घ᳓म् आ᳓युः᳜ ।  
+य᳓स्मै॒ त्व᳓२ँ स्त᳜न! **प्र॒प्या᳓य᳜** +++(=प्रक्षर)+++  
++आ᳓यु॒र् व᳓र्चो॒ य᳓शो॒ ब᳓ल᳜म् ।  
 
-###### पृथिव्या अभिमर्शः  
+**पृथिव्या अभिमर्शः**
 उत्तराभ्यां +++(="यद्भूमेर्हृदयम्")+++ पृथिवीमभिमृश्य,  
 
-- यद्भूमे॒र्हृद॑यन्दि॒वि च॒न्द्रम॑सि श्रि॒तम् । तदु॑र्वि पश्यं॒ +++(=पश्येयम्)+++ माऽहं पौत्र॒मघँ॑ रुदम् ।
+य᳓द् भू᳓मे॒र् हृ᳓द᳜यन् दि॒वि᳓  
+च॒न्द्र᳓म᳜सि **श्रि॒त᳓म्** ।  
+त᳓द् उ᳜र्वि **पश्यं** +++(=पश्येयम्)+++  
+मा᳓ऽहं᳓ पौ᳓त्र᳜म् अ॒घँ᳓ **रु᳜दम्** ।  
 
-- यत्ते॑ सुसी॒मे हृद॑यं॒ वेदा॒हं तत् प्र॒जाप॑तौ +++(=चन्द्रमसि [छायारूपेण])+++ । वेदा॑म॒ तस्य॑ ते व॒यं माऽहं पौत्र॒मघँ॑ रुदम् ।
+य᳓त् ते᳜ सुसीमे॒ हृ᳓द᳜यं  
+**वे᳓दा॒हं᳓** त᳓त् प्र॒जा᳓प᳜तौ +++(=चन्द्रमसि [छायारूपेण])+++ ।  
+वे᳓दा᳜म॒ त᳓स्य᳜ ते व॒यं᳓  
+मा᳓ऽहं᳓ पौ᳓त्र᳜म् अ॒घँ᳓ **रु᳜दम्** ।  
 
-###### संविष्टस्याभिमर्शनम्  
+**संविष्टस्याभिमर्शनम्**
 उत्तरेण यजुषा +++(="नामयति न रुदति")+++ संविष्टम् ॥  
 
-न +आम॑यति॒, न रु॑दति॒, यत्र॑ व॒यं व॑दामसि॒, यत्र॑ चा॒भिमृ॑शामसि ।
+**न᳓ +आ᳜मयति, न᳓ रु᳜दति,**  
+य᳓त्र᳜ व॒यं᳓ **व᳓दा᳜मसि**, य᳓त्र᳜ **चाभि॒मृ᳓शा᳜मसि** ।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 5. With the next (verse, M. II, 13, 1) he places (the child) in the mother's lap; with the next (II, 13, 2) he causes her to give him her right breast; with the next two (verses, II, 13, 3. 4) he touches the earth, and after (the child) has been laid down, (he touches him) with the next (formula, II, 13, 5).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ तं कुमारं "मा ते कुमारम्" इत्येतया **मातुरुपस्थ** आदधाति ।
 एतावन्तं कालं स्वोपस्थे ।
 तस्मात् शेषनिनयनमप्यन्येन कारयितव्यम् ।
 तत **उत्तरयर्चा** "अयं कुमार" इत्येतया **दक्षिणं स्तनं प्रतिधाप्य** तत **उत्तराभ्यां ऋग्भ्यां** "यद्भूमेर्हृदयम्" इत्येताभ्यां प्रतिमन्त्रं पृथिवीमभिमृशति ।
 ततः तं कुमारं अभिमृष्टायां भूमौ संवेशयति माता ।
 तं संविष्टम् **उत्तरेण यजुषा** "नामयति न रुदती"त्यनेनाभिमृशति ॥५॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **उत्तरया** "मा ते कुमारम्" इत्येतया कुमारं **मातुरुपस्थ** आदधाति ।
 इह च मातृग्रहणादितः पूर्वं स्वोपस्थ एव ।
 अत एव च शेषनिनयनमन्यकर्तृकम् ।
@@ -11753,75 +10233,73 @@ MISSING??
 तस्मात् जननानन्तरमेव संशासनान्तं जातकर्मैव कर्तव्यम् ।
 इष्टिस्तूक्तेन न्यायेन निमित्तस्वारस्यभङ्गस्य दुर्निवारत्वात् चोदकानुग्रहाच्चाशौचे ऽपगते पर्वण्येव कर्तव्या ।
 **उत्तराभ्यां** "यद्भूमेर्हृदयं" इत्येताभ्यां **पृथिवीं** सकृद् **अभिमृशति**, यत्र कुमारश्शतयिष्यते । ततस्तं कुमारं अभिमृष्टायां भूमौ माता संवेशयति । अथ तं **संविष्टं** "नामयति न रुदति" इति **यजुषा** अभिमृशति ॥५॥
-</details>
-
-उत्तरया मातुरुपस्थ आधायोत्तरया दक्षिणं स्तनं प्रतिधाप्योत्तराभ्यां पृथिवीमभिमृश्योत्तरेण यजुषा संविष्टम् ।
 
 ## १५ ०६ उत्तरेण यजुषा
 
+**वि॰प्र॰ - १५.०६**—
 उत्तरेण यजुषा शिरस्य् उदकुम्भं निधाय,  
 
-आप॑स्सु॒प्तेषु॑ जाग्रत॒ रक्षाँ॑सि॒ निरि॒तो नु॑दद्ध्वम् ।  
+आ᳓प᳜स् सु॒प्ते᳓षु᳜ **जाग्रत**  
+र᳓क्षाँ᳜सि॒ नि᳓र् इ॒तो᳓ **नु᳜दध्वम्** ।  
 
-##### सूतकहोमः
+**सूतकहोमः**
 
 सर्षपान् फलीकरणमिश्रानञ्जलिनोत्तरैस् त्रिस्त्रि प्रतिस्वाहाकारं हुत्वा  
 
-हरदत्तो [ऽत्र](https://archive.org/stream/EKAGNIKANDABHASHYAMSAMSKRUTHAM/EKAGNIKANDA%20BHASHYAM%20SAMSKRUTHAM#page/n153/mode/2up)[^lnk_6]।
+हरदत्तो [ऽत्र](https://archive.org/stream/EKAGNIKANDABHASHYAMSAMSKRUTHAM/EKAGNIKANDA%20BHASHYAM%20SAMSKRUTHAM#page/n153/mode/2up) [#lnk_6]।
 
 - +++(सर्षपान् फलीकरणमिश्रान् जुहोति।)+++  
 
-अ॒यं क॒लिं प॒तय॑न्तँ+++(=प्रतिगच्छन्तम्)+++ श्वा॒नम् इ॒वोद्-वृ॑द्धम् ।  
-अ॒जां वाशि॑ताम् इव मरुतः॒ पर्या॑द्ध्वँ॒+++(=पर्यास्यध्वम्)+++ स्वाहा॑ ।  
+अ॒यं᳓ क॒लिं᳓ प॒त᳓य᳜न्तँ+++(=प्रतिगच्छन्तम्)+++  
+श्वा᳓न᳜म् इ॒वो᳓द्-वृ᳜द्धम् ।  
+अ॒जां᳓ वा᳜शि॒ता᳓म् इ᳜व  
+मरुतः॒ प᳓र्या᳜द्ध्वँ+++(=पर्यास्यध्वम्)+++  
+स्वा᳓हा᳜ ।  
 
-शण्डे॒रथ॒श्+++(शण्डो रथे यस्य)+++ शण्डि॑केर+++(शण्डिकम् बलम् ईरयति)+++ उलूख॒लः ।  
-च्यव॑नो॒ नश्य॑ताद् इ॒तः स्वाहा॑ ।  
+श᳓ण्डे᳜रथश्+++(→शण्डो रथे यस्य)+++ शण्डिके॒र᳓+++(शण्डिकम् बलम् ईरयति)+++ उ॒लू᳓ख᳜लः ।  
+च्य᳓व᳜नो **नश्यताद्** इ॒तः᳓ स्वा᳓हा᳜ ।  
 
-अय॒श् शण्डो॒ मर्क॑  
-उप॒वीर॑+++(यमवेक्ष्यान्ये वीरा न्यूनाः)+++ उलूख॒लः ।  
-च्यव॑नो॒ नश्य॑ताद् इ॒तः स्वाहा॑ ।  
+अ᳓य॒श् श᳓ण्डो॒ म᳓र्क᳜  
+उप॒वी᳓र᳜+++(यमवेक्ष्यान्ये वीरा न्यूनाः)+++ उ॒लू᳓ख᳜लः ।  
+च्य᳓व᳜नो **नश्यताद्** इ॒तः᳓ स्वा᳓हा᳜ ।  
 
-के॒शिनी॒श् श्वलो॒मिनीः॒ खजा॑पो॒+++(=खञ्जा =पङ्ग्वयो भूत्वाप्नुवन्ति)+++  
-ऽजोप॑काशिनीः+++(=अजनिभाः)+++ ।  
-अपे॑त॒ नश्य॑ताद् इ॒तस् स्वाहा॑ ।
+के॒शि᳓नी᳜श् श्वलो॒मि᳓नीः᳜+++(←स्वरः??)+++ ख᳓जा᳜पो+++(=खञ्जा =पङ्ग्वयो भूत्वाप्नुवन्ति)+++  
+ऽजो᳓प᳜काशिनीः+++(=अजनिभाः)+++ ।  
+**अ᳓पे᳜त॒ न᳓श्य᳜ताद्** इ॒त᳓स् स्वा᳓हा᳜ ।
 
-मि॒श्रवा॑ससः कौबेर॒का  
-र॑क्षोरा॒जेन॒ प्रेषि॑ताः ।  
-ग्रामँ॒ सजा॑नयो गच्छन्ती॒-  
-च्छन्तो॑ ऽपरि॒दाकृ॒तान्थ्+++(अनुपनीतान् - "अग्नये त्वा परिददामीति" तत्र मन्त्रः)+++ स्वाहा॑ ।  
+मि॒श्र᳓वा᳜ससः कौबेर॒का᳓  
+रक्षोरा॒जे᳓न॒ **प्रे᳓षि᳜ताः** ।  
+ग्रा᳓मँ॒ स᳓जा᳜नयो **गच्छन्ती॒च्छ᳓न्तो᳓** ऽप᳜रिदाकृतान्थ्+++(→~~ऽपरिदा᳓कृता᳓न्थ्~~ अनुपनीतान् - "अग्नये त्वा परिददामीति" तत्र मन्त्रः)+++ स्वा᳓हा᳜ ।  
 
-ए॒तान् घ्न॑तै॒तान् गृ॑ह्णी॒ते-  
-त्य् अ॒यं ब्रह्म॑णस्पु॒त्रः ।  
-तान् अ॒ग्निः पर्य॑सर॒त्  
-तान् इन्द्र॒स् तान् बृह॒स्पतिः॑ ।  
-तान् अ॒हं वे॑द ब्राह्म॒णः  
-प्र॑मृश॒तः कू॑टद॒न्तान्,  
-वि॑के॒शान् लं॑बनस्त॒नान्त् स्वाहा॑ ॥ (13)  
+ए॒ता᳓न् घ्न᳜तै॒ता᳓न् गृ᳜ह्णी॒ते᳓-  
+त्य् अ॒यं᳓ ब्र᳓ह्म᳜णस्पु॒त्रः᳓ ।  
+ता᳓न् अ॒ग्निः᳓ **प᳓र्य᳜सरत्**  
+ता᳓न् इ᳓न्द्र॒स् ता᳓न् बृ᳓ह॒स्प᳓तिः᳜ ।  
+ता᳓न् अ॒हं᳓ **वे᳜द** ब्राह्म॒णः᳓  
+प्रमृश॒तः᳓ कू᳓ट᳜-दन्तान्,  
+विके॒शा᳓न् ल᳓म्ब᳜न-स्तना॒न्त् स्वा᳓हा᳜ ॥ (13)  
 
-न॒क्त॒ञ्चा॒रिण॑ उरस्पे॒शाञ्+++(=उरस्युज्ज्वलान्)+++  
-छू॑ल-ह॒स्तान् क॑पाल॒पान् ।  
-पूर्व॑ एषां पि॒ता +++("ए॒तान् घ्न॑तै॒तान् गृ॑ह्णी॒त")++++इत्य्  
-उ॒च्चैश् श्रा॑व्य क॒र्णकः॑ ।  
-मा॒ता ज॑घ॒न्या॑ सर्प॑ति॒  
-ग्रामे॑ विधु॒रम् इ॒च्छन्ती॒ स्वाहा॑ ।  
+नक्तञ्-चा॒रि᳓ण॒ उ᳓र᳜स्पेशाञ्+++(=उरस्युज्ज्वलान्)+++  
+छू᳓ल᳜-हस्तान् कपाल॒-पा᳓न् ।  
+पू᳓र्व᳜ एषां पि॒ता᳓ +++("एता᳓न् घ्नतैता᳓न् गृह्णीत᳓")++++इ᳓त्य्  
+उच्चैश्-श्रा॒व्य् अ᳙-क॒र्ण᳓कः᳜ ।  
+मा॒ता᳓ ज᳜घ॒न्या᳙ **सर्पति**  
+ग्रा᳓मे᳜ विधु॒र᳓म् **इ॒च्छ᳓न्ती॒** स्वा᳓हा᳜ ।  
 
-नि॒शी॒थ॒चा॒रिणी॒ स्वसा॑  
-स॒न्धिना॒ प्रेक्ष॑ते॒ कुल॑म् ।  
-या स्वप॑न्तं बो॒धय॑ति॒  
-यस्यै॒ विजा॑तायां॒ मनः॑ ।  
-तासां॒ त्वं कृ॑ष्ण॒वर्त्म॑ने  
-क्लो॒मानँ॒+++(=श्वासकोशः)+++ हृद॑यं॒ यकृ॑त्+++(=liver)+++ ।  
-अग्ने॒ अक्षी॑णि नि॒र्दह॒ स्वाहा॑ ।  
+निशीथ-चा॒रि᳓णी॒ स्व᳓सा᳜  
+स॒न्धि᳓ना॒ **प्रे᳓क्ष᳜ते॒** कु᳓ल᳜म् ।  
+या᳓ स्व॒प᳓न्तं᳜ **बो॒ध᳓य᳜ति**  
+य᳓स्यै॒ वि᳓जा᳜तायां॒ म᳓नः᳜ ।  
+ता᳓सां॒ त्वं᳓ कृ᳜ष्ण॒-व᳓र्त्म᳜ने  
+क्लो॒मा᳓नँ᳜+++(=श्वासकोशः)+++ हृ᳓द᳜यं॒ य᳓कृ᳜त्+++(=liver)+++ ।  
+अ᳓ग्ने॒ अ᳓क्षी᳜णि॒ **नि᳓र्द᳜ह॒** स्वा᳓हा᳜ ।  
 
 +++(पिता)+++ संशास्ति- "प्रविष्टे प्रविष्ट एव तूष्णीमग्नावावपते"ति ६  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 6. With the next Yajus (II, 13, 6) he places a water-pot at (the child's) head, sacrifices mustard seeds and rice-chaff with his joined hands three times with each of the next (formulas, II, 13, 7-14, 2), repeating each time the word Svāhā, and says (to the people who are accustomed to enter the room in which his wife lies), 'Whenever you enter, strew silently (mustard seeds with rice-chaff) on the fire.'
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 ततस्तस्य शिरस्समीपे **उत्तरेण यजुषा** "आपस्सुप्तेष्वि"त्यनेन उदकुम्भं निदधाति ।
 ततस् **सर्षपान् फलीकरणमिश्रान्** अञ्जलिना जुहोति **उत्तरैर्मन्त्रैः** अष्टाभिः "अयं कलिम्" इत्यादिभिः ।
 तत्र च प्रतिस्वाहाकारं त्रिर्होमः ।
@@ -11842,10 +10320,8 @@ MISSING??
 तेन यद्यपि "यस्यै विजातायां मन" इति मातुरपि रक्षा प्रतीयते तथापि
 तदर्थो होमो न भवति ।
 ततश्च स्त्रीप्रसवे दशाहमध्ये पुत्रमृतौ च न भवति ॥६॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **उत्तरेण** "आपस्सुप्तेषु" इत्यनेन **यजुषा** कुमारस्य शिरस्समीपे उदकस्य पूर्णकुम्भं निधाय अथ "यत्र क्व ताग्निम्" (आप.ध.२-१-२३.) इत्यादिविधिना श्रोत्रियागारादग्निमाहृत्य तमुपनिधाय **फलीकरणमिश्रान् सर्षपान् उत्तरैः** "अयं कलिम्" इत्यादिभिरष्टभिर्मन्त्रैः अञ्जलिना प्रतिमन्त्रं **त्रिस्रिर्** जुहोति ।
 तत्र तु द्विस्तूष्णीम् ।
 तूष्णीकेष्वपि स्वाहाकारो भवति, प्रतिमन्त्रमिति सिद्धे प्रतिस्वाहाकारमित्यधिकाक्षरात् ।
@@ -11855,57 +10331,43 @@ MISSING??
 सर्षपाणामेवाञ्जलिना आवापः ; प्रकृतत्वात् ।
 केचित् एवकार एवमित्यर्थे ।
 तूष्णीमिति चातिदेशप्राप्तमन्त्रप्रतिषेधार्थमिति ॥६॥
-</details>
-
-उत्तरेण यजुषा शिरस्त उदकुम्भं निधाय सर्षपान् फलीकरणमिश्रानञ्जलिनोत्तरैस्त्रिस्त्रि प्रतिस्वाहाकारं हुत्वा संशास्ति–प्रविष्ट प्रविष्ट एव तूष्णीमग्नावावपतेति ।
 
 ## १५ ०७ एवमहरहरानिर्दशतायाः
 
+**वि॰प्र॰ - १५.०७**—
 एवमहरहरानिर्दशतायाः +++(="निर्दशा"निर्गता दशभ्योऽहोरात्रेभ्यो या रात्रिस्सा)+++७
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 7. This is to be done until the ten days (after the child's birth) have elapsed.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 विजननप्रभृति यावत् दशाहानि न निर्गच्छन्ति तावदेव होमः कर्तव्यः संशानञ्चेत्यर्थः ।
 सकृच्चहोमाः, न सायम् ।
 यद्यपि संशासनमनन्तरं तथापि तावन्मात्रस्यायमतिदेशो न भवति ।
 तस्य होमशेषत्वात् ।
 नापि वात्सप्रादेः ।
 कृत्स्नस्य कल्पान्तरेषु सर्वेष्वप्रसिद्धत्वात् ॥७॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 यथैतदनन्करोक्तं तूष्णीमापवनं **एवमहरहः आनिर्दशतायास्** सूतिकागृहपालैः कर्तव्यम् ।
 आङ् मर्यादायाम् ।
 **निर्दशा** निर्गता दशभ्योऽहोरात्रेभ्यो या रात्रिस्सा ।
 आदशम्या रात्रेरित्यर्थः ॥७॥
-</details>
-
-एवमहरहरानिर्दशतायाः।
 
 # १४ नामकरणम्
 
 ## १५ ०८ दशम्यामुत्थितायां स्नातायाम्
 
+**वि॰प्र॰ - १५.०८**—
 दशम्यामुत्थितायां स्नातायां पुत्रस्य नाम दधाति पिता मातेति ८
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 8. On the tenth day, after (the mother) has risen and taken a bath, he gives a name to the son. The father and the mother (should pronounce that name first).
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 एवं जातकर्मोक्त्वा क्रमप्राप्तं नामकरणमाह—
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 उत्थानं नाम सूतिकालिङ्गानामग्न्युदकुम्भादीनामपनयनम् ।
 भर्तुश्च नापितकर्म ।
 यच्चान्यत् स्त्रियो विदुः तच्च सर्ववर्णानां दशमेऽहनि भवति ।
@@ -11918,10 +10380,8 @@ MISSING??
 तत्र प्रयोगः– शुचीन् मन्त्रवतस्सर्वकृत्येषु भोजयेद् (आप.ध.२-१४-९.) इति ब्राह्मणान् भोजयित्वा पिता माता च नामाग्रेऽभिव्याहृत्याशीर्वचनं ब्राह्मणैरभिव्याहारयेताम् ।
 अमुष्मै स्वस्तीति कल्पान्तरे दर्शनात् ।
 केचित् नाम करिष्याव सङ्कल्पमिच्छन्ति ॥८॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **दशम्यां** रात्रौ दशमेऽहनि ।
 **उत्थितायां** सूतिकागृहान्निष्क्रान्तायां प्रसूतिकायां स्नातायां च सत्याम् ।
 एवं वदता दशमेऽहनि निष्क्रम्य स्नातव्यमित्युक्तं भवति ।
@@ -11929,24 +10389,19 @@ MISSING??
 **माता च** ।
 इतिशब्दश्चार्थे, मातापितरौ सहितौ नाम धत्त इति ।
 इममर्थं मन्त्रवर्णोऽप्याह "मम नाम प्रथमं जातवेदः पिता माता च दधतुर्यदग्रे" (तै.सं.१-५-१०) इति ॥८॥
-</details>
-
-दशम्यामुत्थितायां स्नातायां पुत्रस्य नाम दधाति पिता मातेति ।
 
 ## १५ ०९ द्व्यक्षरञ् चतुरक्षरम्
 
+**वि॰प्र॰ - १५.०९**—
 द्व्यक्षरं चतुरक्षरं वा नामपूर्वमाख्यातोत्तरं +++(=क्विबन्तोत्तरम्)+++ दीर्घाभिनिष्ठानान्तं +++(=दीर्घात्परोऽभिनिष्ठानो विसर्जनीयोऽन्ते यस्य तत्)+++ घोषवदाद्यन्तरन्तस्थम् +++(यरलवा अन्तस्थाः।)+++  
 +++(हरदत्तोदाहरणानि - गाः श्रयते इति गोश्रिः । गां प्रीणतीति गोप्रीः । हिरण्यः ददातीति हिरण्यदाः भूरिदाः हरदत्त इत्यादीन्युदाहरणानि ।  
 सुदर्शनसूर्युदाहरणानि - द्व्यक्षरस्योदाहरणं - वाः उदकं ददातीति वार्दाः, गिरं ददातीति गीर्दाः इत्यादि । चतुरक्षरस्य तु भाष्योक्तं "द्रविणोदाः वरिवोदाः" इति । एतद्द्वयमपि छान्दसम् । अन्यदपि हिरण्यदा युवतिदाइत्यादि ॥)+++
 ९
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 9. (It should be a name) of two syllables or of four syllables; the first part should be a noun; the second a verb; it should have a long vowel (or) the Visarga at the end, should begin with a sonant, and contain a semi-vowel.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ नाम्नो लक्षणविशेषः ।
 सव्यञ्जनो निर्व्यञ्जनो वा स्वरो **ऽक्षरं नाम** द्रव्यप्रधानं, तत्पूर्वपदं यत्र तत् **नामपूर्वं** क्रियानिमित्तमाख्यातं, तदुत्तरपदं यत्र तत् **आख्यातोत्तरं** दीर्घात्परोऽभिनिष्ठानो विसर्जनीयोऽन्ते यस्य तत् **दीर्घाभिनिष्ठानान्तम्** तथा घोषवद्व्यञ्जनमादिभूतं यस्य तत् **घोषवदादि** अन्तर्मध्ये अन्तस्था यस्य तत् **अन्तरन्तस्थम्** वर्गाणां तृतीयचतुर्थौ हकारश्च घोषवन्तः ।
 यरलवा अन्तस्थाः ।
@@ -11959,10 +10414,8 @@ MISSING??
 **ऋष्यणूकं** ऋष्यभिधायि–वसिष्ठो जमदग्निरिति ।
 **देवताणूकं** देवताभिधायि रुद्रो विष्णुरिति ।
 **पूर्वपुरुषाः** पित्रादयः ॥९॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अथ व्यवस्थापनीयस्य नाम्नो लक्षणमुच्यते– **द्व्यक्षरं चतुरक्षरं** वेति समासेऽभिप्रेतः, न तु रूढिः "नामपूर्वमाख्यातोत्तरम्" इति पूर्वोत्तरखण्डव्यवस्थापनात् ।
 नापि वाक्यम् ; तस्य द्रव्यवाचकत्वाभावात् ।
 कुतः पुनर्वाक्यसमासयोरर्थवत्समुदायत्वाविशेषेऽपि समास एव द्रव्यवाचको न वाक्यम्? इति चेत् ; "कृत्तद्धितसमासाश्च" (पा.सू.१-२-४६.) इति समासग्रहणस्य नियमार्थत्वात् ।
@@ -11983,21 +10436,16 @@ MISSING??
 चतुरक्षरस्य तु भाष्योक्तं "द्रविणोदाः वरिवोदाः" इति ।
 एतद्द्वयमपि छान्दसम् ।
 अन्यदपि हिरण्यदा युवतिदा इत्यादि ॥९॥
-</details>
-
-द्व्यक्षरं चतुरक्षरं वा नामपूर्वमाख्यातोत्तरं दीर्घाभिनिष्ठानान्तं घोषवदाद्यन्तरन्तस्थम् ।
 
 ## १५ १० अपि वा
 
+**वि॰प्र॰ - १५.१०**—
 अपि वा यस्मिन्स्वित्युपसर्गस्स्यात् तद्धि प्रतिष्ठितमिति हि ब्राह्मणम् +++(सुभद्रस्सुमुख इत्याद्युदाहरणम् । सुजातः सुदर्शन इत्यादि ।)+++ १०  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 10. Or it should contain the particle su, for such a name has a firm foundation; thus it is said in a Brāhmaṇa.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अपि वा अयमपि पक्षः– यस्मिन्नाम्नि "सु" इत्ययमुपसर्गः स्यात् तदेव तत्र लक्षणम् ।
 नान्यद्व्यक्षरत्वादि ।
 तद्धि प्रतिष्ठितम् ।
@@ -12008,10 +10456,8 @@ MISSING??
 ध्रुवमविनाश्यायुष्यमित्यर्थः ।
 सुभद्रस्सुमुख इत्याद्युदाहरणम् ।
 उपसर्ग इति वचनात्सोमसुदित्यादि प्रतिष्ठितं न भवति ॥१०॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अपि वा यस्मिन्नाम्नि "सु" इत्ययुमुपसर्गस्स्यात् तन्नाम **प्रतिष्ठितं** आयुष्मद्यज्ञादिक्रियावच्च भवति ; यथा– सुजातः सुदर्शन इत्यादि ।
 इह ब्राह्मणग्रहणात् द्व्यक्षरादिविशेषणैः स्विति विशेषणं विकल्प्यते ।
 हि शब्दोऽनर्थको निपातः, "अनर्थको मिताक्षरेषु" इति वचनात् ।
@@ -12021,28 +10467,21 @@ MISSING??
 ऋष्यणूकं वसिष्ठः नारदः इत्यादि ।
 देवताणूकं विष्णुः शिवः इति ।
 पूर्वपुरुषाणां पितृपितामहादीनां वा नामानि यज्ञशर्मा, सोमशर्मा इत्यादिनि ॥१०॥
-</details>
-
-अपि वा यस्मिन् स्वित्युपसर्गस्स्यात् तद्धि प्रतिष्ठितमिति हि ब्राह्मणम् ।
 
 ## १५ ११ अयुजाक्षरङ् कुमार्याः
 
+**वि॰प्र॰ - १५.११**—
 अयुजाक्षरं कुमार्याः ११
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 11. A girl's name should have an odd number of syllables.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 या संख्या अर्थविमितुं न शक्यते सा अयुक् संख्या ।
 अयुञ्जि अक्षराणि यत्र तत् अयुजाक्षरम्–एकाक्षरं त्र्यक्षरमित्यादि ।
 एतावदेव कुमार्या नामलणम्–गौः, वाक्, पृथिवि, पार्वतीति ॥११॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **अयुगक्षरं** विषमाक्षरं **कुमार्या** नाम भवति ।
 अयुजाक्षरमिति छान्दसः ।
 अयुगक्षरत्वमेकमेवात्र विशेषणम्, द्व्यक्षरादीनामनेन निवर्तितत्वात् ।
@@ -12053,61 +10492,48 @@ MISSING??
 (म.स्मृ.२-६६.)
 इति मनुवचनात् ।
 इह च द्रव्यनिष्ठा भावार्थाः प्राशनवपनादय एव निष्कृष्य कर्तव्याः, न तु होमाः ; एवमेव शिष्टाचारात्, स्मृत्यर्थसारे दृष्टत्वाच्च ॥११॥
-</details>
-
-अयुजाक्षरं कुमार्याः ।
 
 ## १५ १२ प्रवासादेत्य
 
+**वि॰प्र॰ - १५.१२**—
 प्रवासादेत्य पुत्रस्योत्तराभ्यामभिमन्त्रणं +++(=अङ्गादङ्गात्)+++  
 
-अङ्गा॑दङ्गा॒त् संभ॑वसि॒ हृद॑या॒दधि॑ जायसे । वे॒दो वै पुत्र॒नामा॑ऽसि॒ स जी॑व श॒रद॑श्श॒तम् ।  
+अ᳓ङ्गा᳜द् अङ्गा॒त् सं᳓भ᳜वसि  
+हृ᳓द᳜या॒द् अ᳓धि᳜ **जायसे** ।  
+वे॒दो᳓ वै᳓ पु᳓त्र॒ ना᳓मा᳜ऽसि  
+स᳓ **जी᳜व** श॒र᳓द᳜श् श॒त᳓म् ।  
 
 मूर्धन्यवघ्राणं +++(=अश्मा भव)+++  दक्षिणे कर्ण  
 
 मूर्धन्यवघ्राणम् -
 
-अश्मा॑ भव पर॒शुर्भ॑व॒ हिर॑ण्य॒मस्तृ॑तं भव ।  
-प॒शू॒नान्त्वा॑ हिङ्का॒रेणा॒भि  जि॑घ्राम्य् असौ+++(→नामनिर्देशः)+++।
+अ᳓श्मा᳜ भव, पर॒शु᳓र् भ᳜व  
+हि᳓र᳜ण्य॒म् अ᳓स्तृ᳜तं भव ।  
+पशू॒ना᳓न् त्वा᳜ हिङ्का॒रे᳓णा॒भि᳓ जि᳜घ्राम्य् असौ+++(→नामनिर्देशः)+++।
 
-###### कर्णे जपः  
+**कर्णे जपः**
 उत्तरान्मन्त्रान् +++(=अग्निरायुष्मान् स वनस्पतिभिः)+++ जपेत् १२  
 
-<details open><summary>मूल-प्रस्तुतिः</summary>
-
 +++(हे यजमान)+++  
-अ॒ग्निर् आयु॑ष्मा॒न् ,   
-स वन॒स्-पति॑भि॒र् आयु॑ष्मा॒न् ,   
-तेन॒ त्वा ऽऽयु॒षा ऽऽयु॑ष्मन्तङ् करोमि ।
+अ॒ग्नि᳓र् आ᳓यु᳜ष्मान् ,   
+स᳓ व᳓न॒स्-प᳓ति᳜भि॒र् आ᳓यु᳜ष्मान् ,   
+ते᳓न॒ त्वा᳓ ऽऽयु॒षा᳓ ऽऽयु᳜ष्मन्तङ् करोमि ।
 
-सोम॒ आयु॑ष्मा॒न् स ओष॑धीभिर् [आयु॑ष्मा॒न् तेन॒ त्वा ऽऽयु॒षा ऽऽयु॑ष्मन्तङ् करोमि ।]
+सो᳓म॒ आ᳓यु᳜ष्मा॒न् स᳓ ओ᳓ष᳜धीभिर् [आ᳓यु᳜ष्मा॒न् ते᳓न॒ त्वा᳓ ऽऽयु॒षा᳓ ऽऽयु᳜ष्मन्तङ् करोमि ।]
 
-+++(हे यजमान)+++ य॒ज्ञ [आयु॑ष्मा॒न्], स दक्षि॑णाभि॒र् आयु॑ष्मा॒न्, [तेन॒ त्वा ऽऽयु॒षा ऽऽयु॑ष्मन्तङ् करोमि ।]
++++(हे यजमान)+++ य॒ज्ञ᳓ [आ᳓यु᳜ष्मान्], स᳓ द᳓क्षि᳜णाभि॒र् आ᳓यु᳜ष्मान्, [ते᳓न॒ त्वा᳓ ऽऽयु॒षा᳓ ऽऽयु᳜ष्मन्तङ् करोमि ।]
 
-+++(हे यजमान)+++ ब्रह्मायु॑ष्म॒त्, तद्ब्रा॑ह्म॒णैरायु॑ष्मत् , [तेन॒ त्वा ऽऽयु॒षा ऽऽयु॑ष्मन्तङ् करोमि ।]
++++(हे यजमान)+++ ब्र᳓ह्मा᳓यु᳜ष्मत्, त᳓द्ब्रा᳜ह्म॒णै᳓रा᳓यु᳜ष्मत् , [ते᳓न॒ त्वा᳓ ऽऽयु॒षा᳓ ऽऽयु᳜ष्मन्तङ् करोमि ।]
 
-+++(हे यजमान)+++ दे॒वा आयु॑ष्मन्तः।  
-ते॒॑ऽमृते॑न [+आयु॑ष्मन्तः]  [तेन॒ त्वा ऽऽयु॒षा ऽऽयु॑ष्मन्तङ् करोमि ।]  
++++(हे यजमान)+++ दे॒वा᳓ आ᳓यु᳜ष्मन्तः।  
+ते᳙ऽमृ᳓ते᳜न [+आ᳓यु᳜ष्मन्तः]  [ते᳓न॒ त्वा᳓ ऽऽयु॒षा᳓ ऽऽयु᳜ष्मन्तङ् करोमि ।]  
 
-पि॒तर॒ आयु॑ष्मन्त॒स् ते स्व॒धयाऽऽयु॑ष्मन्त॒स्, तेन॒ त्वा ऽऽयु॒षा ऽऽयु॑ष्मन्तङ् करोमि । 
-</details>
+**Oldenberg**—
+12. [#2]  When (the father) returns from a journey, he should address the child and kiss him on his head with the next two (verses, M. II, 14, 3. 4), and should murmur the next Mantras (II, 14, 5) into his right ear.
 
-<details open=><summary>भट्टभास्कर-टीका</summary>
+- #2 :   Comp. above, Sūtra 1.
 
-अग्निरायुष्मान् दीर्घायुः । स वनस्पतिभिरायुष्मान् तैर्हेतुभिस्तैर्वासह । तेनायुषा उभयेनायुषा त्वामायुष्मन्तं करोमि दीर्घायुषं करोमि । हे यजमान सोमादिषु 'आयुष्मान्तेन' इत्याद्यनुषज्यते । सोम ओषधीभिः, यज्ञो दक्षिणाभिः ब्रह्म ब्राह्मणैः, देवा अमृतेन, पितरस्स्वधया ॥
-
-इति द्वितीये तृतीये दशमोनुवाकः ॥
-</details>
-
-<details open=><summary>Oldenberg</summary>
-
-12. [f2]  When (the father) returns from a journey, he should address the child and kiss him on his head with the next two (verses, M. II, 14, 3. 4), and should murmur the next Mantras (II, 14, 5) into his right ear.
-
-[f2]:  Comp. above, Sūtra 1.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **प्रवासाद्** आगत्य तु **उत्तराभ्यामभिमन्त्रणमवघ्राणं च** क्रमेण कर्तव्यम् ।
 अङ्गादङ्गादित्यभिमन्त्रणं, "अश्मा भव" इत्यवघ्राणम् ।
 नामनिर्देशश्च "अभिजिघ्रामि यज्ञशर्म"न्निति ।
@@ -12117,10 +10543,8 @@ MISSING??
 कुमारीमुत्तरेणेत्ययं च अभिमन्त्रणस्यैव प्रत्याम्नायः स्यात्, नेतरयोः ।
 उत्तरे मन्त्राः "अग्निरायुष्मानिति पञ्चे"त्यादिष्टाः । तान् पुत्रस्य **दक्षिणे कर्णे जपेत्** ।
 मन्त्रग्रहणं क्रियते "अग्निरायुष्मानिति पञ्चे"त्यस्य पञ्चशब्दस्य मन्त्रेषु वृत्तिरिति प्रज्ञापनार्थम् ॥१२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **प्रवासादागत्योत्तराभ्यां** "अङ्गादङ्गात्" "अश्मा भव" इत्येताभ्यां **पुत्रस्याभिमन्त्रणं** कर्तव्यम् ।
 तथैताभ्यामेव **मूर्धन्यवघ्राणम्** ।
 असावित्यस्य स्थाने दशम्यां कृतं नाम सम्बुद्ध्या गृह्णाति ।
@@ -12128,67 +10552,54 @@ MISSING??
 तथा सति एवं विभज्यैव विनियुञ्जीत, क्रमेणेति वा ब्रूयात् ।
 ततः पुत्रस्य **दक्षिणे कर्णे उत्तरान्** "अग्निरायुष्मान् स वनस्पतिभिः" इत्यादिकान् सानुषङ्गान् पञ्च **मन्त्रान् जपेत्** ।
 एतच्च त्रयं प्रतिपुत्रमावर्तते ॥१२॥
-</details>
-
-प्रवासादेत्य पुत्रस्योत्तराभ्यामभिमन्त्रणं मूर्धन्यवघ्राणं दक्षिणे कर्ण उत्तरान् मन्त्रान् जपेत्।
 
 ## १५ १३ कुमारीमुत्तरेण
 
-कुमारीमुत्तरेण यजुषा +++("सर्व॑स्मादा॒त्मन॒स्संभू॑ताऽसि॒ सा जी॑व श॒रद॑श्श॒तम् । ")+++ ऽभिमन्त्रयते १३  
+**वि॰प्र॰ - १५.१३**—
+कुमारीमुत्तरेण यजुषा +++("स᳓र्वस्माद् आत्म᳓नस् सं᳓भूताऽसि, सा᳓ जीव शर᳓दश् शत᳓म् । ")+++ ऽभिमन्त्रयते १३  
 
-सर्व॑स्माद् आ॒त्मन॒स् संभू॑ताऽसि॒, सा जी॑व श॒रद॑श् श॒तम् ।  
+स᳓र्व᳜स्माद् आ॒त्म᳓न॒स् सं᳓भू᳜ताऽसि,  
+सा᳓ जी᳜व श॒र᳓द᳜श् श॒त᳓म् ।  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 13. With the next Yajus (II, 14, 6) he addresses a daughter (when returning from a journey).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 प्रवासादेत्य **कुमारीं** स्त्रीप्रजां **उत्तरेण यजुषा** "सर्वस्मादात्मनः सम्भूतासी"त्यनेन **अभिमन्त्रयते** ।
 दुहितरमिति कर्तव्ये कुमारीमिति वचनं प्रदानादूर्ध्वं माभूदिति ।
 पुत्रस्य तु यावज्जीवं भवति पुत्रेऽपि प्रोषितागते अभिमन्त्रणादित्रयं भवति न्यायस्य तुल्यत्वात् ॥१३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 प्रवासादेत्येत्यनुवर्तते ।
 **उत्तरेण** "सर्वस्मादात्मनः" इत्यनेन **यजुषा** कुमारीं कन्यामप्रत्ता**मभिमन्त्रयते** ।
 कुमार्यास्त्वेतावदेव, न त्ववघ्राणजपौ; अवचनात्, तत्र पुत्रस्येति ग्रहणान्मन्त्रस्थपुल्लिङ्गविरोधाच्च ॥१३॥
 
 इति श्रीसुदर्षनार्यविरचिते गृह्यतात्पर्यपदर्शने पञ्चदशः खण्डः ॥
-</details>
-
-कुमारीमुत्तरेण यजुषाऽभिमन्त्रयते।
 
 # १५ अन्नप्राशनम्
 
 ## १६ ०१ जन्मनोऽधि षष्ठे
 
+**वि॰प्र॰ - १६.०१**—
 जन्मनोऽधि षष्ठे मासि ब्राह्मणान् भोजयित्वाऽऽशिषो वाचयित्वा दधि मधु घृतमोदनमिति सँसृज्योत्तरैर्मन्त्रैः कुमारं प्राशयेत् ।
 
-भूर् अ॒पां त्वौष॑धीनाँ॒ रसं॒ प्राश॑यामि।  
-शि॒वास्त॒ आप॒ ओष॑धयस् सन्त्व्,  
-अनमी॒वास्त॒ आप॒ ओष॑धयस् सन्त्व् असौ+++(→नामनिर्देशः)+++ ।  
+भू᳓र् अ॒पां᳓ त्वौ᳓ष᳜धीनाँ॒ र᳓सं॒ प्रा᳓श᳜यामि।  
+शि॒वा᳓स्त॒ आ᳓प॒ ओ᳓ष᳜धयस् सन्त्व्,  
+अनमी॒वा᳓स् त॒ आ᳓प॒ ओ᳓ष᳜धयस् सन्त्व् असौ+++(→नामनिर्देशः)+++ ।  
 
-भुवो॒ऽपाँ …।  
-सुव॑र॒पां  …।  
-भूर्भुव॒स्सुव॑र॒पां …।  
+भु᳓वो॒ऽपाँ᳓ …।  
 
-तैत्तिरेण माँसेनेत्य् एके २
+सु᳓व᳜र॒पां᳓  …।  
 
-<details open=><summary>Oldenberg</summary>
+भू᳓र्भु᳓व॒स्सु᳓व᳜र॒पां᳓ …।  
 
+**Oldenberg**—
 1. In the sixth month after the child's birth he serves food to Brāhmaṇas and causes them to pronounce auspicious wishes; then he should pour together curds, honey, ghee, and boiled rice, and should give (the mixture) to the boy to eat, with the next (four) Mantras (II, 14, 7-10);
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 अथान्नप्राशनमुपदिश्यते—
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 [अथ कुमारस्यान्नप्राशनम् ।
 तत् **जन्मनोऽधि** जननदिवसादारभ्य षष्ठे मासि कर्तव्यम् ।]
 मासाश्च सौरचान्द्रमासादयः ।
@@ -12205,10 +10616,8 @@ MISSING??
 प्रतिमन्त्रं प्राशनम् ।
 सर्वान्त इत्यन्ये ।
 कुमारं इति वचनात् कुमार्या विधिवदन्नप्राशनं न भवति—आवृतैव कुमार्या (आश्व.गृ.१-१४-७.) इत्याश्वलायनवचनात् ॥१॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **जन्मनोऽधि** जन्मन आरभ्य, दिवसगणनया **षष्ठे मासि** ।
 तेन मार्गशीर्षशुक्ले द्वितीयायां जातस्य न मार्गशीर्षो मासः पूर्णो गण्यते ।
 अत एव ज्योतिषे बृहस्पतिः—
@@ -12218,47 +10627,35 @@ MISSING??
 आशीर्वचनानन्तरं दध्यादिचतुष्टयं संसृज्य **उत्तरैर्मन्त्रैः** "भूरपां त्वौषधीनां" इत्यादिभिश्चतुर्भिः कुमारं सकृदेव प्राशयेत् ।
 सम्बुद्ध्या च नामग्रहणम् ।
 द्वितीयतृतीययोरपि "त्वौषधीनाम्" इत्यादेरनुषङ्गः ॥१॥
-</details>
-
-जन्मनोऽधि षष्ठे मासि ब्राह्मणान् भोजयित्वाऽऽशिषो वाचयित्वा दधि मधु घृतमोदनमिति सँसृज्योत्तरैर्मन्त्रैः कुमारं प्राशयेत् ।
 
 ## १६ ०२ तैत्तिरेण माँसेनेत्येके
 
+**वि॰प्र॰ - १६.०२**—
 तैत्तिरेण माँसेनेत्येके।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 2. (He should feed him) with partridge, according to some (teachers).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 तित्तिरेः पक्षिणः **मांसेन** तदन्नप्राशनं कर्तव्यम् **इत्येके** आचार्या मन्यन्ते ।
 मांसं व्यञ्जनमोदस्य ।
 अन्ये तु मांसमेव मन्त्रवत् प्राश्यं मन्यन्ते ।
 मांसग्रहणं शोणितादेः प्रतिषेधार्थम् ॥२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 व्यक्तार्थमेतत् ॥२॥
-</details>
-
-तैत्तिरेण माँसेनेत्येके।
 
 # १६ चौलम्
 
 ## १६ ०३ जन्मनोऽधि तृतीये
 
+**वि॰प्र॰ - १६.०३**—
 जन्मनोऽधि तृतीये वर्षे चौलं पुनर्वस्वोः ॥ १६.३ ॥
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 3. In the third year after his birth the Caula (or tonsure is performed) under (the Nakṣatra of) the two Punarvasus.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ चौलविधिः— यस्मिन् कर्मणि केशाः प्रथमं खण्ड्यते तत् चौलम् ।
 चूडा प्रयोजनमस्येति ।
 डलयोरविशेषः ।
@@ -12267,63 +10664,49 @@ MISSING??
 कुमार्यास्त्वावृतैव ।
 एवञ् चेत् कृत्वा अपरेणाग्निं प्राञ्चमिति पुंलिङ्गमुपपद्यते ।
 जन्मग्रहणं गर्भादारभ्य तृतीये वर्षे मा भूदिति ॥३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **जन्मनोऽधी**ति पूर्ववत् ।
 ततश्च "गर्भादिस्सङ्ख्या वर्षाणां" इति गर्भवर्षं न गण्यते ।
 **चौळम्**इति कर्मनामधेयम् ।
 यस्मिन् कर्मणि चूडासन्निधानं तच्चौळं; ळडयोरभेदात् । **पुनर्वस्वोः;** कर्तव्यमिति शेषः ॥३॥
-</details>
-
-जन्मनोऽधि तृतीये वर्षे चौलं पुनर्वस्वोः।  
 
   
 
 ## १६ ०४ ब्राह्मणानाम् भोजनम्
 
+**वि॰प्र॰ - १६.०४**—
 ब्राह्मणानां भोजनम् +++(इत्यादिकम्)+++ उपायनवत्॥  
 +++(ब्राह्मणान् भोजयित्वा  
 ऽशिषो वाचयित्वा  
 कुमारं भोजयित्वेत्य् एतावद् इह द्रष्टव्यम् ।)+++
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+4. [#1]  Brāhmaṇas are entertained with food as at the initiation (Upanayana).
 
-4. [f1]  Brāhmaṇas are entertained with food as at the initiation (Upanayana).
+- #1 :   16, 4. See above, IV, 10, 5.
 
-[f1]:  16, 4. See above, IV, 10, 5.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 उपनयने ब्राह्मण-भोजने विशेषाऽभावात् आदि-पद-लोपोऽत्र द्रष्टव्यः ।
 ब्राह्मण-भोजनादीति ब्राह्मणान् भोजयित्वाऽऽशिषो वाचयित्वा कुमारं भोजयित्व् एत्य् एतावद् इह द्रष्टव्यम् ।
 अनुवाकस्य प्रथमेनेत्य्-आदि-परस्ताद् अति-देक्ष्यते ॥४॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अत्र च **"ब्राह्मणानां भोजनम्"** इति ग्रहणम् आशीर्वचन-कुमार-भोजनयोर् अपि प्रदर्शनार्थम् ।
 भोजनादीत्य् आदि-शब्दो वा द्रष्टव्यः; उपायनवद् इति वचनात् ।
 उपनयनम् एवोपायनम् ॥४॥
-</details>
-
-ब्राह्मणानां भोजनम् उपायनवत्।
 
 ## १६ ०५ सीमन्तवद् अग्नेर्
 
-[सीमन्तवद्](../../../../../../static/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/sImantonnayanam)[^lnk_7] अग्नेर् उपसमाधानादि ॥  
+**वि॰प्र॰ - १६.०५**—
+[सीमन्तवद्](../sUtra-pAThaH/vishvAsa-prastutiH/sImantonnayanam) [#lnk_7] अग्नेर् उपसमाधानादि ॥  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+5. [#2]  The putting (of wood) on the fire, &c. (is performed) as at the Sīmantonnayana.
 
-5. [f2]  The putting (of wood) on the fire, &c. (is performed) as at the Sīmantonnayana.
+- #2 :   See above, VI, 14. 2.
 
-[f2]:  See above, VI, 14. 2.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अग्नेर् उपसमाधानादि-परिषेचनान्तं सीमन्त-वत् कर्तव्यम् ।
 पूर्वेद्युर् नान्दी-श्राद्धं, सकृत्-पात्राणि, शलल्य्-आदिभिस् सह शम्याः ।
 
@@ -12331,211 +10714,155 @@ MISSING??
 
 परिषेचनान्तस्य चातिदेशः ।
 यत्तु "गायतम् इति वीणाथिनौ" इत्यादि न तस्यात्रातिदेशः - अपरेणाग्निं प्राञ्चम् इति विधानात् पुनर् उपवेशस्य ॥५॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **अग्नेर् उपसमाधानादि** तन्त्रं सप्रधान-होमं परिषेचनान्तम् इह **सीमन्तवद्**  इति।
 ततश् चान्वारब्धे कुमारे प्रधान-होमाः ।
 पात्र-प्रयोग-काले शललल्य्-आदीनां सकृदेव सादनम् ॥५॥
-</details>
-
-सीमन्तवद् अग्नेर् उपसमाधानादि।
 
 ## १६ ०६ अपरेणाग्निम् प्राञ्चमुपवेश्य
 
+**वि॰प्र॰ - १६.०६**—
 अपरेणाग्निं प्राञ्चम् उपवेश्य  
 त्रेण्या शलल्या+++(=शल्यक-सूचयः)+++, त्रिभिर् दर्भ-पुञ्जीलैः+++(=सविशाखा नाडीभिः)+++, शलालु+++(=अपक्वोदुम्बर)+++-ग्लप्सेन+++(=गुच्छेन)+++ +इति  
 तूष्णीं केशान् विनीय यथर्षि शिखा निदधाति।  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+6. [#3]  He makes (the boy) sit down to the west of the fire, facing the east, combs his hair silently with a porcupine's quill that has three white spots, with three Darbha blades, and with a bunch of unripe Udumbara fruits; and he arranges the locks in the fashion of his ancestral Ṛṣis,
 
-6. [f3]  He makes (the boy) sit down to the west of the fire, facing the east, combs his hair silently with a porcupine's quill that has three white spots, with three Darbha blades, and with a bunch of unripe Udumbara fruits; and he arranges the locks in the fashion of his ancestral Ṛṣis,
+- #3 :   Comp. VI, 14, 3.
 
-[f3]:  Comp. VI, 14, 3.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **विनयनं** पृथक्करणं वप्तव्यानां शिखार्थानाञ्च ।
 **तूष्णीमिति** वाग्यमनार्थं न मन्त्रप्रतिषेधार्थम्, प्राप्त्यभावात् ।
 **यथर्षि** यावन्त ऋषयो यस्य प्रवरे तावतीश्शिखाः करोति-त्र्यार्षेयस्य तिस्रः पञ्चार्षेयस्य पञ्चेति ॥६॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **प्राञ्चं** प्राङ्मुखम् ।
 तूष्णीं वाग्यतः ।
 **केशान् विनीय** विविधं नीत्वा; वप्तव्यान् शिखार्थांश्च पृथक्पृथक्कृत्वेत्यर्थः ॥
 **यथर्षि** यावन्त ऋषयस् स्वप्रवरे तावती**श्शिखा निदधाति** ।
 एकार्षेयस्यैका शिखा द्व्यार्षेयस्य द्वे इत्यादि ॥६॥
-</details>
-
-अपरेणाग्निं प्राञ्चमुपवेश्य त्रेण्या शलल्या त्रिभिर्दर्भपुञ्जीलैः शलालुग्लप्सेनेति तूष्णीं केशान् विनीय यथर्षि शिखा निदधाति।
 
   
 
 ## १६ ०७ यथा वैषाम्
 
+**वि॰प्र॰ - १६.०७**—
 यथा वैषां कुल-धर्मः स्यात् ॥
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 7. Or according to their family custom.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथवा **यथा** येन प्रकारेण **एषां** कुमारस्य कुलजानां **कुलधर्मः** प्रवर्तते तथा शिखां करोति ।
 एषाम् इति वचनं कर्तुः कुलधर्मो मा भूदिति ।
 तेनास्मिन् कर्मणि पितैव कर्तेति नियमो नास्ति ।
 अन्यत्र तु सति सम्भवे कुमारकर्मसु तस्यैव नियमः ॥७॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अथवा– **यथा** येन प्रकारेण **एषां** कुलजानां **कुलधर्मः** प्रवर्तते, तथा शिखा कर्तव्या ।
 केचित्–एषामिति वचनात् पितुरन्योऽपि चौलकर्तेति ॥७॥
-</details>
-
-यथा वैषां कुलधर्मः स्यात्।
 
 ## १६ ०८ अपाँ
 
+**वि॰प्र॰ - १६.०८**—
 उपनयनवद् दिग्-वपनाद्य् अपां संसर्जनाद्य्-आ-केश-निधानात् समानम् ॥ १६.८ ॥  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+8. [#4]  The ceremonies beginning with the pouring together of (warm and cold) water and ending with the putting down of the hair are the same (as above; comp. M. II, 14, 11).
 
-8. [f4]  The ceremonies beginning with the pouring together of (warm and cold) water and ending with the putting down of the hair are the same (as above; comp. M. II, 14, 11).
+- #4 :   See IV, 10, 5-8.
 
-[f4]:  See IV, 10, 5-8.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 "उष्णाश्शीतास्वानीये"त्यादि "दर्भस्तम्बे वा निदधाती"त्येवमन्तं उपनयनवत् कर्तव्यमित्यर्थः ॥८॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 व्याख्यातमेवैतत्समावर्तने ॥८॥
-</details>
-
-अपाँ संसर्जनाद्याकेशनिधानात्समानम्।
 
   
 
 ## १६ ०९ क्षुरँ प्रक्षाल्य
 
+**वि॰प्र॰ - १६.०९**—
 क्षुरं प्रक्षाल्य निदधाति ॥  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 9. He puts down the razor after having washed it off.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 क्षुरस्य प्रक्षालनं विधीयते ।
 निधानमर्थप्राप्तम् ।
 यदा निदधाति तदा प्रक्षाल्येति ॥९॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अत्र प्रक्षालनमेव विधीयते; निधानं त्वर्थप्राप्तम् ॥९॥
-</details>
-
-क्षुरँ प्रक्षाल्य निदधाति।
 
 ## १६ १० तेन त्र्यहम्
 
+**वि॰प्र॰ - १६.१०**—
 तेन त्र्य्-अहं कर्म-निवृत्तिः ॥
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+10. [#5]  The ceremony is (repeated) three days with the (same razor). (Then) the rite is finished.
 
-10. [f5]  The ceremony is (repeated) three days with the (same razor). (Then) the rite is finished.
+- #5 :   I translate as if the words tena tryaham and karmanivṛttiḥ formed two Sūtras.
 
-[f5]:  I translate as if the words tena tryaham and karmanivṛttiḥ formed two Sūtras.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 तेन क्षुरेण त्रिष्वहोरात्रेषु नापितकर्म न कर्तव्यम् ॥१०॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **तेन** क्षुरेण **त्र्यहं** नापित**कर्मनिवृत्तिस्** स्यात् ॥१०॥
-</details>
-
-तेन त्र्यहं कर्मनिवृत्तिः।
 
 ## १६ ११ वरन् ददाति
 
+**वि॰प्र॰ - १६.११**—
 वरं ददाति ॥ 
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 11. (The father) gives an optional gift (to the Brāhmaṇa who has assisted).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अस्मिन् कर्मणि समाप्ते कुमारस्य पिता ब्रह्मणे वरं ददाति ।
 "गौर् वै वर" इत्त्युक्तम् ॥११॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **वरं** गां पिता **ददाति** दक्षिणत असीनाय ब्राह्मणाय ।
 यद्य् अन्यश् चौलकर्ता - तदा तस्मै ॥११॥
-</details>
-
-वरं ददाति।
 
 ## १६ १२ एवङ् गोदानम्
 
-एवं +++(=[चौलवत्](../../../../../../static/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/chaulam)[^lnk_8])+++ गोदानम् अन्यस्मिन्न् अपि नक्षत्रे षोडशे वर्षे ॥ 
+**वि॰प्र॰ - १६.१२**—
+एवं +++(=[चौलवत्](../sUtra-pAThaH/vishvAsa-prastutiH/chaulam) [#lnk_8])+++ गोदानम् अन्यस्मिन्न् अपि नक्षत्रे षोडशे वर्षे ॥ 
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 12. The Godāna (or the ceremony of shaving the beard, is performed) in the sixteenth year, in exactly the same way or optionally under another constellation.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 यथा चौलं **एवम्** अस्य **गोदाना**ख्यम् अपि कर्म कर्तव्यम् ।
 तत्र तृतीयस्य वर्षस्यापवादः **षोडशे वर्षे** इति ।
 **अन्यस्मिन्नपि नक्षत्रे** पुण्याह एव ।
 पुनर्वसु नियमस्यापवादः ॥१२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **गोदानम्** इति कर्मनामधेयम् ; यस्मिन्कर्मण्यङ्गभूतं गोदानयोश् शिरःप्रदेशविशेषयोर्वपनम् ।
 यत्रापि पक्षे शिखावर्जितसर्वकेशवपनं, यथर्षि च शिखाः; तत्रापि गोदानयोर्वपनं कर्मनामधेयप्रवृत्तिनिमित्तं विद्यत एव ।
 तद्गोदानाख्यं कर्म ।
 **एवं** यथाचौलं ब्राह्मणभोजनादि वरदानान्तं कर्तव्यम् ।
 तच्चा**न्यस्मिन्नपि नक्षत्रे** रोहिण्यादौ, **वर्षे** च **षोडशे** भवति ॥१२॥
 अत्र पक्षान्तरमाह—
-</details>
-
-एवं गोदानम् अन्यस्मिन्न् अपि नक्षत्रे षोडशे वर्षे।
 
 ## १६ १३ अग्निगोदानो वा
 
+**वि॰प्र॰ - १६.१३**—
 अग्नि-गोदानो +++(ब्रह्मचारी)+++ वा स्यात् ॥  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+13. [#6]  Or he may perform the Godāna sacred to Agni.
 
-13. [f6]  Or he may perform the Godāna sacred to Agni.
+- #6 :   'Having performed the same rites as at the opening of the study of the Āgneya-kāṇḍa, he performs an Upasthāna to the deities as taught with regard to the Śukriyavrata.' Haradatta. - 'After the ceremonies down to the Ājyabhāgas have been performed, one chief oblation of Ājya is offered with the formula, "To Agni, the Ṛṣi of the Kāṇḍa, svāhā!"' Sudarśanārya.
 
-[f6]:  'Having performed the same rites as at the opening of the study of the Āgneya-kāṇḍa, he performs an Upasthāna to the deities as taught with regard to the Śukriyavrata.' Haradatta. - 'After the ceremonies down to the Ājyabhāgas have been performed, one chief oblation of Ājya is offered with the formula, "To Agni, the Ṛṣi of the Kāṇḍa, svāhā!"' Sudarśanārya.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अग्निर्देवता यत्र गोदाने तदग्निगोदानं यस्य सोऽ**ग्निगोदानः** ।
 (अग्निशब्देन तद्दैवत्यं गोदानं लक्ष्यते ।
 अग्निर्गोदानमस्येति विग्रहः ।)
@@ -12567,61 +10894,44 @@ MISSING??
 उभयत्र नान्दी-मुख-श्राद्धं केचित् कुर्वन्ति ।  
 अपरे न ॥ १३ ॥
 
-</details>
-
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अग्नये गोदानं यस्य सोऽ**ग्निगोदानो** ब्रह्मचारी ।
 पुल्लिङ्गनिर्देशाच्चैवं विग्रहः ।
 अस्मिन् पक्षे आज्यभागान्ते कृते "अग्नये काण्डर्षये स्वाहा" इत्याज्येनैवैका प्रधानाहुतिः ।
 ततो जयादि(१) क्षुरप्रक्षालनान्तम् ॥१३॥
-</details>
-
-अग्निगोदानो वा स्यात्।
 
   
 
 ## १६ १४ संवत्सरङ् गोदानव्रत(२)मेक
 
+**वि॰प्र॰ - १६.१४**—
 संवत्सरं गोदानव्रतमे+++(मित्ये)+++क उपदिशन्ति ॥ १६.१४ ॥
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+14. [#7]  Some prescribe the keeping of a vow through one year in connection with the Godāna.
 
-14. [f7]  Some prescribe the keeping of a vow through one year in connection with the Godāna.
+- #7 :   Comp. the statements given in the note on Gobhila III,
 
-[f7]:  Comp. the statements given in the note on Gobhila III,
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 कृतगोदानस्यापि तच्छेषतया **संवत्सरं** व्रतचरण**मेक** आचार्या **उपदिशन्ति** ।
 चौलगोदानेऽयं विकल्पः ।
 अग्निगोदाने तु काण्डोपाकरणातिदेशात् नित्यमेव यदा व्रतचर्या तदा वरदानादूर्ध्वं देवतोपस्थानं पूर्ववदन्ते, विसर्गश्च पूर्ववदेव ॥१४॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अधीतेऽपि वेदे, अवश्यं **संवत्सरं गोदानव्रतं** ब्रह्मचर्यं चरितव्यमि**त्येक उपदिशन्ति;** वैकल्पिकमित्यर्थः ॥१४॥
-</details>
-
-संवत्सरं गोदानव्रत(२)मेक उपदिशन्ति।
 
 ## १६ १५ एतावन्नाना सर्वान्
 
+**वि॰प्र॰ - १६.१५**—
 एतावन् नाना+++(=भेदः)+++ - सर्वान् केशान् +++(शिखाम् अपीति केचित्)+++ वापयते +++(आचार्येण, वरदानञ् चाचार्यायैव ।)+++ ॥ 
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 15. The difference (between the Kaula and the Godāna) is that (at the Godāna) the whole hair is shaven (without leaving the locks).
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 उभयोरपि गोदानयोश्चौलाद्विशेषमाह—
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अस्मिन् चौलगोदाने तु **एतावन्नाना** पृथग्भावश्चौलात् ।
 अत्र **सर्वान् केशान् वापयते** सशिखान् ।
 चौले तु यथर्षि शिखा निदधाति ।
@@ -12629,10 +10939,8 @@ MISSING??
 तेषां केशशब्द उपलक्षणार्थः ।
 तथा चाश्वलायनः–केशश्मश्रुलोमनखान्युदक् संस्थानि संप्रेष्यति ।
 (आश्व.गृ.१-१८-६) इति ॥१५॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **एतावन्नाना** एतावान् भेदः ।
 यदपिधानार्थयापि शिखया सह **सर्वान् केशान् वापयत** इति ।
 ततश्चेह विनयनाभावाच्छलल्यादीनां निवृत्तिः ।
@@ -12642,146 +10950,137 @@ MISSING??
 अन्य आहुः— रिक्तो वा एषोऽनपिहितो यन्मुडस्तस्यैतदपिधानं यच्छिखेति ।
 "सत्रेषु तु वचनात् वपनँ शिखायाः"(आप.ध. १-१०-८,९)
 इति सत्रेभ्योऽन्यत्र शिखाया वपनप्रतिषेधात् इहापि नैव शिखाया वपनमिति ॥१५॥
-</details>
-
-एतावन्नाना सर्वान् केशान् वापयते।
 
 ## १६ १६ उदकोपस्पर्शनमिति छन्दोगाः
 
+**वि॰प्र॰ - १६.१६**—
 +++(अहरहर्)+++ उदकोपस्पर्शनम् इति छन्दोगाः १६
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+16. [#8]  According to the followers of the Sāma-veda he should 'touch water.'
 
-16. [f8]  According to the followers of the Sāma-veda he should 'touch water.'
+- #8 :   The udakopasparśana according to the rite of the Sāmavedins is described by Gobhila, I, 2, 5 seqq.
 
-[f8]:  The udakopasparśana according to the rite of the Sāmavedins is described by Gobhila, I, 2, 5 seqq.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अस्मिन् गोदानव्रते अहर**हरुदकोपस्पर्शनं** (२)कर्तव्यमिति **छन्दोगा** उपदिशन्ति ।
 त्रिषवणमिति केचित् ॥ १६ ॥
 इति श्रीहरदत्तविरचितायामनाकुलायां गृह्यसूत्रवृत्तौ षोडशः खण्डः ॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 सांवत्सरिकगोदानव्रतपक्षे अहर**हरुदकोपस्पर्शनं छन्दोगा** उपदिशन्ति; विकल्प इत्यर्थः ॥१६॥
 इति श्रीसुदर्शनाचार्यविरचिते गृह्यतात्पर्यदर्शने षोडशः खण्डः ॥
 षष्ठः पटलस्समाप्तः ॥
-</details>
 
-उदकोपस्पर्शनमिति छन्दोगाः।
-
-# १७ गृह्यनिर्मणम्
+# १७ गृहनिर्मणम्
 
 ## १७ ०१ दक्षिणाप्रत्यक्प्रवणमगारावकाशमुद्धत्य
 
+**वि॰प्र॰ - १७.०१**—
 दक्षिणा-प्रत्यक्+++(=पश्चिम)+++-प्रवणम्+++(=निम्नम्)+++ अगरावकाशम् +++(खनित्रेण)+++ उद्धत्य, पालाशेन शमीमयेन वोदूहेनैतामेव दिशम् उत्तरया+++(="यद्भूमेः क्रूर"मित्येतया)+++ +उदूहति ॥
 
-यद् भूमेः॑ क्रू॒रं तद् इ॒तो ह॑रामि॒,  
-परा॑ची॒न् निर्ऋ॑तिं॒ निर्वा॑हयामि ।  
-इ॒दँ श्रेयो॑ ऽव॒सान॒म्+++(=स्थानम्)+++ आग॑न्म+++(=आगतवन्तो)+++ देवा॒,  
-गोम॒द् अश्वा॑वद् इ॒दम् अ॑स्तु॒ प्र भूम॑ ।
+य᳓द् भू᳓मेः᳜ क्रू॒रं᳓ त᳓द् इ॒तो᳓ **ह᳜रामि**,  
+प᳓रा᳜ची॒न् नि᳓रृ᳜तिं॒ **नि᳓र्वा᳜हयामि** ।  
+इ॒दँ᳓ श्रे᳓यो᳜ ऽव॒सा᳓न᳜म्+++(=स्थानम्)+++ **आ᳓ग᳜न्म**+++(=आगतवन्तो)+++ देवा,  
+गो᳓म॒द् अ᳓श्वा᳜वद् इ॒द᳓म् **अ᳜स्तु॒** प्र᳓ भू᳓म᳜ ।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 1. The ground for building a house should be inclined towards the south-west. He elevates the surface and sweeps (the earth) with a broom of Palāśa wood or of Sami wood, with the next (verse, M. II, 15, 1), in the same (south-west) direction;
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
+**हरदत्त-प्रस्तावः**—
+यज्ञेष्व् अधिकरिष्यमाणस्य पुरुषस्य  
+देहसंस्कारा व्याख्याताः ।  
+ते च "शालीनस्योदवसाय" इति वचनाभावे  
+गृह एव कर्तव्याः -  
+विधिवच् च निर्मिते गृहे ।  
+विधिवत् प्रवेशाद् अपेक्षितायुर्-यज्ञ-धनादि-फल-सिद्धिः ।
+अतो मन्त्राम्नान-क्रम-प्राप्तो गृह-निर्माण-प्रवेशयोर् विधिर्व्याख्यायते।
 
-यज्ञेष्वधिकरिष्यमाणस्य पुरुषस्य देहसंस्कारा व्याख्याताः ।
-ते च "शालीनस्योदवसाय" इति वचनाभावे गृह एव कर्तव्याः ।
-विधिवच्च निर्मिते गृहे ।
-विधिवत् प्रवेशादपेक्षितायुर्यज्ञधनादिफलसिद्धिः ।
-अतो मन्त्राम्नानक्रमप्राप्तो गृहनिर्माणप्रवेशयोर्विधिर्व्याख्यायते
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ गृहसम्मानविधिः ।
-गृहसम्मानं च न सर्वयज्ञादिवन्नित्यम् ।
+गृहसम्मानं च न सर्वयज्ञादिवन् नित्यम् ।
 नाप्यद्भुतकर्मप्रायश्चित्तादिवन्नैमित्तिकम् ।
 किं तर्हि? काम्यम् ।
 अतोऽक्रियायां न दोषः ।
 क्रियायां चोदगयनादिनियमः ।
+
 तत्र यस्मिन् प्रदेशेऽगारं चिकीर्षितं सोऽगारावकाशः स **दक्षिणाप्रत्यक्प्रवणो** भवति ।
 दक्षिणा-प्रतीच्योरन्तराले निम्ना भवति ।
 एवंविधे देशे अगारं कर्तव्यमित्यर्थः ।
 **तमगारावकाशं उद्धन्ति** खनित्रेण खनति यथा पांसव उत्पद्यन्ते ।
 उद्धत्य तान् पांसून् पालाशेन शमीयेन वो**दूहेन** एतामेव दिशं प्रति उत्तरयर्चा "यद्भूमेः क्रूरम्"इत्येतया **उदूहति** उन्नतात् प्रदेशात् अवनते प्रापयति ।
 उदूह्यतेऽनेनेत्युदूहः ॥१॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 योऽगारार्थत्वेनाभिप्रेतोऽवकाशो भूमिभागो **दक्षिणाप्रत्यक्प्रवणः** दक्षिणाप्रतीच्यां नैर्ऋत्यां दिशि निम्नस्त**मुद्धत्य** खनित्रादिना पांसू(१)नुत्खाद्य **पालाशेन शमीमयेन वोदूहेन,** उदूह्यन्ते देशान्तरं प्राप्यन्ते पांसवोऽनेनेत्युदूहः; वादुलूक इत्यर्थः। तेनैतामेव कोणदिशं **उत्तरया** "यद्भूमेः क्रूरम्" इत्येतयो**दूहति** ॥१॥
-</details>
 
-दक्षिणाप्रत्यक्प्रवणमगारावकाशमुद्धत्य पलाशेन शमीमयेन वोदूहेनैतामेव दिशमुत्तरयोदूहति ॥  
+**विश्वास-टिप्पनी**—
+> अतो मन्त्राम्नान-क्रम-प्राप्तो गृह-निर्माण-प्रवेशयोर् विधिर्व्याख्यायते।
+
+इत्य् उक्त्वा
+
+> अथ गृहसम्मानविधिः ।
+गृहसम्मानं च न सर्वयज्ञादिवन् नित्यम् ।
+
+इति वचने गृहनिर्माणप्रकरणम् एवारभते।  
+नायं गृहप्रवेशः।  स पृथग् उच्यते -  
+(पालाशं शमीमयं वेध्मम् .... इत्यत्र)
+
+> अथ प्रवेशनविधिः ।  
+अन्यथा सम्मितस्याप्यगारस्य प्रवेशे विधिर् अयं भवति ।  
+उदग्-अयनाद्य् अपेक्षितम् इति केचित् ।  
+नेत्यन्ये ।
+
+अतो न हरदत्तस्यास्यापि काम्यत्वे ऽभिप्रायः।
 
   
 
 ## १७ ०२ एवन् त्रिः
 
+**वि॰प्र॰ - १७.०२**—
 एवं त्रिः ॥  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 2. In the same way three times.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 एवं त्रिरुद्धत्य उधूहति ॥२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 उदूहतीति सम्बन्धः ।
 अत्र द्वितीयतृतीययोरप्युदूहयोः मन्त्रावृत्तिः, एवमिति वचनात् ।
 अन्यथा उत्तरया त्रिरुदूहतीत्येव ब्रूयात्, "एवं त्रिः" इति सूत्रान्तरं नारभेत ॥२॥
-</details>
-
-एवं त्रिः।
 
 ## १७ ०३ कॢप्तमुत्तरयाभिमृश्य
 
+**वि॰प्र॰ - १७.०३**—
 +++(समं यथा तथा)+++ कॢप्तम् उत्तरय+++("स्योना पृथिवी")+++ +अभिमृश्य  
 प्रदक्षिणं स्थूणागर्तान् खानयित्वा+++(नकारस्छान्दसः)+++  
 ऽभ्यन्तरं+++(=बहिरारभ्य मध्ये यथा समाप्यत इति हरदत्तः, विपरीतम् इति सुदर्शनसूरिः)+++ पाँसून् उदुप्य +++(=उद्धत्य)+++  
 
-###### ०२ स्योना पृथिवि
-
-स्योना᳓+++(=सुखरूपा)+++ पृथिवि भव+  
-अनृक्षरा᳓+++(=कण्टकादिरहिता)+++ निवे᳓शनी ।  
-य᳓च्छा नश् श᳓र्म सप्र᳓थाः+++(=सकीर्तिः)+++ ।
-
+स्यो॒ना᳓+++(=सुखरूपा)+++ पृथिवि भव+  
+अनृक्ष॒रा᳓+++(=कण्टकादिरहिता)+++ नि॒वे᳓श᳜नी ।  
+य᳓च्छा᳜ न॒श् श᳓र्म᳜ स॒प्र᳓थाः᳜+++(=सकीर्तिः)+++ ।
    
 
-###### मन्त्रः - द्वारस्थूणामन्त्रणम्
+**मन्त्रः - द्वारस्थूणामन्त्रणम्**
 उत्तराभ्यां+++(=इहैव तिष्ठे)+++ दक्षिणं द्वारस्थूणाम् अवदधाति ३  
 
 __________________
 
-इ॒हैव ति॑ष्ठ॒ निमि॑ता॒+++(=निखाता)+++  
-+++(तक्षकृत-)+++तिल्व॑ला+++(=तिलकवती)+++ स्या॒द् इरा॑+++(=अन्न)+++वती ।  
-मध्ये॒ ताल्प्य॑स्य+++(=गृह्यस्य [द्वारस्य])+++ तिष्ठा॒न्+++(त्)+++  
-मा त्वा॒ प्राप॑न्न् अघा॒यवः॑ ।  
+इ॒है᳓व᳓ **ति᳜ष्ठ॒** नि᳓मि᳜ता+++(=निखाता)+++  
++++(तक्षकृत-)+++ति᳓ल्व᳜ला+++(=तिलकवती)+++ स्या॒द् इ᳓रा᳜+++(=अन्न)+++वती ।  
+म᳓ध्ये॒ ता᳓ल्प्य᳜स्य+++(=गृह्यस्य [द्वारस्य])+++ **तिष्ठान्**+++(त्)+++  
+मा᳓ त्वा॒ प्रा᳓प᳜न्न् अघा॒य᳓वः᳜ ।  
 
-आ त्वा॑ कुमा॒रस् तरु॑ण॒  
-आ व॒त्सो जग॑ता स॒ह ।  
-आ त्वा॑ परि॒स्रुतः॑+++(=सुरायाः → घृतस्य)+++ कु॒म्भा  
-आ द॒ध्नः कल॑शीर् +++(मन्थनार्थम्)+++ अयन् ।  
+आ᳓ त्वा᳜ कुमा॒र᳓स् त᳓रु᳜ण  
+आ᳓ व॒त्सो᳓ ज᳓ग᳜ता स॒ह᳓ ।  
+आ᳓ त्वा᳜ परि॒स्रु᳓तः᳜+++(=सुरायाः → घृतस्य)+++ कु॒म्भा᳓  
+आ᳓ द॒ध्नः᳓ क॒ल᳓शी᳜र् +++(मन्थनार्थम्)+++ **अयन्** ।  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 3. He touches the ground, which has thus been prepared, with the next (verse, II, 15, 2). Then he has the pits for the posts dug from left to right, throws the earth (from the pits) towards the inside (of the building-ground), and erects the right doorpost with the next two (verses, M. II, 15, 3. 4)
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 एवमुदूह्य ततस्तं भूमिभागं कल्पयन्ति यथा सर्वतस्समं सम्पद्यते ।
 ततः तं कॢप्तं उत्तरयर्चा "स्योना पृथिवी"त्येतयाभिमृशति ।
 ततः **प्रदक्षिणं स्थूणागर्तान्** खानयति नकारश्छान्दसः ।
@@ -12790,52 +11089,38 @@ __________________
 तत्र प्राग्द्वारेऽगारे दक्षिणद्वारस्थूणागर्तमारभ्य प्रदक्षिणमोत्तरस्मात् द्वारस्थूणागर्तात् खानयित्वा ततो यावत्यो मध्यमस्थूणाः तावतीनां दक्षिणादारभ्योदगपवर्गः ।
 एवमन्यथाद्वारेऽप्यगारे यथासम्भवं प्रदक्षिणमभ्यन्तरत्वं च सम्पाद्यम् ।
 एवं **खानयित्वा** गर्तेभ्यः पासूनुदूप्य उद्धत्य तत **उत्तराभ्यां** ऋग्भ्यां "इहैव तिष्ठ" इत्येताभ्यां दक्षिणाद्वारस्थूणां गर्ते **अवदधाति** ॥३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 कॢप्तमुदूहेन प्रागुदक्प्रवणं कृतं **उत्तरया** "स्योना पृथिवि" इत्यनया** अभिमृश्य स्थूणागर्तान्** स्थूणानां (१)विभागार्थान् गर्तान् कर्मकरैः प्रदक्षिणं **खानयित्वा**भ्यन्तरमारभ्य, न बहिः, **पांसूनुदुप्य उत्तराभ्यां** "इहैव तिष्ठ" इत्येताभ्यां **दक्षिणां** निष्क्रामत एव, न प्रविशतः, द्वारस्थूणामवटे **अवदधाति ।**
 अत्र प्रादक्षिण्यस्य चाभ्यन्तरत्वस्य च विधानं पर्यन्तीयास्वेव स्थूणासु; न तु मध्यमासु ॥३॥
-</details>
-
-कॢप्तमुत्तरयाभिमृश्य प्रदक्षिणं स्थूणागर्तान् खानयित्वाभ्यन्तरं पाँसूनुदूप्योत्तराभ्यां दक्षिणा द्वारस्थूणामवदधाति ॥
 
 ## १७ ०४ एवमितराम् एताभ्यामेव
 
+**वि॰प्र॰ - १७.०४**—
 एवमितराम् +++(सव्य-द्वारस्थूणाम्)+++४
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 4. In the same way the other (door-post).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 एताभ्यामेव द्वाभ्यामृग्भ्यां **इतरां** उत्तराञ्च द्वारस्थूणां अवदधातीत्यर्थः। इह दक्षिणामितरामिति निष्क्रमतः सव्यदक्षिणे प्रत्येतव्ये; न प्रविशतः ॥४॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **इतरां** सव्यां द्वारस्थूणां **एवं** "इहैव तिष्ठ" इत्येताभ्यामेवावदधाति ॥४॥
-</details>
-
-एवमितराम्।
 
 ## १७ ०५ यथाखातमितरा अन्ववधाय
 
+**वि॰प्र॰ - १७.०५**—
 यथाखातम् इतरा +++(वंशस्तम्भान्)+++ अन्ववधाय  
 वँशम् आधीयमानम् उत्तरेण यजुषा +++(="ऋतेन स्थूणौ")+++ ऽभिमन्त्रयते ५
 
-ऋ॒तेन॒ स्थूणा॑व्+++(=स्तम्भम्)+++ अ॒धिरो॑ह वँ॒शो  
-ऽग्रो वि॒राज॒न्न् अप॑सेध शत्रून्॑ ।  
+ऋ॒ते᳓न॒ स्थू᳓णा᳜व्+++(=स्तम्भम्)+++ **अ᳓धि᳜रोह** वँश  
++उ॒ग्रो᳓ **वि॒रा᳓ज॒न्न् अ᳓प᳜सेध॒** श᳓त्रू᳜न् ।  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 5. Having erected after (the door-posts) the other (posts) in the same order in which (the pits) have been dug, he recites the next Yajus (II, 15, 5) over the ridge-pole when it is placed (on the posts),
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 द्वारस्थूणयोः यथाखातं अवधानं मन्त्रवच्च ।
 इतरासां तु **यथाखातं** येन क्रमेण गर्ताः खाताः तेनावधानं तूष्णीम् ।
 एवं सर्वास्ववहितासु मध्यमस्थूणासु वंश(१)मादधति कर्मकर्तारः ।
@@ -12844,33 +11129,35 @@ __________________
 व्यक्तञ्चैतत् भारद्वाजके "ऋतेन स्थूणे"ति पृष्ठवंशमधिरोपयती"ति ।
 तत्र मन्त्रे स्थूणाविति छान्दसो लिङ्गव्यत्ययः ।
 द्विवचनञ्च यथासम्भवं द्रष्टव्यम् ॥५॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **यथाखातं** खननक्रमेण **इतराः** स्थूणाः तूष्णी**मन्ववधाय** वंशं स्तूपं स्थूणास्वाधीयमानं **उत्तरेण यजुषा** "ऋतेन स्थूणावधिरोह" इत्यनेनाभिमन्त्रयते ॥५॥
-</details>
-
-यथाखातमितरा अन्ववधाय वँशमाधीयमानमुत्तरेण यजुषाऽभिमन्त्रयते।
 
 ## १७ ०६ सम्मितमुत्तरैर्यथालिङ्गम्
 
+**वि॰प्र॰ - १७.०६**—
 +++(अगारम्)+++ सम्मितम्+++(=संकॢप्तं)+++ उत्तरैर्+++(="ब्रह्म च ते क्षत्रम्")+++ यथालिङ्गम् +++(अभिमन्त्रयते)+++६
 
-ब्रह्म॑ च ते क्ष॒त्रञ् च॒ पूर्वे॒ स्थूणे॑ अ॒भिर॑क्षतु ।  
-य॒ज्ञश् च॒ दक्षि॑णाश् च॒ दक्षि॑णे [स्थूणे॑ अ॒भिर॑क्षतु]।  
-इ॒षश् चो॒र्जश् +++(शारदौ मासौ)+++ चाप॑रे [स्थूणे॑ अ॒भिर॑क्षतु]।  
-मि॒त्रश् च॒ वरु॑ण॒श् चोत्त॑रे [स्थूणे॑ अ॒भिर॑क्षतु]।  
-ध॒र्मस् ते॒ स्थूणा॑राजः॒  
-श्रीस् ते॒ स्तूपः॑+++(=पृष्ठवंशः)+++ ।+++(५)+++  
+ब्र᳓ह्म᳜ च ते क्ष॒त्र᳓ञ् च᳜  
+पू᳓र्वे॒ स्थू᳓णे᳜ अ॒भि᳓र᳜क्षतु ।  
 
-<details open=><summary>Oldenberg</summary>
+य॒ज्ञ᳓श् च॒ द᳓क्षि᳜णाश् च  
+द᳓क्षि᳜णे [स्थू᳓णे᳜ अ॒भि᳓र᳜क्षतु]।  
 
+इ॒ष᳓श् चो॒र्ज᳓श् +++(शारदौ मासौ)+++ च  
++अ᳓प᳜रे [स्थू᳓णे᳜ अ॒भि᳓र᳜क्षतु]।  
+
+मि॒त्र᳓श् च॒ व᳓रु᳜णश् च  
++उ᳓त्त᳜रे [स्थू᳓णे᳜ अ॒भि᳓र᳜क्षतु]।  
+
+ध॒र्म᳓स् ते॒ स्थू᳓णा᳜-राजः  
+
+श्री᳓स् ते॒ स्तू᳓पः᳜+++(=पृष्ठवंशः)+++ ।+++(५)+++  
+
+**Oldenberg**—
 6. The next (six) (Yajus formulas, II, 15, 6-11) over the (house when it is) finished, according to the characteristics contained in the single formulas.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 ततस्तदगारं **सम्मितं** संकॢप्तं **उत्तरैर्मन्त्रैः** "ब्रह्म च ते क्षत्र"मित्यादिभिष्षड्भिः ।
 किम्? अभिमन्त्रयते इत्येव ।
 **यथालिङ्ग**मिति यस्यागाराङ्गस्य लिङ्गं यस्मिन्मन्त्रे दृश्यते तेन तदभिमुखो ऽगारमभिमन्त्रयत इत्यर्थः ।
@@ -12887,10 +11174,8 @@ __________________
 एवं दक्षिणा इत्यादिकं प्रथमान्तं द्रष्टव्यम् ।
 तस्मादाकाङ्क्षैव नास्ति ।
 सन्निधानाच्च स्थूणाप्रतिपत्तिः ॥६॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **सम्मितं** निर्मितमगारं **उत्तरैः** "ब्रह्म च ते क्षत्रं च" इत्यादिभिः पञ्चभिर्मन्त्रैः **यथालिङ्गं** मन्त्रलिङ्गावगतदिङ्मुखोऽभिमन्त्रयते । तत्र पञ्चमेन मध्यमाभिमुखः, अनन्वितत्वात् ।
 केचित्—षड्भिः ।
 तत्र "धर्मस्ते स्थूणाराजः" इति मध्यमश्च "श्रीस्ते स्तूपः" इति पृष्ठवंशमिति ।
@@ -12900,47 +11185,42 @@ __________________
 तथा "धर्मस्ते" इत्यादौ अभिरक्षत्वित्यस्य च ।
 अपरे तु–नैवेह कस्यचिद् क्वचिदप्यनुषङ्गः; अनुषज्यमानस्य वैरूप्यात्, अन्तेऽपि च पाठाभावाच्च ।
 वाक्यसमाप्तिस्तु प्रकृततया बुद्धिस्थपदार्थान्वयात्सिध्यति, यथा(२)"इषे त्वा" (तै.सं.१-१-१.) इति मन्त्रस्य बुद्धिस्थच्छेदनान्वयात् छिनद्मीति वाक्यसमाप्तिरिति ॥६॥
-</details>
-
-सम्मितमुत्तरैर्यथालिङ्गम्।
 
 # १८ गृहप्रवेशविधिः
 
 ## १७ ०७ पालाशं शमीमयम्
 
+**वि॰प्र॰ - १७.०७**—
 पालाशं शमीमयं वेध्मम् +++(पाकाग्वाव्)+++ आदीप्योत्तरयर्चा +++("उद्ध्रियमाण"इत्येतया पञ्चपादया)+++ ऽग्निम् उद्धृत्य  
 
-उ॒द्ध्रि॒यमा॑ण॒ उद्ध॑र पा॒प्मनो॑ मा॒  
-यद् अवि॑द्वा॒न् यच् च॑ वि॒द्वाँश् च॒कार॑ ।  
-+++(रात्रौ प्रवेशे)+++ अह्ना॒ यद् एनः॑ कृ॒तम् अ॑स्ति पा॒पँ  
-+++(अहनि प्रवेशे)+++ रात्र्या॒ यद् एनः॑ कृ॒तम् अ॑स्ति पा॒पँ  
-सर्व॑स्मा॒न् मोद्धृ॒तो +++(त्वम्)+++ मु॑ञ्च॒ तस्मा॑त् ।  
+**उद्ध्रि॒य᳓मा᳜ण॒ उ᳓द्ध᳜र** पा॒प्म᳓नो᳜ मा  
+य᳓द् अ᳓वि᳜द्वा॒न् य᳓च् च᳜ वि॒द्वाँ᳓श् **च॒का᳓र᳜** ।  
++++(रात्रौ प्रवेशे)+++ अ᳓ह्ना॒ य᳓द् ए᳓नः᳜ कृ॒त᳓म् **अ᳓स्ति᳜** पा॒पँ᳓  
++++(अहनि प्रवेशे)+++ रा᳓त्र्या॒ य᳓द् ए᳓नः᳜ कृ॒त᳓म् **अ᳓स्ति᳜** पा॒पँ᳓  
+स᳓र्व᳜स्मा॒न् **मो᳓द्धृ᳜तो +++(त्वम्)+++ मुञ्च॒** त᳓स्मा᳜त् ।  
 
 __________________
-###### अगारप्रतिपादनम्
+**अगारप्रतिपादनम्**
 उत्तरेण यजुषा +++("इन्द्र स्य गृहा वसुमन्तो वरूथिनः")+++ ऽगारं प्रपाद्य  
 
-इन्द्र॑स्य +++(मम)+++ गृ॒हा वसु॑मन्तो वरू॒थिन॒स्+++(=गृह[+अवयवा])+++ -  
-तान् अ॒हँ सु॒मन॑सः॒ प्रप॑द्ये ।  
+इ᳓न्द्र᳜स्य +++(मम)+++ गृ॒हा᳓ व᳓सु᳜मन्तो वरू॒थि᳓न᳜स्+++(=गृह[+अवयवा])+++ -  
+ता᳓न् अ॒हँ᳓ सु॒म᳓न᳜सः॒ **प्र᳓प᳜द्ये** ।  
 
 __________________
-###### प्रतिष्ठापनम्
+**प्रतिष्ठापनम्**
 उत्तरपूर्वदेशे ऽगारस्योत्तरया +++("अमृताहुति"मित्यनया)+++ ऽग्निं प्रतिष्ठापयति ७
 
-अ॒मृ॒ता॒हु॒तिम् अ॒मृता॑याञ् जुहोम्य्+++(→स्थापयामि)+++  
-अ॒ग्निं पृ॑थि॒व्याम् अ॒मृत॑स्य॒ जित्यै॑ ।  
-तया॑ ऽन॒न्तं काम॑म् अ॒हञ् ज॑यानि  
-प्र॒जाप॑ति॒र् यं प्र॑थ॒मो जि॒गाय॑  
-+अ॒ग्निम् अ॑ग्नौ॒+++(→पृथिव्यां)+++ स्वाहा॑ ।  
+अमृताहु॒ति᳓म् अ॒मृ᳓ता᳜याञ् जुहोम्य्+++(→स्थापयामि)+++  
+अ॒ग्निं᳓ पृ᳜थि॒व्या᳓म् अ॒मृ᳓त᳜स्य॒ जि᳓त्यै᳜ ।  
+त᳓या᳜ ऽन॒न्तं᳓ का᳓म᳜म् अ॒ह᳓ञ् **ज᳜यानि**  
+प्र॒जा᳓प᳜ति॒र् यं᳓ प्र᳜थ॒मो᳓ **जि॒गा᳓य᳜**  
++अ॒ग्नि᳓म् अ॒ग्नौ᳓+++(~~अग्नौ~~→पृथिव्यां)+++ स्वा᳓हा᳜ ।  
 +++(इयं वा अग्निर्वैश्वानरः इति श्रुतेः।)+++
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 7. He sets a piece of Palāśa wood or of Śamī wood on fire, takes the fire up (in a dish) with the next verse (II, 15, 12), carries it to the house with the next Yajus (II, 15, 13), and places the fire in the north-eastern part of the house with the next (II, 15, 14).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ प्रवेशनविधिः ।
 अन्यथा सम्मितस्याप्यगारस्य प्रवेशे विधिर् अयं भवति ।
 उदग्-अयनाद्य् अपेक्षितम् इति केचित् ।
@@ -12948,10 +11228,8 @@ __________________
 
 बीजवतो गृहान् प्रतिपद्यते (आश्व.गृ.२-१०-२) इत्याश्वलायनः ।
 बीज-ग्रहणं सर्वेषाम् एव गृहोपकरणानाम् उपलक्षणम् ।
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **पालाशं शमीमयं वेध्मं**काष्ठम् _औपासने_ ऽग्नाव् आदीपयति । इध्मम् इति च "अग्निषु महत इध्मान् आदधाति" इतिवद् अनियतं संख्यादिकं विवक्षितम् ।
 
 **उत्तरया** "उद्ध्रियमाणः" इत्येतया । ततस् तम् अग्निम् उद्धरति ।
@@ -12963,7 +11241,7 @@ __________________
 
 रात्रौ च प्रवेशश् शिष्टाचार-प्रसिद्ध इति पूर्वमेवोक्तः ।
 
-###### इध्मादीपनम्
+##### इध्मादीपनम्
 तत्र प्रवेक्ष्यन् **पालाशं शमीमयं वा इध्मं** अग्नाव् **आदीपयति** ।
 इध्मश् चात्रार्थलक्षणो न नियत-परिमाणः ।
 आदीप्य तम् अग्निपात्रं उद्धरत्य् **उत्तरयर्चा** "उद्ध्रियमाण" इत्येतया पञ्चपादया ।
@@ -12977,11 +11255,11 @@ __________________
 विरोधोऽपि नास्ति ।
 यथा "यद् आपो नक्तं दुरितं चरामे"ति ।
 
-###### अग्नि-स्थापनम्
+##### अग्नि-स्थापनम्
 तम् उद्धृतम् अग्निं **उत्तरेण यजुषा** "इन्द्रस्य गृहा वसुमन्तो वरूथिनः" इत्यनेन **अगारं** प्रपादयति ।
 **प्रपाद्य** अगारस्य **उत्तरपूर्वे देशे** तम् **अग्निं प्रतिष्ठापयति उत्तरयर्चा** "अमृताहुतिम्" इत्यनया ।
 
-###### अग्निविवेकः
+##### अग्निविवेकः
 "अत्रागारस्ये"ति न वक्तव्यं, "अग्निम्" इति च ।
 कस्मात्? उभयोरप्यत्रैव वाक्ये श्रुतत्वात् ।
 एवं तर्हि नायम् अगारशब्दो देशविशेषणार्थः ।
@@ -12999,168 +11277,133 @@ __________________
 यद्य् अप्य् एवं - तथापि देश-संस्कारो भवत्य् एव ।
 होम-संयोगात्।
 
-###### औपासनादि-प्रवेशः
+##### औपासनादि-प्रवेशः
 अथौपासनस्य वैहारिकाणां च तदैव प्रवेशनं प्रतिष्ठापनं च स्वे स्थाने ।
 भार्यादीनां च तदैव प्रवेशः ॥७॥
 ________________________
 
-###### प्रतिष्ठापनम्
+##### प्रतिष्ठापनम्
 **उत्तरेण** "इन्द्रस्य गृहाः" इति **यजुषा** ।
 उद्धृतम् अग्निम् **अगारं** प्रपाद्य, अनन्तरं विधिवत् संस्कृते उत्तर-पूर्वदेशे ऽगारस्य **तम् अग्निम् उत्तरया** अमृताहुतिम्" इत्य् एतया **प्रतिष्ठापयति** ।
 
 तथा श्रौताग्नीन् अपि विधिवद् आनीतान् अस्मिन्न् एव काले अगारं प्रपाद्याग्न्य्-अगारे यथाविधि प्रतिष्ठापयति ।
 
-###### अग्निविवेकः
+##### अग्निविवेकः
 केचित् - इहाग्निम् उद्धृत्य अगारं प्रपाद्येति प्रकृतेऽपि पुनर् उक्तयोर् एतयोर् अर्थवत्त्वाय अगारस्याग्निम् इत्य् अन्वयाद् आदीपनादि-प्रतिष्ठापनान्तं पचनार्थस्य लौकिकाग्नेर् एव, नौपासनस्येति ।
 
 तेषाम् एतत् तुल्यसूत्रे विवाहाङ्गे प्रविश्य होमे पचनाग्नेर् एवोपसमाधानादि स्यात् ।
 अथागारशब्दस्य शयनस्थानवाचित्वात् गृहशब्दस्य चातथात्वात् न तत्र तुल्यसूत्रतेति चेत् – न; गृहागार-शब्दयोर् एकार्थत्वे विवादाभावात् । इह च "इन्द्रस्य गृहा वसुमन्तः" इति मन्त्रस्थ-गृह-शब्देनागाराभिधानात्, प्रत्युत धर्मशास्त्रे "मध्येऽगारस्य दशमैकादशाभ्यां प्रागपवर्गम् । उत्तरपूर्वदेशेऽगारस्योत्तरैश्चतुर्भिः । शय्यादेशे कामलिङ्गेन"(आप.ध. २-३-२२, २३;२-४-१. ) इति शयनस्थानस्यागाराद् अन्यत्वाभिधानाच् च ।
 
 पुनरुक्तिः स्फुटार्थतयापि निर्वाह्या । किञ्चागारस्याग्निम् इत्य् अन्वयेऽपि अगाराग्निः शालाग्निः, गृह्याग्निर् औपासनाग्निर् इत्येकार्थतया याज्ञिकानां प्रयोगाद् औपासन एव प्रतिष्ठाप्यः, न पचनाग्निः ॥७॥
-</details>
-
-पालाशं शमीमयं वेध्ममादीप्योत्तरयर्चाऽग्निम् उद्धृत्योत्तरेण यजुषाऽगारं प्रपाद्योत्तर-पूर्वदेशे ऽगारस्योत्तरयाऽग्निं प्रतिष्ठापयति।
 
 ## १७ ०८ तस्माद्दक्षिणमुदधानायतनम् भवति
 
+**वि॰प्र॰ - १७.०८**—
 तस्माद् दक्षिणम् उदधानायतनं भवति ८  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 8. The place for the water-barrel is to the south of that spot.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 एवं प्रतिष्ठितस्याग्नेः **दक्षिणमुदधानायतनं** कर्तव्यम् ।
 उदकं धीयते यत्र तत् उदधानं मणिकाख्यम् ।
 ________________________
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **तस्मात्** प्रतिष्ठिताग्नेर्दक्षिण**मुदधानस्य** मणिकस्या**यतनं** भवति ॥८॥
-</details>
-
-तस्माद्दक्षिणमुदधानायतनं भवति।
 
 ## १७ ०९ तस्मिन्विषूचीनाग्रान् दर्भान्
 
+**वि॰प्र॰ - १७.०९**—
 तस्मिन् विषूचीन् आग्रान्+++(=सर्वतो-दिक्कान्)+++ दर्भान् संस्तीर्य तेषूत्तरया +++("अन्नपत"इत्येतया)+++ व्रीहियवान् न्युप्य तत्रोदधानं प्रतिष्ठापयति ९  
 
-अन्न॑प॒ते ऽन्न॑स्य नो देहि।  
-अ॒न॒मी॒वस्य॑+++(=आरोग्यकरस्य)+++ शु॒ष्मिणः॑+++(=बलिनः)+++ ।  
-प्रप्र॑ दा॒तार॑न् तारिषः।  
-ऊर्ज॑न्+++(=अन्नं बलं वा)+++ नो धेहि द्वि॒पदे॒ चतु॑ष्पदे ।
+अ᳓न्न᳜प॒ते᳓ ऽन्न᳜स्य नो **देहि।**  
+अनमी॒व᳓स्य᳜+++(=आरोग्यकरस्य)+++ शु॒ष्मि᳓णः᳜+++(=बलिनः)+++ ।  
+प्र᳓प्र᳜ दा॒ता᳓र᳜न् **तारिषः**।  
+ऊ᳓र्ज᳜न्+++(=अन्नं बलं वा)+++ नो **धेहि** द्वि॒प᳓दे॒ च᳓तु᳜ष्पदे ।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 9. He strews there Darbha grass, so that its points are turned in every direction, pours rice and barley-grains over the (grass) with the next (verse, II, 15, 15), and thereon he places the water-barrel.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **तस्मिन्न्** आयतने (१)**विषूचीनाग्रान्** सर्वतोदिक्कान् **दर्भान् संस्तीर्य तेषु** दर्भेषु **व्रीहीन् यवांश्च** संयुक्तान् **निवपति उत्तरयर्चा** "अन्नपत" इत्येतया (२)ततस् तस्मिन्नायतने **उदधानं प्रतिष्ठापयति** यथा निश्चलं भवति तथा स्थापयति ॥९॥
 ________________________
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **तस्मिन्** उदधानस्थाने **विषूचीनाग्रान्** नानादिगग्रान् **दर्भान् संस्तीर्य, तेषु** दर्भेषु **उत्तरया** "अन्नपतेऽन्नस्य" इत्येतया **ब्रीहियवांश्च** संयुक्तान् **न्युप्य** तेषू**दधानं प्रतिष्ठापयति** ॥९॥
-</details>
-
-तस्मिन्विषूचीनाग्रान् दर्भान् संस्तीर्य तेषूत्तरया व्रीहियवान् न्युप्य तत्रोदधानं प्रतिष्ठापयति।
 
 ## १७ १० तस्मिन्नुत्तरेण यजुषा
 
+**वि॰प्र॰ - १७.१०**—
 तस्मिन्न् उत्तरेण यजुषा+++("अरिष्टा अस्माक"मित्यनेन)+++ चतुर उद-कुम्भान् आनयति १०  
 
-अरि॑ष्टा अ॒स्माकं॑ वी॒रास् स॑न्तु॒  
-मा परा॑ सेचि मे॒ धन॑म् ।+++(र४)+++  
+अ᳓रि᳜ष्टा अ॒स्मा᳓कं᳜ वी॒रा᳓स् **स᳜न्तु**  
+**मा᳓ प᳓रा᳜ सेचि** मे॒ ध᳓न᳜म् ।+++(र४)+++  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 10. With the next (Yajus, II, 15, 16) he pours four potfuls of water into it.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **उत्तरेण यजुषा**"अरिष्टा अस्माकम्" इत्यनेन ।
 प्रतिकुम्भं मन्त्रावृत्तिः ।
 तत्र चतुर्भिर्वा कुम्भैः पृथगानयनमेकेनैव वाऽथ पुनः पूरयित्वा, यथा–"तिस्रः स्रु च उत्सिच्ये"ति ॥१०॥
 ________________________
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **तस्मिन्** उदधाने **उत्तरेण** "अरिष्टा अस्माकं" इत्यनेन **यजुषा चतुर उदकुम्भानानयति ।**
 प्रतिकुम्भं मन्त्रावृत्तिः, द्रव्यभेदेन प्रकाश्यक्रियाभेदात् ।
 यत्र पुनर्मधुपर्कप्राशनादौ आवृत्तिविधिस्तस्या एव क्रियायाः, तत्र सकृदेव मन्त्रः ॥१०॥
-</details>
-
-तस्मिन्नुत्तरेण यजुषा चतुर उदकुम्भानानयति।
 
 ## १७ ११ दीर्घमुत्तरयाऽनुमन्त्रयते अथ
 
+**वि॰प्र॰ - १७.११**—
 +++(यदि उदधानं दीर्णम्,)+++ दीर्णम् उत्तरया +++("भूमिर्भूमिम् अगात्"इत्येतया)+++ ऽनुमन्त्रयते ११  
 
-भूमि॒र् भूमि॑म् अगान्  
-मा॒ता मा॒तर॒म् अप्य् अ॑गात् ।  
-भू॒यास्म॑ पु॒त्रैः प॒शुभि॒र्  
-यो नो॒ द्वेष्टि॒ स भि॑द्यताम् ।+++(र५)+++  
+भू᳓मि॒र् भू᳓मि᳜म् **अगान्**  
+मा॒ता᳓ मा॒त᳓र॒म् अ᳓प्य् **अ᳜गात्** ।  
+**भू॒या᳓स्म᳜** पु॒त्रैः᳓ प॒शु᳓भि᳜र्  
+यो᳓ नो॒ द्वे᳓ष्टि॒ स᳓ **भि᳜द्यताम्** ।+++(र५)+++  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 11. If (the barrel) breaks, he recites the next (verse, II, 15, 17) over it.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ यदि तदुदधानं भिद्यते तत् **उत्तरयर्चा** "भूमिर्भूमि"मित्येतया **अनुमन्त्रयते** ।
 कालान्तरे दीर्ण एतद्भवति उदधानान्तरेऽपि तत्स्थानापन्ने ॥११॥
 ________________________
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 यदि **दीर्ण** मणिकं स्यात्तदा **उत्तरया** "भूमिर्भूमिमगात्" इत्येतया**नुमन्त्रयते** ।
 एतच्च प्रकरणात्कर्माङ्गमेव ॥११॥
-</details>
-
-दीर्घमुत्तरयाऽनुमन्त्रयते।
 
 ## १७ १२ अग्नेरुपसमाधानाद्याज्यभागान्ते
 
+**वि॰प्र॰ - १७.१२**—
 अग्नेर् उपसमाधानाद्य्-आज्यभागान्ते उत्तरा आहुतीर् +++("वास्तोष्पते प्रतिजानीहि, वास्तोष्पते शग्मया, वास्तोष्पते प्रतरणो न एधि, अमीवहा वास्तोष्पत")+++ हुत्वा जयादि प्रतिपद्यते १२  
 
-वा᳓स्तोष्पते प्र᳓ति जानीह्य् अस्मा᳓न्त्  
-स्व्-आवेशो᳓+++(=सुगमो)+++ अनमीवो᳓+++(=आरोग्यकरः)+++ भवा नः ।  
-य᳓त् त्वे᳓महे प्र᳓ति त᳓न् नो जुषस्व  
-शं᳓ न एधि द्विप᳓दे शं᳓ च᳓तुष्पदे ।
+वा᳓स्तो᳜ष्पते॒ प्र᳓ति᳜ जानीह्य् अ॒स्मा᳓न्त्  
+स्व्-आवे॒शो᳓+++(=सुगमो)+++ अनमी॒वो᳓+++(=आरोग्यकरः)+++ भवा नः ।  
+य᳓त् त्वे᳓म᳜हे॒ प्र᳓ति॒ त᳓न् नो᳜ जुषस्व  
+शं᳓ न᳜ एधि द्वि॒प᳓दे॒ शं᳓ च᳓तु᳜ष्पदे ।
 
-वा᳓स्तोष्पते शग्म᳓या+++(=सुखया)+++ सँस᳓दा ते  
-सक्षीम᳓हि+++(←सच समवाये)+++ रण्व᳓या+++(=रममाणया)+++ गातुम᳓त्या+++(=गामिन्या)+++) ।  
-आ᳓वः क्षे᳓म+++(य्=लब्धस्य रक्षणे)+++ उत᳓ यो᳓गे+++(=अलब्धस्य लाभे)+++ व᳓रं नो  
-+++(हे विश्वेदेवाः)+++ यूय᳓म् पात स्वस्ति᳓भिः स᳓दा नः ।  
+वा᳓स्तो᳜ष्पते श॒ग्म᳓या᳜+++(=सुखया)+++ सँ॒स᳓दा᳜ ते  
+सक्षी॒म᳓हि᳜+++(←सच समवाये)+++ र॒ण्व᳓या᳜+++(=रममाणया)+++ गातु॒म᳓त्या᳜+++(=गामिन्या)+++) ।  
+आ᳓वः॒ क्षे᳓म᳜+++(य्=लब्धस्य रक्षणे)+++ उ॒त᳓ यो᳓गे᳜+++(=अलब्धस्य लाभे)+++ व᳓रं᳜ नो  
++++(हे विश्वेदेवाः)+++ यू॒य᳓म् पा᳜त स्व॒स्ति᳓भिः॒ स᳓दा᳜ नः ।  
 
-वा᳓स्तोष्पते प्रत᳓रणो न एधि  
-गो᳓भिर् अ᳓श्वेभिर् इन्दो+++(←इन्दिर् ऐश्वर्यकर्मा/ उदिर्वा क्लेदकर्मा)+++ ।  
-अज᳓रासस् ते सख्ये᳓ स्याम  
-पिते᳓व पुत्रा᳓न् प्र᳓ति नो जुषस्व ।  
+वा᳓स्तो᳜ष्पते प्र॒त᳓र᳜णो न एधि  
+गो᳓भि॒र् अ᳓श्वे᳜भिर् इन्दो+++(←इन्दिर् ऐश्वर्यकर्मा/ उदिर्वा क्लेदकर्मा)+++ ।  
+अ॒ज᳓रा᳜सस् ते स॒ख्ये᳓ स्या᳜म  
+पि॒ते᳓व᳜ पु॒त्रा᳓न् प्र᳓ति᳜ नो जुषस्व ।  
 
-###### २१ अमीवहा वास्तोष्पते
+अमीव॒हा᳓+++(=व्याधिहा)+++ वास्तोष्पते  
+वि᳓श्वा᳜ रू॒पा᳓ण्य् आ᳜ **वि॒श᳓न्** ।  
+स᳓खा᳜ सु॒शे᳓व᳜+++(फ)+++ **एधि** नः ।  
 
-अमीवहा᳓+++(=व्याधिहा)+++ वास्तोष्पते  
-वि᳓श्वा रूपा᳓ण्य् आ **विश᳓न्** ।  
-स᳓खा सुशे᳓व+++(फ)+++ **एधि** नः ।  
-
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 12. After the ceremonies from the putting of wood on the fire down to the Ājyabhāga oblations have been performed, he offers the (four) oblations (indicated by the) next (Mantras; II, 15, 18-21); then he enters upon the performance of the Jaya and following oblations.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 चतस्रः **उत्तराः** प्रधानाहुतयः"वास्तोष्पते प्रतिजानीहि, वास्तोष्पते शग्मया, वास्तोष्पते प्रतरणो न एधि, अमीवहा वास्तोष्पत"इति ।
 तत्राज्यभागान्तवचनेनैव तन्त्रप्राप्तिस्सिद्धा, यथा"पार्वणवदाज्यभागान्ते" इत्यत्र ।
 किमग्नेरुपसमाधानादिवचनेन? अग्निनियमार्थं तु– योऽगारे पचनार्थं प्रतिष्ठापितोऽग्निः तस्यैव होमार्थमुपसमाधानं यथा स्यादिति ।
@@ -13172,10 +11415,8 @@ ________________________
 स च स्थालीपाकेषु भवति ।
 अतस् तत् प्रतिषेधद्वारेण स्थालीपाकप्रतिषेध एवायं सम्पद्यते ॥१२॥
 ________________________
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **उत्तरा आहुती**श्चतस्रः प्रधानाहुतीः ताश्च "वास्तोष्पते प्रतिजानीहि" (तै.सं. ३-४-१०) इति द्वे, "वास्तोष्पते प्रतरणो नः" इति द्वे ।
 आज्यहविष्ट्वाच्च तन्त्रविधानम् ।
 आज्यभागान्त इति वचनं त्वाज्यभागानन्तरमेव प्रधानहोमाः, नान्यदर्थकृत्यमपीति क्रमार्थम् ।  
@@ -13183,29 +11424,24 @@ ________________________
 तदयुक्तम्, "कर्मस्मार्त विवाहाग्नौ कुर्वीत प्रत्यहं गृही" ।
 (या.स्मृ. १-९७)
 इति सर्वस्मार्तहोमानामविशेषेण औपासनविधानात्, अस्य सूत्रस्योक्तविधयान्यार्थत्वात्, अस्मदीयानां गृह्यान्तरीयाणां चौपासन एव वास्तुहोमाचाराच् च ॥१२॥
-</details>
-
-अग्नेरुपसमाधानाद्याज्यभागान्ते उत्तरा आहुतीर्हुत्वा जयादि प्रतिपद्यते।
 
 ## १७ १३ परिषेचनान्तङ् कृत्वोत्तरेण
 
+**वि॰प्र॰ - १७.१३**—
 परिषेचनान्तं कृत्वोत्तरेण +++("शिवं शिव"मित्यनेन)+++ यजुषोदकुम्भेन +++(न हस्तेन)+++ त्रिः प्रदक्षिणम् अन्तरतो+++(=न बहिः)+++ ऽगारं निवेशनं+++(=शयनदेशः)+++ वा परिषिच्य
 
-शि॒वँ॒ शि॒वम् ॥
+शि॒वँ᳓+++(~~शिवम्~~)+++, शिवम् ॥
 
-##### अग्न्यन्तरानयनम्
+**अग्न्यन्तरानयनम्**
 +++(ततो ऽग्न्यन्तराण्य् अप्य् औपासनादीन्य् आनयति।)+++
 
-##### ब्राह्मणभोजनम्
+**ब्राह्मणभोजनम्**
 ब्राह्मणान् भोजयेद् अपूपैस् सक्तुभिर् ओदनेनेति १३
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 13. Having performed (the rites) down to the sprinkling (of water) round (the fire), he should sprinkle (water) with a water-pot around the house or the resting-place on the inside, with the next Yajus (II, 15, 22) three times from left to right; then he should serve cakes, flour, and boiled rice to the Brāhmaṇas.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 परिषेचनान्तवचनं आनन्तर्यार्थम् ।
 तन्त्रशेषं समाप्यागारस्य परिषेचनमेव कर्तव्यम् ।
 नान्यद् वैश्वदेवादिकमिति ।
@@ -13219,23 +11455,19 @@ ________________________
 **ब्राह्मणान्** युग्मान् **भोजये**दपूपादिभिः ।
 इतिशब्दः समुच्चयार्थः ॥१३॥
 इति हरदत्तविरचितायां गृह्यसूत्रवृत्तावनाकुलायां सप्तदशः खण्डः ॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 परिषेचनान्त**मुत्तरेण** "शिवँ शिवम्" इत्यनेन **यजुषा** उदकुम्भेन सकृदुपात्तेन **अगारं निवेशनं वान्तरतो** न बहिः **त्रिः प्रदक्षिणं परिषिच्य ब्राह्मणान् भोजयेदपूपादिभिः** ।
 इतिशब्दस्समुच्चयार्थः ।
 सक्तूनां तु भोजनात् प्रागेव उपयोगः, न मध्ये लोक प्रसिद्ध्यभावात् ।
 "शुचीन् मन्त्रवतः सर्वकृत्येषु भोजयेत्" (आप. ध. २-१५-११.) इति सिद्धस्य भोजनस्य पुनर्वचनमपूपादिगुणविद्ध्यर्थम् ॥१३॥
 इति श्रीसुदर्शनाचार्यविरचिते गृह्यतात्पर्यदर्शने सप्तदशः खण्डः ।
-</details>
-
-परिषेचनान्तं कृत्वोत्तरेण यजुषोदकुम्भेन त्रिः प्रदक्षिणमन्तरतोऽगारं निवेशनं वा परिषिच्य ब्राह्मणान् भोजयेदपूपैस्सक्तुभिरोदनेनेति।
 
 # १९ बालग्रहगृहीतस्य कुमारस्य तन्निवर्तकं कर्म
 
 ## १८ ०१ श्वग्रहगृहीतङ् कुमारम्
 
+**वि॰प्र॰ - १८.०१**—
 श्वग्रह+++(=श्वेव नदति, श्ववद्वा चेष्टते)+++गृहीतं कुमारं  
 तपोयुक्तो+++(=यावन्मनस्तोषमनशनादियुक्तः)+++ जालेन प्रच्छाद्य कंसं किङ्किणिं+++(=लोहघण्टां)+++ वा ह्रादयन्न्+++(=पुरुषान्तरेण ध्वानयन्)+++  
 अद्वारेण +++(=भित्यादिकमपसार्य मार्गं कृत्वा)+++ सभां प्रपाद्य  
@@ -13244,20 +11476,15 @@ ________________________
 अक्षेषूत्तानं +++(=शयानम्)+++ निपात्य  
 दध्ना लवणमिश्रेणाञ्जलिनोत्तरैर् +++("कूर्कुरस्सुकूर्कुर"इत्यादिभिः"श्वानमिच्छ्वादन्न पुरुषं छत्"इत्यन्तैः)+++ अवोक्षेत् प्रातर्मध्यन्दिने सायम् १  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+1. [#1]  When a boy is attacked by the dog-demon (i.e. epilepsy), (the father or another performer of the ceremony), having devoted himself to austerities (such as fasting), covers him with a net. Then he causes a gong to be beaten or a bell to be rung, takes (the boy) by another way than the door into the gambling-hall, raises (the earth in the middle of the hall) at the place in which they gamble, sprinkles it (with water), casts the dice, lays (the boy) on his back on the dice, and besprinkles him with his joined hands with curds and salt, with the next (eleven) (formulas, II, 16, 1-11), in the morning, at noon, and at night.
 
-1. [f1]  When a boy is attacked by the dog-demon (i.e. epilepsy), (the father or another performer of the ceremony), having devoted himself to austerities (such as fasting), covers him with a net. Then he causes a gong to be beaten or a bell to be rung, takes (the boy) by another way than the door into the gambling-hall, raises (the earth in the middle of the hall) at the place in which they gamble, sprinkles it (with water), casts the dice, lays (the boy) on his back on the dice, and besprinkles him with his joined hands with curds and salt, with the next (eleven) (formulas, II, 16, 1-11), in the morning, at noon, and at night.
+- #1 :   18, 1. Comp. Pāraskara I, 16, 24; Hiraṇyakeśin II, 2, 7.
 
-[f1]:  18, 1. Comp. Pāraskara I, 16, 24; Hiraṇyakeśin II, 2, 7.
-</details>
-
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 अथोत्तरेषां मन्त्राणां विनियोगमाह—
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 बहवो बालग्रहाः दिवसमाससमादिकाः ।
 तत्र येन गृहीतः श्ववच्चेष्टते स **श्वग्रहः** ।
 तेन **गृहीतं कुमारं**, पुल्लिङ्गनिर्देशात् कुमार्या न भवतीत्येके ।
@@ -13278,10 +11505,8 @@ ________________________
 तत्रादितस्तिस्र ऋचः, ततो यजुषी द्वे "तत्सत्यं, विगृह्य बाहू" इति ततः पञ्चर्चो "विभ्रन्निष्कञ्चे"त्याद्याः, ततो यजुरेकं "श्वानम्" इति, एवमेकादशैते मन्त्राः ।
 यावत् कर्म समाप्यते तावत् संसकिङ्कण्योरन्यतरस्य ह्रादनम् ।
 एवमेतत्कर्म जालप्रच्छादनादवोक्षणान्तं त्रिसन्ध्यं कर्तव्यम् ॥१॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 येन गृहीतः कुमारः श्वेव नदति, श्ववद्वा चेष्टते स श्वग्रहः ।
 तेन गृहीतः **श्वग्रहगृहीतः** , पिशाचिशुना वा दष्टः ।
 **तपोयुक्तः** यावन्मनस्तोषमनशनादियुक्तः पित्रादिः कर्ता ।
@@ -13299,109 +11524,81 @@ ________________________
 केचित्—द्वष्टोपकारकत्वात् प्रतिमन्त्रमिति ।
 एवमेतज्जालप्रच्छादनाद्यवोक्षणान्तं प्रातरादिषु त्रिषु पुण्याहविशेषेषु कर्तव्यम् ।
 अवोक्षणपर्यन्तं च ह्रादनम् ॥१॥
-</details>
-
-श्वग्रहगृहीतं कुमारं तपोयुक्तो जालेन प्रच्छाद्य कँसं किङ्किणिं वा ह्रादयन्नद्वारेण सभां प्रपाद्य सभाया मध्येऽधिदेवनमुद्धत्यावोक्ष्याक्षान्न्युप्याक्षेषूत्तानं निपात्य दध्ना लवणमिश्रेणाञ्जलिनोत्तरैरवोक्षेत्प्रातर्मध्यन्दिने सायम् ।
 
 ## १८ ०२ अगदो भवति
 
+**वि॰प्र॰ - १८.०२**—
 अगदो+++(=अरोगो)+++ भवति २
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 2. Then he will get well.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **अगदः** अरोगः, रोगनिवृत्तिरस्य प्रयोजनमित्यर्थः ।
 किं सिद्धं भवति? यदि भैषज्येन कुमारोऽगदः स्यात् न तत्रेदं कर्तव्यमिति ।
 अन्यथा कुमार स्यास्मिन् रोगे पितुर्नैमित्तिकमिदमवश्यं कर्तव्यं विज्ञायेत गृहदाहेष्ट्यादिवत् । एवं ब्रुवतां दोषः यक्ष्मगृहीतामन्यां वेत्येतत्प्रकारान्तरेण रोगशान्तावपि कर्तव्यं स्यात् । तस्मादिदमन्यत् प्रयोजनम् ।
 एवमेतस्मिन् कर्मणि त्रिषु कालेषु कृते कुमारोऽगदो भवति ।
 यदि न भवति पुनरपि तपोयुक्तेन कर्तव्यमिति ॥२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 इह च "शङ्खिनम्" इत्यत्र फलवचनं, सर्वत्र श्रुतितोऽर्थतो वावगतस्य कामिनः कर्मोपदेशः सामर्थ्यात् फलसिद्ध्यवगमपर्यन्त इति प्रदर्शयितुम् ।
 तेन "यक्ष्मगृहीताम्" (आप.गृ.९-१०.) इत्यादौ फलवचनाभावेऽप्युपदेशः काम्यसिद्धिपर्यन्त एव ।
 केचित्— एवमेतस्मिन् कर्मणि त्रिसन्ध्यं कृते, अगदो भवति ।
 यदि न भवति तदा पुनरप्येतत्कर्म कर्तव्यं, यावदगदो भवति ।
 नैतत्, स्वाभिमताभ्यासबोधकशब्दाभावात् ॥२॥
-</details>
-
-अगदो भवति।
 
 ## १८ ०३ शङ्खिनङ् कुमारम्
 
+**वि॰प्र॰ - १८.०३**—
 शङ्खिनं+++(=शङ्खवन्नदतं)+++ कुमारं तपोयुक्त+++(=यावन्मनस्तोषमनशनादियुक्तः)+++  
 उत्तराभ्याम् +++("एते ते प्रतिदृश्येते"इत्येताभ्यां)+++ अभिमन्त्र्य  
 +++("ऋषिर्बोधः प्रबोधः"इत्येतया)+++ उत्तरयोदकुम्भेन शिरस्तो ऽवनयेत्  
 प्रातर् मध्यन्दिने सायम् ३  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+3. [#2]  Over a boy who suffers from the 'Śaṅkha' disease, (the father, &c.) having devoted himself to austerities, should recite the next two (verses, II, 16, 12. 13), and should pour (water) on his head with a water-pot with the next (verse, II, 16, 14), in the morning, at noon, and at night.
 
-3. [f2]  Over a boy who suffers from the 'Śaṅkha' disease, (the father, &c.) having devoted himself to austerities, should recite the next two (verses, II, 16, 12. 13), and should pour (water) on his head with a water-pot with the next (verse, II, 16, 14), in the morning, at noon, and at night.
+- #2 :   'Saṅkhin is a person attacked by such a disease that he utters cries like the sound of a conch trumpet (śaṅkha).' Haradatta.
 
-[f2]:  'Saṅkhin is a person attacked by such a disease that he utters cries like the sound of a conch trumpet (śaṅkha).' Haradatta.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 शङ्खो नाम ग्रहः कुमाराणां भयङ्करः, येन गृहीतः शङ्खवन्नदतीति ।
 तेन गृहीतं **शङ्खिनमुत्तराभ्यां** एते ते प्रतिदृश्येते इत्येताभ्यामृग्भ्यां **अभिमन्त्र्य** तत उदकुंभेन **शिरस्तोऽवनयेत**, अभिषिञ्चेद् **उत्तरयर्चा** "ऋषिर्बोधः प्रबोध" इत्येतया
 एवमेतदभिमन्त्रणादि त्रिषु कालेषु कर्तव्यम् ॥३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 शङ्खोऽपि ग्रहः; येन गृहीतः शङ्खवन्नदति तद्गृहीतश् **शङ्खी** ।
 **उत्तराभ्यां** "एते ते प्रतिदृश्येते" इत्येताभ्यां **उत्तरया** "ऋषिर्बोधः प्रबोधः" इत्येतया **शिरस्तोऽवनयेत्** शिरस्यभिषिञ्चेत्, **उदकुम्भेन** त्रिसन्ध्यम् ॥३॥
-</details>
-
-शङ्खिनं कुमारं तपोयुक्त उत्तराभ्यामभिमन्त्र्योत्तरयोदकुम्भेन शिरस्तोऽवनयेत्प्रातर्मध्यन्दिने सायम् ।
 
 ## १८ ०४ अगदो भवति
 
+**वि॰प्र॰ - १८.०४**—
 अगदो+++(=अरोगो)+++ भवति ४
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 4. Then he will get well.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 पूर्ववदस्य प्रयोजनम् ॥४॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 उक्तार्थम् ॥४॥
-</details>
-
-अगदो भवति।
 
 # २० सर्पबलिः
 
 ## १८ ०५ श्रावण्याम्
 
+**वि॰प्र॰ - १८.०५**—
 श्रावण्यां पौर्णमास्याम् अस्तमिते स्थालीपाकः ५  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+5. [#3]  On the day of the full moon of (the month) Śrāvaṇa after sunset a Sthālīpāka (is offered).
 
-5. [f3]  On the day of the full moon of (the month) Śrāvaṇa after sunset a Sthālīpāka (is offered).
+- #3 :   Here follows a description of the Sarpabali.
 
-[f3]:  Here follows a description of the Sarpabali.
-</details>
-
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 अथ सर्पबलेर्यस्मिन् काले येन विधिनोपक्रमस्तमाह—
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ सर्पबलिर् नाम कर्म नित्यं संवत्सरे संवत्सरे कर्तव्यम् उपदिश्यते। तस्य श्रावण्यां पौर्णमास्याम् आरम्भः
 मार्गशीर्ष्याम् उत्सर्गः । तस्योपक्रमे - **श्रावण्यां पौर्णमास्यां अस्तमिते** आदित्ये **स्थालीपाको** भवति ।
 
@@ -13417,10 +11614,8 @@ ________________________
 
 तत्र सायम् आहुतिं हुत्वा स्थाली-पाक-कर्म प्रतिपद्यते - पार्वणेनातोऽन्यानीत्युक्तं, पौर्णमास्यां पौर्णमासीति च ।
 श्रावण्यै पौर्णमास्यै सङ्कल्पितान् व्रीहिन् यवान् वा निरुप्य प्रतिष्ठिताभिधारणान्तं कृत्वाग्नेरुपसमाधानादि द्वन्द्वं न्यञ्चि पात्राणि किंशुक-पुष्पैर् आरग्वध-मय-समिद्भिश् च सह ॥५॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 श्रवणेन नक्षत्रेण युक्ता पौर्णमासी **श्रावणी** । +++(श्रवणेन नक्षत्रेण)+++ अयुक्तापीह +++(पौर्णमासी)+++ विवक्षिता, नित्यत्वात् सर्पबलेः । श्रावणमासस्य पौर्णमासीत्यर्थः । न तु श्रावणमासस्य श्रवणनक्षत्रम्, श्रवणस्य पौर्णमासी-विशेषणार्थत्वात्, "पौर्णमास्यां" (आप.प.२-२०.) इति वचनाच् च । अथ चान्द्रमसमासानां चैत्रादीनां, पौर्णमासीनां च चैत्र्यादीनां निर्णयार्थौ श्लोकौ—
 
 > "मेषादिस्थे सवितरि ये ये दर्शः प्रवर्तते ।  
@@ -13431,28 +11626,25 @@ ________________________
 > इति ।
 
 तस्यां **श्रावण्यां** पौर्णमास्यां, **अस्तमिते** आदित्ये, सायं होमान्ते "पत्न्यवहन्ति" (आप.गृ.७-२.) इति विधिना प्रतिष्ठिताभिघारणान्तस् **स्थालीपाकः** कर्तव्यः ॥५॥
-</details>
-
-श्रावण्यां पौर्णमास्यामस्तमिते स्थालीपाकः ।
 
 ## १८ ०६ पार्वणवदाज्यभागान्ते
 
+**वि॰प्र॰ - १८.०६**—
 पार्वणवद् आज्यभागान्ते स्थालीपाकाद् +धुत्वा  
 ऽञ्जलिनोत्तरैः प्रतिमन्त्रं +++(३)+++ किंशुकानि जुहोति ६  
 
-ज॒ग्धो मश॑को, ज॒ग्धा वितृ॑ष्टिर्, ज॒ग्धो व्य॑द्ध्व॒रः स्वाहा॑ ।  
-ज॒ग्धो व्य॑द्ध्व॒रो,  ज॒ग्धो मश॑को,  ज॒ग्धा वितृ॑ष्टि॒स् स्वाहा॑ ।  
-ज॒ग्धा वितृ॑ष्टिर्, ज॒ग्धो व्य॑द्ध्व॒रो, ज॒ग्धो मश॑क॒स् स्वाहा॑ ॥ +++(र५ विन्यासे ऽत्र सर्पाकृतिः)+++
+ज॒ग्धो᳓ म॒श᳓को᳜, ज॒ग्धा᳓ वि᳓तृ᳜ष्टिर्, ज॒ग्धो᳓ व्य᳜द्ध्व॒रः᳓ स्वा᳓हा᳜ ।  
 
-<details open=><summary>Oldenberg</summary>
+ज॒ग्धो᳓ व्य᳜द्ध्व॒रो᳓,  ज॒ग्धो᳓ म॒श᳓को᳜,  ज॒ग्धा᳓ वि᳓तृ᳜ष्टि॒स् स्वा᳓हा᳜ ।  
 
-6. [f4]  After the ceremonies down to the Ājyabhāga oblations have been performed in the same way as at the fortnightly sacrifices, he sacrifices of the Sthālīpāka, and with each of the next (formulas, II, 16, 15-17) he offers with his joined hands Kiṃśuka flowers.
+ज॒ग्धा᳓ वि᳓तृ᳜ष्टिर्, ज॒ग्धो᳓ व्य᳜द्ध्व॒रो᳓, ज॒ग्धो᳓ म॒श᳓क॒स् स्वा᳓हा᳜ ॥ +++(र५ विन्यासे ऽत्र सर्पाकृतिः)+++
 
-[f4]:  Comp. above, III, 7, 2-3.
-</details>
+**Oldenberg**—
+6. [#4]  After the ceremonies down to the Ājyabhāga oblations have been performed in the same way as at the fortnightly sacrifices, he sacrifices of the Sthālīpāka, and with each of the next (formulas, II, 16, 15-17) he offers with his joined hands Kiṃśuka flowers.
 
-<details open=><summary>हरदत्तः</summary>
+- #4 :   Comp. above, III, 7, 2-3.
 
+**हरदत्तः**—
 सर्वं पार्वणवदित्त्युच्यते– स्थालीपाकादेव पार्वणवज् जुहोति, न किंशुकानीति । तेन तेष्व् अवदानकल्पो न भवति । स्विष्टकृतश् चावदानं तेभ्यो न भवति ।
 
 किंशुकैः समिधो व्याख्याताः ।
@@ -13466,10 +11658,8 @@ ________________________
 
 प्रतिमन्त्रम् इत्त्य् उच्यते प्रतिमन्त्रं किंशुकानां बहुत्वं यथा स्याद् इति ।
 अन्यथा एकैकस्य किंशुकस्य होमः प्राप्नोति, यथा समिधाम् ॥६॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 ततः **पार्वण**वद् अग्नेर् उपसमाधाना**द्य्-आज्यभागान्ते** अग्निम-ुखान्त इत्यर्थः ; सर्वेष्व् औषध-हविष्केषु तन्त्रवत्सु कर्मसु अग्नि-मुखस्य विहितत्वात् ।
 
 **स्थालीपाकाद्** विधिवद् अवदाय "श्रावण्यै पौणमास्यै स्वाहा" इति हुत्वा "जग्धो मशकः" इत्य्-आदिभिस् त्रिभिः **उत्तरैः प्रतिमन्त्रं किंशुकानि** पलाशस्य पुष्पाणि जुहोति । केचित्— पलाशसदृशस्य कण्टकिनः पुष्पाणीति ॥ एतानि च वसन्त एव सङ्गृहीतव्यानि ।
@@ -13477,143 +11667,114 @@ ________________________
 अत्र चाञ्जलेस् संस्कारः उपस्तरणादिर् अवदानधर्मः, किंशुक-शेषादपि स्विष्टकृते समवदानम् । अञ्जलेरपि दर्व्या सह लेपाञ्जनं च भवत्य् एव; मुख्येन धर्मप्रवृत्तेर् उक्तत्वात् । विप्रतिषिद्धं त्व् अन्यः कुर्यात् ।
 
 केचित्— अञ्जलिहोमा लाजहोमवद् यावद्-उक्त-धर्माण एवेति ॥६॥
-</details>
-
-पार्वणवदाज्यभागान्ते स्थालीपाकाद्धुत्वाञ्जलिनोत्तरैः प्रतिमन्त्रं किंशुकानि जुहोति ।
 
 ## १८ ०७ उत्तराभिस्तिसृभिरारग्वधमय्यस्समिधः 
 
+**वि॰प्र॰ - १८.०७**—
 उत्तराभिस् तिसृभिर् आरग्वध-मय्यस् समिधः ७  
 
-इन्द्र॑ जहि दन्द॒शूकं॑  
-प॒क्षिणं॒ यस् स॑रीसृ॒पः ।  
-दं॒क्ष्यन्त॑ञ् च द॒शन्त॑ञ् च॒  
-सर्वाँ॒स् तान् इ॑न्द्र जंभय॒+++(=स्तम्भय)+++ स्वाहा॑ ।  
+इ᳓न्द्र᳜ जहि दन्द॒शू᳓कं᳜  
+प॒क्षि᳓णं॒ य᳓स् स᳜रीसृ॒पः᳓ ।  
+दं॒क्ष्य᳓न्त᳜ञ् च द॒श᳓न्त᳜ञ् च  
+स᳓र्वाँ॒स् ता᳓न् इ᳜न्द्र जंभय+++(=स्तम्भय)+++ स्वा᳓हा᳜ ।  
 
-अ॒प्सु जा॑त॒ सरे॑ वृद्ध  
-दे॒वाना॒म् अपि॑ हस्त्य ।  
-त्वम् अ॑ग्न इन्द्र॒-प्रेषि॑त॒स्  
-स नो॒ मा हिँ॑सीः॒ स्वाहा॑ ।  
+अ॒प्सु᳓ जा᳜त॒ स᳓रे᳜ वृद्ध  
+दे॒वा᳓ना॒म् अ᳓पि᳜ हस्त्य ।  
+त्व᳓म् अ᳜ग्न इन्द्र॒-प्रे᳓षि᳜तस्  
+स᳓ नो॒ मा᳓ हिँ᳜सीः॒ स्वा᳓हा᳜ ।  
 
-त्राण॑म् असि।  
-प॒रि॒त्राण॑म् असि।  
-प॒रि॒धिर् अ॑सि ।  
-अन्ने॑न मनु॒ष्याँ॑स् त्रायसे॒, तृणैः॑ प॒शून्, ग॒र्तेन॑ स॒र्पान्, य॒ज्ञेन॑ दे॒वान्त् स्व॒धया॑ पि॒तॄन्त् स्वाहा॑ ।  
+त्रा᳓ण᳜म् असि।  
+परि॒त्रा᳓ण᳜म् असि।  
+परि॒धि᳓र् अ᳜सि ।  
+अ᳓न्ने᳜न मनु॒ष्याँ᳙स् त्रायसे, तृ᳓णैः᳜ प॒शू᳓न्, ग᳓र्ते᳜न स॒र्पा᳓न्, य॒ज्ञे᳓न᳜ दे॒वा᳓न्त्, स्व॒ध᳓या᳜ पि॒तॄ᳓न्त् स्वा᳓हा᳜ ।  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 7. With the next (three) verses (II, 17, 1-3) (he offers) pieces of Āragvadha wood (Cathartocarpus fistula);
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **आरग्वधो** राजवृक्षः ।
 यस्य सुवर्णवर्णानि पुष्पाणि अरत्निमात्राणि फलानि ।
 उत्तराभिस्तिसृभिः ऋग्भिः "इन्द्र जहि दन्दशूकम्" इत्यादिभिः ।
 समिध आदधाति जुहोति वा ।
 सर्वथा स्वाहाकारान्ता मन्त्राः ॥७॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अथो**त्तराभिस्तिसृभिः** "इन्द्र जहि दन्दशूकं "इत्यादिभिः प्रत्यृचम् ।
 **आरग्वधमय्यस्समिधः**, आरग्वधविकारास्समिधः ।
 किम् ?
 जुहोतीति सम्बन्धः ।
 तेनात्र समिधां मान्त्रवर्णिकदेवतोद्देशेन त्यागः कर्तव्य एव ॥७॥
-</details>
-
-उत्तराभिस्तिसृभिरारग्वधमय्यस्समिधः ।
 
 ## १८ ०८ आज्याहुतीरुत्तराः 
 
+**वि॰प्र॰ - १८.०८**—
 आज्याहुतीर् उत्तराः ८  
 
-+++(सर्पाधिपते!)+++ तत् स॒त्यं यत् ते॑ ऽमावा॒स्या॑याञ् च पौर्णमा॒स्याञ् च॒ विष॑ब॒लिँ हर॑न्ति॒।  
-सर्व॑ उदर-स॒र्पिणः॑ तत् +++(बलिं)+++ ते॒ प्रेर॑ते॒+++(=प्राप्नुवन्ति)+++, त्वयि॒ संवि॑शन्ति।  
-त्वयि॑ नस् स॒तस्+++(=आश्रितान्)+++, त्वयि॑ स॒द्भ्यो +++(सर्पेभ्यो)+++, व॒र्षाभ्यो॑ नः॒ परि॑देहि ।  
++++(सर्पाधिपते!)+++ त᳓त् स॒त्यं᳓ य᳓त् ते᳜ ऽमावा॒स्या᳙याञ् च पौर्णमा॒स्या᳓ञ् च᳜ विषब॒लिँ᳓+++(←स्वरः शोधितः)+++ ह᳓र᳜न्ति॒ स᳓र्व᳜ उदर-स॒र्पि᳓णः᳜  
+त᳓त् +++(बलिं)+++ ते॒ प्रे᳓र᳜ते+++(=प्राप्नुवन्ति)+++, त्व᳓यि॒ सं᳓वि᳜शन्ति।  
+त्व᳓यि᳜ नस् स॒त᳓स्+++(=आश्रितान्)+++, त्व᳓यि᳜ स॒द्भ्यो᳓ +++(सर्पेभ्यो)+++, व॒र्षा᳓भ्यो᳜ नः॒ प᳓रि᳜देहि ।  
 +++(वर्षऋतौ सर्पबाहुल्यम्।)+++
 
-नमो॑ अस्तु स॒र्पेभ्यो॑  
-ये के च॑ पृथि॒वीम् अनु॑।  
-ये अ॒न्तरि॑क्षे दि॒वि  
-तेभ्य॑स् स॒र्पेभ्यो॒ नमः॑॥
+न᳓मो᳜ऽस्तु स॒र्पे᳓भ्यो॒ ये᳓ के᳓ च᳜ पृथि॒वी᳓म᳓नु᳜। ये᳓ऽ अ॒न्त᳓रि᳜क्षे॒ ये᳓ दि॒वि᳓ ते᳓भ्यः᳜ स॒र्पे᳓भ्यो॒ न᳓मः᳜ ॥६ ॥
 
-ये॒॑ ऽदो, रो॑च॒ने दि॒वो,  
-ये वा॒ सूर्य॑स्य र॒श्मिषु॑ ।  
-येषा॑म् अ॒प्सु सदः॑ कृ॒तं  
-तेभ्यः॑ स॒र्पेभ्यो॒ नमः॑ ॥
+ये᳙ ऽदो᳓, रोच॒ने᳓ दि॒वो᳓,  
+ये᳓ वा॒ सू᳓र्य᳜स्य र॒श्मि᳓षु᳜ ।  
+ये᳓षा᳜म् अ॒प्सु᳓ स᳓दः᳜ कृ॒तं᳓  
+ते᳓भ्यः᳜ स॒र्पे᳓भ्यो॒ न᳓मः᳜ ॥
 
-या इष॑वो यातु॒धाना॑नां॒  
-ये वा॒ वन॒स्पतीँ॒र् अनु॑ ।  
-ये वा॑ऽव॒टेषु॒+++(→बिलेषु)+++ शेर॑ते॒  
-तेभ्यः॑ स॒र्पेभ्यो॒ नमः॑ ॥
+या᳓ इ᳓ष᳜वो यातु॒धा᳓ना᳜नां  
+ये᳓ वा॒ व᳓न॒स्प᳓तीँ॒र् अ᳓नु᳜ ।  
+ये᳓ वा᳜ऽव॒टे᳓षु᳜+++(→बिलेषु)+++ शे᳓र᳜ते  
+ते᳓भ्यः᳜ स॒र्पे᳓भ्यो॒ न᳓मः᳜ ॥
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 8. Then the Ājya oblations (indicated by the) next (Mantras, II, 17, 4-7).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **उत्तराश्** चतस्र **आज्याहुतीर्** जुहोति तत्सत्यं यत्तेऽमावास्यायां, "नमो अस्तु सर्पेभ्य" इति तिस्रः ॥८॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **उत्तराश्** चतस्रः "तत्सत्यं यत्तेऽमावास्यायाम्" इत्येका, "नमो अस्तु सर्पेभ्यः" इति तिस्रश्च ॥८॥
-</details>
-
-आज्याहुतीरुत्तराः ।
 
 ## १८ ०९ जयादि प्रतिपद्यते
 
+**वि॰प्र॰ - १८.०९**—
 जयादि प्रतिपद्यते ९  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 9. Then he enters upon the performance of the Jaya and following oblations.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 एवमेता एकादश प्रधानाहुतीर्हुत्वा सौविष्टकृतं च स्थालीपाकादेव हुत्वा ततो जयादि प्रतिपद्यते किंशुकप्रभृतीनामप्याहुतीनां प्राधान्यज्ञापनार्थमिदं वचनम् ।
 अन्यथा पौर्णमास्यामस्तमिते स्थालीपाक इति विहितत्वात् पौर्ममास्यां पौर्णमासीति च तस्य देवताभिधानादर्शकर्मकत्वाच्च किंशुकानां प्रधानत्वं न गम्येत ।
 ततश्च पार्वणवदुपहोमान्तं कृत्वा ततः किंशुकादीनां हेमः प्राप्नोति ॥९॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 एतच्च वचनं जयादिप्राप्यर्थम्, स्थालीपाककिंशुकसमिदाज्याहुतीनामेकदशानां प्राधान्यज्ञापनार्थं च ।
 जयाद्यनन्तरं स्विष्टकृदित्युक्तमेव ॥९॥
-</details>
-
-जयादि प्रतिपद्यते।
 
 ## १८ १० परिषेचनान्तङ् कृत्वा
 
+**वि॰प्र॰ - १८.१०**—
 परिषेचनान्तं कृत्वा  
 
-##### बलिनिर्वापः
-###### बलिहरण-सङ्कल्पः
+**बलिनिर्वापः**
+**बलिहरण-सङ्कल्पः**
 वाग्यतस् संभारान् आदाय प्राचीम् उदीचीं वा दिशम् उपनिष्क्रम्य  
 स्थण्डिलं कल्पयित्वा  
 तत्र प्राचीर् उदीचीश् च तिस्रस् तिस्रो लेखा लिखित्वा  
 +++(तासां समीपे )+++  ऽद्भिर् उपनिनीय +++(- सर्वदेवजनेभ्यो ददाति यथापितृभ्यः पिण्डदाने ।)+++  
 तासूत्तरया सक्तून्+++(=भृष्ठयवादिचूर्णानि)+++ निवपति +++(ताः सर्वा लेखाः यथा बलिर्व्याप्नुयात्)+++ १०  
 
-नमो॑ **अस्तु** स॒र्पेभ्यो॒  
-ये पार्थि॑वा॒ य आ॑न्तरि॒क्ष्या॑ ये दि॒व्या॑ ये दि॒श्याः॑ ।  
-+++(उपक्रमे)+++ तेभ्य॑ इ॒मं ब॒लिँ **ह॑रिष्यामि** ।  
-+++(मार्गशीर्ष्यां तु)+++ तेभ्य॑ इ॒मं ब॒लिम् अ॑हार्षम् ।  
+न᳓मो᳜ **अस्तु** स॒र्पे᳓भ्यो᳜  
+ये᳓ पा᳓र्थि᳜वा॒ य᳓ आ᳜न्तरि॒क्ष्या᳙ ये᳓ दि॒व्या᳙ ये᳓ दि᳓श्याः᳜ ।  
++++(उपक्रमे)+++ ते᳓भ्य᳜ इ॒मं᳓ ब॒लिँ᳓ **ह᳜रिष्यामि** ।  
++++(मार्गशीर्ष्यां तु)+++ ते᳓भ्य᳜ इ॒मं᳓ ब॒लि᳓म् अ᳜हार्षम् ।  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 10. Having performed (the rites) down to the sprinkling (of water) round (the fire), he silently takes the objects required (for the rites which he is going to perform), goes out in an easterly or northerly direction, prepares a raised surface, draws on it three lines directed towards the east and three towards the north, pours water on the (lines), and lays (an offering of) flour (for the serpents) on them, with the next (formula, II, 17, 8).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 परिषेचनान्तवचनमानन्तर्यार्थम् ।
 परिषेचनान्ते उपनिष्क्रमणमेव नान्यदिति किं सिद्धं भवति ? तेन सर्पिष्मता ब्राह्मणं भोजयेत्" इत्यादेरुत्कर्षस्सिद्धो भवति ।
 **वाग्यतः** शब्दमकुर्वन् **धानाः लाजाः अञ्जनाभ्यञ्जने स्थगरोशीरम्** उदपात्रमिति संभाराः ।
@@ -13632,259 +11793,173 @@ ________________________
 एवं लेखा लिखित्वाऽद्भिरुपनिनयति तासां समीपे अपो निनयति सर्वदेवजनेभ्यो ददाति यथा पितृभ्यः पिण्डदाने ।
 ततस्तासु लेखासु **उत्तरयर्चा** "नमोऽस्तु सर्पेभ्यो ये पार्थिवा" इत्येतया सक्तून्निवपति हस्तेन दर्व्या वा, आश्वलायनके दर्शनात् ।
 तास्विति वचनं ताः सर्वा लेखाः यथा बलिर्व्याप्नुयादित्येवमर्थम् ॥१०॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अथ तन्त्रशेषं समाप्य, **सम्भारान्** उत्तरत्रोपयोक्ष्यमाणान् सक्त्वादीनादाय, **वाग्यतः प्राचीमुदीचीं वा दिशमुपनिष्क्रम्य, स्थणडिलं** पीठं **कल्पयित्वा तत्र** पीठे दक्षिणस्या आरभ्य **प्राचीस्तिस्रः**, प्रतीच्या आरभ्य **उदीचीस्तिस्रश्च रेखा लिखित्वाद्भिरुपनिनीय तासु** षट्सु लेखासु लेखनक्रमेणो**त्तरया** "नमो अस्तु सर्पेभ्यो ये पार्थिवाः" इत्यादिकया "बलिं हरिष्यामि" इत्यन्तया **सक्तून्निन्निवपति** ।
 सकृदेव मन्त्रः ।
 न च स्वाहाकारः ; अजुहोति चेदितत्वात्, नमस्कारस्यापि प्रदानार्थतत्वादित्युक्तत्वाच्च ।
 केचित्— सर्वासु रेखासु यथा युगपत्प्राप्नुयाद्बलिः तथा निवपति ॥१०॥
-</details>
-
-परिषेचनान्तं कृत्वा वाग्यतस्सम्भारानादाय प्राचीमुदीचीं वा दिशमुपनिष्क्रम्य स्थण्डिलं कल्पयित्वा तत्र प्राचीरुदीचीश्च तिस्रस्तिस्रो लेखा लिखित्वाऽद्भिरुपनिनीय तासूत्तरया सक्तून्निवपति ।
 
 ## १८ ११ तूष्णीं सम्पुष्का
 
+**वि॰प्र॰ - १८.११**—
 तूष्णीं सम्पुष्का+++(=अक्षता)+++ धाना, लाजान्, आञ्जनाभ्यञ्जने, स्थगर+++(=गन्धविशेषः - betel?)+++ +उशीरम् +++(=Vettiver grass)+++ इति +++(६ द्रव्याणि)+++११  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 11. Silently (he lays down) unground (?) grain, roasted grain, collyrium, ointment, (the fragrant substance called) Sthagara, and Uśīra root.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **संपुष्का** अक्षता अखण्डितैस् तण्डुलैः कृताः  
 स्थगरञ् चोशीरञ् च गन्धद्रव्ये  
 एतानि षड् द्रव्याणि तासु निवपति ।
 इति शब्दः समुच्चयार्थः । 
 
 तेन सर्वत्र पूर्वेण मन्त्रेणैव निवपने प्राप्ते तूष्णीमिति मन्त्रप्रतिषेधः ॥११॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **सम्पुष्काः** सम्पुष्टा इति धानाविशेषणं अखण्डिततण्डुलैः कृता **धाना** इत्यर्थः ।
 **स्थगरम्** आपणस्थं गन्धगद्रव्यम् ।
 अन्यानि प्रसिद्धानि ।
 **इति**शब्दस् समुच्चयार्थः ।
 
 एतानि षट् द्रव्याणि **तूष्णीं** रेखास्व् एव निवपति ॥११॥
-</details>
-
-तूष्णीं सम्पुष्का धाना लाजानाञ्जनाभ्यञ्जने स्थगरोशीरमिति ।
 
 ## १८ १२ उत्तरैरुपस्थायापः
 
+**वि॰प्र॰ - १८.१२**—
 उत्तरैर् उपस्थायापः परिषिच्याप्रतीक्षस् +++(→ पृष्ठतो ऽप्रतीक्षमाणस्)+++ तूष्णीम् एत्य  
 "अपश्वेत पदेत्याभ्याम्" उद-कुम्भेन त्रिः प्रदक्षिणम् अन्तरतोऽगारं निवेशनं वा परिषिच्य  
 
-###### प्रत्येत्य गृहपरिषेचनमन्त्रौ 
-###### उपस्थानमन्त्राः
+**प्रत्येत्य गृहपरिषेचनमन्त्रौ**
+**उपस्थानमन्त्राः**
 
-तक्ष॑क॒, वैशा॑लेय- धृ॒तरा॑ष्ट्रैरावतस् ते जी॑वा॒स्,  
-त्वयि॑ नस् स॒तस्, त्वयि॑ स॒द्भ्यो +++(सर्पेभ्यो)+++, व॒र्षाभ्यो॑ नः॒ परि॑देहि ।  
-धृ॒तरा॑ष्ट्रैरावत॒ तक्ष॑कस् ते वै॑शाले॒यो जी॑वा॒स् …।  
-+++(स्वरः शोधितः।)+++
+त᳓क्ष᳜क, वै᳓शा᳜लेय - धृतराष्ट्रैराव॒त᳓स् ते᳜ जी॒वा᳓स्,  
+त्व᳓यि᳜ नस् स॒त᳓स्, त्व᳓यि᳜ स॒द्भ्यो᳓ +++(सर्पेभ्यो)+++, व॒र्षा᳓भ्यो᳜ नः॒ प᳓रि᳜देहि ।  
 
-अहिँ॑सातिब॒लस्ते जी॑वा॒स् …।  
-अति॑बलाहिँ॒सस्ते जी॑वा॒स्  …।  
+धृ᳓त᳜राष्ट्रैरावत+++(→~~धृत᳓राष्ट्रैरावत~~)+++ त᳓क्ष᳜कस् ते+++(←~~ते᳓~~)+++ वैशाले॒यो᳓ जी॒वा᳓स् …।  
+
+अ᳓हिँ᳜सातिब॒ल᳓स् ते᳜ जी॒वा᳓स् [त्व᳓यि᳜ नस् स॒त᳓स्, त्व᳓यि᳜ स॒द्भ्यो᳓ +++(सर्पेभ्यो)+++, व॒र्षा᳓भ्यो᳜ नः॒ प᳓रि᳜देहि । ]  
 +++(व्यस्तप्रयोगे सम्बोधन इह स्वरव्यत्ययः।)+++
 
-ये द॑न्द॒शूकाः॒ पार्थि॑वा॒स्- ताँस् त्वम् इ॒तः प॒रो गव्यू॑तिं॒ निवे॑शय ।  
-सन्ति॒ वै न॑श् श॒फिन॒स्, सन्ति॑ द॒ण्डिन॒स्, ते वो॒ नेद् +धि॒नसा॒न्, न्येद् यू॒यम् अ॒स्मान् हि॒नसा॑त ।  
+अ᳓ति᳜ब॒ला᳓हिँ᳜सस् ते जी॒वा᳓स्  [त्व᳓यि᳜ नस् स॒त᳓स्, त्व᳓यि᳜ स॒द्भ्यो᳓ +++(सर्पेभ्यो)+++, व॒र्षा᳓भ्यो᳜ नः॒ प᳓रि᳜देहि । ]  
++++(व्यस्तप्रयोगे सम्बोधन इह स्वरव्यत्ययः।)+++
+
+ये᳓ द᳜न्द॒शू᳓काः॒ पा᳓र्थि᳜वास्-  
+ताँ᳓स् त्व᳓म् इ॒तः᳓ प॒रो᳓ ग᳓व्यू᳜तिं॒ नि᳓वे᳜शय ।  
+स᳓न्ति॒ वै᳓ न᳜श् श॒फि᳓न᳜स्,  
+स᳓न्ति᳜ द॒ण्डि᳓न᳜स्,  
+ते᳓ वो॒ ने᳓द् +धि॒न᳓सा᳜न्,  
+न्ये᳓द् यू॒य᳓म् अ॒स्मा᳓न् हि᳓न᳜सात ।  
 
 +++(प्रतिदिशम् मन्त्राः।)+++
 
-स॒मीची॒ नामा॑सि॒ प्राची॒ दिक्। तस्या॑स् ते॒ ऽग्निर् अधि॑पतिर्, असि॒तो र॑क्षि॒ता।  
+स॒मी᳓ची॒ ना᳓मा᳜सि॒ प्रा᳓ची॒ दि᳓क्।  
+त᳓स्या᳜स् ते॒ ऽग्नि᳓र् अ᳓धि᳜पतिर्, असि॒तो᳓ र᳜क्षि॒ता᳓।  
 
-यश् चाधि॑पति॒र्, यश् च॑ गो॒प्ता - ताभ्यां॒ नम॒स्, तौ नो॑ मृडयताम्।  
-ते यं द्वि॒ष्मो, यश् च॑ नो॒ द्वेष्टि॒ - तं वां॒ जंभे॑ दधामि ।
+य᳓श् चा᳓धि᳜पतिर्, य᳓श् च᳜ गो॒प्ता᳓ - ता᳓भ्यां॒ न᳓म᳜स्, तौ᳓ नो᳜ मृडयताम्।  
+ते᳓ यं᳓ द्वि॒ष्मो᳓, य᳓श् च᳜ नो॒ द्वे᳓ष्टि॒ - तं᳓ वां॒ जं᳓भे᳜ दधामि ।
 
-###### मन्त्रः
+ओज॒स्वि᳓नी॒ ना᳓मा᳜सि दक्षि॒णा᳓ दि᳓क्।  
+त᳓स्या᳜स् त॒ इ᳓न्द्रो᳓ऽधि᳜पतिः, पृ᳓दा᳜कू रक्षि॒ता᳓  
 
-ओ॒ज॒स्विनी॒ नामा॑सि दक्षि॒णा दिक्।  
-तस्या॑स् त॒ इन्द्रोऽधि॑पतिः, पृदा॑कू र॑क्षि॒ता  
+य᳓श् चा᳓धि᳜पतिर्, य᳓श् च᳜ गो॒प्ता᳓ - ता᳓भ्यां॒ न᳓म᳜स्, तौ᳓ नो᳜ मृडयताम्।  
+ते᳓ यं᳓ द्वि॒ष्मो᳓, य᳓श् च᳜ नो॒ द्वे᳓ष्टि॒ - तं᳓ वां॒ जं᳓भे᳜ दधामि ।
 
-यश् चाधि॑पति॒र्, यश् च॑ गो॒प्ता - ताभ्यां॒ नम॒स्, तौ नो॑ मृडयताम्।  
-ते यं द्वि॒ष्मो, यश् च॑ नो॒ द्वेष्टि॒ - तं वां॒ जंभे॑ दधामि ।  
+प्रा᳓ची॒ ना᳓मा᳜सि प्र॒ती᳓ची॒ दि᳓क्।  
+त᳓स्या᳜स् ते॒ सो᳓मो᳓ऽधि᳜पतिः स्व॒जो᳓ र᳜क्षि॒ता᳓  
 
-प्राची॒ नामा॑सि प्र॒तीची॒ दिक्।  
-तस्या॑स् ते॒ सोमोऽधि॑पतिः स्व॒जो र॑क्षि॒ता  
+य᳓श् चा᳓धि᳜पतिर्, य᳓श् च᳜ गो॒प्ता᳓ - ता᳓भ्यां॒ न᳓म᳜स्, तौ᳓ नो᳜ मृडयताम्।  
+ते᳓ यं᳓ द्वि॒ष्मो᳓, य᳓श् च᳜ नो॒ द्वे᳓ष्टि॒ - तं᳓ वां॒ जं᳓भे᳜ दधामि ।
 
-यश् चाधि॑पति॒र्, यश् च॑ गो॒प्ता - ताभ्यां॒ नम॒स्, तौ नो॑ मृडयताम्।  
-ते यं द्वि॒ष्मो, यश् च॑ नो॒ द्वेष्टि॒ - तं वां॒ जंभे॑ दधामि ।  
+अव॒स्था᳓वा॒ ना᳓मा॒स्य् उ᳓दी᳜ची॒ दि᳓क्।  
+त᳓स्या᳜स् ते॒ व᳓रु॒णो᳓ऽधि᳜पतिस् ति॒र᳓श्च᳜राजी+++(→अथर्ववेदे तिरश्च᳓)+++ रक्षि॒ता᳓  
 
-अ॒व॒स्थावा॒ नामा॒स्युदी॑ची॒ दिक्।  
-तस्या॑स् ते॒ वरु॑णोऽधि॑पतिस् ति॒रश्च॑राजी र॑क्षि॒ता  
+य᳓श् चा᳓धि᳜पतिर्, य᳓श् च᳜ गो॒प्ता᳓ - ता᳓भ्यां॒ न᳓म᳜स्, तौ᳓ नो᳜ मृडयताम्।  
+ते᳓ यं᳓ द्वि॒ष्मो᳓, य᳓श् च᳜ नो॒ द्वे᳓ष्टि॒ - तं᳓ वां॒ जं᳓भे᳜ दधामि ।
 
-यश् चाधि॑पति॒र्, यश् च॑ गो॒प्ता - ताभ्यां॒ नम॒स्, तौ नो॑ मृडयताम्।  
-ते यं द्वि॒ष्मो, यश् च॑ नो॒ द्वेष्टि॒ - तं वां॒ जंभे॑ दधामि ।  
+अ᳓धि᳜पत्नी॒ ना᳓मा᳜सि बृह॒ती᳓ दि᳓क्।  
+त᳓स्या᳜स् ते॒ बृ᳓ह॒स्प᳓ति॒र् अ᳓धि᳜पतिः श्वि॒त्रो᳓ र᳜क्षि॒ता᳓  
 
-अधि॑पत्नी॒ नामा॑सि बृह॒ती दिक्।  
-तस्या॑स् ते॒ बृह॒स्पति॒र् अधि॑पतिः श्वि॒त्रो र॑क्षि॒ता  
+य᳓श् चा᳓धि᳜पतिर्, य᳓श् च᳜ गो॒प्ता᳓ - ता᳓भ्यां॒ न᳓म᳜स्, तौ᳓ नो᳜ मृडयताम्।  
+ते᳓ यं᳓ द्वि॒ष्मो᳓, य᳓श् च᳜ नो॒ द्वे᳓ष्टि॒ - तं᳓ वां॒ जं᳓भे᳜ दधामि ।
 
-यश् चाधि॑पति॒र्, यश् च॑ गो॒प्ता - ताभ्यां॒ नम॒स्, तौ नो॑ मृडयताम्।  
-ते यं द्वि॒ष्मो, यश् च॑ नो॒ द्वेष्टि॒ - तं वां॒ जंभे॑ दधामि ।  
+व॒शि᳓नी॒ ना᳓मा᳜सी॒यं᳓ दि᳓क्।  
+त᳓स्या᳜स् ते य॒मो᳓ ऽधि᳜पतिः क॒ल्मा᳓ष᳜-ग्रीवो रक्षि॒ता᳓  
 
-व॒शिनी॒ नामा॑सी॒यं दिक्।  
-तस्या॑स् ते॒ य॒मो ऽधि॑पतिः क॒ल्माष॑-ग्रीवो र॑क्षि॒ता  
+य᳓श् चा᳓धि᳜पतिर्, य᳓श् च᳜ गो॒प्ता᳓ - ता᳓भ्यां॒ न᳓म᳜स्, तौ᳓ नो᳜ मृडयताम्।  
+ते᳓ यं᳓ द्वि॒ष्मो᳓, य᳓श् च᳜ नो॒ द्वे᳓ष्टि॒ - तं᳓ वां॒ जं᳓भे᳜ दधामि ।
 
-यश् चाधि॑पति॒र्, यश् च॑ गो॒प्ता - ताभ्यां॒ नम॒स्, तौ नो॑ मृडयताम्।  
-ते यं द्वि॒ष्मो, यश् च॑ नो॒ द्वेष्टि॒ - तं वां॒ जंभे॑ दधामि ।
-
-हे॒तयो॒ नाम॑ स्थ॒, तेषां॑ वः पु॒रो गृ॒हा, अ॒ग्निर् व॒ इष॑वः, सलि॒लो वा॑त-ना॒मम्।  
+हे॒त᳓यो॒ ना᳓म᳜ स्थ, ते᳓षां᳜ वः पु॒रो᳓ गृ॒हा᳓, अ॒ग्नि᳓र् व॒ इ᳓ष᳜वः, सलि॒लो᳓ वा᳜त-ना॒म᳓म्।  
 +++(वाताशिनो हि सर्पाः। तस्य वातस्य नमयिता = उपस्थापयिता। नपुंसकलिङ्गं सामान्यविवक्षायाः।)+++  
 
-तेभ्यो॑ वो॒ नम॒स्, ते नो॑ मृडयत।
+ते᳓भ्यो᳜ वो॒ न᳓म᳜स्, ते᳓ नो᳜ मृडयत।
 
-<details open><summary>मूल-प्रस्तुतिः</summary>
+**वि॰प्र॰**—
+ते᳓ य᳓न् **द्वि॒ष्मो᳓**  
+य᳓श्च᳜ नो॒ **द्वे᳓ष्टि᳜**  
+तव्ँ᳓ वो॒ **ज᳓म्भे᳜ दधामि** ॥
 
-ते यन् **द्वि॒ष्मो**  
-यश्च॑ नो॒ **द्वेष्टि॒**  
-तव्ँ वो॒ **जम्भे॑ दधामि** ॥
-</details>
+निलि॒म्पा᳓ ना᳓म᳜ स्थ, ते᳓षां᳜ वो दक्षि॒णा᳓ गृ॒हा᳓, पि॒त᳓रो᳜ व॒ इ᳓ष᳜वः, स᳓ग᳜रो वात-ना॒म᳓म्।  
 
-<details open=><summary>Keith</summary>
+ते᳓भ्यो᳜ वो॒ न᳓म᳜स्, ते᳓ नो᳜ मृडयत।
 
-him whom we hate and him who hateth us, I place him within your jaws.
-</details>
+**वि॰प्र॰**—
+ते᳓ य᳓न् **द्वि॒ष्मो᳓**  
+य᳓श्च᳜ नो॒ **द्वे᳓ष्टि᳜**  
+तव्ँ᳓ वो॒ **ज᳓म्भे᳜ दधामि** ॥
 
-<details open=><summary>सायण-टीका</summary>
+व॒ज्रि᳓णो॒ ना᳓म᳜ स्थ, ते᳓षां᳜ वः प॒श्चा᳓द् गृ॒हा᳓, स्व᳓प्नो᳜ व॒ इ᳓ष᳜वो, ग᳓ह्व᳜रो वात-ना॒म᳓म्।  
 
-ते च वयं नगस्कृतरुद्राः सन्तो यं वैरिणं तूष्णीमवस्थितमपि द्विष्मः, यश्च वैरी नोऽस्मांस्तुष्णीमवस्थितानपि द्वेष्टि तमुभयविधं वैरिणं हे रुद्रा वो युष्माकं जम्मे विदारितास्ये दधामि स्थापयामि।
-</details>
-  
+ते᳓भ्यो᳜ वो॒ न᳓म᳜स्, ते᳓ नो᳜ मृडयत।
 
-नि॒लि॒म्पा नाम॑ स्थ॒, तेषां॑ वो दक्षि॒णा गृ॒हा, पि॒तरो॑ व॒ इष॑वः॒, सग॑रो वात-ना॒मम्।  
+**वि॰प्र॰**—
+ते᳓ य᳓न् **द्वि॒ष्मो᳓**  
+य᳓श्च᳜ नो॒ **द्वे᳓ष्टि᳜**  
+तव्ँ᳓ वो॒ **ज᳓म्भे᳜ दधामि** ॥
 
-तेभ्यो॑ वो॒ नम॒स्, ते नो॑ मृडयत।
+अव॒स्था᳓वा᳜नो॒ ना᳓म᳜ स्थ, ते᳓षां᳜ व उत्त॒रा᳓द् गृ॒हा᳓, आ᳓पो᳜ व॒ इ᳓ष᳜वः, समु॒द्रो᳓ वा᳜तना॒म᳓म्।  
 
-<details open><summary>मूल-प्रस्तुतिः</summary>
+ते᳓भ्यो᳜ वो॒ न᳓म᳜स्, ते᳓ नो᳜ मृडयत।
 
-ते यन् **द्वि॒ष्मो**  
-यश्च॑ नो॒ **द्वेष्टि॒**  
-तव्ँ वो॒ **जम्भे॑ दधामि** ॥
-</details>
+**वि॰प्र॰**—
+ते᳓ य᳓न् **द्वि॒ष्मो᳓**  
+य᳓श्च᳜ नो॒ **द्वे᳓ष्टि᳜**  
+तव्ँ᳓ वो॒ **ज᳓म्भे᳜ दधामि** ॥
 
-<details open=><summary>Keith</summary>
+अ᳓धि᳜पतयो॒ ना᳓म᳜ स्थ, ते᳓षां᳜ व उ॒प᳓रि᳜ गृ॒हा᳓, व॒र्षं᳓ व॒ इ᳓ष॒वो᳓, ऽवस्वान् वात-ना॒म᳓म्।  
 
-him whom we hate and him who hateth us, I place him within your jaws.
-</details>
+ते᳓भ्यो᳜ वो॒ न᳓म᳜स्, ते᳓ नो᳜ मृडयत।
 
-<details open=><summary>सायण-टीका</summary>
+**वि॰प्र॰**—
+ते᳓ य᳓न् **द्वि॒ष्मो᳓**  
+य᳓श्च᳜ नो॒ **द्वे᳓ष्टि᳜**  
+तव्ँ᳓ वो॒ **ज᳓म्भे᳜ दधामि** ॥
 
-ते च वयं नगस्कृतरुद्राः सन्तो यं वैरिणं तूष्णीमवस्थितमपि द्विष्मः, यश्च वैरी नोऽस्मांस्तुष्णीमवस्थितानपि द्वेष्टि तमुभयविधं वैरिणं हे रुद्रा वो युष्माकं जम्मे विदारितास्ये दधामि स्थापयामि।
-</details>
-  
+क्र॒व्या᳓ ना᳓म᳜ स्थ॒ पा᳓र्थि᳜वास्, ते᳓षां᳜ व इ॒ह᳓ गृ॒हा᳓, अ᳓न्नं᳜ व॒ इ᳓ष᳜वो, निमि॒षो᳓ वा᳜तना॒म᳓म्।  
 
-व॒ज्रिणो॒ नाम॑ स्थ॒, तेषां॑ वः प॒श्चाद् गृ॒हा, स्वप्नो॑ व॒ इष॑वो॒, गह्व॑रो वात-ना॒मम्।  
+ते᳓भ्यो᳜ वो॒ न᳓म᳜स्, ते᳓ नो᳜ मृडयत।
 
-तेभ्यो॑ वो॒ नम॒स्, ते नो॑ मृडयत।
+**वि॰प्र॰**—
+ते᳓ य᳓न् **द्वि॒ष्मो᳓**  
+य᳓श्च᳜ नो॒ **द्वे᳓ष्टि᳜**  
+तव्ँ᳓ वो॒ **ज᳓म्भे᳜ दधामि** ॥
 
-<details open><summary>मूल-प्रस्तुतिः</summary>
+अ᳓प᳜ श्वेत +++(सर्पाधिपते)+++ प॒दा᳓+++(वि३)+++ जहि+++(→हन)+++  
+पू᳓र्वे᳜ण॒ चा᳓प᳜रेण च ।  
+स॒प्त᳓ च॒ मा᳓नु᳜षीर् इ॒मा᳓स् +++(सर्पजातीः- ब्राह्मणानां तिस्रः वैश्यानां द्वे, शूद्राणां च द्वे)+++  
+ति॒स्र᳓श्च᳜ रा॒ज᳓ब᳜न्धवीः ।  
 
-ते यन् **द्वि॒ष्मो**  
-यश्च॑ नो॒ **द्वेष्टि॒**  
-तव्ँ वो॒ **जम्भे॑ दधामि** ॥
-</details>
-
-<details open=><summary>Keith</summary>
-
-him whom we hate and him who hateth us, I place him within your jaws.
-</details>
-
-<details open=><summary>सायण-टीका</summary>
-
-ते च वयं नगस्कृतरुद्राः सन्तो यं वैरिणं तूष्णीमवस्थितमपि द्विष्मः, यश्च वैरी नोऽस्मांस्तुष्णीमवस्थितानपि द्वेष्टि तमुभयविधं वैरिणं हे रुद्रा वो युष्माकं जम्मे विदारितास्ये दधामि स्थापयामि।
-</details>
-  
-
-अ॒व॒स्थावा॑नो॒ नाम॑ स्थ॒, तेषां॑ व उत्त॒रद् गृ॒हा, आपो॑ व॒ इष॑वः॒, समु॒द्रो वा॑तना॒मम्।  
-
-तेभ्यो॑ वो॒ नम॒स्, ते नो॑ मृडयत।
-
-<details open><summary>मूल-प्रस्तुतिः</summary>
-
-ते यन् **द्वि॒ष्मो**  
-यश्च॑ नो॒ **द्वेष्टि॒**  
-तव्ँ वो॒ **जम्भे॑ दधामि** ॥
-</details>
-
-<details open=><summary>Keith</summary>
-
-him whom we hate and him who hateth us, I place him within your jaws.
-</details>
-
-<details open=><summary>सायण-टीका</summary>
-
-ते च वयं नगस्कृतरुद्राः सन्तो यं वैरिणं तूष्णीमवस्थितमपि द्विष्मः, यश्च वैरी नोऽस्मांस्तुष्णीमवस्थितानपि द्वेष्टि तमुभयविधं वैरिणं हे रुद्रा वो युष्माकं जम्मे विदारितास्ये दधामि स्थापयामि।
-</details>
-  
-
-अधि॑पतयो॒ नाम॑ स्थ॒, तेषां॑ व उ॒परि॑ गृ॒हा, व॒र्षं व॒ इष॒वो, ऽव॑स्वान् वात-ना॒मम्।  
-
-तेभ्यो॑ वो॒ नम॒स्, ते नो॑ मृडयत।
-
-<details open><summary>मूल-प्रस्तुतिः</summary>
-
-ते यन् **द्वि॒ष्मो**  
-यश्च॑ नो॒ **द्वेष्टि॒**  
-तव्ँ वो॒ **जम्भे॑ दधामि** ॥
-</details>
-
-<details open=><summary>Keith</summary>
-
-him whom we hate and him who hateth us, I place him within your jaws.
-</details>
-
-<details open=><summary>सायण-टीका</summary>
-
-ते च वयं नगस्कृतरुद्राः सन्तो यं वैरिणं तूष्णीमवस्थितमपि द्विष्मः, यश्च वैरी नोऽस्मांस्तुष्णीमवस्थितानपि द्वेष्टि तमुभयविधं वैरिणं हे रुद्रा वो युष्माकं जम्मे विदारितास्ये दधामि स्थापयामि।
-</details>
-  
-
-क्र॒व्या नाम॑ स्थ॒ पार्थि॑वास्, तेषां॑ व इ॒ह गृ॒हा, अन्नं॑ व॒ इष॑वो, निमि॒षो वा॑तना॒मम्।  
-
-तेभ्यो॑ वो॒ नम॒स्, ते नो॑ मृडयत।
-
-<details open><summary>मूल-प्रस्तुतिः</summary>
-
-ते यन् **द्वि॒ष्मो**  
-यश्च॑ नो॒ **द्वेष्टि॒**  
-तव्ँ वो॒ **जम्भे॑ दधामि** ॥
-</details>
-
-<details open=><summary>Keith</summary>
-
-him whom we hate and him who hateth us, I place him within your jaws.
-</details>
-
-<details open=><summary>सायण-टीका</summary>
-
-ते च वयं नगस्कृतरुद्राः सन्तो यं वैरिणं तूष्णीमवस्थितमपि द्विष्मः, यश्च वैरी नोऽस्मांस्तुष्णीमवस्थितानपि द्वेष्टि तमुभयविधं वैरिणं हे रुद्रा वो युष्माकं जम्मे विदारितास्ये दधामि स्थापयामि।
-</details>
-
-अप॑ श्वेत +++(सर्पाधिपते)+++ प॒दा+++(वि३)+++ ज॑हि॒+++(→हन)+++  
-पूर्वे॑ण॒ चाप॑रेण च ।  
-स॒प्त च॒ मानु॑षीर् इ॒मास् +++(सर्पजातीः- ब्राह्मणानां तिस्रः वैश्यानां द्वे, शूद्राणां च द्वे)+++  
-ति॒स्रश्च॑ रा॒जब॑न्धवीः ।  
-
-न वै श्वे॒तस्या॑ऽध्याचा॒रे+++(=आधिपत्ये)+++  
-ऽहि॑र् ज॒घान॒ कञ्च॒न ।  
-श्वे॒ताय॑ वैद॒र्वाय॒+++(=विदर्बपुत्राय)+++ नमो॒  
-नमः॑ श्वे॒ताय॑ वैद॒र्वाय॑ ॥ (17)
+न᳓ वै᳓ श्वे॒त᳓स्या᳜ऽध्याचा॒रे᳓+++(=आधिपत्ये)+++  
+ऽहिर् ज॒घा᳓न॒ क᳓ञ्च॒न᳓ ।  
+श्वे॒ता᳓य᳜ वैद॒र्वा᳓य᳜+++(=विदर्बपुत्राय)+++ न᳓मो᳜  
+न᳓मः᳜ श्वे॒ता᳓य᳜ वैद॒र्वा᳓य᳜ ॥ (17)
 
 +++(युग्मान्)+++ ब्राह्मणान् भोजयेत् +++(स्थालीपाक-शेषादिभिः सर्पिष्मद्भिः। उपनयनवद् भुक्तवद्भिर् आशीर्-वचनम्।)+++ १२  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 With the next (formulas, II, 17, 9-26) he should worship (the serpents), should sprinkle water round (the oblations), should return (to his house) silently without looking back, should sprinkle (water) with a water-pot from left to right, thrice around the house or the resting-place on the inside, with the two verses, 'Beat away O white one, with thy foot' (II, 17, 27. 28), and should offer food to the Brāhmaṇas.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 एवमेवैतं बलिं सप्तभिर्द्रव्यैर्दत्वा ततस्तां बलिदेवतामुपतिष्ठते ।
 **उत्तरैर्**मन्त्रैः "तक्षक वेशालेये"त्यादिभिः
 अष्टादशभिः ।
@@ -13896,10 +11971,8 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 प्रत्येत्य "अपश्वेत पदा" इत्येताभ्यां ऋग्भ्यां उदकुंभेन **अन्तरतोऽगारं** निवेशनं वा परिषिच्य **ब्रह्मणान् युग्मान् भोजयेत्** स्थालीपाकशेषादिभिः ॥१२॥
 
 इति श्रीहरदत्तविरचितायां गृह्यवृत्तावनाकुलायामष्टादशः खण्डः ॥१७॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अथ **उत्तरैर्** मन्त्रैः "तक्षक वेशालेय" इत्यादिभिरष्टादशभिः मान्त्रवर्णिकीं बलिदेवतामुपतिष्ठते ।
 तत्र च "ओजस्विनी नामासि" इत्यादिषु चतुर्षु पर्यायेषु दशभ्यः पदेभ्य ऊर्ध्वं "रक्षिता यश्चाधिपतिः" इत्यादेरनुषङ्गः ।
 तथा "हेतयो नाम स्थ" इत्यादिष्वपि पञ्चस्वेकादशभ्य उर्ध्वं" वातनामं तेभ्यो वो नमः" इति तत्पूर्वस्या एव बलिहरणार्थाया ऋचः उत्तरभागस्योत्सर्जनार्थः सन्नामः ।
@@ -13909,44 +11982,32 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 उपनयनवद्भुक्तवद्भिराशीर्वचनम् ॥१२॥
 
 इति श्रीसुदर्शनाचार्यविरचिते गृह्यतात्पर्यदर्शने अष्टादशः खण्डः ॥
-</details>
-
-उत्तरैरुपस्थायापः परिषिच्याप्रतीक्षस्तूष्णीमेत्या "पश्वेत पदे"त्येताभ्यामुदकुम्भेन त्रिःप्रदक्षिणमन्तरतोऽगारं निवेशनं वा परिषिच्य ब्राह्मणान् भोजयेत् ।
 
 ## १९ ०१ धानाः कुमारान्
 
+**वि॰प्र॰ - १९.०१**—
 धानाः कुमारान् प्राशयन्ति १  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 1. The unground grain (which is left over, see above, VII, 18, 11) they give to the boys to eat.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 बलिहरणशिष्टाः **धानाः कुमारान् प्राशयन्ति** ये प्राशने समर्थाः ।
 कुमारीणाम् अपि प्राशनमेकशेषनिर्देशात् ॥ १ ॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **धानाः** या बलिहरणशिष्टाः **कुमारान् प्राशयन्ति** ।
 के? शिष्टास् सामर्थ्यात् ॥१॥
-</details>
-
-धानाः कुमारान् प्राशयन्ति।
 
 ## १९ ०२ एवम् अत
 
+**वि॰प्र॰ - १९.०२**—
 एवम् अत ऊर्ध्वं यद् अशनीयस्य सक्तूनां वैतं बलिं हरेद् आमार्गशीर्ष्याः २
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 2. Let him repeat in the same way this Bali-offering of whatever food he has got or of flour, from that day to full moon of (the month) Mārgaśīrṣa.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 यद् इदं बलिहरणं वाग्यतस् संभारान् आदायेत्याद्य् अप्रतीक्षमाणस् तूष्णीम् इत्येतदन्तं (आप.गृ.१८-१०-१२.) तद् अस्मात् कर्मण **ऊर्ध्वम् आमार्गशीर्ष्याः पर्वणश् चतुर्षु मासेषु यद् अशनीयस्या**न्न-विशेषस्य **सक्तूनां वा** ऽहरहः कर्तव्यम् । यद् यद् अन्नम् अशनार्थं गृहे क्रियते तदशनीयम् ।
 
 अगार-परिष्टनादिस्तु स्थालीपाकस्यैव शेषः, न बलेः ।
@@ -13981,10 +12042,8 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 अत्रैनमुत्सृजतीति (आप.गृ.१९-५.)
 वक्ष्यति ।
 प्रयोजनमस्य तत्रैव वक्ष्यामः ॥२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **अत ऊर्ध्वं** अस्माच् छ्रावण्यां कृतात् कर्मण ऊर्ध्वम् ।
 **आमार्गशीर्ष्याः** यावन् मार्गशीर्षी यावद् उत्सर्जनं तावद् इत्यर्थः ।
 एतम् अनन्तर-चोदितं सक्तूनां सम्बन्धिनं **बलिम्** ।
@@ -13995,21 +12054,16 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 केचित्— उभयोः कालयोर्बलिहरणम्, यदशनीयस्येति वचनात्, वैश्वदेववत् अशनस्य च "कालयोर्भोजनम्" (आप.ध.२-१-२) इति वचनेनोभयकालिकत्वात्, "सायं प्रातर्बलिं हरेदा प्रत्यवरोहणात्" (आश्व.२-१-१४.) इत्याश्वलायनवचनाच्च ।
 तथा एतमितिशब्दस्यैव अपेक्षितकृत्स्नधर्मप्रापकत्वात् एवमिति शब्द उत्तरसूत्रार्थ इति ।
 तन्न; समभिव्याहृतसकलपदानां सम्भूयैकार्थप्रत्ययविरोधात् ॥२॥
-</details>
-
-एवम् अत ऊर्ध्वं यदशनीयस्य सक्तूनां वैतं बलिं हरेदामार्गशीर्ष्याः।
 
 ## १९ ०३ मार्गशीर्ष्याम्
 
+**वि॰प्र॰ - १९.०३**—
 मार्गशीर्ष्यां पौर्णमास्याम् अस्तमिते स्थालीपाकः +++(उपक्रमवत्)+++ ३
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 3. On the day of the full moon of Mārgaśīrṣa after sunset a Sthālīpāka (is offered as above, VII, 18, 5).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 श्रावण्यां पौर्णमास्याम् इत्यनेनैतत् व्याख्यातम् ।
 एवं शब्दश् चात्रानुवर्तते ।
 यथेदं श्रावण्यां कर्म कृतम् एवं मार्गशीर्ष्याम् अपीति ।
@@ -14028,83 +12082,62 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 एवञ्च यदशनीयवचनेनोभयोः कालयोर्बलिहरणमिति यदुक्तं तदेव स्थितं भवति ।
 अस्तमित इत्त्युच्यते– अहनि मा भूदिति ।
 एवमित्यस्य धर्मप्रापणे कालविधौ चोभयत्र शक्तिर्नास्तीत्युक्तम् ॥३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 साकाङ्क्षत्वाद् **एवं**-शब्दोऽनुवर्तते ।
 यथा श्रावण्यां **स्थालीपाकः** कृतः, एवं **मार्गशीर्ष्याम् अप्य् अस्तमिते** कर्तव्यः ।
 "पत्न्य् अवहन्तीत्य्" आदि धाना-प्रशनान्तं कृत्स्नं कर्मानुष्ठेयम् इत्य् अर्थः। स्थालीपाकहोमे तु "मार्गशीर्ष्यै पौर्णमास्यै स्वाहे"ति विशेषः ॥३॥
-</details>
-
-मार्गशीर्ष्यां पौर्णमास्यामस्तमिते स्थालीपाकः।
 
 ## १९ ०४ अहार्षमिति बलिमन्त्रस्य
 
+**वि॰प्र॰ - १९.०४**—
 "अहार्षम्" इति बलिमन्त्रस्य सन्नामः +++(किंशुकहोमादिकम् अपि कृवा)+++।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 4. In the Mantra for the Bali-offering he changes (the word 'I shall offer' into) 'I have offered.'
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **सन्नामः** ऊहः—हरिष्यामीत्यस्य स्थाने अहार्षमिति ।
 यद्यप्ययं सन्नामस्तस्मिन्नेव मन्त्रे पठितः तथाप्यसत्यस्मिन् वचने बलिहरणमन्त्रे चतुर्थपादस्य पृथग्विनियोगाभावात् चतुष्पादा सा विज्ञायेत ।
 तस्मात् सन्नामविधिरारभ्यते ।
 त्रिपदैव सा तस्या एव तृतीयस्य पादस्य सन्नामोऽयमुत्तमः पठितः तस्यैव विनियोगकालो न प्रागिति ।
 किञ्च कृत्स्नमेवैतत् कर्म धानाप्राशनान्तं स्थालीपाकशब्देन गृह्यते एतच्च दर्शितं भवति ।
 बलिहरणस्योत्तरसूत्रे प्रयोजनम् ॥४॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 उक्तार्थमेतत् ॥४॥
-</details>
-
-अहार्षमिति बलिमन्त्रस्य सन्नामः ।
 
 ## १९ ०५ अत्रैनमुत्सृजति 
 
+**वि॰प्र॰ - १९.०५**—
 अत्रैनमुत्सृजति ५
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 5. Then he does not offer (the Bali) any longer.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **अत्र** मार्गशीर्ष-संज्ञके कर्मण्य् **एनं** बलिम् उत्सृजति ।
 +++("एवम् अत" इति सूत्रय्)+++ **एवम्** इत्य् अनेन वचनेन श्रावणी-विधानस्य कृत्स्नस्यातिदिष्टत्वाद् अस्यापि स्थालीपाकस्य शेषत्वेन बलि-हरण-प्राप्तिः ।
 तत्र श्रावण्याम्-इत्य्-अवधिः कल्पेत ।
 तस्मात् मार्गशीर्ष-शेषस्य **अहार्षम्** इत्येव विधिः ।
 शिष्टस्य बलेः प्रतिषेधार्थम् इदम् ।
 आमार्गशीर्ष्या इत्य् एतत्तु श्रावण-शेषस्य बलेर् अवसान-विधानार्थम् ॥५॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **अत्र** अस्मिन्न् उत्सर्जने कृते, **एनम्** अहर् अहः क्रियमाणं बलिम् **उत्सृजति** ।
 न चायम् आत्यन्तिक उत्सर्गः - नित्यत्वेन सर्प-बलेस् संवत्सरे सम्वत्सरे कर्तव्यत्वात् ॥५॥
-</details>
-
-अत्रैनमुत्सृजति ।
 
 # २१ आग्रयणस्थालीपाकः
 
 ## १९ ०६ अनाहिताग्नेराग्रयणम्
 
+**वि॰प्र॰ - १९.०६**—
 अनाहिताग्नेर्+++(←कर्मधारयो ऽस्तु, सशेषाहिताग्नेश् चापि विवक्षया)+++ आग्रयणम् +++(यथार्तु पर्वणि)+++।  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 6. (Now follows) the Āgrayaṇa sacrifice (or partaking of the first-fruits) of one who has not set up the (Śrauta) fires.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 +++(आग्रयण-शब्दय्)+++ **एतिर्** अत्र प्राशनार्थः । अग्रे प्रथमं अयनं यत्र तद् **आग्रयणम्** । अग्रायणम् इति प्राप्ते छान्दसो दीर्घ-व्यत्ययः ।
 
 तत्-कर्म वक्ष्यते—  
@@ -14115,10 +12148,8 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 नानिष्ट्वाग्रयणेनाऽऽहिताग्निर् नवस्याश्नीयाद् इति । (आप.श्रौ.६-२९-२.) 
 
 वर्षासु श्यामाकैर् यजेत, शरदि व्रीहिभिः, वसन्ते यवैः, यथुर्तु वेणु-यवैर् इति च ॥६॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 उपदिश्यत इति शेषः ।
 
 अत्राऽनाहिताग्नेर् ग्रहणं "सशेषाधानिनो ऽप्याऽऽहिताग्नेर् नेदं स्मार्तम् आग्रयणं श्रौतेन समुच्चेतव्यम्" इत्य्-अर्थम् ।
@@ -14142,28 +12173,23 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 
 आग्रयणम् इति कर्मनामधेयम्, येन कर्मणा अग्रे नवद्रव्यं देवान् प्रापयतीति ।
 यत्-कर्म कृत्वेैव वाग्रयणं प्रथमायनं नवान्न-प्राशन-प्राप्तिर् भवतीति ॥६॥
-</details>
-
-अनाहिताग्नेराग्रयणम् ।
 
 ## १९ ०७ नवानाँ स्थालीपाकँ
 
+**वि॰प्र॰ - १९.०७**—
 नवानां +++(धान्यानां)+++ स्थालीपाकं श्रपयित्वाग्रयणदेवताभ्यः +++(→ इन्द्राग्निभ्यां, विश्वेभ्यो देवेभ्यः, द्यावापृथिवीभ्याम्)+++ स्विष्टकृच्चतुर्थाभ्यो हुत्वा +++(साधारणस्थालीपाकतन्त्रं वर्तते।)+++  
 तण्डुलानां+++(→पुलाकानां)+++ मुखं पूरयित्वा  
 गीर्त्वा +++(जलम् पीत्वा)+++ ऽऽचम्य  
 +ओदन-पिण्डं संवृत्त्य +++(यथा+उत्क्षेपे न विशीर्येत)+++  
-+उत्तरेण यजुषा+++(प॒र॒मे॒ष्ठ्य् असि॑ पर॒मां माँ॒ श्रियं॑ गमय ।)+++ ऽऽगार-स्तूप उद्विद्धेत्+++(=उद्-विध्येत्)+++ ७  
++उत्तरेण यजुषा+++(परमेष्ठ्य् अ᳓सि परमां᳓ माँ᳓ श्रि᳓यं गमय ।)+++ ऽऽगार-स्तूप उद्विद्धेत्+++(=उद्-विध्येत्)+++ ७  
 
-+++(अगारस्तूपे स्थितः)+++ प॒र॒मे॒ष्ठ्य् असि॑।  
-पर॒मां माँ॒ श्रियं॑ गमय ।  
++++(अगारस्तूपे स्थितः)+++ परमे॒ष्ठ्य् अ᳓सि᳜।  
+पर॒मां᳓ माँ᳓ श्रि᳓यं᳜ गमय ।  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 7. He prepares a Sthālīpāka of the fresh fruits, sacrifices to the deities of the (Śrauta) Āgrayaṇa sacrifice with (Agni) Sviṣṭakṛt as the fourth, fills his mouth with grains, swallows them, sips water, forms a lump of the boiled (sacrificial) food, and throws it up with the next Yajus (II, 18, 1) to the summit of the house.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 - **नवानां** व्रीहीणां यवानां वा औपासने श्रपयित्वा  
 - प्रतिष्ठितम् अभिघार्याग्निम् उपसमाधाय  
 - संपरिस्तीय  
@@ -14191,10 +12217,8 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 स्विष्टकृच्-चतुर्थ-वचनं सोम-निवृत्य्-अर्थम् ।
 
 तेन+++(←केन??)+++ श्यामाकानां वेणुयवानां चाग्रयणं अनाहिताग्नेर् भवति ॥७॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **नवानां** व्रीहीणां यवानां वा सम्बन्धिनां पत्न्य् अवहन्तीत्यादि-विधिना **स्थालीपाकम्** एव श्रपयित्वा  
 ऽग्नेर् उपसमाधानाद्य्-अग्नि-मुखान्ते कृते  
 **आग्रयण**प्रधान **देवताभ्यः** श्रौते चोदिताभ्यः **स्विष्टकृच्-चतुर्थाभ्यः** = स्विष्टकृच्चतुर्थो यासां, ताभ्यो जुहोति ।  
@@ -14228,59 +12252,51 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 तत ओदनेन हुत-शेषेण **पिण्डं संवर्तयति** - यथा उद्विध्यमानो न शीर्यति तथा सुदृढं करोति ।
 ततस्तं पिण्डमुत्तरेण यजुषा "परमेष्ठ्यसि" इत्यनेन **उद्विद्धेत्** ऊर्ध्वं विक्षिपेत् ।  
 यथागारस्तूपे पृष्ठवंशे पतति तथा विद्धेत् । यकार-लोपश् छान्दसः ॥७॥
-</details>
-
-नवानाँ स्थालीपाकँ श्रपयित्वाऽऽग्रयणदेवताभ्यः स्विष्टकृच्चतुर्थाभ्यो हुत्वा तण्डुलानां मुखं पूरयित्वा गीर्त्वाचम्यौदनपिण्डँ संवृत्त्योत्तरेण यजुषागारस्तूप उद्विद्धेत् ।
 
 # २२ हेमन्तप्रत्यवरोहणम्
 
 ## १९ ०८ हेमन्तप्रत्यवरोहणम्
 
+**वि॰प्र॰ - १९.०८**—
 हेमन्तप्रत्यवरोहणम् +++(खट्वायाः)+++८  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+8. [#1]  (Now follows) the 'redescent' in the winter.
 
-8. [f1]  (Now follows) the 'redescent' in the winter.
+- #1 :   Comp. the note on Śāṅkhāyana IV, 17, 1.
 
-[f1]:  Comp. the note on Śāṅkhāyana IV, 17, 1.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 +++(सम्पादकटिप्पनी - सूत्रमिदमग्रिमे व्याख्यातम् ।)+++
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 +++(सम्पादकटिप्पनी - सूत्रमिदमग्रिमे व्याख्यातम् ।)+++
-</details>
-
-हेमन्तप्रत्यवरोहणम्।
 
 ## १९ ०९ उत्तरेण यजुषा
 
+**वि॰प्र॰ - १९.०९**—
 उत्तरेण यजुषा +++("प्रत्यवरूढो नो हेमन्तः"इत्यनेन)+++ प्रत्यवरुह्य  
 
-प्र॒त्यव॑रूढो नो हेम॒न्तः ।  
+प्र॒त्य᳓व᳜रूढो नो हेम॒न्तः᳓ ।  
 
-##### संवेशनमन्त्राः  
+**संवेशनमन्त्राः**
 उत्तरैर् +++("प्रतिक्षत्र"इत्यादिभिः पञ्चभिः)+++ दक्षिणैः पार्श्वैः नवस्वस्तरे+++(=तृणशय्यायाम्)+++ संविशन्ति ९  
 
 +++(नवस्वस्तरे संविशन् )+++  
 
-प्रति॑ क्ष॒त्रे, प्रति॑तिष्ठामि रा॒ष्ट्रे ।  
-प्रत्य् अश्वे॑षु॒, प्रति॑तिष्ठामि॒ गोषु॑ ।  
-प्रति॑ प्र॒जायां॒, प्रति॑तिष्ठामि॒ भव्ये॑+++(=मङ्गले)+++ ।  
-इ॒ह +++(स्वस्तरे)+++ धृति॑र्, इ॒ह विधृ॑तिः ।  
-इ॒ह रन्ति॑र्, इ॒ह रम॑तिः ।  
+प्र᳓ति᳜ क्ष॒त्रे᳓ प्र᳓ति᳜तिष्ठामि रा॒ष्ट्रे᳓ ।
 
-<details open=><summary>Oldenberg</summary>
+प्र᳓त्य᳓श्वे᳜षु॒ प्र᳓ति᳜तिष्ठामि॒ गो᳓षु᳜ ।
 
+प्र᳓ति᳜ प्र॒जा᳓यां᳜, प्र᳓ति᳜तिष्ठामि॒ भ᳓व्ये᳜+++(=मङ्गले)+++ ।  
+
+इ॒ह᳓ +++(स्वस्तरे)+++ धृ᳓ति᳜र्, इ॒ह᳓ वि᳓धृ᳜तिः ।  
+
+इ॒ह᳓ र᳓न्ति᳜र्, इ॒ह᳓ र᳓म᳜तिः ।  
+
+**Oldenberg**—
 9. With the next Yajus (II, 18, 2) they 'redescend' (or take as their sleeping-place a layer of straw instead of the high bedsteads which they have used before). With the next Yajus formulas (II, 18, 3-7) they lie down on a new layer (of straw) on their right sides,
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 हेमन्तप्रत्यवरोहणं नाम कर्म नित्यं संवत्सरे संवत्सरे कर्तव्यम्, तदुपदिश्यते—हेमन्ते प्राप्ते खट्वां विहाय पलालस्वस्तरे शेते ।
 हेमन्तं ऋतुं प्रति खट्वाया अवरोहणं **हेमन्तप्रत्यवरोहणं, तदुत्तरेण यजुषा** कर्तव्यं "प्रत्यवरूढो नो हेमन्त" इत्यनेन ।
 कः पुनरस्य कालः? यस्यां व्युष्टायां हेमन्तः प्रवर्तते शरन्निवर्तते, सा रात्रिरस्य कालः ।
@@ -14290,10 +12306,8 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 गृहमेधिनः अमात्याश्च पुत्रादयः कुमार्यश्चाप्रत्ताः ।
 नित्यस्यैव संवेशनस्य नियमविधिरयम्—निशायां यत्संवेशनं संवप्नार्थं तदस्यां निशायामेव कर्तव्यमिति ।
 प्रत्यवरोहणमन्त्रोऽपि तस्मिन्नेव काले वक्तव्यः ॥८॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 यस्मिन् कर्माणि हेमन्ते खष्ट्वातः प्रत्यवरोहणं तद्धे**मन्तप्रत्यवरोहणं** नाम कर्मोपदिश्यत इति शेषः ।
 अस्मादेव च योगिकान्नामधेयात् "प्रत्यवरूढो नो हेमन्तः" इति मन्त्रलिङ्गाच्चेदं कर्म हेमन्ते प्रथमायां रात्रौ कर्तव्यमिति विधिः कल्प्यते ।
 केचित्–"मार्गशीर्ष्यां पौर्णमास्यामस्तमिते" (आप.गृ.१९-३.) इत्यनुवर्तनात्तत्रेदं कर्तव्यमिति ॥८॥
@@ -14302,26 +12316,19 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 अनन्तरम् **उत्तरैर्**मन्त्रैः "प्रतिक्षत्रे" इत्यादिभिः प्रथमैः पञ्चभिः ।
 **नवस्वस्तरे** नवैः पलाशैः कल्पिते शयनीये **दक्षिणैः पार्श्वैः**
 दक्षिणानि पार्श्वान्यधः कृत्वा प्रक्छिरसस् **संविशन्ति** ॥९॥
-</details>
-
-उत्तरेण यजुषा प्रत्यवरुह्योत्तरैर्दक्षिणैः पार्श्वैर्नवस्वस्तरे संविशन्ति ।
 
 ## १९ १० दक्षिणतः पितोत्तरा
 
+**वि॰प्र॰ - १९.१०**—
 दक्षिणतः पितोत्तरा मातैवम् अवशिष्टानां ज्येष्ठो ज्येष्ठो ऽनन्तरः १०  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 10. The father to the south, the mother to the north (of him), and so the others, one after the other from the eldest to the youngest.
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 पुनरपि सूत्रद्वयेन संवेशनमेव विशिनष्टि—
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 तेषां संविशतां यः **पिता** स **दक्षिणश्**शेते या माता सो**त्तरा** ।
 तयोरन्योन्यापेक्ष दक्षिणोत्तरत्वं "सामात्यः प्राक्शिरा उदङ्मुखः" (आश्व.गृ.२-३-६) इत्याश्वलायनः ।
 "मन्त्रविदो मन्त्रान् जपेयुः" (अश्व.गृ.२-३-९.) इति च ॥९॥
@@ -14330,71 +12337,54 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 अन्ये मातुरेवोत्तरतोऽनुज्येष्ठं संवेशनमिच्छन्ति ।
 सर्वे प्राक्शिरसः उदङ्मुखाः मन्त्रविदश्च मन्त्रान् जपेयुः ।
 अनन्तरवचनं संश्लेषार्थम् ॥१०॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **दक्षिणतः पितोत्तरा मातेति** दक्षिणोत्तरत्वमन्योन्यापेक्षम् ।
 **अवशिष्टानां** पुत्रादीनां मध्ये यो यो **ज्येष्ठः** पुत्रो दुहिता वा स स दक्षिणोऽनन्तरश्च, यो यः कनीयान् स स उत्तरोऽनन्तरश्च ; एवमित्यतिदेशात् ।
 एतदुक्तं भवति– यस्सर्वज्येष्ठस्स मातुरुत्तरोऽनन्तरः, यो द्वितीयो ज्येष्ठस्स सर्वज्येष्ठस्य उत्तरोऽनन्तर इत्यादि ।
 केचित्—सर्वज्येष्ठः पितुर्दक्षिणस्तदनन्तरज्येष्ठो मातुरुत्तर इत्यादीति ॥१०॥
-</details>
-
-दक्षिणतः पितोत्तरा मातैवमवशिष्टानां ज्येष्ठो ज्येष्ठोऽनन्तरः ।
 
 ## १९ ११ सँहायोत्तराभ्याम्
 
+**वि॰प्र॰ - १९.११**—
 +++(किञ्चित्सुप्त्वा)+++ सं-हाय  
 उत्तराभ्यां +++("स्योना पृथिवि" "बडित्थे"त्येताभ्यां)+++ पृथिवीमभिमृशन्ति ११  
-###### ०८ स्योना पृथिवि
 
-स्योना᳓+++(=सुखरूपा)+++ पृथिवि भव+  
-अनृक्षरा᳓+++(=कण्टकादिरहिता)+++ निवे᳓शनी ।  
-य᳓च्छा नश् श᳓र्म सप्र᳓थाः+++(=सकीर्तिः)+++ ।
+स्यो॒ना᳓+++(=सुखरूपा)+++ पृथिवि भव+  
+अनृक्ष॒रा᳓+++(=कण्टकादिरहिता)+++ नि॒वे᳓श᳜नी ।  
+य᳓च्छा᳜ न॒श् श᳓र्म᳜ स॒प्र᳓थाः᳜+++(=सकीर्तिः)+++ ।
 
-बड् इ॒त्था+++(त्थं)+++ पर्व॑तानाङ्+++(→मेघानाम्)+++  
-खि॒द्रम्+++(=छिद्रं →छेदनम्)+++ बि॑भर्षि पृथिवि ।  
-प्र या भू॑मि प्रवत्वति+++(=प्रवणवति)+++  
-म॒ह्ना+++(=महिम्ना)+++ +++(देवादीन्)+++ जि॒नोषि॑+++(=तर्पयसि)+++ म॒हि॒नि॒+++(=महति)+++ ।+++(र४)+++  
+ब᳓ड् इ॒त्था᳓+++(त्थं)+++ प᳓र्व᳜तानाङ्+++(→मेघानाम्)+++  
+खि॒द्र᳓म्+++(=छिद्रं →छेदनम्)+++ **बिभर्षि** पृथिवि ।  
+प्र᳓ या᳓ भू᳜मि प्रवत्वति+++(=प्रवणवति)+++  
+म॒ह्ना᳓+++(=महिम्ना)+++ +++(देवादीन्)+++ जि॒नो᳓षि᳜+++(=तर्पयसि)+++ महिनि+++(=महति)+++ ।+++(र४)+++  
 +++(अत्र देवप्रीत्या वृष्टिरिति चक्रम् उच्यते।)+++
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 11. After he has arisen, he touches the earth with the next two (verses, II, 18, 8. 9).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 एवं संविश्य किञ्चित् सुप्त्वा **संहाय** सम्पूर्वो जहातिः शयनादुत्थायासने दृष्टः, "कलिश्शयानो भवति संजिहानस्तु द्वापर" इति ।
 (ऐतरेय ब्रा.पं.७)उत्त्थायाचम्यो**त्तराभ्यां** ऋग्भ्यां "स्योना पृथिवि" "बडित्थे"त्येताभ्यां पृथिवीमभिमृशेयुः ॥११॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **संहाय** सङ्गता एव शयित्वा, न पुनः पृथक्पृथक् । ततस्स्वस्तरादवरुह्य **उत्तराभ्याम्** ऋग्भ्यां **पृथिवीमभिमृशन्ति**।
 अत्र च मन्त्रोच्चारणयोग्यानामेव, न त्वमन्त्रवतामपि वाचनम् ॥११॥
-</details>
-
-सँहायोत्तराभ्यां पृथिवीमभिमृशन्ति ।
 
 ## १९ १२ एवं संवेशनादि
 
+**वि॰प्र॰ - १९.१२**—
 एवं संवेशनादि त्रिः १२  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 12. In the same way the lying down, &c., is repeated thrice.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **एवं** संवेशनं संहायाभिमर्शनं च मन्त्रवत् त्रिरावर्तनीयमित्यर्थः ।
 प्रत्यवरोहणं तु सकृदेव ।
 "उदित आदित्ये सौर्याणि स्वस्त्ययनानि च जपित्वाऽन्नं संस्कृत्य ब्राह्मणान् भोजयित्वा स्वस्त्ययनं वाचयित्वा"(आश्व.गृ.४-६-१८.) इत्याश्वलायनः ॥१२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **एवमेतत्संवेशनादि** समन्त्रकमेव **त्रिर्** आवर्तनीयम् ।
 कथं पुनः उदगयनपूर्वपक्षाहःपुण्याहेषु कार्याणि (आप.गृ.१-२.) इत्यहः पुण्याहविधाने सति, तद्विरुद्धरात्राविदं कर्तव्यमित्युपदिश्यते ? उच्यते–नैवात्र संवेशेनं विधीयते, येनेदमह्नि पुण्याहे स्यात् ।
 किं तर्हि ? यदेव रागप्राप्तं रात्रौ संवेशनं तदादृत्य मन्त्रा नियमाश्च विधीयन्ते ; यथा रागप्राप्तं भोजनमाश्रित्य उपस्तरणप्राणाग्निहोत्रादयः ।
@@ -14405,28 +12395,23 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 ततश्च प्रतिसंवत्सरमिदं कर्म नावर्तनीयम् ; सकृत्कृते कृतश्शास्त्रार्थः इति न्यायात् ।
 केचित्— शास्त्रान्तरात् प्रतिसंवत्त्सरमावृत्तिः सकृत्प्रयोगश्च विकल्प्यते ।
 तथा शास्त्रान्तरादेव गवां शान्त्यर्थः पुत्रादिकामार्थश्च प्रयोगः प्रत्येतव्य इति ।
-</details>
-
-एवं संवेशनादि त्रिः ।
 
 # २३ ईशानबलिः
 
 ## १९ १३ ईशानाय स्थालीपाकम्
 
+**वि॰प्र॰ - १९.१३**—
 ईशानाय स्थालीपाकं श्रपयित्वा, क्षैत्रपत्यं च,  
 प्राचीमुदीचीं वा दिशम् उपतिष्क्रम्य +++(ग्रामात्)+++  
 स्थण्डिलं कल्पयित्वा  
 ऽग्नेर् उपसमाधानादि १३  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+13. [#2]  Having prepared a Sthālīpāka for Lana and one for Kṣetrapati, he goes out in an easterly or northerly direction, prepares a raised surface, (and then follow the ceremonies) beginning with the putting of wood on the fire.
 
-13. [f2]  Having prepared a Sthālīpāka for Lana and one for Kṣetrapati, he goes out in an easterly or northerly direction, prepares a raised surface, (and then follow the ceremonies) beginning with the putting of wood on the fire.
+- #2 :   The description of the śūlagava sacrifice, which here follows, agrees in most points with the statements of Hiraṇyakeśin II, 3, 8.
 
-[f2]:  The description of the śūlagava sacrifice, which here follows, agrees in most points with the statements of Hiraṇyakeśin II, 3, 8.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ ईशानबलिर्नाम पाकयज्ञो वक्ष्यते शूलगव इति यस्य प्रसिद्धिः । गवालम्भनं च तत्र शास्त्रान्तरे चोदितमस्माकं तु स्थालीपाक एव ।
 एतावत् गोरालम्भस्थानमिति नियमात् ।
 नित्यश्चायं पुरुषसंस्कारः न काम्यो नैमित्तिको वा ।
@@ -14442,166 +12427,148 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 तेन यक्ष्यमाणो गृहे स्थालीपाकं श्रपयति औपासने **ईशानाय** देवाय सङ्कल्पितमेकं, **क्षेत्रपतये** चापरम् ।
 तैस्सह **प्राचीमुदीचीं वा दिशं** ग्रामात् बहिर् **उपनिष्क्रम्य** यत्र यक्ष्यमाणो भवति तत्र देवयजनाय देवगृहयोश्च पर्याप्तमेकं **स्थण्डिलं कल्पयित्वा** तस्य पूर्वार्धे अगन्यायतनमुल्लिख्याग्निं प्रतिष्ठाप्योपसमाधानादि तन्त्रं प्रतिपद्यते ।
 द्वन्द्व पात्राणि, परिधयः ॥१३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 "ईश ऐश्वर्ये" इति धात्वर्थस्मृतेः निरतिशयमैश्वर्यं यस्य स **ईशानः** प्रणवोपासनादिभिरुपास्यो महेश्वर इत्यर्थः ।
 तस्मै **ईशानाय स्थालीपाकं** होमादिभ्यः पर्याप्तं पार्वणवदौपासने **श्रपयित्वा**, प्रतिष्ठिताभिघारणान्तं करोति ।
 केचित्—त्रीनोदनान् कल्पयित्वाग्निमभ्यानीय ततो बहिः प्रतिष्ठाप्य त्रयाणामभिघारणमिति ।
 तेन **क्षैत्रपत्यं** च स्थालीपाकं लौकिकाग्नौ श्रपयति, तस्यानग्नौ प्रदेयत्वात् ।
 अथ यथार्थं सम्भारानादाय ग्रामात् **प्राचीमुदीचीं वा दिशमुपनिष्क्रम्या** ग्निकुट्यादिभ्योऽलं **स्थण्डिलादि कल्पयित्वा**, तस्मिन् "यत्र क्वचाग्निम्" (आ.ध.३-१३.) इति विधिनाग्निं प्रतिष्ठाप्य, **अग्नेरुपसमाधानादि** तन्त्रं प्रतिपद्यते ।
 तन्त्रविधानं च क्रमार्थमित्युक्तमेव ॥१३॥
-</details>
-
-ईशानाय स्थालीपाकं श्रपयित्वा क्षैत्रपत्यं च प्राचीमुदीचीं वा दिशमुपनिष्क्रम्य स्थण्डिलं कल्पयित्वाऽग्नेरुपसमाधानादि ।
 
 ## १९ १४ अपरेणाग्निन् द्वे
 
+**वि॰प्र॰ - १९.१४**—
 अपरेणाग्निं द्वे कुटी कृत्वा १४
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 14. To the west of the fire he builds two huts.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 तत अग्नेः पश्चात् **द्वे कुटी** करोति देवाय देव्यै च ।
 प्रत्यग्द्वारे प्राग्द्वारे वा ।
 दक्षिणोत्तरे उदगपवर्गः ।
 तयोर्देवस्य देव्याश्च प्रतिकृती कृत्वा ॥१४॥
 
 इति श्रीहरदत्तमिश्रविरचितायां गृह्यसूत्रवृत्तावनाकुलायां एकोनविंशः खण्डः ॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अग्निमुखान्ते कृते अपरेणाग्निं द्वे कुटी प्राग्द्वारे उदगपर्गे कृत्वा ॥१४॥
 इति श्रीसुदर्शनाचार्यविरचिते गृह्यतात्पर्यदर्शने एकोनविंशः खण्डस्समाप्तः ॥
-</details>
-
-अपरेणाग्निं द्वे कुटी कृत्वा।
 
 ## २० ०१ उत्तरया
 
+**वि॰प्र॰ - २०.०१**—
 उत्तरया दक्षिणस्याम् ईशानम् आवाहयति १  
 
-आ त्वा॑ वहन्तु॒ हर॑य॒स्+++(=हरितवर्णाश्वाः)+++ सचे॑तसश्  
-श्वे॒तैर् अश्वै॑स् स॒ह के॑तु॒मद्भिः॑ ।  
-वाता॑जिरै॒र्+++(=वातगतिभिः)+++ मम॑ ह॒व्याय॑ शर्व+++(←शॄ हिंसायाम्)+++ ।  
+आ᳓ त्वा᳜ वहन्तु॒ ह᳓र᳜यस्+++(=हरितवर्णाश्वाः)+++ स᳓चे᳜तसश्  
+श्वे॒तै᳓र् अ᳓श्वै᳜स् स॒ह᳓ के᳜तु॒म᳓द्भिः᳜ ।  
+वा᳓ता᳜जिरैर्+++(=वातगतिभिः)+++ म᳓म᳜ ह॒व्या᳓य᳜ शर्व+++(←शॄ हिंसायाम्)+++ ।  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+1. [#1]  With the next (verse, II, 18, 10) he has the Īśāna led to the southern (hut),
 
-1. [f1]  With the next (verse, II, 18, 10) he has the Īśāna led to the southern (hut),
+- #1 :   20, 1-3. Comp. Hiraṇyak. II, 3, 8, 2-4. Haradatta explains the Īśāna, the mīḍhuṣī, and the jayanta as images of the three gods.
 
-[f1]:  20, 1-3. Comp. Hiraṇyak. II, 3, 8, 2-4. Haradatta explains the Īśāna, the mīḍhuṣī, and the jayanta as images of the three gods.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 मध्ये जयंतस्य प्रतिकृतिमाकाश एव कृत्वा दक्षिमस्याम् **ईशानमावाहयति उत्तरयर्चा** "आ त्वा वहन्त्व्" इत्येतया ।
 अग्नेरुपसमाधानादीत्त्युक्तत्वात् प्रधानाहुतीनां च वक्ष्यमाणत्वात् आज्यभागान्ते कुटीकरणमेव भवति ॥१॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अथो**त्तरया** "आ त्वा वहन्तु" इत्येतया **दक्षिणस्यां** कुट्या **मीशानमावाहयति** ।
 मूर्तिमानिहागच्छेति ध्यायेत् ॥१॥
-</details>
-
-उत्तरया दक्षिणस्यामीशानमावाहयति ।
 
 ## २० ०२ लौकिक्या वाचोत्तरस्याम्
 
+**वि॰प्र॰ - २०.०२**—
 लौकिक्या वाचोत्तरस्यां मीढुषीम् २  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 2. With worldly words the 'bountiful goddess' to the northern (hut),
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 +++(सम्पादकटिप्पनी - इदं सूत्रम् अग्रिमे व्याख्यातम् ।)+++
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 +++(सम्पादकटिप्पनी - इदं सूत्रम् अग्रिमे व्याख्यातम् ।)+++
-</details>
-
-लौकिक्या वाचोत्तरस्यां मीढुषीम्।
 
 ## २० ०३ मध्ये जयन्तम्
 
+**वि॰प्र॰ - २०.०३**—
 मध्ये जयन्तम्+++(=स्कन्दः, इन्द्रसूनुर् वा)+++ ३  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 3. To the middle (between the two huts) the 'conqueror.'
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **उत्तरस्यां लौकिक्या वाचा मीढुषीं** देवीं आवाहयति ।
 **मध्ये जयन्तम्** आवाहयति ।
 लौकिक्या वाचा-आयाहि जयन्त, जयन्तमावाहयामीति वा ।
 जयन्तः स्कन्दः ।
 लौकिक्येत्यनुच्यमाने पूर्वेण मन्त्रेणावाहनं प्राप्नोति ॥२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 तथो**त्तरस्यां** कुट्यां **लौकिक्या वाचा** "आयाहि मीढुषि" इति **मीढुषीम्** ईशानस्य पत्नीं आवाहयतीत्येव ॥२॥
 कुट्योर्**मध्ये** आकाशे **जयन्तम्** इन्द्रसूनुं स्कन्दं वा "आयाहि जयन्त" इत्यावाहयति ।
 अत्र सूत्रे अनुक्तमप्यौचित्यादावाहितेभ्य आसनानि ददाति ॥३॥
-</details>
-
-मध्ये जयन्तम् ।
 
 ## २० ०४ यथोढमुदकानि प्रदाय
 
+**वि॰प्र॰ - २०.०४**—
 यथोढम् उदकानि प्रदाय  
 त्रीन् ओदनान्+++(→ओदनभागान्)+++ कल्पयित्वा  
 ऽग्निम् अभ्यानीयोत्तरैर् उपस्पर्शयित्वा  
 उत्तरैर् यथास्वम् ओदनेभ्यो हुत्वा  
 सर्वतस् समवदायोत्तरेण यजुषाग्निं स्विष्टकृतम् ।  
 
-उप॑स्पृशतु मी॒ढ्वान्, मी॒ढुषे॒ स्वाहा।  
-उप॑स्पृशतु मी॒ढुषी॑ मी॒ढुष्यै॒ स्वाहा॑ ।  
-ज॒य॒न्तोप॑स्पृश जय॒न्ताय॒+++(=स्कन्दाय)+++ स्वाहा॑ ।  
+**उ᳓प᳜स्पृशतु** मी॒ढ्वा᳓न्, मी॒ढु᳓षे॒ स्वा᳓हा᳜।  
 
-###### हवनम्
-भ॒वाय॑ दे॒वाय॒ स्वाहा॑।  
-श॒र्वाय॑ दे॒वाय॒ स्वाहा।  
-ईशा॑नाय दे॒वाय॒ स्वाहा॑।  
-पशु॒पत॑ये दे॒वाय॒ स्वाहा॑।  
-रु॒द्राय॑+++(=रोदयित्रे)+++ दे॒वाय॒ स्वाहा।  
-उग्राय॑ दे॒वाय॒ स्वाहा॑।  
-भी॒माय॑ दे॒वाय॒ स्वाहा॑।  
-मह॒ते दे॒वाय॒ स्वाहा॑ ।  
+**उ᳓प᳜स्पृशतु** मी॒ढु᳓षी᳜ मी॒ढु᳓ष्यै॒ स्वा᳓हा᳜ ।  
 
-भ॒वस्य॑ दे॒वस्य॒ पत्न्यै॒ स्वाहा॑।  
-श॒र्वस्य॑ दे॒वस्य॒ पत्न्यै॒ स्वाहा।  
-ईशा॑नस्य दे॒वस्य॒ पत्न्यै॒ स्वाहा॑।  
-पशु॒पते॑र्दे॒वस्य॒ पत्न्यै॒ स्वाहा॑।  
-रु॒द्रस्य॑ दे॒वस्य॒ पत्न्यै॒ स्वाहा॑।  
-उ॒ग्रस्य॑ दे॒वस्य॒ पत्न्यै॒ स्वाहा॑।  
-भी॒मस्य॑ दे॒वस्य॒ पत्न्यै॒ स्वाहा॑।  
-मह॒तो दे॒वस्य॒ पत्न्यै॒ स्वाहा॑ ।  
+ज᳓य᳜न्त **+उपस्पृश** जय॒न्ता᳓य᳜+++(=स्कन्दाय)+++ स्वा᳓हा᳜ ।  
 
-ज॒य॒न्ताय॒ स्वाहा॑ ।  
++++(हवनम्)+++  
+भ॒वा᳓य᳜ दे॒वा᳓य॒ स्वा᳓हा᳜।  
 
-अ॒ग्नये॑ स्विष्ट॒कृते॒ सुहु॑तहुत॒ आहु॑तीनां॒ कामा॑नाँ समर्द्धयि॒त्रे स्वाहा॑ ।  
+श॒र्वा᳓य᳜ दे॒वा᳓य॒ स्वा᳓हा᳜।  
 
-<details open=><summary>Oldenberg</summary>
+ई᳓शा᳜नाय दे॒वा᳓य॒ स्वा᳓हा᳜।  
 
+पशु॒प᳓त᳜ये दे॒वा᳓य॒ स्वा᳓हा᳜।  
+
+रु॒द्रा᳓य᳜+++(=रोदयित्रे)+++ दे॒वा᳓य॒ स्वा᳓हा᳜।  
+
+उ॒ग्रा᳓य᳜ दे॒वा᳓य॒ स्वा᳓हा᳜।  
+
+भी॒मा᳓य᳜ दे॒वा᳓य॒ स्वा᳓हा᳜।  
+
+मह॒ते᳓ दे॒वा᳓य॒ स्वा᳓हा᳜ ।  
+
+भ॒व᳓स्य᳜ दे॒व᳓स्य॒ प᳓त्न्यै॒ स्वा᳓हा᳜।  
+
+श॒र्व᳓स्य᳜ दे॒व᳓स्य॒ प᳓त्न्यै॒ स्वा᳓हा᳜।  
+
+ई᳓शा᳜नस्य दे॒व᳓स्य॒ प᳓त्न्यै॒ स्वा᳓हा᳜।  
+
+पशु॒प᳓ते᳜र् दे॒व᳓स्य॒ प᳓त्न्यै॒ स्वा᳓हा᳜।  
+
+रु॒द्र᳓स्य᳜ दे॒व᳓स्य॒ प᳓त्न्यै॒ स्वा᳓हा᳜।  
+
+उ॒ग्र᳓स्य᳜ दे॒व᳓स्य॒ प᳓त्न्यै॒ स्वा᳓हा᳜।  
+
+भी॒म᳓स्य᳜ दे॒व᳓स्य॒ प᳓त्न्यै॒ स्वा᳓हा᳜।  
+
+मह॒तो᳓ दे॒व᳓स्य॒ प᳓त्न्यै॒ स्वा᳓हा᳜ ।  
+
+जय॒न्ता᳓य॒ स्वा᳓हा᳜ ।  
+
+अ॒ग्न᳓ये᳜ स्विष्ट॒कृ᳓ते॒ सु᳓हु᳜तहुत  
+आ᳓हु᳜तीनां॒ का᳓मा᳜नाँ समर्धयि॒त्रे᳓ स्वा᳓हा᳜ ।  
+
+**Oldenberg**—
 4. He gives them water to drink in the same order in which they have been led (to their places), takes three portions of boiled rice (from the Sthālīpāka prepared for Īśāna), takes (these portions of rice) to the fire, makes (the three gods) touch them with the next (formulas, II, 18, II-13), sacrifices of these portions, to each god of the portion which belongs to him, with the next (formulas, II, 18, 14-30), cuts off (Avadānas) from all (portions), and sacrifices with the next Yajus (II, 18, 31) to Agni Sviṣṭakṛt.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 (येन शब्देन येषु स्थानेषु येन क्रमेणावाहनं चोदितं तद्देवताकान्यर्घ्याणि प्रयच्छति) ।
 पृथक्पात्रैः कल्पितानि अर्घ्यत्वात् पुष्पाक्षतैस्संयुक्तानि ।
 ईशानेदं ते अर्घ्यम्, जयन्तेदं ते अर्घ्यमिति ।
@@ -14622,10 +12589,8 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 **सर्वतस्समवदाये**त्त्युच्यते यथा स्वमोदनेभ्यः पृथक्पृथक् स्विष्टकृन्मा भूदिति ।
 यद्यपि स्विष्टकृतोऽनन्तरमिदमुक्तमुपस्थानादि, तथापि "जयादीनुपजुहोति" इत्यत्रोपशब्दश्रवणात् प्रधानहोमानन्तरं जयादयः ।
 परिषेचनान्ते उपस्थानादि ॥३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अथ **यथोढं** येन क्रमेणोढा आवाहितास्तेन क्रमेण ।
 **उदकानि** पाद्यादीनि प्रत्येकं स्वैस्स्वैर्नामभिर्नमोन्तैः **प्रददाति** प्रकर्षेण भक्तिपुरस्सरं ददाति ।
 उदकग्रहणस्य प्रदर्शनार्थत्वात् दीपान्तं प्रददातीत्युपदेशः ।
@@ -14642,43 +12607,48 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 "जयन्ताये"ति जयन्तस्य स्वात् ।
 ततस्**सर्वतस्**सर्वेभ्यस्त्रिभ्य ओदनेभ्यः स्विष्टकृतोऽवदानधर्मेण **समवदाय** सहावदाय **उत्तरेण यजुषा** "अग्नये स्विष्टकृते सुहुत हुत" इत्यनेना**ग्निं स्विष्टकृतं** जुहोति ।
 अतः **सर्वतस्समवदायेति** वचनं आग्रयणमासिश्राद्धादिवत् सकृदेवावदाय स्विष्टकृदिति शङ्कानिरासार्थम् ॥४॥
-</details>
-
-यथोढमुदकानि प्रदाय त्रीनोदनान् कल्पयित्वाऽग्निमभ्यानीयोत्तरैरुपस्पर्शयित्वा उत्तरैर्यथास्वमोदनेभ्यो हुत्वा सर्वतस्समवदायोत्तरेण यजुषाग्निं स्विष्टकृतम् ।
 
 ## २० ०५ उत्तरेण
 
+**वि॰प्र॰ - २०.०५**—
 उत्तरेण यजुषोपस्थाय  
 
-स्व॒स्ति नः॑ पूर्ण॒मुखः॒ परि॑क्रामतु ।  
+स्व॒स्ति᳓ नः᳜ पूर्ण॒मु᳓खः॒ प᳓रि᳜क्रामतु ।  
 
 उत्तरैस् सहोदनानि पर्णान्य् एकैकेन द्वे द्वे दत्त्वा  
 देवसेनाभ्यो दशोत्तराभ्यः ५
 
-- उत्तरस्याम्
-  - गृ॒ह॒पोप॑स्पृश। गृह॒पाय॒ स्वाहा॑ ।  
-  - गृ॒ह॒प्युप॑स्पृश। गृह॒प्यै स्वाहा॑ ।
-- मध्ये ।
-  - घो॒षिण॒ उप॑स्पृशत। घो॒षिभ्यः॒ स्वाहा॑ ।
-- दक्षिणस्याम् ।
-  -  श्वा॒सिन॒ उप॑स्पृशत। श्वा॒सिभ्यः॒ स्वाहा॑ ।
-- उत्तरस्याम्
-  - वि॒चि॒न्वन्त॒ उप॑स्पृशत। विचि॒न्वद्भ्यः॒ स्वाहा॑ ।
-- मध्ये ।
-  -  प्र॒पु॒न्वन्त॒ उप॑स्पृशत। प्रपु॒न्वद्भ्यः॒ स्वाहा॑ ।
-- दक्षिणस्याम् ।
-  - स॒म॒श्नन्त॒ उप॑स्पृशत। सम॒श्नद्भ्यः॒ स्वाहा॑ ।
-- दश देवसेनाभ्यः दश
-  - दे॒व॒से॒ना उप॑स्पृशत। देवसे॒नाभ्यः॒ स्वाहा॑ ।  
-  - या आख्या॑ता॒ याश् चाना॑ख्याता देवसे॒ना उप॑स्पृशत। देवसे॒नाभ्यः॒ स्वाहा॑ ।
+(उत्तरस्याम्)  
+गृ᳓ह॒पो᳓प᳜स्पृश। गृह॒पा᳓य॒ स्वा᳓हा᳜ ।  
 
-<details open=><summary>Oldenberg</summary>
+गृ᳓ह॒प्य् उ᳓प᳜स्पृश। गृह॒प्यै᳓ स्वा᳓हा᳜ ।
 
+(मध्ये ।)  
+घो᳓षि᳜ण॒ उ᳓प᳜स्पृशत। घो॒षि᳓भ्यः॒ स्वा᳓हा᳜ ।
+
+(दक्षिणस्याम् ।)  
+श्वा॒सि᳓न॒ उ᳓प᳜स्पृशत। श्वा॒सि᳓भ्यः॒ स्वा᳓हा᳜ ।
+
+(उत्तरस्याम्)  
+विचि॒न्व᳓न्त॒ उ᳓प᳜स्पृशत। विचि॒न्व᳓द्भ्यः॒ स्वा᳓हा᳜ ।
+
+(मध्ये ।)  
+प्रपु॒न्व᳓न्त॒ उ᳓प᳜स्पृशत। प्रपु॒न्व᳓द्भ्यः॒ स्वा᳓हा᳜ ।
+
+(दक्षिणस्याम् ।)  
+सम॒श्न᳓न्त॒ उ᳓प᳜स्पृशत। सम॒श्न᳓द्भ्यः॒ स्वा᳓हा᳜ ।
+
+(दश देवसेनाभ्यः दश॥)  
+देवसे॒ना᳓ उ᳓प᳜स्पृशत। देवसे॒ना᳓भ्यः॒ स्वा᳓हा᳜ ।  
+
+या᳓ आ᳓ख्या᳜ता॒ या᳓श् चा᳓ना᳜ख्याता  
+देवसे॒ना᳓ उ᳓प᳜स्पृशत।  
+देवसे॒ना᳓भ्यः॒ स्वा᳓हा᳜ ।
+
+**Oldenberg**—
 5. Having worshipped (the god Īśāna) with the next Yajus (II, 18, 32), he distributes with the next (formulas, II, 18, 33-39) leaves together with portions of boiled rice, two (leaves) with each (Yajus), then ten to the divine hosts (II, 18, 40), and ten to the (divine hosts) that follow (and are referred to in the next Yajus, II, 18, 41).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **उत्तरेण यजुषा** "स्वस्तिनः पूर्णमुख" इत्यनेन उपस्थानं च महादेवस्य, तत्प्रधानत्वात् कर्मणः ।
 "पूर्णमुख" इत्यपि तस्यैव निर्देशः ।
 पूर्णाहुतिभिः पूर्णमुखः ।
@@ -14695,10 +12665,8 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 तेभ्योऽपि सर्पगणवत् ।
 **दशोत्तराभ्यः** "या आख्याता" इत्यस्मिन्नुत्तरे मन्त्रे प्रतीता उत्तरा देवताः ।
 ताभ्यो दश पर्णानि तेनैव मन्त्रेण देवस्यैवौदनात् ॥५॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **उत्तरेण यजुषा** "स्वस्ति नः पूर्णमुख" इत्यनेन अग्निमीशानं वोपतिष्ठते ।
 इदं च यथापाठं स्विष्टकृतोऽनन्तरम् ।
 ततो लेपयोरित्यादितन्त्रशेषसमाप्तिः, "परिषेचनान्तं कृत्वा पर्णदानम्" इति भाष्यकारवचनात् ।
@@ -14708,36 +12676,33 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 देवस्येशानस्य सेनाः **देवसेनाः**, ताभ्यो **दश** पर्णानि दक्षिणस्यां कुट्यां देवस्यैवौदनादवदाय ददाति ।
 तथा **दशैव** पर्णान्य् **उत्तराभ्यो** देवसेनाभ्यः ।
 उत्तरस्मिन् मन्त्रे "या आख्याता याश्चानाख्याता" इति गुणद्वयवत्यस्ता उत्तरा देवसेनाः ॥५॥
-</details>
-
-उत्तरेण यजुषोपस्थायोत्तरैस्सहौदनानि पर्णान्येकैकेन द्वे द्वे दत्वा दश देवसेनाभ्यो दशोत्तराभ्यः ॥
 
 ## २० ०६ पूर्ववदुत्तरैः 
 
+**वि॰प्र॰ - २०.०६**—
 पूर्ववद् उत्तरैः ६  
 
-- द्वा॒रा॒पोप॑स्पृश। द्वारा॒पाय॒ स्वाहा॑ ।  
-- द्वा॒रा॒प्युप॑स्पृश द्वारा॒प्यै स्वाहा॑ ।
-- +++(देव्या)+++ अ॒न्वा॒सा॒रिण॒ उप॑स्पृशत। अन्वासा॒रिभ्य॒स् स्वाहा॑ +++(→मध्ये द्वे)+++।
-- नि॒ष॒ङ्गिन्न् +++(जयन्त!)+++ उप॑स्पृश। निष॒ङ्गिणे॒ स्वाहा॑ +++(→दक्षिणस्यां द्वे)+++।
+द्वा᳓रा॒पो᳓प᳜स्पृश। द्वारा॒पा᳓य॒ स्वा᳓हा᳜ ।    
 
-<details open=><summary>Oldenberg</summary>
+द्वा᳓रा॒प्य् उ᳓प᳜स्पृश द्वारा॒प्यै᳓ स्वा᳓हा᳜ ।  
 
++++(देव्या)+++ अन्वासा॒रि᳓ण॒ उ᳓प᳜स्पृशत। अन्वासा॒रि᳓भ्य॒स् स्वा᳓हा᳜ +++(→मध्ये द्वे)+++।  
+
+नि᳓ष᳜ङ्गिन्न् +++(जयन्त!)+++ उ᳓प᳜स्पृश।  
+निष॒ङ्गि᳓णे॒ स्वा᳓हा᳜ +++(→दक्षिणस्यां द्वे)+++।  
+
+**Oldenberg**—
 6. With the next (formulas, II, 18, 42-45) he does the same as before (i.e. he distributes two leaves with each Mantra).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 पूर्ववद्**उत्तरैर्**मन्त्रैः "द्वारापोस्पृशे"त्यादिभिः चतुर्भिः पर्णानि देयानि **पूर्ववद्** एकैकेन द्वे द्वे इत्यर्थः ।
 अत्र **द्वारापो** देवः द्वारपालः ।
 **द्वारापी** देवी च द्वारापाला ।
 **अभ्यासारिणो**ऽपि देव्या अनुचराः ।
 **निषिङ्गिन्न्** इति जयन्तस्याभिधानम् ।
 तेभ्यो यथा स्वमोदनैस्तत्र तत्र दानम् ॥६॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **पूर्वं** यथा "गृहपोपस्पृश" इत्यादिभिर्दक्षिणोत्तरकुट्योर्मध्ये च स्वेभ्य एवौदनेभ्यो द्वे द्वे पर्णे प्रतिमन्त्रं दत्ते, एवं **उत्तरैः** "द्वारापोपस्पृश" इत्यादिभिश्चतुर्भिर्दद्यात् ॥
 अथ प्रयोगः—परिषेचनान्ते कृते "गृहपोपस्पृश" इति दक्षिणस्याम् ।
 "गृहप्युपस्पृशे"त्युत्तरस्याम् ।
@@ -14770,133 +12735,98 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 "द्वारपी"ति देव्यै द्वारपालायै ।
 "अन्वासारिण" इति देव्या एवानुचरेभ्यः ।
 "निषङ्गिन्" इति जयन्ताय, तस्याप्यावाहितस्य बलिना भाव्यत्वादिति ॥६॥
-</details>
-
-पूर्ववदुत्तरैः ।
 
 ## २० ०७ ओदनपिण्डं संवृत्य
 
+**वि॰प्र॰ - २०.०७**—
 +++(होमबलिशेषेभ्यः त्रिभ्यः ओदनेभ्य उपादाय - केचित्जयन्तस्योदनादिति)+++  
 ओदनपिण्डं संवृत्य  
 पर्ण-पुटे ऽवधायोत्तरेण यजुषा वृक्ष आसजति+++(=अवलम्बयति)+++ ७  
 
-नमो॑ निष॒ङ्गिणे+++(→ इषुव्यतिरिक्तानां शस्त्राणाम् आवासस्थानवते ।)+++
+न᳓मो᳜ निष॒ङ्गि᳓णे᳜+++(→ इषुव्यतिरिक्तानां शस्त्राणाम् आवासस्थानवते ।)+++ इषुधि॒म᳓ते᳜
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 7. Having formed a lump of boiled rice, he puts it into a basket of leaves, and with the next Yajus (II, 18, 46) hangs it up on a tree.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ तस्यैवोदनात् **पिण्डं* उभाभ्यां हस्ताभ्यां **संवृत्य** दृढं कृत्वा पर्णैस्स्यूतैः कृते **पुटेऽवधाय** तं शिक्ये
 कृत्वोत्तरेण यजुषा "नमो निषङ्गिण इषुधिमते", इत्यनेन वृक्ष **आसजति** अवसम्बयति ॥७॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अथ होमबलिशेषेभ्यः त्रिभ्य ओदनेभ्य उपादाय **पिण्डं** संवर्तयति सुदृढं करोति ।
 शेषाणां प्रतिपत्त्यपेक्षत्वात् ।
 केचित्—जयन्तस्योदनादिति ।
 ततस्तं पिण्डं पर्मपुटेऽवधायो**त्तरेण यजुषा** "नमो निषङ्गिण इषुधिमते" इत्येतावतैव मन्त्रसमाम्नायगतेन वृक्षे कस्मिंश्चिद् **आसजति** शिक्ये
 कृत्वावलम्बयति ॥७॥
-</details>
-
-ओदनपिण्डं संवृत्य पर्णपुटेऽवधायोत्तरेण यजुषा वृक्ष आसजति ।
 
 ## २० ०८ अत्र रुद्रान्
 
+**वि॰प्र॰ - २०.०८**—
 अत्र रुद्रान् जपेत् ८  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 8. Here he should murmur the Rudra texts (Taitt. Saṃh. IV, 5),
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **अत्र** अस्मिन्काले **रुद्रान्** "नमस्ते रुद्र मन्यव" इत्यादीनेकादशानुवाकान् जपेत् ।
 एतैरेव देवमुपतिष्ठेतेत्यर्थः ।
 (तत्रोत्तमस्यानुवाकस्यादितो दशस्वृक्षु" तेषाँ सहस्रयोजन" इत्यनुषङ्गः ।
 अन्ततस्त्रयो मन्त्राः "नमोरुद्रेभ्यो ये पृथिव्यां येषामन्नमिषवः" "नमो रुद्रेभ्यो येऽन्तरिक्षे येषां वातः" "नमो रुद्रेभ्यो ये दिवि येषां वर्षमिषवस्तेभ्यः" इत्यादि सर्वत्रानुषङ्गः ॥८॥ )
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **अत्रा**स्मिन्काले ।
 अन्ये तु— अत्र वृक्षसमीप इति ।
 **रुद्रान्** "नमस्ते रुद्र मन्यवे" (तै.सं.४-५-१.) इत्येकादशानुवाकान् **जपेत्** चातुस्स्वर्येण तत्रोत्तमानुवाके "अस्मिन् महति" इत्यादिष्वष्टसु "तेषां सहस्रयोजने" (तै.सं.८-५-११.) इत्याद्यनुषङ्गः ।
 तथा "नमो रुद्रेभ्यो ये पृथिव्यां येषामन्नमिषवस्तेभ्यः" "नमो रुद्रेभ्यो ये ऽन्तरिक्षे येषां वात इषवस्तेभ्यः" "नमो रुद्रेभ्यो ये दिवि येषां वर्षमिषवस्तेभ्यो दश प्राचीर्दश दक्षिणा" इत्याद्यनुषङ्गः ॥८॥
-</details>
-
-अत्र रुद्रान् जपेत्।
 
 ## २० ०९ प्रथमोत्तमौ वा
 
+**वि॰प्र॰ - २०.०९**—
 प्रथमोत्तमौ वा ९  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 9. Or the first and last (Anuvāka).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ वा प्रथमोत्तमाभ्यामेवानुवाकाभ्यामुपस्थानं कर्तव्यम् ॥९॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अथ वा रुद्राणां **प्रथमोत्तमाव्** एवानुवाकौ जपेत् ॥९॥
-</details>
-
-प्रथमोत्तमौ वा ।
 
 ## २० १० अभित एतमग्निम्
 
+**वि॰प्र॰ - २०.१०**—
 अभित एतमग्निं गास् स्थापयति  
 यथैता धूमः प्राप्नुयात् १०  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 10. He places his cows around the fire so that the smoke (of the sacrifice) may reach them.
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 अथ प्रधानहोमकाल एव यत्कर्तव्यं तदाह—
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **एतं** हूयमानमग्निमभितो **गाः** आत्मीयाः यथा **स्थापयति** स्थापने **एना गाः धूमः प्राप्नुयात्** ।
 अनुवातं समीप इत्यर्थः ।
 प्रधानहोमकाले च... तदर्थमेवैतमित्युक्तं एतं हूयमानमग्निमिति ॥१०॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **एतं ** होमार्थम्**अग्निमभितः** होमाग्नेस्समीप इत्यर्थः ।
 **गाः** स्वकीयास् **स्थापयत्य्** अनुवातं, **यथैना** गा होमधूमः **प्राप्नुयात्** ।
 केचित्— गोशान्त्यर्थमपीदं कर्मेत्यत्रैतत् ज्ञापकमिति ॥१०॥
-</details>
-
-अभित एतमग्निं गास्स्थापयति यथैना धूमः प्राप्नुयात् ।
 
 ## २० ११ ता
 
+**वि॰प्र॰ - २०.११**—
 ता गन्धैर् दर्भ-ग्रु+++(=गुरु)+++-मुष्टिनावोक्षति  
 वृषाणम्+++(=वृषभं)+++ एवाग्रे ११  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+11. [#2]  With his firmly shut fist full of Darbha grass he besprinkles (them) with scents; the bull first.
 
-11. [f2]  With his firmly shut fist full of Darbha grass he besprinkles (them) with scents; the bull first.
+- #2 :   On grumuṣṭi, see the notes of the commentators, p. 93 of Dr. Winternitz's edition, and the commentary on Taitt. Saṃhitā V, 4, 5, 3 (Indische Studien, XII, 60).
 
-[f2]:  On grumuṣṭi, see the notes of the commentators, p. 93 of Dr. Winternitz's edition, and the commentary on Taitt. Saṃhitā V, 4, 5, 3 (Indische Studien, XII, 60).
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **ता गन्धैस्** सुरभिचन्दनादिभिर् **अवोक्षति दर्भग्रुमुष्टिना**, न हस्तेन ।
 गुरुमुष्टिः ग्रुमुष्टिः छान्दस उकारलोपः ।
 सन्नखेन दर्भमुष्टिनेत्यर्थः ।
@@ -14904,10 +12834,8 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 **वृषाणं** वृषभं तमेवाग्रे प्रोक्षति ।
 यद्यप्यसावुपक्रमे न तिष्ठेत् तथापि अङ्गत्वात् तस्यैवावोक्षणम् ।
 अग्रे तदर्थ एव कालः ॥११॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **ता गन्धैश्** चन्दनादिना युक्तैः ।
 **दर्भग्रुमुष्टिना** दर्भाणां गुरुमुष्टिर्दर्भग्रुमुष्टिः ।
 उकारलोपश्छान्दसः ।
@@ -14916,217 +12844,162 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 तत्र विशेषः— **वृषाणं**, वृषभम् **एवाग्रेऽवोक्षति** ।
 **एवकारात्तस्मिन्नवोक्ष्यमाणेऽन्या काचिद्गौर्नावोक्ष्यते ।
 ततो गोचराय गाः प्रस्थापयति ॥११॥
-</details>
-
-ता गन्धैर्दर्भग्रुमुष्टिनाऽवोक्षति वृषाणमेवाग्रे ।
 
 ## २० १२ गवाम् मर्गेऽनग्नौ
 
+**वि॰प्र॰ - २०.१२**—
 गवां मर्गेऽनग्नौ क्षेत्रस्य पतिं जयते १२  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 12. He should perform a sacrifice to Kṣetrapati, without a fire, in the path used by his cows.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ क्षैत्रपत्यस्थालीपाकस्य विधिः– **मर्गे** मार्गे छान्दसो ह्रस्वः ।
 **अनग्नौ** भूमावेव ।
 गवामपगच्छन्तीनां कस्याश्चित् गोः पथि यागविधानात् अग्नौ प्राप्ते प्रतिषेधः ॥१२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 ततः प्रस्थितानां **गवां मर्गे** मार्गे ।
 छान्दसो हस्वः ।
 **अनग्नौ** भूमावेव **क्षेत्रस्य पतिं यजते** ॥१२॥
-</details>
-
-गवां मर्गेऽनग्नौ क्षेत्रस्य पतिं यजते ।
 
 ## २० १३ ईशानवदावाहनम् 
 
+**वि॰प्र॰ - २०.१३**—
 ईशानवद् आवाहनम् १३  
 
-आ त्वा॑ वहन्तु॒ हर॑य॒स्+++(=हरितवर्णाश्वाः)+++ सचे॑तसश्  
-श्वे॒तैर् अश्वै॑स् स॒ह के॑तु॒मद्भिः॑ ।  
-वाता॑जिरै॒र्+++(=वातगतिभिः)+++ मम॑ ह॒व्याय॑ शर्व+++(←शॄ हिंसायाम्)+++ ।  
+आ᳓ त्वा᳜ वहन्तु॒ ह᳓र᳜यस्+++(=हरितवर्णाश्वाः)+++ स᳓चे᳜तसश्  
+श्वे॒तै᳓र् अ᳓श्वै᳜स् स॒ह᳓ के᳜तु॒म᳓द्भिः᳜ ।  
+वा᳓ता᳜जिरैर्+++(=वातगतिभिः)+++ म᳓म᳜ ह॒व्या᳓य᳜ शर्व+++(←शॄ हिंसायाम्)+++ ।  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 13. He has (the Kṣetrapati) led to his place in the same way as the Īśāna (see above, Sūtra 1).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 तस्य क्षेत्रपतेर् **आवाहनं ईशानवत्** कर्तव्यम् ।
 "आ त्वा वहन्त्वि"त्यनयर्चेत्यर्थः ।
 शर्वशब्दोऽपि तस्य पर्यायनाम द्रष्टव्यम् ॥१३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 क्षेत्रस्य पतेर् **आवाहनमीशानवत्**, "आ त्वा वहन्तु" इत्येतयेत्यर्थः ॥१३॥
-</details>
-
-ईशानवदावाहनम् ।
 
 ## २० १४ चतुर्षु सप्तसु
 
+**वि॰प्र॰ - २०.१४**—
 चतुर्षु सप्तसु वा पर्णेषु +++(स)+++नामादेशं +++("क्षेत्रस्य पतये त्वां ददामि" इति)+++ दधाति १४  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 14. He puts (portions of boiled rice) into four or seven leaves, naming (the god).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 आवाह्यार्घ्यं दत्वा गन्धादिभिरभ्यर्च्य स्थालीपाकमासाद्याभिघार्य चत्वारि सप्त वा पर्णानि देवस्य समीपे कृत्वा
 तेषु **नामादेशं** नामादिश्यौदनपिण्डं दधाति स्थालीपाकात् ।
 तत्र पूर्वेषु पर्णदानमन्त्रेषु स्वाहाकारान्तत्वनियमात् इहापि क्षेत्रस्य पतये स्वाहेति पर्णदानम् ।
 एष एवास्य यागः ॥१४॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 चत्वारि सप्त वा पर्मानि भूमौ स्थापयित्वा तेषु क्षैत्रपत्यात् स्थालीपाकादोदनमादाय **नामादेशं** नाम चतुर्थ्यन्तमादिश्य "क्षेत्रस्य पतये त्वां ददामि, इति **दधाति** ।
 "डुधाञू धारणपोषणयोः" इति स्मरणात् ।
 केचित्—क्षेत्रस्य पतये स्वाहेति ददाति ।
 पूर्वत्र बलिमन्त्रेषु स्वाहाकारस्य दृष्टत्वादिति ।
 अत्र तु न सहौदनानि पर्णानि देयानि ; पर्णेष्विति सप्तमीनिर्देशात् ॥१४॥
-</details>
-
-चतुर्षु सप्तसु वा पर्णेषु नामादेशं दधाति ।
 
 ## २० १५ क्षिप्रं यजेत
 
+**वि॰प्र॰ - २०.१५**—
 क्षिप्रं यजेत पाको देवः १५  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+15. [#3]  Let him sacrifice quickly; the god has a strong digestion (?).
 
-15. [f3]  Let him sacrifice quickly; the god has a strong digestion (?).
+- #3 :   I have translated here as in Hiraṇyak. II, 3, 9, 11. Haradatta and Sudarśanārya give another explanation of the words 'pāko devaḥ;' see p. 93 of the edition.
 
-[f3]:  I have translated here as in Hiraṇyak. II, 3, 9, 11. Haradatta and Sudarśanārya give another explanation of the words 'pāko devaḥ;' see p. 93 of the edition.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **पाको** बालस्तद्वत् गमनशीलोऽयं **देवः** तस्माच्छीघ्रं यजेतेत्यर्थः ॥१५॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अयं चौदनदानात्मको यागः **क्षिप्रम्** आवाहनानन्तरमुदकमेव प्रदाय कर्तव्यः ।
 गन्धादिप्रदानं तु यागोत्तरकालमेव ; यतः **पाक** अल्पो **देवः** ।
 एतदुक्तं भवति— अनित्यदर्शनत्वात् क्षेत्रस्य पतेः शीघ्रमेव बलिर्देय इति ।
 केचित्—पाकः बालः बालवद्गमनशीलः ।
 तथा गन्धादि दत्वैवात्रापि बलिरिति ॥१५॥
-</details>
-
-क्षिप्रं यजेत पाको देवः ।
 
 ## २० १६ उत्तराभ्यामुपतिष्ठते 
 
+**वि॰प्र॰ - २०.१६**—
 उत्तराभ्याम् उपतिष्ठते १६  
 
-क्षेत्र॑स्य॒ पति॑ना व॒यँ हि॒तेने॑व जयामसि ।  
-गाम् अश्व॑म् पोषयि॒त्न्व्+++(=पोषयिताता)+++ आ स नः॑ मृ॒डा॒+++(=सुखय)+++ती॒दृशे॑ +++(कर्मणि)+++।  
-क्षेत्र॑स्य पते॒ मधु॑मन्तम् +++(गोयूथ-)+++ऊ॒र्मिन् - धे॒नुर् इ॑व॒ पयो॑ अ॒स्मासु॑ धुक्ष्व - म॒धु॒श्-चुत॑ङ्, घृ॒तम् इ॑व॒ सुपू॑तम्।  
-ऋ॒तस्य॑ न॒ᳶ पत॑यो मृडयन्तु+++(=सुखयन्तु)+++ ।
+क्षे᳓त्र᳜स्य॒ प᳓ति᳜ना व॒यँ᳓  
+हि॒ते᳓ने᳜व जयामसि ।  
+गा᳓म् अ᳓श्व᳜म् पोषयित्न्व्+++(=पोषयिताता)+++  
+आ᳓ स᳓ नो᳜ मृडा+++(=सुखय)+++ती॒दृ᳓शे᳜ +++(कर्मणि)+++।  
 
-<details open=><summary>Oldenberg</summary>
+क्षे᳓त्र᳜स्य पते॒ म᳓धु᳜मन्तम् +++(गोयूथ-)+++ऊ॒र्मि᳓न् -  
+धे॒नु᳓र् इ᳜व॒ प᳓यो᳜ अ॒स्मा᳓सु᳜ धुक्ष्व ।  
+मधु॒श्-चु᳓त᳜ङ्, घृ॒त᳓म् इ᳜व॒ सु᳓पू᳜तम्  
+ऋ॒त᳓स्य᳜ नᳶ॒ प᳓त᳜यो मृडयन्तु+++(=सुखयन्तु)+++ ।
 
+**Oldenberg**—
 16. With the next two (verses, II, 18, 47. 48) he does worship (to Kṣetrapati).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **उत्तराभ्यां** "क्षेत्रस्य पतिना वयम्" इति द्वाभ्याम् ॥१६॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 "क्षेत्रस्य पतिना वयम्" इति द्वाभ्यामृग्भ्यामुपतिष्ठते ॥१६॥
-</details>
-
-उत्तराभ्यामुपतिष्ठते ।
 
 ## २० १७ स्थालीपाकम् ब्राह्मणान्
 
+**वि॰प्र॰ - २०.१७**—
 स्थालीपाकं ब्राह्मणान् भोजयेत् १७  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 17. The Sthālīpāka (belonging to Īśāna) he gives to the Brāhmaṇas to eat;
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 "ओदनपिण्डं संवृत्य" इत्यादिना होमबलिशेषाणां प्रतिपत्तिरुक्ता ।
 इदानीमीशानस्थालीपाकशेषस्य प्रतिपत्तिमाह—
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 "तेन सर्पिष्मता" इति पार्वणातिदेशेनैव सिद्धे बहुत्वविधानार्थं वचनम् ॥१७॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अयं च प्राकृतप्रतिपत्त्यनुवादो ब्राह्मणबहुत्वं विधातुम्, सर्पिष्मत्त्वं निवर्तयितुं वा ॥१७॥
-</details>
-
-स्थालीपाकं ब्राह्मणान् भोजयेत् ।
 
 ## २० १८ क्षैत्रपत्यम् प्राश्नन्ति
 
+**वि॰प्र॰ - २०.१८**—
 क्षैत्रपत्यं प्राश्नन्ति ये+++(←दौहित्रादीनामपि सम्बन्धिनां प्रतिग्रहार्थम् प्रयोगः)+++ सनाभयो+++(→पुत्राः भ्रातरश्च)+++ भवन्ति १८  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 18. That belonging to Kṣetrapati his uterine relations eat,
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 क्षैत्रपत्यस्य प्रतिपत्तिमाह—
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **सनाभयस्**समानयोनयः पुत्राः भ्रातरश्च ।
 सनाभय इत्येव सिद्धे **ये भवन्ति** इति वचनं दौहित्रादीनामपि सम्बन्धिनां प्रतिग्रहार्थम् ॥१८॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **सनाभयस् सपिण्डाः** ॥१८॥
-</details>
-
-क्षैत्रपत्यं प्राश्नन्ति ये सनाभयो भवन्ति ।
 
 ## २० १९ यथा वैषाम्
 
+**वि॰प्र॰ - २०.१९**—
 यथा वैषां कुल-धर्मस् स्यात् १९  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 19. Or as is the custom in their family.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **एषां** यजमानकुलजातानां यथा **कुलधर्मः** तथा वा प्राशनम्–यदि पुत्राणामेव, तथा प्राशनम् ।
 अथ सर्वेषां स्वकुलजातानां, तथा प्राशनम् ।
 अथ स्वस्रीयादीनामपि, तथा प्राशनमिति ॥१९॥
 
 इत्यनाकुलायां हरदत्तमिश्रविरचितायां गृह्यवृत्तौ विंशः खण्डः सप्तमश्च पटलः ॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **यद्येषाम्** अनुष्ठातॄणां असपिण्डकर्तृकप्राशनमपि **कुलधर्मस्** तर्हि तथा वा स्यात् ॥१९॥
 सप्तमे पटलेऽप्येवं कृतं भाष्यानुसारतः ।
 श्रीमत्सुदर्शनार्येण गृह्यतात्पर्यदर्शनम् ॥१॥
@@ -15134,62 +13007,65 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 वेदमार्गानुवर्तित्वात् तत्क्षन्तव्यं मनीषिभिः ॥३॥
 इति श्रीसुदर्शनाचार्यविरचिते गृह्यतात्पर्यदर्शने विंशः खण्डः ॥
 समाप्तस्सप्तमश्च पटलः ॥
-</details>
-
-यथा वैषां कुलधर्मस्स्यात् ।
 
 # २४ मासिश्राद्धप्रकरणम्
 
 ## २१ ०१ मासिश्राद्धस्यापरपक्षे
 
+**वि॰प्र॰ - २१.०१**—
 मासि श्राद्धस्यापरपक्षे यथोपदेशं कालाः १  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+1. [#1]  The times for the monthly Śrāddha are in the second fortnight (of the month), as they are stated.
 
-1. [f1]  The times for the monthly Śrāddha are in the second fortnight (of the month), as they are stated.
+- #1 :   21, 1. Comp. Dharmaśāstra II, 7, 16, 8 seq.; Sacred Books, vol. ii, p. 139. Comp. Professor Bühler's remarks, vol. ii, p. xiv.
 
-[f1]:  21, 1. Comp. Dharmaśāstra II, 7, 16, 8 seq.; Sacred Books, vol. ii, p. 139. Comp. Professor Bühler's remarks, vol. ii, p. xiv.
-</details>
+**हरदत्त-प्रस्तावः**—
+पुनरपि पाकयज्ञान्तरं  
+पुरुषत्रयसम्प्रदानकं तादृशानाम् अष्टकादीनां प्रकृतिभूतं  
+मासि-श्राद्ध-संज्ञिकं पित्र्यं कर्मोपदिश्यते—
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
+**हरदत्तः**—
+**मासिश्राद्धं**नाम पित्र्यं कर्म  
+मासि मासि कर्तव्यम् ।  
+तत्र येऽपरपक्षे कालविशेषाः सामयाचारिकेषूपदिष्टाः  
+"प्रथमेऽहनि क्रियमाणे" (आप.ध.२-१६-७.) इत्यादयः "अपरपक्षस्यापराह्णः श्रेयान्" (आप.श्रौ.२-१६-४.) इति च  
+ते सर्वे **यथोपदेशं** यथा तत्रोपदिष्टाः तथैव मासि मासि प्रत्येतव्याः ।
 
-पुनरपि पाकयज्ञान्तरं पुरुषत्रयसम्प्रदानकं तादृशानामष्टकादीनां प्रकृतिभूतं मासिश्राद्धसंज्ञिकं पित्र्यं कर्मोपदिश्यते—
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
-**मासिश्राद्धं**नाम पित्र्यं कर्म मासि मासि कर्तव्यम् ।
-तत्र येऽपरपक्षे कालविशेषाः सामयाचारिकेषूपदिष्टाः "प्रथमेऽहनि क्रियमाणे (आप.ध.२-१६-७.) इत्यादयः अपरपक्षस्यापराह्णः श्रेयान्" (आप.श्रौ.२-१६-४.) इति च ते सर्वे **यथोपदेशं** यथा तत्रोपदिष्टाः तथैव मासि मासि प्रत्येतव्याः ।
-यद्यपि ते विशेषाः तस्मादेव वचनात् सिद्धाः तथापि तस्य कर्मणः प्रयोगविधानमित उत्तरं क्रियत इति ज्ञापनार्थमिदं वचनम् ।
+यद्यपि ते विशेषाः  
+तस्मादेव वचनात् सिद्धाः  
+तथापि तस्य कर्मणः प्रयोगविधानम् इत उत्तरं क्रियत  
+इति ज्ञापनार्थमिदं वचनम् ।
 अन्यथा ज्ञापयेत शुचीन् मन्त्रवतः इत्यादि कस्मिन् कर्मणि विधीयत इति ।
+
 एवं तर्हि मासिश्राद्धस्यैतदेवाधिकारार्थमस्तु ।
-तस्मादिदमस्य प्रयोजनम्– मासपरिमाणमनपेक्ष्यापरपक्षवशेन पर्वकाला यथोपदेशं यथा स्युरिति ।
+तस्मादिदमस्य प्रयोजनम्–  
+मासपरिमाणम् अनपेक्ष्यापरपक्ष-वशेन  
+पर्वकाला यथोपदेशं यथा स्युर् इति ।
 तेन पूर्वस्मिन् पक्षे पञ्चदश्यामकृतश्राद्धस्यापरस्मिन् पक्षे प्रथमादिषु सर्वासु तिथिषु क्रिया भवति तत्तत्कामस्य ॥१॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **मासिश्राद्धस्य** मासे मासे श्रद्धया कर्तव्यस्य ।
 **अपरपक्षे** कृष्णपक्षे ।
 **यथोपदेशं** "सर्वेष्वेवापरपक्षस्याहस्सु क्रियमाणे पितॄन् प्रीणाति ।
-कर्तुस्तु कालाभिनियमात् फलविशेषः" (आप.ध.२-१६-७.) इत्यादिधर्णशास्त्रसिद्धोपदेशानुसारेण काला भवन्ति ।
+"कर्तुस्तु कालाभिनियमात् फलविशेषः" (आप.ध.२-१६-७.) इत्यादिधर्णशास्त्रसिद्धोपदेशानुसारेण काला भवन्ति ।
 "अपरपक्षे यथोपदेशं कालाः, इति पुनर्वचनस्य प्रयोजनं "अपरपक्षे पित्र्याणि" (आप.गृ.१-७.) इत्यत्रोक्तम् ।
-केचित्— यस्यां तिथौ प्रथममुपक्रमस्तस्यामेवोत्तरे प्रयोग इति नियमो नास्ति; किन्तु पूर्णेऽपि मासे अपरपक्ष एव यथोपदेशं तिथ्यन्तरेऽपि नित्यः काम्यश्च प्रयोग इति ॥१॥
-</details>
-
-मासिश्राद्धस्यापरपक्षे यथोपदेशं कालाः ।
+केचित्—  
+यस्यां तिथौ प्रथमम् उपक्रमस्  
+तस्याम् एवोत्तरे प्रयोग इति नियमो नास्ति;  
+किन्तु पूर्णेऽपि मासे  
+अपरपक्ष एव यथोपदेशं तिथ्यन्तरेऽपि  
+नित्यः काम्यश्च प्रयोग इति ॥१॥
 
 ## २१ ०२ शुचीन् मन्त्रवतो
 
+**वि॰प्र॰ - २१.०२**—
 शुचीन् मन्त्रवतो योनि-गोत्र-मन्त्रासम्बन्धान् अयुग्माँस् त्र्यवरान् अनर्थावेक्षो भोजयेत् २  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 2. Let him feed, without regard of (worldly) purposes, pure Brāhmaṇas, versed in the Mantras, who are not connected with himself by consanguinity or by their Gotra or by the Mantras (such as his teacher or his pupils), an odd number, at least three.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **शुचीन्** शुद्धान् **मन्त्रवतः** श्रुताध्ययनसम्पन्नान् "शुचीन् मन्त्रवतस्सर्वकृत्येषु भोजयेत्" (आप. ध.२-१५-९)
 इत्येव सिद्धे पुनर्वचनमादरार्थम् ।
 ब्राह्मणान् **योनिसम्बन्धाः** श्वशुरमातुलादयः, **गोत्रसम्बन्धाः** समानगोत्राः **मन्त्रसम्बन्धाः** ऋत्विगाचार्यान्तेवासिनश्च ।
@@ -15206,10 +13082,8 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 एकैकस्मै त्रयः पञ्च वा, कल्पान्तरे धर्मशास्त्रेषु च दर्शनात् ।
 विश्वेभ्यो देवेभ्यो ब्राह्मणभोजनं युग्मसंख्यया ।
 "मातामहानामप्येवं तन्त्रं वा वैश्वदैविकम्" (या.स्मृ.१-२२८.) इति याज्ञवल्क्यः ॥२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 शुचित्वादिगुणयुक्तान् ब्राह्मणान्, **अनर्थावेक्षः** प्रत्युपकारादिदृष्टप्रयोजनानवेक्षो, भोजयेदिति वाक्यार्थः ।
 पदार्थस्तु— **शुचयो** वाङ्मनः कायशुद्धाः ।
 न च वाच्यं धर्मशास्त्रे "शुचीन्मन्त्रवतस्सर्वकृत्येषु भोजयेत्" (आप.ध.२-१५-९.) इति सर्वार्थमुक्तत्वादिह पुनश्शुचित्ववचनमनर्थकमिति ; यतोऽल्पविद्यानपि शुचीनेव भोजयेत्, तदभावे वरं क्रियालोपो, न त्वशुचीनित्येवं शुचीत्वादरार्थम् ।
@@ -15272,66 +13146,61 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 "यस्मिन् पक्षे अपुत्रो मातामहः, पुत्रिकासुतश्चाखिलद्रव्यहारी, तस्मिन् पक्षे तस्य पिण्डदाननियमः" इत्यादिना ग्रन्थेन ।
 मातामहश्राद्धप्रयोगश्च स्मृत्यन्तरेभ्यो न्यायतश्च प्रत्येतव्यः ।
 तस्मात् सर्वस्य दौहित्रस्य पित्र्यवत् कर्तव्यमेवेति नियमाभावत् सूत्रकारभाष्यकारौ न ब्रूतः ॥२॥
-</details>
-
-शुचीन् मन्त्रवतो योनिगोत्रमन्त्रासम्बन्धानयुग्माँस्त्र्यवराननर्थावेक्षो भोजयेत्।
 
 ## २१ ०३ अन्नस्योत्तराभिर्जुहोति 
 
+**वि॰प्र॰ - २१.०३**—
 अन्नस्योत्तराभिर् जुहोति ३  
 
-यन् मे॑ मा॒ता प्रलु॑लोभ॒ चर॒त्य् अन॑नुव्रता,  
-तन् मे॒ रेतः॑ पि॒ता वृ॑ङ्क्ताम्+++(=आच्छिद्य स्वीकरोतु)+++।  
-आ॒भुर्+++(←आभवतीति)+++ अ॒न्यो +++(बलेर् दूरम्)+++ ऽव॑पद्यताम्।+++(र५)+++  
-अ॒मुष्मै॒+++(←नामनिर्देशः)+++ स्वाहा॑।
+य᳓न् मे᳜ मा॒ता᳓ प्र᳓लु᳜लोभ॒ च᳓र॒त्य् अ᳓न᳜नुव्रता,  
+त᳓न् मे॒ रे᳓तः᳜ पि॒ता᳓ वृ᳜ङ्क्ताम्+++(=आच्छिद्य स्वीकरोतु)+++।  
+आ॒भु᳓र्+++(←आभवतीति)+++ अ॒न्यो᳓ +++(बलेर् दूरम्)+++ ऽवपद्यताम्।+++(र५)+++  
+अ॒मु᳓ष्मै᳜+++(←नामनिर्देशः)+++ स्वा᳓हा᳜।
 
-यास् तिष्ठ॑न्ति॒, या धाव॑न्ति॒,  
-या आ॑र्द्रो॒घ्नीः+++(=कूलादिघ्नीः)+++ परि॑त॒स्थुषीः॑ ।  
-अ॒द्भिर् विश्व॑स्य भ॒र्त्रीभि॑र्  
-अ॒न्तर् अ॒न्यं पि॒तुर् द॑धे॒, +++(र५)+++  
-ऽमुष्मै॒+++(←नामनिर्देशः)+++ स्वाहा॑ ।
+या᳓स् ति᳓ष्ठ᳜न्ति, या᳓ धा᳓व᳜न्ति,  
+या᳓ आ᳜र्द्रो॒घ्नीः᳓+++(=कूलादिघ्नीः)+++ परित॒स्थु᳓षीः᳜ ।  
+अ॒द्भि᳓र् वि᳓श्व᳜स्य भ॒र्त्री᳓भि᳜र्  
+अ॒न्त᳓र् अ॒न्यं᳓ पि॒तु᳓र् द᳜धे, +++(र५)+++  
+ऽमु᳓ष्मै᳜+++(←नामनिर्देशः)+++ स्वा᳓हा᳜ ।
 
-###### पितामहाय
+**पितामहाय**
 
-यन् मे॑ पिताम॒ही प्रलु॑लोभ॒ चर॒त्य् अन॑नुव्रता,  
-तन् मे॒ रेतः॑ पिताम॒हो वृ॑ङ्क्ताम्+++(=आच्छिद्य स्वीकरोतु)+++।  
-आ॒भुर्+++(←आभवतीति)+++ अ॒न्यो +++(बलेर् दूरम्)+++ ऽव॑पद्यताम्।  
-अ॒मुष्मै॒+++(←नामनिर्देशः)+++ स्वाहा॑।
+य᳓न् मे᳜ पिताम॒ही᳓ प्र᳓लु᳜लोभ॒ च᳓र॒त्य् अ᳓न᳜नुव्रता,  
+त᳓न् मे॒ रे᳓तः᳜ पिताम॒हो᳓ वृ᳜ङ्क्ताम्+++(=आच्छिद्य स्वीकरोतु)+++।  
+आ॒भु᳓र्+++(←आभवतीति)+++ अ॒न्यो᳓ +++(बलेर् दूरम्)+++ ऽवपद्यताम्।  
+अ॒मु᳓ष्मै᳜+++(←नामनिर्देशः)+++ स्वा᳓हा᳜।
 
-अ॒न्तर् द॑धे॒ पर्व॑तैर्  
-अ॒न्तर् मह्या॑ पृथि॒व्या ।  
-आ॒भिर् दि॒ग्भिर् अ॑न॒न्ताभि॑र्  
-अ॒न्तर् अ॒न्यं पि॑ताम॒हाद् द॑धे॒  
-ऽमुष्मै॒ स्वाहा॑ ।
+अ॒न्त᳓र् द᳜धे॒ प᳓र्व᳜तैर्  
+अ॒न्त᳓र् म॒ह्या᳓ पृ᳜थि॒व्या᳓ ।  
+आ॒भि᳓र् दि॒ग्भि᳓र् अ᳜न॒न्ता᳓भि᳜र्  
+अ॒न्त᳓र् अ॒न्यं᳓ पि᳜ताम॒हा᳓द् द᳜धे  
+ऽमु᳓ष्मै᳜+++(←नामनिर्देशः)+++ स्वा᳓हा᳜ ।
 
-###### प्रपितामहाय
+**प्रपितामहाय**
 
-यन् मे॑ प्रपिताम॒ही प्रलु॑लोभ॒ चर॒त्य् अन॑नुव्रता,  
-तन् मे॒ रेतः॑ प्रपिताम॒हो वृ॑ङ्क्ताम्+++(=आच्छिद्य स्वीकरोतु)+++।  
-आ॒भुर्+++(←आभवतीति)+++ अ॒न्यो +++(बलेर् दूरम्)+++ ऽव॑पद्यताम्।  
-अ॒मुष्मै॒+++(←नामनिर्देशः)+++ स्वाहा॑।
+य᳓न् मे᳜ प्रपिताम॒ही᳓ प्र᳜लु॒लो᳓भ᳜+++(~~प्र᳓लुलोभ~~)+++ च᳓र॒त्य् अ᳓न᳜नुव्रता,  
+त᳓न् मे॒ रे᳓तः᳜ प्रपिताम॒हो᳓ वृ᳜ङ्क्ताम्+++(=आच्छिद्य स्वीकरोतु)+++।  
+आ॒भु᳓र्+++(←आभवतीति)+++ अ॒न्यो᳓ +++(बलेर् दूरम्)+++ ऽवपद्यताम्।  
+अ॒मु᳓ष्मै᳜+++(←नामनिर्देशः)+++ स्वा᳓हा᳜।
 
-अ॒न्तर्द॑ध ऋ॒तुभि॑र्  
-अहोरा॒त्रैश् च॑ +++(काल)+++स॒न्धिभिः॑ ।  
-अ॒र्ध॒मा॒सैश् च॒ मासै॑श् च+  
-अ॒न्तर् अ॒न्यं प्र॑पिताम॒हाद् द॑धे॒  
-अ॒मुष्मै॒+++(←नामनिर्देशः)+++ स्वाहा॑।
+अ॒न्त᳓र्द᳜ध ऋ॒तु᳓भि᳜र्  
+अहोरा॒त्रै᳓श् च᳜ +++(काल)+++स॒न्धि᳓भिः᳜ ।  
+अर्धमा॒सै᳓श् च॒ मा᳓सै᳜श् च+  
+अ॒न्त᳓र् अ॒न्यं᳓ प्र᳜पिताम॒हा᳓द् द᳜धे  
+अ॒मु᳓ष्मै᳜+++(←नामनिर्देशः)+++ स्वा᳓हा᳜।
 
-###### अन्येभ्यः
+**अन्येभ्यः**
 
-ये चे॒ह पि॒तरो॒ ये च॒ नेह॒  
-याँश् च॑ वि॒द्म याँ उ॑ च॒ न प्र॑ वि॒द्म ।  
-अग्ने॒ तान् वेत्थ॒ यदि॒  
-ते जा॑तवेद॒स् तया॑ प्र॒त्तँ+++(→प्रत्तया = प्रदत्तया)+++ स्व॒धया॑ मदन्तु॒  
-स्वाहा॑ ।  
+ये᳓ चे॒ह᳓ पि॒त᳓रो॒ ये᳓ च॒ ने᳓ह᳓  
+याँ᳓श् च᳜ वि॒द्म᳓ याँ᳓ उ᳜ च॒ न᳓ प्र᳜ वि॒द्म᳓ ।  
+अ᳓ग्ने॒ ता᳓न् वे᳜त्थ  
+य᳓दि॒ ते᳓ जा᳜तवेद॒स् त᳓या᳜+++(→स्वधया)+++ प्र᳓त्तँ᳜+++(→प्रत्तया = प्रदत्तया)+++ स्व॒ध᳓या᳜ मदन्तु  
+स्वा᳓हा᳜ ।  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 3. He makes oblations of the food (prepared for the Brāhmaṇas) with the next (verses, II, 19,1-7);
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **उत्तराभिः** "यन्मे माते"त्यादिभिः स्त्रीलिङ्गनिर्देशादृग्भिस्सप्तभिः अन्नस्यैकदेशं जुहोति ।
 ब्राह्मणभोजनार्थं कल्पितादन्नादुद्धृत्य जुहोतीत्यर्थः ।
 तत्र "अमुष्मा" इत्यस्य स्थाने आदितो द्वयोः पितुर्नामनिर्देशः ।
@@ -15346,10 +13215,8 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 अपरे न-पितृत्वमत्र विवक्षितं एकत्वमविवक्षितमिति ।
 केचित्
 मातामहानामप्यूहेन होमं कुर्वन्ति– "यन्मे मातामही, यन्मे मातुः पितामही, यन्मे मातुः प्रपितामही, तन्मे रेतो मातामहो वृङ्क्तां इत्यादि ॥३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अत्रान्नशब्देन ब्रह्मणभोजनार्थमन्नं विवक्षितम्, षष्ठ्या चापादानापादेयभावः ।
 तेनायमर्थः– ब्राह्मणभोजनार्थात्सर्वस्माद्धविष्यजातादोदनापूपादेर्होमार्थमेकस्मिन्पात्रे सहोद्धृत्य, तस्मात् पार्वणवदवदानधर्मेणावदायोत्तराभिः "यन्मे माता" इत्यादिभिस्सप्तभिः प्रत्यृचं प्रधानीहुतीर्जुहोति ।
 न तु बहुमन्त्रक एको होमः, "एतद्वा विपरीतम्" (आप.गृ.२१-५.) इति बहुत्वलिङ्गात् ।
@@ -15379,29 +13246,28 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 पितामहो वा तच्छ्राद्धं भुज्जीतेत्यब्रवीन्मनुः ॥
 (म.स्मृ.३-२२१,२२२) इति मनुवचनेन व्युत्क्रमप्रमीतपित्रादिकस्यापि श्राद्धविधानात् ।
 ततश्च व्युत्क्रमाच्चेति निषेधः पाक्षिक इति निश्चयादधिकारोऽपि पाक्षिकोऽवगम्यते ॥३॥
-</details>
-
-अन्नस्योत्तराभिर्जुहोति ।
 
 ## २१ ०४ आज्याहुतीरुत्तराः
 
+**वि॰प्र॰ - २१.०४**—
 आज्याहुतीरुत्तराः ४  
 
-- स्वाहा॑ पि॒त्रे
-- पि॒त्रे स्वाहा॒
-- स्वाहा॑ पि॒त्रे
-- पि॒त्रे स्वाहा॑ ।
-- स्व॒धा स्वाहा॒
+स्वा᳓हा᳜ पि॒त्रे᳓
 
-- अग्नये॑ कव्य॒वाह॑नाय स्व॒धा स्वाहा॑ ।
+पि॒त्रे᳓ स्वा᳓हा᳜
 
-<details open=><summary>Oldenberg</summary>
+स्वा᳓हा᳜ पि॒त्रे᳓
 
+पि॒त्रे᳓ स्वा᳓हा᳜ ।
+
+स्व॒धा᳓ स्वा᳓हा᳜
+
+अ॒ग्न᳓ये᳜ कव्य॒वा᳓ह᳜नाय स्व॒धा᳓ स्वा᳓हा᳜ ।
+
+**Oldenberg**—
 4. Then the Ājya oblations (indicated by the) next (Mantras, II, 19, 8-13).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 षडाज्याहुतीर्जुहोति–स्वाहा पित्र इत्याद्याः ।
 तत्र "स्वाहा पित्र" इति पुरस्तात् स्वाहाकारत्वान्नान्ते स्वाहाकारः ।
 अत्राहुः— मासिश्राद्धे ब्राह्मणभोजनं प्रधानकर्मतदङ्गमग्नौ करणं पिण्डश्च ।
@@ -15412,26 +13278,19 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 होमस्य भोजनाङ्गत्वात् पिण्डपितृयज्ञे तु होमस्य प्रधानत्वादिति ।
 अन्ये तु येभ्य एव पिता दद्यात् तेभ्य एव पुत्रोऽपीत्याहुः ।
 अपर आह— त्रीणि श्राद्धे प्रधानानि–अग्नौ करणं भोजनं पिण्डदानमिति तेना"होमात् कृत्वा विरमेद्" इत्यस्यापि विधेरयं विषय इति ॥४॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 एवमन्नहोमान् हुत्वा, अनन्तरम् **उत्तराः** "स्वाहा पित्रे" इत्याद्याष् **षडाज्याहुतीर्** जुहोति ॥४॥
-</details>
-
-आज्याहुतीरुत्तराः।
 
 ## २१ ०५ एतद्वा विपरीतम्
 
+**वि॰प्र॰ - २१.०५**—
 एतद्वा विपरीतम् ५  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 5. Or invertedly (i.e. he offers Ājya with the verses referred to in Sūtra 3, and food with those referred to in Sūtra 4).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 पूर्वास् सप्ताज्याहुतयः उत्तराष् षडन्नाहुतय इत्यर्थः ।
 मन्त्रास्तु यथाम्नातमेव ।
 
@@ -15490,105 +13349,90 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 "कामम् उद्ध्रियतां, कामम् अग्नौ च क्रियतां" इति प्रतिवचनम् ।
 
 ततो ब्राह्मणार्थं संस्कृताद् अन्नाद् उद्धृत्यापरेणाग्निं बहिर्षि प्रतिष्ठाप्याभिघार्याग्नेर् उपसमाधानाद्य्-आज्यभागान्ते त्रयोदश प्रधानाहुतीर् जुहोति ॥५॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 यद्वा **विपरीतमेद्भवति** ,"यन्मे माता" इत्याद्याः पूर्वास्सप्ताज्याहुतयः, "स्वाहा पित्रे" इत्याद्या उत्तराष्षडन्नाहुतय इति ॥५॥
-</details>
-
-एतद्वा विपरीतम् ।
 
 ## २१ ०६ सर्वमुत्तरैरभिमृशेत् 
 
+**वि॰प्र॰ - २१.०६**—
 सर्वमुत्तरैरभिमृशेत् ६  
 
-ए॒ष ते॑ तत॒ +++(स्वधासमुद्रः)+++ मधु॑माँ ऊ॒र्मिस् सर॑स्वा॒न्।  
-यावा॑न् अ॒ग्निश् च॑ पृथि॒वी च॒ ताव॑त्य् अस्य मा॒त्रा।  
-ताव॑तीन् त ए॒तां मात्रा॑न् ददामि।  
-यथा॒ ऽग्निर् अक्षि॒तो ऽनु॑पदस्त+++(=उपक्षयरहितः)+++, ए॒वं मह्यं॑+++(→मम)+++ पि॒त्रे ऽक्षि॒तो ऽनु॑पदस्तः स्व॒धा भ॑व॒
-तां त्वँ स्व॒धां तैस् स॒होप॑जीव॒, +र्चस् ते॑ महिमा।
+ए॒ष᳓ ते᳜ तत +++(स्वधासमुद्रः)+++  
+म᳓धु᳜माँ ऊ॒र्मि᳓स् स᳓र᳜स्वान्।  
+या᳓वा᳜न् अ॒ग्नि᳓श् च᳜ पृथि॒वी᳓ च᳜  
+ता᳓व᳜त्य् अस्य मा॒त्रा᳓+++(~~मात्रा᳓~~)+++।  
+ता᳓व᳜तीन् त ए॒तां᳓ मा᳓त्रा᳜न् ददामि।  
+य᳓था॒ ऽग्नि᳓र् अ᳓क्षि॒तो᳓ ऽनु᳜पदस्त+++(=उपक्षयरहितः)+++,  
+ए॒वं᳓ म᳓ह्यं᳜+++(→मम)+++ पि॒त्रे᳓ ऽक्षि॒तो᳓ ऽनु᳜पदस्तः स्व॒धा᳓ भ᳜व
+तां᳓ त्वँ᳓ स्व॒धां᳓ तै᳓स् स॒हो᳓प᳜जीव, +र्च᳓स् ते᳜ महि॒मा᳓।
 
-ए॒ष ते॑ प्रपितामह॒ +++(स्वधासमुद्रः)+++ मधु॑माँ ऊ॒र्मिस् सर॑स्वा॒न्।  
-यावा॑न् वा॒युश् चा॒न्तरि॑क्षञ् च॒ ताव॑त्य् अस्य मा॒त्रा।  
-ताव॑तीन् त ए॒तां मात्रा॑न् ददामि।  
-यथा॑ वा॒युर् अक्षि॒तो ऽनु॑पदस्त+++(=उपक्षयरहितः)+++, ए॒वं मह्यं॑+++(→मम)+++ पिताम॒हायाक्षि॒तोऽनु॑पदस्तः स्व॒धा भ॑व।  
-तां त्वँ स्व॒धां तैस् स॒होप॑जीव॒, सामा॑नि ते महिमा।
+ए॒ष᳓ ते᳜ पितामह +++(स्वधासमुद्रः)+++ म᳓धु᳜माँ ऊ॒र्मि᳓स् स᳓र᳜स्वान्।  
+या᳓वा᳜न् वा॒यु᳓श् चा॒न्त᳓रि᳜क्षञ् च  
+ता᳓व᳜त्य् अस्य मा॒त्रा᳓+++(~~मात्रा᳓~~)+++।  
+ता᳓व᳜तीन् त ए॒तां᳓ मा᳓त्रा᳜न् ददामि।  
+य᳓था᳜ वा॒यु᳓र् अ᳓क्षि॒तो᳓ ऽनु᳜पदस्त+++(=उपक्षयरहितः)+++,  
+ए॒वं᳓ म᳓ह्यं᳜+++(→मम)+++ पिताम॒हा᳓या᳓क्षि॒तो᳓ऽनु᳜पदस्तः स्व॒धा᳓ भ᳜व।  
+तां᳓ त्वँ᳓ स्व॒धां᳓ तै᳓स् स॒हो᳓प᳜जीव, सा᳓मा᳜नि ते महि॒मा᳓।
 
-ए॒ष ते॑ प्रपितामह॒ +++(स्वधासमुद्रः)+++ मधु॑माँ ऊ॒र्मिस् सर॑स्वा॒न्।  
-यावा॑न् आदि॒त्यश्च॒ द्यौश्च॒ ताव॑त्यस्य मा॒त्रा।  
-ताव॑तीन् त ए॒तां मात्रा॑न् ददामि।  
-यथा॑ ऽऽदि॒त्यो ऽक्षि॒तो ऽनु॑पदस्त+++(=उपक्षयरहितः)+++, ए॒वं मह्यं॑ प्रपिताम॒हायाऽक्षि॒तोऽनु॑पदस्तः स्व॒धा भ॑व।  
-तां त्वँ स्व॒धां तैस् स॒होप॑जीव॒, यजूँ॑षि ते महि॒मा ॥ (19)
+ए॒ष᳓ ते᳜ प्रपितामह +++(स्वधासमुद्रः)+++ म᳓धु᳜माँ ऊ॒र्मि᳓स् स᳓र᳜स्वान्।  
+या᳓वा᳜न् आदि॒त्य᳓श् च॒ द्यौ᳓श् च᳜  
+ता᳓व᳜त्यस्य मा॒त्रा᳓+++(~~मात्रा᳓~~)+++।  
+ता᳓व᳜तीन् त ए॒तां᳓ मा᳓त्रा᳜न् ददामि।  
+य᳓था᳜ ऽऽदि॒त्यो᳓ ऽक्षि॒तो᳓ ऽनु᳜पदस्त+++(=उपक्षयरहितः)+++,  
+ए॒वं᳓ म᳓ह्यं᳜ प्रपिताम॒हा᳓या᳓ऽक्षि॒तो᳓ऽनु᳜पदस्तः स्व॒धा᳓ भ᳜व।  
+तां᳓ त्वँ᳓ स्व॒धां᳓ तै᳓स् स॒हो᳓प᳜जीव, य᳓जूँ᳜षि ते महि॒मा᳓ ॥ (19)
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 6. Let him touch the whole (food) with the next (formulas, II, 19, 14-16).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 एवं प्रधानाहुतीर्हुत्वा सौविष्टकृतं हुत्वा जयादि प्रतिपद्यते ।
 साङ्गे प्रधाने सर्वत्र प्राचीनावीतम् ।
 न जयादय इत्यन्ये ।
 परिषेचनान्तं कृत्वा प्रणीताश्च विमुच्य ततस्सर्वमन्नं होष्यं च समुपनिधाय हुतशेषं च तस्मिन् उत्सृज्य तम् **उत्तरैस्**त्रिभिः अभिमृशेत्
 "एष ते तत मधुमान्"इत्येतैः ।
 अत्राप्यूहः "एष ते मातामह मधुमा"नित्यादि ॥६॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अथ ब्राह्मणभोजनार्थं हविष्यमहविषयं च सर्वमन्नं **उत्तरैः** "एष ते तत मधुमान्" इत्येतैस्त्रिभिर्मन्त्रैः अभिमृशेत् ।
 एकयत्नेन सर्वस्याभिमर्शनासम्भवे मन्त्रावृत्तिः ; शेषिपरतन्त्रत्वाच्छेषाणाम् ॥६॥
-</details>
-
-सर्वमुत्तरैरभिमृशेत् ।
 
 ## २१ ०७ कॢप्तान्वा प्रतिपूरुषम्
 
+**वि॰प्र॰ - २१.०७**—
 कॢप्तान्वा प्रतिपूरुषम् ७  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 7. Or the (single) prepared (portions of food destined) for the single Brāhmaṇas.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ वा भोजनपात्रेषु **कॢप्तान्** ओदनविशेषान् **प्रतिपुरुषं** पृथगभिमृशेत् यथालिङ्गम् ।
 तत्र यावन्तः पित्रर्थे भोज्यन्ते तावत्सु प्रथमस्य मन्त्रस्यावृत्तिः "एवमुत्तरयोः ।
 ततः पात्रेषु कस्पितानन्नशेषान् ॥७॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अथवा–पित्राद्यर्थेभ्यो ब्राह्मणेभ्यः प्रतिपूरुषं भोजनपात्रेषु **कॢप्तान्** प्रकसल्पितान् भोज्यपदार्थान् एकैकेन मन्त्रेण यथालिङ्गमभिमृशेत् ।
 अत्रापि पित्रादेरेकैकस्य ब्राह्मणबहुत्वे युगपदभिमर्शनासम्भवे च तत्तन्मन्त्रावृत्तिः ॥७॥
-</details>
-
-कॢप्तान्वा प्रतिपूरुषम् ।
 
 ## २१ ०८ उत्तरेण यजुषोपस्पर्शयित्वा
 
+**वि॰प्र॰ - २१.०८**—
 उत्तरेण यजुषोपस्पर्शयित्वा ८  
 
-+++(हे अन्न -)+++ पृ॒थि॒वी ते॒ पात्रं॒,   
-द्यौर् अ॑पि॒धानम्।   
-ब्रह्म॑णस् त्वा॒ मुखे॑ जुहोमि।  
-ब्राह्म॒णाना॑न् त्वा प्राणापा॒नयो॑र् जुहोमि।  
++++(हे अन्न -)+++ पृथि॒वी᳓ ते॒ पा᳓त्रं᳜,   
+द्यौ᳓र् अ᳜पि॒धा᳓न᳜म्।   
+ब्र᳓ह्म᳜णस् त्वा॒ मु᳓खे᳜ जुहोमि।  
+ब्राह्म॒णा᳓ना᳜न् त्वा प्राणापा॒न᳓यो᳜र् जुहोमि।  
 
-भुक्तवतो ऽनुव्रज्य प्रदक्षिणीकृत्य  
-द्वैधं दक्षिणाग्रान् दर्भान् संस्तीर्य  
-+++(भुञ्जानानामपि तृप्तिरस्त्वित्याह -)+++ अक्षि॑तम् असि॒।  
-मैषां॑ क्षेष्ठा+++(←क्षी क्षये)+++ अ॒मुत्रा॒+++(→परलोके)+++ऽमुष्मि॑ल्ँ लो॒के +++(च ब्राह्मणानाम्)+++ ।
++++(भुक्तवतो ऽनुव्रज्य प्रदक्षिणीकृत्य, द्वैधं दक्षिणाग्रान् दर्भान् संस्तीर्य)+++  
++++(भुञ्जानानामपि तृप्तिरस्त्वित्याह -)+++ अ᳓क्षि᳜तम् असि।  
+मै᳓षां᳜ क्षेष्ठा+++(←क्षी क्षये)+++ अ॒मु᳓त्रा᳜+++(→परलोके)+++ऽमु᳓ष्मिल्ँ᳜ लो॒के᳓ +++(च ब्राह्मणानाम्)+++ ।
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 8. Having caused them with the next (formula, II, 20, 1) to touch (the food, he gives it to them to eat).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **उत्तरेण यजुषा** "पृथिवी ते पात्रम्" इत्यनेन ब्राह्मणैः स्पर्शयित्वा भोजयेदिति शेषः ।
 तत्र च "ब्राह्मणानां त्वा,"मैषां क्षेष्ठाः" इति बहुत्वं दृश्यते तथापि प्रतिपुरुषं मन्त्रावृत्तिः उपरवमन्त्रवत्, वत्सापाकरणमन्त्रवच्च ।
 तत्र पूर्वं देवानामुपस्पर्शनं "विश्वे देवास" इत्यनयर्चा, स्मृत्यन्तरे दर्शनात् ।
@@ -15613,57 +13457,89 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 तत्र सर्वकर्मणां वैश्वदेवेषु पूर्वं प्रवृत्तिः पश्चात् पित्र्येषु ।
 विसर्जने विपर्ययः ।
 अभिश्रवणादि यज्ञोपवीती प्राक्पिण्डेभ्यः कल्पान्तरदर्शनात् ॥८॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **उत्तरेण** "पृथिवी ते पात्रम्" इत्यनेन **यजुषा**, कॢप्तानन्नविशेषान् ब्राह्मणान्, हस्ते गृहीत्वो**पस्पर्शयित्वा**, तं भोजयेदिति शेषः ।
 अत्र च मन्त्रे यद्यपि ब्राह्मणानामिति बहुवचनं तथापि युगपत् स्पर्शयितुमशक्यत्वात् प्रतिपूरुषं मन्त्रावृत्तिः, यथा— "वायवस्स्थ" (तै. सं.१-१-१.) इति मन्त्रः प्रतिवत्सम् ।
 एवंविधेषु बहुवचनं प्रयोगसाधुत्वार्थं, एकप्रयोगवचनप्रयोज्यानेकव्यक्त्यभिप्रायं वा ॥८॥
-</details>
-
-उत्तरेण यजुषोपस्पर्शयित्वा।
 
 ## २१ ०९ भुक्तवतोऽनुव्रज्य
 
+**वि॰प्र॰ - २१.०९**—
 तेषूत्तरैरपो दत्त्वा  
 
 +++(दर्भेष्व् अपो ददाति)+++  
 
-मा॒र्जय॑न्तां॒ मम॑ पि॒तरो॑, मा॒र्जय॑न्तां॒ मम॑ पिताम॒हा मा॒र्जय॑न्तां॒ मम॑ प्रपिताम॒हाः ।  
+मा॒र्ज᳓य᳜न्तां॒ म᳓म᳜ पि॒त᳓रो᳜,
 
-मा॒र्जय॑न्तां॒ मम॑ मा॒तरो॑, मा॒र्जय॑न्तां॒ मम॑ पिताम॒ह्यो॑, मा॒र्जय॑न्तां॒ मम॑ प्रपिताम॒ह्यः॑ ।  
+मा॒र्ज᳓य᳜न्तां॒ म᳓म᳜ पिताम॒हा᳓
 
-###### उत्तरैर्दक्षिणापवर्गान् पिण्डान्दत्वा  
+मा॒र्ज᳓य᳜न्तां॒ म᳓म᳜ प्रपिताम॒हाः᳓ ।
+
+मा॒र्ज᳓य᳜न्तां॒ म᳓म᳜ मा॒त᳓रो᳜,
+
+मा॒र्ज᳓य᳜न्तां॒ म᳓म᳜ पिताम॒ह्यो᳙,
+
+मा॒र्ज᳓य᳜न्तां॒ म᳓म᳜ प्रपिताम॒ह्यः᳙ ।
+
+**उत्तरैर्दक्षिणापवर्गान् पिण्डान्दत्वा**
 उत्तरैर् दक्षिणापवर्गान् पिण्डान्दत्त्वा  
 
-ए॒तत्ते॑ तताऽसौ॒+++(←नामनिर्देशः)+++, ये च॒ त्वाम् अनु॑ +++(जीवन्ति)+++।  
-ए॒तत्ते॑ पितामहाऽसौ॒+++(←नामनिर्देशः)+++, ये च॒ त्वाम् अनु॑ +++(जीवन्ति)+++।  
-ए॒तत्ते॑ प्रपितामहाऽसौ॒+++(←नामनिर्देशः)+++, ये च॒ त्वाम् अनु॑ +++(जीवन्ति)+++।  
-ए॒तत्ते॑ मातर् असौ॒+++(←नामनिर्देशः)+++, याश् च॒ त्वाम् अनु॑ +++(जीवन्ति)+++।  
-ए॒तत्ते॑ पितामह्य् असौ॒+++(←नामनिर्देशः)+++, याश् च॒ त्वाम् अनु॑ +++(जीवन्ति)+++।  
-ए॒तत्ते॑ प्रपितामह्य् असौ॒+++(←नामनिर्देशः)+++, याश् च॒ त्वाम् अनु॑ +++(जीवन्ति)+++।
+ए॒त᳓त्ते᳜ तताऽसौ+++(←नामनिर्देशः)+++, ये᳓ च॒ त्वा᳓म् अ᳓नु᳜ +++(जीवन्ति)+++।
 
-###### उत्तरैरुपस्थानम्  
+ए॒त᳓त्ते᳜ पितामहाऽसौ+++(←नामनिर्देशः)+++, ये᳓ च॒ त्वा᳓म् अ᳓नु᳜ +++(जीवन्ति)+++।
+
+ए॒त᳓त्ते᳜ प्रपितामहाऽसौ+++(←नामनिर्देशः)+++, ये᳓ च॒ त्वा᳓म् अ᳓नु᳜ +++(जीवन्ति)+++।
+
+ए॒त᳓त्ते᳜ मातर् असौ+++(←नामनिर्देशः)+++, या᳓श् च॒ त्वा᳓म् अ᳓नु᳜ +++(जीवन्ति)+++।
+
+ए॒त᳓त्ते᳜ पितामह्य् असौ+++(←नामनिर्देशः)+++, या᳓श् च॒ त्वा᳓म् अ᳓नु᳜ +++(जीवन्ति)+++।
+
+ए॒त᳓त्ते᳜ प्रपितामह्य् असौ+++(←नामनिर्देशः)+++, या᳓श् च॒ त्वा᳓म् अ᳓नु᳜ +++(जीवन्ति)+++।
+
+मा॒र्ज᳓य᳜न्तां॒ म᳓म᳜ पि॒त᳓रो᳜,
+
+मा॒र्ज᳓य᳜न्तां॒ म᳓म᳜ पिताम॒हा᳓
+
+मा॒र्ज᳓य᳜न्तां॒ म᳓म᳜ प्रपिताम॒हाः᳓ ।
+
+मा॒र्ज᳓य᳜न्तां॒ म᳓म᳜ मा॒त᳓रो᳜,
+
+मा॒र्ज᳓य᳜न्तां॒ म᳓म᳜ पिताम॒ह्यो᳙,
+
+मा॒र्ज᳓य᳜न्तां॒ म᳓म᳜ प्रपिताम॒ह्यः᳙ ।
+
+**उत्तरैरुपस्थानम्**
 पूर्ववदुत्तरैरपो दत्त्वा  
 उत्तरैरुपस्थाय  
 
-ये च॒ वो +++(पितरः)+++ ऽत्र॒, ये चा॒स्मास्व् आशँ॑सन्ते॒+++(→प्रार्थयन्ते स्वधाम्)+++  
-याश् च॒ वो ऽत्र॒ याश् चा॒स्मास्व् आशँ॑सन्ते॒,  
-ते च॑ +++(स्वधां)+++ वहन्तां॒,  
-ताश्च॑ +++(स्वधां)+++ वहन्ताम्।  
-तृप्य॑न्तु भवन्तः॒,  
-तृप्य॑न्तु भवत्यः॒।  
-तृप्य॑त॒ तृप्य॑त॒ तृप्य॑त ।
+ये᳓ च॒ वो᳓ +++(पितरः)+++ ऽत्र,  
+ये᳓ चा॒स्मा᳓स्व् आ॒शँ᳓स᳜न्ते+++(→प्रार्थयन्ते स्वधाम्)+++
 
-###### उभयान् पिण्डान् परिषिञ्चति  
+या᳓श् च॒ वो᳓ ऽत्र᳜  
+या᳓श् चा॒स्मा᳓स्व् आ॒शँ᳓स᳜न्ते,
+
+ते᳓ च᳜ +++(स्वधां)+++ वहन्तां,
+
+ता᳓श् च᳜ +++(स्वधां)+++ वहन्ताम्।
+
+तृ᳓प्य᳜न्तु॒ भ᳓व᳜न्तः,
+
+तृ᳓प्य᳜न्तु भव॒त्यः᳓।
+
+तृ᳓प्य᳜त तृप्यत तृप्यत ।
+
+**उभयान् पिण्डान् परिषिञ्चति**
 उत्तरयोदपात्रेण त्रिः प्रसव्यं परिषिच्य  
 
-पु॒त्रान् पौत्रा॑न् अ॒भि त॒र्पय॑न्ती॒र् आपो॒ मधु॑मतीर् इ॒माः  
-स्व॒धां +++(मातृसहित)+++पि॒तृभ्यो॑ अ॒मृतं॒ दुहा॑ना॒ आपो॑ दे॒वीर् उ॒भयाँ॑स् तर्पयन्तु ।  
-तृप्य॑त॒ तृप्य॑त॒ तृप्य॑त ।  
+पु॒त्रा᳓न् पौ᳓त्रा᳜न् अ॒भि᳓ त॒र्प᳓य᳜न्तीर्  
+आ᳓पो॒ म᳓धु᳜मतीर् इ॒माः᳓  
+स्व॒धां᳓ +++(मातृसहित)+++पि॒तृ᳓भ्यो᳜ अ॒मृ᳓तं॒ दु᳓हा᳜ना  
+आ᳓पो᳜ दे॒वी᳓र् उ॒भ᳓याँ᳜स् तर्पयन्तु ।
 
-##### शेष-प्राशनम्  
+तृ᳓प्य᳜त तृप्यत तृप्यत ।
+
+**शेष-प्राशनम्**
 
 न्युब्ज्य पात्राण्य्  
 उत्तरं यजुरनवानं त्र्यवरार्ध्यमावर्तयित्वा  
@@ -15671,15 +13547,12 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 द्वन्द्वमभ्युदाहृत्य  
 सर्वतस् समवदायोत्तरेण यजुषाशेषस्य ग्रासवरार्ध्यं प्राश्नीयात् ।  
 
-प्रा॒णे निवि॑ष्टो॒ ऽमृतं॑+++(→अमरणहेतुमन्नं)+++ जुहोमि॒, ब्रह्म॑णि म आ॒त्माऽमृ॑त॒त्वाय॑ ।  
+प्रा॒णे᳓ नि᳓वि᳜ष्टो॒ ऽमृ᳓तं᳜+++(→अमरणहेतुमन्नं)+++ जुहोमि, ब्र᳓ह्म᳜णि म आ॒त्मा᳓ऽमृ᳜त॒त्वा᳓य᳜ ।  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 9. When they have eaten (and gone away), he goes after them, circumambulates them, turning his right side towards them, spreads out southward-pointed Darbha grass in two different layers, pours water on it with the next (formulas, II, 20, 2-7), distributes the Piṇḍas, ending in the south, with the next (formulas, II, 20, 8-13), pours out water as before with the next (formulas, 14-19), worships (the ancestors) with the next (formulas, II, 20, 20-23), sprinkles with the next (verse, 24) water three times from right to left round (the Piṇḍas) with a water-pot, besprinkles the vessels, which are turned upside down, repeating the next Yajus (25) at least three times without taking breath, sets up the vessels two by two, cuts off (Avadānas) from all (portions of food), and eats of the remains at least one morsel with the next Yajus (26).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 ततस्तान् **भुक्तवतोऽनुव्रज्य प्रदक्षिणीकृत्य** प्रत्यावृत्य प्राचीनावीती पिण्डप्रदानदेशे **दक्षिणाग्रान् दर्भान्**
 संस्तृणाति **द्वैधं** द्वेधा द्वयोः स्थानयोरसंभिन्नानित्यर्थः ।
 तत्र पितृभ्यः पुरस्तात् स्तृणाति, मातृभ्यः पश्चात् ।
@@ -15718,10 +13591,8 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 तस्मात् तत्रापि प्राचीनावीतमेव ।
 आचमने तु यज्ञोपवीतमनङ्गत्वात् ।
 ततः पञ्चमहायज्ञानां प्रवृत्तिः ।
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अथ **भुक्तवतो** व्रजतो ब्राह्मणानागृहसीमान्तम्**अनुव्रज्य** प्रदक्षिणीकरोति ।
 एतयोश्च यज्ञोपवीतम् ।
 कथम्? प्रदक्षिणे तावत्
@@ -15771,7 +13642,7 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 अन्यतस् सिद्धान् अपि पदार्थान् उपसंहृत्य  
 यथा-प्रतिभासं प्रयोग उच्यते॥
 
-###### पूर्वेद्युः
+##### पूर्वेद्युः
 पूर्वेद्युस् सायम् औपासन-होमं हुत्वा  
 प्राचीनावीती कृतप्राणायामः  
 "श्वो मासिश्राद्धं कर्तास्मी"ति सङ्कल्प्य  
@@ -15791,7 +13662,7 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 "पितृपितामहप्रपितामहार्थे क्षणः कर्तव्यः" इति  
 मातामहश्राद्धकारी चेत्, ऊहेन "मातामहार्थे क्षणः" इत्यादिना निवेदयेत् ।
 
-###### उपवीत-नियमः
+##### उपवीत-नियमः
 तत्र चाघारयोस्, तद्-अर्थ-समिधोर्, आज्य-भागयोर्, अग्निमुखाहुतौ, स्वविष्टकृति, प्रायश्चित्ताहुतौ च  
 तथा विश्वेदेवार्थेषु सर्वेषु पदार्थेषु च  
 प्रदक्षिणानुव्रजनयोश् च  
@@ -15803,7 +13674,7 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 ब्रह्मचर्यादि-व्रतचर्या +अनशनं च भवति ।  
 भोक्तॄणाम् अपि मनूक्तो ऽक्रोधत्वादिः ।  
 
-###### होमात् पूर्वम्
+##### होमात् पूर्वम्
 अथापरेद्युः प्रातस्  
 तान् ब्राह्मणान् गृहम् आनीय  
 आचान्तान् आसनेषूपवेश्य  
@@ -15876,7 +13747,7 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 भाष्यकारेणानुक्तत्वात्,  
 उदीच्य-वृत्तिर् इत्यस्य समासस्य उदीच्यानां वृत्तिर् उदीच्येषु वृत्तिरित्युभयथापि विग्रहाभ्युपगमाच्च ।
 
-###### होमः
+##### होमः
 अथ ब्राह्मणभोजनार्थाद् अन्नात् हविष्यम् ओदनापूपादिकम्  
 एकस्मिन् पात्रे समुद्धृत्य  
 अहविष्यं क्षारादि-संसृष्टम् अन्यस्मिन् पात्रे उद्धृत्य  
@@ -15890,7 +13761,7 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 
 ऽथ "लेपयोः" इत्यादि तन्त्रशेषं समाप्य  
 
-###### भोजनम्
+##### भोजनम्
 ###### अभिमर्शादि
 ततः "एष ते तत" इत्यादिभिस् सर्वम् अन्नम् अभिमृश्य  
 
@@ -15900,8 +13771,7 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 ततः कर्तुः प्रार्थनम् "प्राप्नोतु भवान्" इति ।  
 ततः "प्राप्नवानि" इत्य् अङ्गीकारो भोक्तॄणाम् ।
 
-<details open=><summary>क्रमान्तरम् (द्रष्टुं नोद्यम्)</summary>
-
+**क्रमान्तरम् (द्रष्टुं नोद्यम्)**—
 अपरे क्रमान्तरम् आहुः —  
 वैश्वदेव-पञ्च-महायज्ञानन्तरं  
 अपराह्णे प्राचीनावीती अग्नेर् उपसमाधानादि करोति ।  
@@ -15921,8 +13791,6 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 भोजयित्वोद्वासनं चेच्छन्ति ।  
 अत्र च पदार्थेषु क्रमे च शिष्टाचाराद् एव निर्णयः,  
 सूत्रकार-भाष्यकाराभ्याम् अनुक्तत्वात् ॥
-
-</details>
 
 ###### स्पर्शनम्
 अथ प्रकृतम् उच्यते— 
@@ -16016,7 +13884,7 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 "द्वैधं दक्षिणाग्रान्" इत्यादि,  
 "शेषस्य ग्रासवरार्ध्यं प्राश्नीयात्" इत्य्-एवम्-अन्तं यथासूत्रं करोति ॥
 
-###### प्राधान्यम्
+##### प्राधान्यम्
 अत्र चेदं वक्तव्यं–  
 ब्राह्मण-भोजनं होमः पिण्ड-दानं च  
 त्रीण्य् अपि मासिश्राद्धे प्रधानानि -  
@@ -16030,7 +13898,7 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 अनर्थावेक्षो भोजयेद् इति प्रकृत्य  
 तयोर् विधानात् इति ।
 
-###### आमश्राद्धम्
+##### आमश्राद्धम्
 अथास्य मुख्यकल्पासम्भवे  
 आमश्राद्ध-विधिर् अनुकल्पतयोच्यते—
 
@@ -16081,7 +13949,7 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 ततः पिण्ड-दानम् आमेन,  
 गृहाद् आहृतेन पक्वेन वेति ।
 
-###### हिरण्यदानम्
+##### हिरण्यदानम्
 अत्यन्तापदि तु  
 "अपि ह वा हिरण्येन प्रदान-मात्रं",  
 अपि वा मूलफलैः प्रदान-मात्रम्,  
@@ -16091,7 +13959,7 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 एवं सर्वथापि श्राद्धम् अवश्यं कर्तव्यम् ।  
 न तु कस्यांचिद् अप्य् अवस्थायां लोपः ।+++(5)+++
 
-###### उपसंहारः
+##### उपसंहारः
 अत्र च श्राद्ध-विषये यद्य् अपि,
 
 > वसवः पितरो ज्ञेयाः  
@@ -16102,29 +13970,21 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 इत्यादि-शास्त्रान्तर-सिद्धं बहु वक्तव्यम् अस्ति ;  
 तथापि विस्तर-भयाद् उपरम्यते ॥९॥
 
-</details>
-
-भुक्तवतोऽनुव्रज्य प्रदक्षिणीकृत्य द्वैधं दक्षिणाग्रान् दर्भान् सँस्तीर्य तेषूत्तरैरपो दत्त्वोत्तरैर्दक्षिणापवर्गान् पिण्डान्दत्त्वा पूर्ववदुत्तरैरपो दत्त्वोत्तरैरुपस्थायोत्तरयोदपात्रेण त्रिः प्रसव्यं परिषिच्य न्युब्ज्य पात्राण्युत्तरं यजुरनवानं त्र्यवरार्ध्यमावर्तयित्वा प्रोक्ष्यपात्राणि द्वन्द्वमभ्युदाहृत्य सर्वतस्समवदायोत्तरेण यजुषा शेषस्य ग्रासवरार्ध्यं प्राश्नीयात् ।
-
 # २५ अष्टकाश्राद्धम्
 
 ## २१ १० या माध्याः
 
+**वि॰प्र॰ - २१.१०**—
 या माघ्याः पौर्णमास्या उपरिष्टाद्+++(=कृष्णपक्षे)+++ व्यष्टका  
 तस्यामष्टमी ज्येष्ठया सम्पद्यते तामेकाष्टकेत्याचक्षते १०   
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 10. Of the dark fortnight that follows after the full moon of Māgha, the eighth day falls under (the constellation of) Jyeṣṭhā: this day is called Ekāṣṭakā.
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 एवं प्रकृतिभूतं मासिश्राद्धं व्याख्यायेदानीं तद्विकृतिभूतं प्रतिसंवत्सरमनुष्ठेयं अष्टकाख्यं पाकयज्ञान्तरं व्याख्यास्यन्, तस्य कालविधिमाह—
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 व्याख्यातः श्राद्धविधिः ।
 अथाष्टका नाम पाकयज्ञः पित्र्यः संवत्सरे संवत्सरे कर्तव्यः स उपदिश्यते ।
 तस्य कालविधिरयं या माघी तस्या **उपरिष्टाद्व्याष्टका** कृष्णपक्षः । तस्यां या अष्टमी **तामेकाष्टका इत्याचक्षते** सा यदि **ज्येष्ठया सम्पद्यते** सङ्गच्छते तामप्येकाष्टकेत्याचक्षते इति द्वाविमौ योगौ ।
@@ -16132,10 +13992,8 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 किं व्यष्टका तस्यामिति । तस्मादसत्यपि ज्येष्ठासंयोगे भवत्यष्टम्या एकाष्टकत्वम् ।
 **द्व्यष्टका**ग्रहणस्य प्रयोजनं मृग्यम् ।
 किमर्थं ज्येष्ठया सम्पद्यत इति? यदा द्वयोरह्नोरष्टमी तदा ज्येष्ठासंयुक्तायां क्रिया यथा स्यादिदि ॥१०॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **माघ्याः** माघमासस्य सम्बन्धिन्याः **पौर्णमास्याः उपरिष्टादूर्ध्वं या व्यष्टका** कृष्णपक्ष इत्यर्थः ।
 **तस्यां** व्यष्टकायां या **अष्टमी** तिथिः **ज्येष्ठया** ज्येष्ठानक्षत्रेण **सम्पद्यते** सङ्गच्छते **ताम्** अष्टमीम् **एकाष्टकेत्याचक्षते** कथयन्ति ब्रह्मवादिनः ।
 तस्यामष्टका कर्तव्येति शेषः ।
@@ -16145,44 +14003,32 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 ज्येष्ठया **सम्पद्यत** इति तु प्रायिकाभिप्रायम् ।
 तेनायुक्तायामपि गवामयनदीक्षादीनि लभ्यन्ते ॥
 केचित्—यदा द्वयोरह्नोरष्टमी, यस्मिन्वा संवत्सरे द्वौ माघमासौ, तत्र या अष्टमी ज्येष्ठया सम्पद्यते तस्यामेव नासम्पन्नायामित्येवमभिप्राय इति ॥१०॥
-</details>
-
-या माध्याः पौर्णमास्या उपरिष्टाद्व्यष्टका तस्यामष्टमी ज्येष्ठया सम्पद्यते तामेकाष्टकेत्याचक्षते ।
 
 ## २१ ११ तस्यास्सायमौपकार्यम्
 
+**वि॰प्र॰ - २१.११**—
 तस्यास्सायमौपकार्यम् ११  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 11. In the evening before that day (he performs) the preparatory ceremony.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 +++(सम्पादकटिप्पनी - इदं सूत्रम् अग्रिमे व्याख्यातम् । )+++
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 +++(सम्पादकटिप्पनी - इदं सूत्रम् अग्रिमे व्याख्यातम् । )+++
-</details>
-
-तस्यास्सायमौपकार्यम्।
 
 ## २१ १२ अपूपञ् चतुश्शरावम्
 
+**वि॰प्र॰ - २१.१२**—
 अपूपं चतुश्शरावं श्रपयति १२  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+12. [#2]  He bakes a cake of four cups (of rice).
 
-12. [f2]  He bakes a cake of four cups (of rice).
+- #2 :   12, 13. Comp. Hiraṇyak. II, 5, 14, 3 seq.
 
-[f2]:  12, 13. Comp. Hiraṇyak. II, 5, 14, 3 seq.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 उप समीपे क्रियत इत्युपकारः ।
 तत्र भवम् **औपकार्यम्** ।
 तस्या औपकार्यमित्यन्वयः ।
@@ -16191,10 +14037,8 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 तदेवमौपकार्यशब्दः कालविधानार्थः ।
 तस्यास्सायमित्यन्वये अष्टम्यामस्तमितेऽपूपं प्राप्नोति, नवम्यां पशुः, "दशम्यामन्वष्टका", तच्छास्त्रेष्वप्रसिद्धम् ।
 औपकार्यशब्दश्चानर्थकः ॥१२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 त्रिपदमिदं सूत्रम् ।
 **तस्या** अष्टकाया **औपकार्यम्** उपकारकम् ।
 उपकारं करोतीति कर्तरि यत्प्रत्ययः छान्दसः ।
@@ -16210,21 +14054,16 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 व्रीहीणां **चतुश्शरावं** तूष्णीं निरुप्य पार्वणावत् पत्न्यवहन्तीत्यादिविधिनाऽपूपं **श्रपयति** ।
 अपूपः प्रथितावयवः प्रसिद्धः ।
 प्रतिष्ठिताभिघारणान्तं च करोति  ॥१२॥
-</details>
-
-अपूपं चतुश्शरावं श्रपयति।
 
 ## २१ १३ अष्टाकपाल इत्येके
 
+**वि॰प्र॰ - २१.१३**—
 अष्टाकपाल इत्येके १३  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 13. (The cake is prepared) in eight dishes (like a Puroḍāśa), according to some (teachers).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **सायम्**अपूपाष्टाकपालो हविः **इत्येके** मन्यन्ते ।
 अष्टसु कपालेषु संस्कृतोऽष्टाकपालः ।
 अस्मिन् पक्षे पुरोडाशस्यावृता श्रपणम् ।
@@ -16232,38 +14071,31 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 द्वयोरपि पक्षयोः औपासने श्रपणम् ।
 एतच्च पित्र्यस्याङ्गमपि कर्म स्वयं पित्र्यं न भवति, "तेन" प्राचीनावीतादि न भवति ॥१२॥
 इति श्रीहरदत्तमिश्रविरचितायां गृह्यसूत्रवृत्तावनाकुलायामेकविंशःखण्डः ॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अष्टसु कपालेषु संस्कृतः पुरोडाशो**ऽष्टकपालः** ।
 सः श्रपयितव्य इत्य् **एके** ।
 पुरोडाश इति च प्रसिद्ध आकृतिविशेषः तेन लौकिकेन प्रकारेण पाक औपासने एव ॥१३॥
 
 इति श्रीसुदर्शनाचार्यविरचिते गृह्यतात्पर्यदर्शने एकविंशः खण्डः ॥
-</details>
-
-अष्टाकपाल इत्येके ॥
 
 ## २२ ०१ पार्वणवदाज्यभागान्तेऽञ्जलिनोत्तरयाऽपूपाज्जुहोति
 
+**वि॰प्र॰ - २२.०१**—
 पार्वणवदाज्यभागान्ते ऽञ्जलिनोत्तरया ऽपूपाज्जुहोति १  
 
-यां जनाः॑ प्रति॒-नन्द॑न्ति॒  
-रात्रिं॑ धे॒नुम् इ॑वाय॒तीम् ।  
-सं॒व॒त्स॒रस्य॒ या पत्नी॒ +++(एकाष्टका)+++  
-सा नो॑ अस्तु सुमङ्ग॒ली  
-स्वाहा॑ ।  
+यां᳓ ज᳓नाः᳜ **प्रति॒-न᳓न्द᳜न्ति**  
+रा᳓त्रिं᳜ धे॒नु᳓म् इ᳜वाय॒ती᳓म् ।  
+संवत्स॒र᳓स्य॒ या᳓ प᳓त्नी᳜ +++(एकाष्टका)+++  
+सा᳓ नो᳜ **अस्तु** सुमङ्ग॒ली᳓  
+स्वा᳓हा᳜ ।  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+1. [#1]  After the ceremonies down to the Ājyabhāga oblations have been performed in the same way as at the fortnightly sacrifices, he makes with his joined hands oblations of the cake with the next (verse, II, 20, 27).
 
-1. [f1]  After the ceremonies down to the Ājyabhāga oblations have been performed in the same way as at the fortnightly sacrifices, he makes with his joined hands oblations of the cake with the next (verse, II, 20, 27).
+- #1 :   22, 1. Comp. above, VII, 18, 6.
 
-[f1]:  22, 1. Comp. above, VII, 18, 6.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 प्रतिष्ठिताभिधारणान्ते कृते अग्नेरुपसमाधानाद्याज्यभागान्तं कृत्वा पार्वणवदवदानकल्पेनापूपादुत्तरयर्चा अञ्जलिना **जुहोति** "यां जनाः प्रतिनन्दन्ती"त्येतया ।
 सामर्थ्यादुपस्तरणाभिघारणयोरवदानस्य चान्यः कर्ता ।
 आज्यभागान्तवचनं तन्त्रविधानार्थम् ।
@@ -16271,10 +14103,8 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 अन्यथा यथा मासिश्राद्धेऽष्टकायां च यत्नाभावेऽपि तन्त्रं प्रवर्तते, पित्र्येषु यत्नाभावेऽपि तन्त्रं प्रवर्तते इत्युक्तत्वात्, तथात्रापि सिद्धं स्यात् ।
 पार्वणवद्वचनं अञ्जलिहोमानामधर्मग्राहकत्वात् अवदानकल्पप्राप्त्यर्थं अञ्जलिनापि जुह्वत् पार्वणवदवदानकल्पेन जुहोतीति ।
 सादनप्रोक्षणसंमार्जनान्यञ्जलेर्न भवन्ति ॥१॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 ततः **पार्वणवदग्नेर्** उपसमाधानाद्यग्निमुखान्ते, स्वकीयेनावदानधर्मेणापूपात्पुरोडाशाद्वावदाय उत्तरयर्चा "यां जनाः प्रतिनन्दन्ति" इत्येतया अञ्जलिना जुहोति ।
 अञ्जलेस्तु "येन जुहोति" इत्यादिसंस्कारलेपाञ्जनमुपस्तरणाभिगारणहविरवदानानि च विप्रतिषेधादन्यः कुर्यात् ।
 स्विष्टकृतं तु दर्व्यैव जुहोति, नाञ्जलिना ; विकृतौ चोद्यमानो धर्मः प्रधानार्थो भवतीति न्यायात् ।
@@ -16282,32 +14112,25 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 अत एव "मन्द्रं दीक्षणीयायामनुब्रूयात्" (आप.श्रौ. १०-४-११.) इति वाङ्नियमस्सोमाङ्गभूतदीक्षणीयाप्रधानमात्रार्थः न तदङ्गप्रयाजाद्यर्थोऽपि ।
 तथा "ततस्तूष्णीमाग्निहोत्रं जुहोति" (आप.श्रौ.५-१७-६.) इति तूष्णीकत्वमाधानाङ्गभूतस्य नैयमिकाग्निहोत्रविकृतेः प्रधानस्यैव धर्मः न तदङ्गानामपीति ।
 औपकार्यस्य चौषधिहविष्कत्वादेव सिद्धस्य तन्त्रस्य पुनर्वचनं एतत्स्थानापन्नदधिहोमेऽपि प्राप्त्यर्थमित्युक्तमेव ॥१॥
-</details>
-
-पार्वणवदाज्यभागान्तेऽञ्जलिनोत्तरयाऽपूपाज्जुहोति।
 
 ## २२ ०२ सिद्धश्शेषस्तमष्टधा कृत्वा
 
+**वि॰प्र॰ - २२.०२**—
 सिद्धश् शेषस् तमष्टधा कृत्वा ब्राह्मणेभ्य उपहरति २  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+2. [#2]  The rest (of the cake) he makes ready, divides (it) into eight parts and offers it to the Brāhmaṇas.
 
-2. [f2]  The rest (of the cake) he makes ready, divides (it) into eight parts and offers it to the Brāhmaṇas.
+- #2 :   I believe that śeṣaḥ means the rest of the cake. The word 'siddhaḥ' possibly refers to such preparations of the food as are indicated in Hiraṇyak. II, 5, 14, 7. Haradatta understands śeṣaḥ as the rest of the rites (tantrasya śeṣaḥ): 'The rest of the rites is p. 294 the regular one, without alterations:' it must be admitted that the expressions used by Hiraṇyak. II, 5, 14, 10 would agree well with this explanation.
 
-[f2]:  I believe that śeṣaḥ means the rest of the cake. The word 'siddhaḥ' possibly refers to such preparations of the food as are indicated in Hiraṇyak. II, 5, 14, 7. Haradatta understands śeṣaḥ as the rest of the rites (tantrasya śeṣaḥ): 'The rest of the rites is p. 294 the regular one, without alterations:' it must be admitted that the expressions used by Hiraṇyak. II, 5, 14, 10 would agree well with this explanation.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 तन्त्रस्य शेषस्**सिद्धो** भवति अविकृत इत्यर्थः ।
 अञ्जलिना जुहोतीत्युभयं विशेषः स्विष्टकृति न भवतीतियर्थः ।
 तेन स्विष्टकृतमवदानकल्पेन दर्व्या हुत्वा समिधमेकविंशतिमाधाय जयादि प्रतिपद्यते ॥२॥
 "तेन सर्पिष्मता ब्राह्मणम्" इत्येकस्य भक्षणे प्राप्तेऽष्टाभ्य उपहारो विधायते ।
 तत्र ये ब्राह्मणाः श्वोभूते भोक्तारः तेभ्यो निवेद्योपवसति ॥३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अपूपस्य **शेषस्सिद्धः उपहरति** प्राशनार्थमिति चानुवादः, **तं** शेषं सर्पिष्मन्तमष्टधा कृत्वा अष्टभ्यो **ब्रह्मणेभ्य** इति विधातुम् ।
 तेनेह ब्राह्मणैकत्वबाधः ।
 केचित्—सिद्धः शेषः इति सूत्रच्छेदः ।
@@ -16315,21 +14138,16 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 तेन दर्व्या होमस्स्विष्टकृतः, जयादि प्रतिपद्यत इति च सिद्धमिति-तेषां तमष्टधेत्यत्र तमपूपमिति व्यवहितस्य परामर्शो भवेत् ।
 एवमौपकार्यं कृत्वा मासिश्राद्धवद्भोक्तृभ्यो ब्राह्मणेभ्यो निवेदयेत् ।
 श्वोऽष्टकाश्राद्धं भविष्यतीति भेदः ॥२॥
-</details>
-
-सिद्धश्शेषस्तमष्टधा कृत्वा ब्राह्मणेभ्य उपहरति ।
 
 ## २२ ०३ श्वोभूते दर्भेण
 
+**वि॰प्र॰ - २२.०३**—
 श्वोभूते दर्भेण गामुपाकरोति पितृभ्यस्त्वा जुष्टामुपाकरोमीति ३  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 3. On the following day he touches a cow with a Darbha blade, with the words, 'I touch thee agreeable to the Fathers.'
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 दर्भेणेत्येकत्वमविवक्षितम् ।
 **गां** स्त्रियं, **जुष्टाम्** इतिलिङ्गात् ।
 पुरस्तात्प्रतीचीं तिष्ठन्तीं, श्रौते तथा दर्शनात् ।
@@ -16339,38 +14157,31 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 अत्र प्रमाणं वक्ष्यामः ।
 "अपरपक्षस्यापराह्णः श्रेयानि"त्येष च कालः ।
 सर्वत्र प्राचीनावीतम् ॥३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 अथ **श्वोभूते** अष्टम्याम् ।
 ब्राह्मणान् गृहमानीयेत्याद्यग्निमुखान्तं सर्व मासिश्राद्धवत् कृत्वा, अथ **दर्भेणै**केन **गां** स्त्रियं "पितृभ्यस्त्वा जुष्टाम्" उपाकरोमि, इत्यनेन मन्त्रेणोपाकरोति ॥३॥
-</details>
-
-श्वोभूते दर्भेण गामुपाकरोति पितृभ्यस्त्वा जुष्टामुपाकरोमीति ।
 
 ## २२ ०४ तूष्णीम् पञ्चाज्याहुतीर्हुत्वा
 
+**वि॰प्र॰ - २२.०४**—
 तूष्णीं पञ्चाज्याहुतीर् हुत्वा  
 
-##### श्वोभूते वपाहोममन्त्रः
+**श्वोभूते वपाहोममन्त्रः**
 तस्यै वपां श्रपयित्वोपस्तीर्णाभिघारितां मध्यमेनान्तमेन वा पलाशपर्णेनोत्तरया जुहोति ४  
 
-वह॑ व॒पां जा॑तवेदः पि॒तृभ्यो॒  
-यत्रै॒नान् वे॑त्थ॒ निहि॑तान् परा॒के+++(=दूरे)+++ ।  
-मेद॑सः॒ कूल्या॒+++(=नद्या)+++ उप॒ तान् क्ष॑रन्तु  
-स॒त्या ए॑षाम् आ॒शिष॑स् सन्तु॒ कामै॒स्  
-स्वाहा॑ ।  
+**व᳓ह᳜** व॒पां᳓ जा᳜तवेदः पि॒तृ᳓भ्यो᳜  
+य᳓त्रै᳜ना॒न् **वे᳓त्थ॒ नि᳓हि᳜तान्** परा॒के᳓+++(=दूरे)+++ ।  
+मे᳓द᳜सः॒ कू᳓ल्या᳜+++(=नद्या)+++ उ᳓प॒ ता᳓न् **क्ष᳜रन्तु**  
+स॒त्या᳓ ए॒ता᳓ आ॒शि᳓ष᳜स् सन्तु॒ का᳓मै᳜स्  
+स्वा᳓हा᳜ ।  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+4. [#3]  Having silently offered five Ājya oblations, and having cooked, the omentum of the (cow), and performed the 'spreading under' and the sprinkling over (of Ājya), he sacrifices (the omentum) with the next (verse, II, 20, 28) with a Palāśa leaf from the middle or the end (of the stalk).
 
-4. [f3]  Having silently offered five Ājya oblations, and having cooked, the omentum of the (cow), and performed the 'spreading under' and the sprinkling over (of Ājya), he sacrifices (the omentum) with the next (verse, II, 20, 28) with a Palāśa leaf from the middle or the end (of the stalk).
+- #3 :   See above, V, 13, 16.
 
-[f3]:  See above, V, 13, 16.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 तूष्णीमित्यनुच्यमाने सम्प्रदानाभावे होमानिवृत्तेः देवताकल्पनायां प्राप्तायां या एताः पाशुबन्धिक्यः पश्वाहुयः
 "उपाकृत्य पञ्च जुहोती"ति विहिताः ता एता इति विज्ञायेत ।
 ततश्च मन्त्रेष्वपि प्राप्तेषु तूष्णीं इत्युक्तम् ।
@@ -16386,68 +14197,62 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 तस्मादाज्यभागान्ते पशोरुपाकरणमिति सिद्धं भवति ।
 एवं पञ्चाज्याहुतीर्हुत्वा तूष्णीं संज्ञप्य वपाञ्च वपाश्रपणीभ्यां तूष्णीमुद्धृत्य औपासने श्रपयित्वाभिघार्य बर्हिषि प्रतिष्ठाप्य पुनरभिघार्य ततस्तामुपस्तीर्णाभिघारितां मध्यमेनान्तमेन वा पलाशपर्णेन जुहोति **उत्तरयर्चा** "वह वपाम्" इत्येतया ।
 पर्णस्य वपाश्रपण्योश्च पात्रैस्सह सादनादि भवति ॥४॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **तूष्णीं** स्वाहाकारेणापि विना **पञ्चाज्याहुतीर्जुहोति**, मन्त्रप्राप्त्यभावात् ।
 देवता चासां प्रजापतिरेव ।
 **तस्यै** वपामित्यादि व्याख्यातम् ।
 **उत्तरया** "वह वपाम्" इत्येतया ॥४॥
-</details>
-
-तूष्णीं पञ्चाज्याहुतीर्हुत्वा तस्यै वपां श्रपयित्वोपस्तीर्णाभिघारितां मध्यमेनान्तमेन वा पलाशपर्णेनोत्तरया जुहोति ।
 
 ## २२ ०५ माँसौदनमुत्तराभिः 
 
+**वि॰प्र॰ - २२.०५**—
 माँसोदनमुत्तराभिः ५  
 
-यां जनाः॑ प्रति॒-नन्द॑न्ति॒  
-रात्रिं॑ धे॒नुम् इ॑वाय॒तीम् ।  
-सं॒व॒त्स॒रस्य॒ या पत्नी॒ +++(एकाष्टका)+++  
-सा नो॑ अस्तु सुमङ्ग॒ली॥  
+यां᳓ ज᳓नाः᳜ **प्रति॒-न᳓न्द᳜न्ति**  
+रा᳓त्रिं᳜ धे॒नु᳓म् इ᳜वाय॒ती᳓म् ।  
+संवत्स॒र᳓स्य॒ या᳓ प᳓त्नी᳜ +++(एकाष्टका)+++  
+सा᳓ नो᳜ **अस्तु** सुमङ्ग॒ली᳓  
+स्वा᳓हा᳜ ।  
 
-इ॒यम् +++(उषाः)+++ ए॒व सा या प्र॑थ॒मा व्यौच्छ॑द्+++(←उछीँ विवासे)+++  
-अ॒न्तर् अ॒स्याञ् +++(पृथिव्यां)+++ च॑रति॒ +++(आदित्यम्)+++ प्रवि॑ष्टा ।  
-व॒धूर् ज॑जान नव॒-गज्+++(गा)+++ जनि॑त्री॒  
-त्रय॑+++(←अग्निरे् एकः अश्विनौ द्वौ वपादेवाः)+++ एनाम् महि॒मान॑स् सचन्ते+++(=भजन्ते)+++ ॥
+इ॒य᳓म् +++(उषाः)+++ ए॒व᳓ सा᳓ या᳓ प्र᳜थ॒मा᳓ **व्यौ᳓च्छ᳜द्**+++(←उछीँ विवासे)+++  
+अ॒न्त᳓र् अ॒स्या᳓ञ् +++(पृथिव्यां)+++ **चरति +++(आदित्यम्)+++ प्र᳓वि᳜ष्टा** ।  
+व॒धू᳓र् ज᳜जान नव॒-ग᳓ज्+++(गा)+++ ज᳓नि᳜त्री  
+त्र᳓य᳜+++(←अग्निरे् एकः अश्विनौ द्वौ वपादेवाः)+++ एनाम् महि॒मा᳓न᳜स् सचन्ते+++(=भजन्ते)+++ ॥
 
 +++(मध्यमस्थाना द्युस्थाना चेति द्वे उषसौ)+++  
 
-छन्द॑स्वती उ॒षसा॒+++(सौ)+++ पेपि॑शाने+++(=दीप्यमाने)+++  
-समा॒नय्ँ योनि॒म् +++(आदित्यं)+++ अनु॑ स॒ञ्चर॑न्ती ।  
-सूर्य॑पत्नी॒ वि च॑रतᳶ प्र-जान॒ती  
-के॒तुङ् कृ॑ण्वा॒ने अ॒जरे॒ भूरि॑रेतसा+++(सौ)+++ ॥
+छ᳓न्द᳜स्वती उ॒ष᳓सा᳜+++(सौ)+++ पे᳓पि᳜शाने+++(=दीप्यमाने)+++  
+समा॒नय्ँ᳓ यो᳓नि᳜म् +++(आदित्यं)+++ अ᳓नु᳜ स॒ञ्च᳓र᳜न्ती ।  
+सू᳓र्य᳜पत्नी॒ वि᳓ च᳜रतᳶ प्र-जान॒ती᳓  
+के॒तु᳓ङ् कृ᳜ण्वा॒ने᳓ अ॒ज᳓रे॒ भू᳓रि᳜रेतसा+++(सौ)+++ ॥
 
-ऋ॒तस्य॒ पन्था॒म् अनु॑ +++(कार्यभेदात्)+++ ति॒स्र आगु॒स्  
-त्रयो॑ घ॒र्मासो॒ अनु॒ ज्योति॒षा ऽगुः॑ ।  
-प्र॒जाम् एका॒ रक्ष॒त्य्, ऊर्ज॒म् एका॑  
-व्र॒तम् एका॑ रक्षति देवयू॒+++(=याजका)+++नाम् ॥
+ऋ॒त᳓स्य॒ प᳓न्था॒म् अ᳓नु᳜ +++(कार्यभेदात्)+++ ति॒स्र᳓ आ᳓गु᳜स्  
+त्र᳓यो᳜ घ॒र्मा᳓सो॒ अ᳓नु॒ ज्यो᳓ति॒षा᳓ ऽऽगुः᳜ ।  
+प्र॒जा᳓म् ए᳓का॒ र᳓क्ष᳜त्य्, ऊ᳓र्ज॒म् ए᳓का᳜  
+व्र॒त᳓म् ए᳓का᳜ रक्षति देवयू॒ना᳓म् ॥
 
-ए॒का॒ष्ट॒कां प॑श्यत॒ दोह॑माना॒म्  
-अन्नं॑ माँ॒सव॑द् घृ॒तव॑त् स्व॒धाव॑त् ।  
-तद् ब्रा॑ह्म॒णैर् अ॑तिपू॒तम् अ॑न॒न्तम् अ॑क्ष॒य्यम्  
-अ॒मुष्मि॑ल्ँ लो॒के स्फीतिं॑ गच्छतु मे पि॒तृभ्यः॒  
-स्वाहा॑ ।  
+एकाष्ट॒कां᳓ प᳜श्यत॒ दो᳓ह᳜मानाम्  
+अ᳓न्नं᳜ माँ॒स᳓व᳜द् घृ॒त᳓व᳜त् स्व॒धा᳓व᳜त् ।  
+त᳓द् ब्रा᳜ह्म॒णै᳓र् अ᳜तिपू॒त᳓म् अ᳜न॒न्त᳓म् अ᳜क्ष॒य्य᳓म्  
+अ॒मु᳓ष्मिल्ँ᳜ लो॒के᳓ स्फी᳓तिं᳜ गच्छतु मे पि॒तृ᳓भ्यः᳜  
+स्वा᳓हा᳜ ।  
 
-औ॒लू॒ख॒ला+++(=उलूखलाः)+++ ग्रावा॑णो॒ घोष॑म् अक्रत  
-ह॒विः कृ॒ण्वन्तः॑ परिवत्स॒रीण॑म् ।  
-ए॒का॒ष्ट॒के सु॑प्र॒जा वी॒रव॑न्तो  
-व॒यँ स्या॑म॒ पत॑यो रयी॒णाम्॥  
+औलूख॒ला᳓+++(=उलूखलाः)+++ ग्रा᳓वा᳜णो॒ घो᳓ष᳜म् अक्रत  
+ह॒विः᳓ कृ॒ण्व᳓न्तः᳜ परिवत्स॒री᳓ण᳜म् ।  
+ए᳓का᳜ष्टके सुप्र॒जा᳓ वी॒र᳓व᳜न्तो  
+व॒यँ᳓ स्या᳜म॒ प᳓त᳜यो रयी॒णा᳓म्॥  
 
-ए॒का॒ष्ट॒का तप॑सा॒ तप्य॑माना  
-संवत्स॒रस्य॒ पत्नी॑ दुदुहे॒ प्रपी॑ना ।+++(४)+++  
-तं दोह॒म् उप॑जीवाथ+++(=उपजीवत)+++ पि॒तर॑स्  
-स॒हस्र॑-धारम् अ॒मुष्मि॑ल्ँ लो॒के  
-स्वाहा॑ ॥ (20)  
+एकाष्ट॒का᳓ त᳓प᳜सा॒ त᳓प्य᳜माना  
+संवत्स॒र᳓स्य॒ प᳓त्नी᳜ दुदुहे॒ प्र᳓पी᳜ना ।+++(४)+++  
+तं᳓ दो᳓ह॒म् उ᳓प᳜जीवाथ+++(=उपजीवत)+++ पि॒त᳓र᳜स्  
+स॒ह᳓स्र᳜-धारम् अ॒मु᳓ष्मिल्ँ᳜ लो॒के᳓  
+स्वा᳓हा᳜ ॥ (20)  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 5. (He sacrifices) boiled rice together with the meat (of the cow) with the next (verses, II, 20, 29-35),
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 (हुतायां वपायां पशोर्विशसनं कारयित्वा अन्वष्टकार्थं........गृहेषु श्रपयित्वा अन्यानि च हविष्यौदनादीनि तान्यभिघार्य बर्हिषि प्रतिष्ठाप्य पुनरभिघार्य दर्व्या जुहोत्यवदानकल्पेन ।
 नात्र सकृदुपघातकल्पः ।
 स्विष्टकृति विप्रतिषेधात् ।
@@ -16465,41 +14270,32 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 उत्तरादिभिरिति स्त्रीलिङ्गनिर्देशः ।
 पिष्टान्नमुत्तरयेति वक्ष्यति ।
 तेन सप्तभिर्ऋग्भिर्मांसौदनस्य होमः ॥५॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 मांसमिश्र ओदनो **मांसौदनः**। तं **उत्तराभिः** "यां जनाः प्रतिनन्दन्ति" इत्यादिभिस्सप्तभिर्जुहोति ।
 इदं चेह वक्तव्यम्–
 वपाहोमान्ते गोर्विशसनं कारयित्वाऽन्वष्टकाब्राह्मणभोजनव्यञ्जनार्थं मांसमवशिष्य, इतरत् कृत्स्नं लौकिकप्रकारेण श्रपयित्वा, तदेकदेशं मासिश्राद्धवत् ब्राह्मणभोजनार्थादन्नाद्धोमार्थमुद्धृतेऽन्ने संसृज्य, तेनैव मांसमिश्रेणौदनेन जुहोतीति ।
 न च मांसौदनयोस्सहपाकश्शङ्कनीयः, गोरालम्भात् प्रागेव होमार्थान्नस्योद्धृतत्वात्, मांसौदनयोः पक्तिवैषम्याच्च ॥५॥
-</details>
-
-माँसौदनमुत्तराभिः ।
 
 ## २२ ०६ पिष्टान्नमुत्तरया पिष्टेन
 
+**वि॰प्र॰ - २२.०६**—
 पिष्टान्नमुत्तरया ६  
 
-+++(एकाष्टके!)+++ उ॒क्थ्य॑श् चास्य् अतिरा॒त्रश् च॑  
-साद्य॒स्क्रीश्+++(=सद्यस्क्र-क्रतुः)+++ छन्द॑सा स॒ह ।  
-अ॒पू॒प॒-घृ॒ताहु॑ते॒ नम॑स् ते  
-अस्तु माँस-पि॒प्पले॒+++(=फले)+++  
++++(एकाष्टके!)+++ उ॒क्थ्य᳙श् चास्य् अतिरा॒त्र᳓श् च᳜  
+साद्य॒स्क्री᳓श्+++(=सद्यस्क्र-क्रतुः)+++ छ᳓न्द᳜सा स॒ह᳓ ।  
+अ᳓पू᳜प-घृताहुते॒ न᳓म᳜स् ते  
+अस्तु माँस-पिप्पले+++(=फले)+++  
 +++(तयोरन्यः पिप्पलं स्वाद्वत्ति इति दर्शनात्)+++  
-स्वाहा॑ ।  
+स्वा᳓हा᳜ ।  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 6. Food prepared of meal with the next (verse, II, 21, 1),
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 पिष्टेन कृतमन्नं तस्य पयसि श्रपणम् **उत्तरयर्चा** "उक्थ्यश्चे"त्येतया जुहोति ॥६॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 पिष्टेन कृतमन्नं **पिष्टान्नं** पयसि शृतं प्रसिद्धम् ।
 तद् **उत्तरया** "उक्थ्यश्च" इत्यनया जुहोति ।
 इह च ब्राह्मणभोजनाद्यर्थमवश्यं पिष्टान्नं श्रपयितव्यम् ।
@@ -16507,56 +14303,52 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 मांसौदनस्य पिष्टान्नस्य च पार्वणवत्स्वकीयोऽवदानधर्मः ।
 पलाशपर्णं चेह वपाहोममात्रे ।
 अन्यद्दर्व्यैव ॥६॥
-</details>
-
-पिष्टान्नमुत्तरया।
 
 ## २२ ०७ आज्याहुतीरुत्तराः
 
+**वि॰प्र॰ - २२.०७**—
 आज्याहुतीरुत्तराः ७  
 
-भूः- पृ॑थि॒व्य्+++(व्या)+++ अ॑ग्निना॑+ऋ॒चा ऽमुं मयि॒ कामं॒ नियु॑नज्मि॒ स्वाहा॑ ।  
-भुवो॑- वा॒युना॒ ऽन्तरि॑क्षेण॒ साम्ना॒ ऽमुं मयि॒ कामं॒ नियु॑नज्मि॒ स्वाहा॑ ।  
-स्व॑र्- दिवा॑ ऽऽदि॒त्येन॒ यजु॑षा॒ ऽमुं मयि॒ कामं॒ नियु॑नज्मि॒ स्वाहा॑ ।+++(५)+++  
+भूः᳓- पृ᳜थिव्य्+++(व्या)+++ अ᳙ग्नि᳓ना᳜+ऋ॒चा᳓  
+ऽमुं᳓ म᳓यि॒ का᳓मं॒ नि᳓यु᳜नज्मि॒ स्वा᳓हा᳜ ।  
 
-ज॒नद्+++(=व्याहृतिविशेषो यस् सामस्वपि श्रूयते। नारायणानुवाके तु जनः इति विसर्जनीयान्तं पठ्यते ॥)+++-  
-अ॒द्भिर् अथ॑र्वाङ्गि॒रोभि॑र् अ॒मुं मयि॒ कामं॒ नियु॑नज्मि॒ स्वाहा॑ ।  
+भु᳓वो᳜ - वा॒यु᳓ना॒ ऽन्त᳓रि᳜क्षेण॒ सा᳓म्ना᳜  
+ऽमुं᳓ म᳓यि॒ का᳓मं॒ नि᳓यु᳜नज्मि॒ स्वा᳓हा᳜ ।  
 
-रो॒च॒नाय॑ +अ॒जि॒राय+++(←अज गतिक्षेपणयोः)+++ +अ॒ग्नये॑ दे॒व-जा॑तवे॒+++(=ज्ञात्रे)+++ स्वाहा॑ ।  
-के॒तवे॒+++(=ज्ञात्रे)+++ मन॑वे॒ ब्रह्म॑णे दे॒व-जा॑तवे॒+++(=ज्ञात्रे)+++ स्वाहा॑ ।  
+स्व᳙र् - दि᳓वा᳜ ऽऽदि॒त्ये᳓न॒ य᳓जु᳜षा  
+ऽमुं᳓ म᳓यि॒ का᳓मं॒ नि᳓यु᳜नज्मि॒ स्वा᳓हा᳜ ।+++(५)+++  
 
-स्व॒धा स्वाहा॑ ।  
-अ॒ग्नये॑ कव्य॒वाह॑नाय स्व॒धा स्वाहा॑ ।  
+ज॒न᳓द्+++(=व्याहृतिविशेषो यस् सामस्वपि श्रूयते। नारायणानुवाके तु जनः इति विसर्जनीयान्तं पठ्यते ॥)+++-  
+अ॒द्भि᳓र् अ᳓थ᳜र्वाङ्गि॒रो᳓भि᳜र्  
+अ॒मुं᳓ म᳓यि॒ का᳓मं॒ नि᳓यु᳜नज्मि॒ स्वा᳓हा᳜ ।  
 
-<details open=><summary>Oldenberg</summary>
+रोच॒ना᳓य᳜ +अजि॒रा᳓य᳜+++(←अज गतिक्षेपणयोः)+++ +अ॒ग्न᳓ये᳜ दे॒व᳓-जा᳜तवे+++(=ज्ञात्रे)+++ स्वा᳓हा᳜ ।  
 
+के॒त᳓वे᳜+++(=ज्ञात्रे)+++ म᳓न᳜वे॒ ब्र᳓ह्म᳜णे दे॒व᳓-जा᳜तवे+++(=ज्ञात्रे)+++ स्वा᳓हा᳜ ।  
+
+स्व॒धा᳓ स्वा᳓हा᳜ ।  
+
+अ॒ग्न᳓ये᳜ कव्य॒वा᳓ह᳜नाय स्व॒धा᳓ स्वा᳓हा᳜ ।  
+
+**Oldenberg**—
 7. Then the Ājya oblations (indicated by the) next (Mantras, II, 21, 2-9).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 उत्तरैर्मन्त्रैः "भूः पृथिव्यग्निनर्चे"त्यादिभिः अष्टाभिराज्यस्य जुहोतीत्यर्थः ॥७॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 उत्तरमन्त्रकरणिका **आज्याहुतीर्** अष्टौ जुहोतीत्यर्थः ।
 ते च "भूः पृथिव्यग्निना" इत्यादयः यजूरूपाः ॥७॥
-</details>
-
-आज्याहुतीरुत्तराः।
 
 ## २२ ०८ स्विष्टकृत्प्रभृति
 
+**वि॰प्र॰ - २२.०८**—
 स्विष्टकृत्प्रभृति समानमापिण्डनिधानात् ८  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 8. (The rites) from the Sviṣṭakṛt down to the offering of the Piṇḍas are the same (as at the Śrāddha).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **स्विष्टकृत्प्रभृति पिण्डनिधानान्तं** कर्म कृत्स्नं मासिश्राद्धवदिहापि कर्तव्यमित्यर्थः ।
 अत्र मांसौदनात् पिष्टाच्च स्विष्टकृत्, ततो जयादि ।
 अथ ब्राह्मणानामुपवेशनं हस्तेषूदपात्रानयनमलङ्कारः ।
@@ -16564,27 +14356,20 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 एतदेवास्मिन्नहनि भोजनं, नान्यत् ।
 आरब्धे चाभोजनमासमापनादिति ।
 पञ्चयज्ञाश्च लुप्यन्ते ॥८॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **स्विष्टकृदादि** तन्त्रशेषं सर्वाभिमर्शनादि च प्रदक्षिणीकृत्येत्येवमन्तं ब्राह्मणभोजनं, पिण्डनिधानं, ग्रासवरार्ध्यं प्राश्नीयादित्येवमन्तं, सर्वं पदार्थजातं मासिश्राद्धवदिहापि कर्तव्यमेवेत्यर्थः ।
 तत्र च मांसौदनात् पिष्टान्नाच्च स्विष्टकृते सहावदानमिति भेदः ॥८॥
-</details>
-
-स्विष्टकृत्प्रभृति समानमापिण्डनिधानात् ।
 
 ## २२ ०९ अन्वष्टकायामेवैके
 
+**वि॰प्र॰ - २२.०९**—
 अन्वष्टकायामेवैके पिण्डनिधानमुपदिशन्ति ९  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 9. Some (teachers) prescribe the Piṇḍa offering for the day after the Aṣṭakā.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 न पिण्डनिधानमित्युच्यमानेऽन्वष्टकायामपि पिण्डनिधानं न स्यात् ।
 अष्टका प्रकृता ।
 तत्र कः प्रसङ्गो यदन्वष्टकायां न स्यात् ।
@@ -16592,10 +14377,8 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 अतः कृत्स्नस्य कर्मणो विषयो भवति सापूपस्य सान्वष्टकस्येति ।
 तेन दध्यञ्जलिः कृत्स्नैकाष्टकाकरणात् विकल्प्यते सापूपेन सान्वष्टकेनेति केचित् ।
 वयं तु ब्रूमः— अष्टकायामकृतायां भोजनमस्य न भवतीत्येतदर्थमेव वचनमन्वष्टकायां यत् पिण्डदानं तदिह......नास्मिन् कर्मणि पृथक्कर्तव्यमिति ॥९॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 या श्वोभूतोऽन्वष्टकेति विधास्यते तस्याम् **अन्वष्टकायामेव पिण्डनिधानं** पिण्डप्रदानं नाष्टकायाम् **इत्येके** आचार्या **उपदिशन्ति** ।
 केचित्—न पिण्डनिधानमेके इति वक्तव्ये अन्वष्टकायामेवैक इत्येवं वचनमेतज्ज्ञापयति–विकल्पोऽत्र विधीयमानः कृत्स्नस्य कर्मणः सापूपहोमस्य सान्वष्टकस्य विषये भवतीति ।
 तेन दधिहोमः कृत्स्नेनान्वष्टकान्तेनाष्टकाकर्मणा विकल्प्यत इति ।
@@ -16616,26 +14399,19 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 यद्वा—गोस्स्थाने छाग एवालब्धव्यः, प्रस्तुतसमानयोगक्षेमे "ऐन्द्राग्नं पुनरुत्सृष्टमालभेत" (तै.सं.२-१-१०.) इत्यत्र गोः पुनरुत्सृष्टस्य स्थाने "पुनरुत्सृष्टश्छागः" इति भरद्वाजसूत्रदर्शनात् ।
 अपि वात्यन्तलघुरपि दधिहोमपक्षः कलियुगे व्यवस्थितो द्रष्टव्यः ।
 प्रमाणं तु त्रैविद्यवृद्धाश्शिष्टा एव ॥९॥
-</details>
-
-अन्वष्टकायामेवैके पिण्डनिधानमुपदिशन्ति ।
 
 ## २२ १० अथैतदपरन् दध्न
 
+**वि॰प्र॰ - २२.१०**—
 अथैतदपरं दध्न एवाञ्जलिना जुहोति यया +++(ऋचा)+++ ऽपूपम् १०  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 10. Here (follows) another (way for celebrating the Aṣṭakā sacrifice). He sacrifices curds with his joined hands in the same way as the cake.
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 एवं मुख्यकल्पमुपदिश्य, अथानुकल्पमुपदिशन्ति—
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 एवमष्टकायां मुख्यः कल्पो दर्शितः ।
 अथानुकल्पः **यया** ऋचा जुहोति "यां जना" इत्येतया तया दध्नः पूर्णेना**ञ्जलिना** जुहोति ।
 तन्त्रस्य विधानात् अञ्जलिना होमत्वाच्चापूर्वो दध्यञ्जलिः ।
@@ -16660,10 +14436,8 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 नान्वष्टकायाः ।
 यदि तस्या अपि प्रत्याम्नायः स्यात् तामभिधायायमनुकल्पो वक्तव्यस्स्यादिति । )
 अन्ये तु सापूपस्य सान्वष्टकस्य कृत्स्नस्याष्टकाकर्मणो निवर्तको दध्यञ्जलिरिति ॥१०॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **यया** "यां जनाः" इत्येतया **अपूपं** जुहोति, तया ऋचा **दध्नस्**स्वावदानधर्मेणावदाया**ञ्जलिना जुहोति** ।
 पार्वणवच्चाग्निमुखान्ते दधिहोमः, अपूपहोमवच्चावदानम् ।
 "येन जुहोति तदग्नौ प्रतितप्य" इत्यादिकं लेपाञ्जनं चान्येन कारयितव्यम् ।
@@ -16675,44 +14449,32 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 अयं च दधिहोमाविधिर्होमानामेव स्थाने; "दध्न एवाञ्जलिना जुहोती"ति जुहोतिशब्दस्य स्वारस्यात् ।
 तेनास्मिन्नपि पक्षे ब्राह्मणभोजनपिण्डप्रदानयोरावृत्तिः ।
 तस्मात् सप्तम्यां रात्रौ ब्राह्मणान्निमन्त्र्याष्टम्यां होमस्थाने दधिहोमः, ततोऽपराह्णे भोजनादि सर्वमविकृतं, नवम्यामन्वष्टकापीति सिद्धम् ॥१०॥
-</details>
-
-अथैतदपरं दध्न एवाञ्जलिना जुहोति ययाऽपूपम् ।
 
 ## २२ ११ अत एव
 
+**वि॰प्र॰ - २२.११**—
 अत +++(=अष्टकागाव)+++ एव यथार्थं मासं शिष्ट्वा श्वोभूतेऽन्वष्टकाम् ११  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 11. Having left over from the meat of the (cow, see above, 3. 4) as much as is required, on the day after (the Aṣṭakā) (he performs) the rite of the Anvaṣṭakā.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **अत एवा**स्या एव गोरेकाष्टकायामालब्धायां मांसं यस्य यथार्थं यावत्प्रयोजनं शिष्ट्वा श्वोभूते नवम्यामन्वष्टकानाम कर्म कर्तव्यम् ।
 भूयांसमतो माहिषेणेत्यादीनां निवृत्त्यर्थ एवकारः ॥११॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **श्वोभूते** नवम्याम् **अन्वष्टकाख्यं** कर्म कर्तव्यम् ।
 **अत एव** गोरष्टकायामालब्धायाः **मांसं यथार्थं** यथाप्रयोजनं **शिष्ट्वा** इत्येतत्प्रथमपक्षविषयम् ॥११॥
-</details>
-
-अत एव यथार्थं माँसँ शिष्ट्वा श्वोभूतेऽन्वष्टकाम् ।
 
 ## २२ १२ तस्या मासिश्राद्धेन
 
+**वि॰प्र॰ - २२.१२**—
 तस्या मासिश्राद्धेन कल्पो व्याख्यातः १२  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 12. This rite has been explained in the description of the monthly Śrāddha.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 मासिश्राद्धवदन्वष्टका कर्तव्येत्यर्थः ।
 कल्पातिदेशात् द्रव्यदेवतादि सर्वमिह प्राप्यते ।
 "तत्रान्नस्योत्तराभिर्जुहोती"त्यत्र मांससंसृष्टस्यान्नस्य होममिच्छन्ति ।
@@ -16836,70 +14598,52 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 इति ॥
 प्रयोगश्च–पार्वणश्राद्धवदेव ।
 एतावदत्र नाना युग्मा ब्राह्मणाः प्रदक्षिणमुपचारो यज्ञोपवीतं यवैस्तिलार्थ इति ॥१२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 तस्या अन्वष्टकायाः कल्पो मासिश्राद्धवत्कर्तव्य इत्यर्थः ।
 कल्पातिदेशात् सर्वमिह द्रव्यदेवतादिकं प्राप्यते ।
 तस्मान्निमन्त्रणादि ग्रासप्राशनान्तं सर्वं मासिश्राद्धवदविकृतं कर्तव्यम् ॥१२॥
-</details>
-
-तस्या मासिश्राद्धेन कल्पो व्याख्यातः ।
 
 # २६ प्रकीर्णकर्माणि
 
 ## २२ १३ सनिमित्वोत्तरान् जपित्वाऽर्थम्
 
+**वि॰प्र॰ - २२.१३**—
 सनिम्+++(=भिक्षणम्)+++ इत्वोत्तरान् +++("अन्नमिव ते दृशे भूयास"मित्यादीन् सप्त)+++ जपित्वा ऽर्थं +++(=अपेक्षाम्)+++ ब्रूयात् १३  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 13. If he goes out in order to beg for something, let him murmur the next (Mantras, II, 21, 10-16) and then state his desire.
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 अथावशिष्टानां मन्त्राणां येषु विनियोगस्तानि कर्माणि व्याचष्टे—
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 सन्यर्थं दातारं गत्वा ।
 भिक्षणलभ्यं धनं सनिरित्युच्यते ।
 सनिमित्वा **उत्तरान्**मन्त्रान् "अन्नमिव ते दृशे भूयासम्" इत्यादीन् सप्त जपित्वा ।
 तमर्थं प्रब्रूयात् यदर्थमागतः ।
 सप्तमे मन्त्रे असावित्यत्र प्रदातुर्नामग्रहणं, सम्बुध्या ॥१३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **सनिर्**याञ्चा भिक्षणम् ।
 केचित्—भिक्षणलब्धं धनमिति ।
 या सनिः "भिक्षणे निमित्तमाचार्यो विवाहो यज्ञे मातापित्रोर्बुभूर्षार्हतश्च नियमविलोपः" "तत्र गुणान् समीक्ष्य यथाशक्ति देयम्" (आप.ध.२-१०-१,२) इति धर्मशास्त्रेऽवगता, तामुद्दिश्य **इत्वा** गत्वा ।
 **उत्तरान्** मन्त्रान् "अन्नमिव ते दृशे भूयासं" इत्यादीन् सप्त **जपित्वा तमर्थं** प्रयोजनं ब्रूयात्, यं भिक्षेत तं बोधयति "आचार्यार्थं भिक्षामि भवन्तम्" इति ।
 एवमुत्तरेष्वपि भिक्षणनिमित्तेषु विशेषः विवाहार्थमित्यादिः ।
 सप्तमे च मन्त्रे "असा"वित्यत्र समबुद्ध्या दातुर्नामग्रहणम् ॥१३॥
-</details>
-
-सनिमित्वोत्तरान् जपित्वाऽर्थं ब्रूयात्।
 
 ## २२ १४ रथं लब्ध्वा
 
+**वि॰प्र॰ - २२.१४**—
 रथं लब्ध्वा योजयित्वा प्राञ्चमवस्थाप्योत्तरया +++("अङ्कौ न्यङ्कौ"इत्येतया)+++ रथचक्रे अभिमृशति पक्षसी वा १४  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 14. If he has obtained a chariot, he has the horses put to it, lets it face the east, and touches with the next (verse, II, 21, 17) the two wheels of the chariot or the two side-pieces.
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 इदानीं यदि याच्ञया रथादीनि लब्धानि, तदा केन विधिना स्वीकारः? इत्युत्तरे विधये आरभ्यन्ते—
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 यदि रथो लभ्यते ततस्तं लब्ध्वा योजयति कर्मकरैर्युगधुरोः करोति ।
 तं प्राङ्मुखमवस्थाप्य **उत्तरयर्चा** "अङ्कौ न्यङ्कावभित" इत्येतया ।
 रथचक्रे उभे सहाभिमृशति पाणिभ्यामुभाभ्याम् । अथवा **पक्षसी** अभिमृशति ।
@@ -16908,28 +14652,21 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 सकृदेव मन्त्रः ।
 पाणिभ्यामुभाभ्यामभिमर्शनम् ।
 तथा चाश्वलायनः—"रथमारोक्ष्यन्नाना पाणिभ्यां चक्रे अभिमृशेत् ( आश्व.गृ.२-६-१) इति ॥१४॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 रथश्चेल्लब्धः तं कर्मकरैर्वाहाभ्यां **योजयित्वा**थ तं **प्राञ्चं** प्राङमुखम् **अवस्थाप्य उत्तरया** "अङ्कौ न्यङ्कौ" इत्येतया **रथचक्रे** उभे पाणिभ्यां युगपद् **अभिमृशति** ।
 अपि **वा पक्षसी** ईषे ।
 अन्यथापि पदार्थमाहुः ॥१४॥
-</details>
-
-रथं लब्ध्वा योजयित्वा प्राञ्चमवस्थाप्योत्तरया रथचक्रे अभिमृशति पक्षसी वा।
 
 ## २२ १५ उत्तरेण यजुषाऽधिरुह्योत्तरया
 
+**वि॰प्र॰ - २२.१५**—
 उत्तरेण यजुषा +++("अध्वनामध्व" इत्यनेन)+++ ऽधिरुह्योत्तरया +++("अयं वामश्विमा रथ"इत्येतया )+++ प्राचीमुदीचीं वा दिशमभिप्रयाय यथार्थं यायात् १५  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 15. With the next Yajus (II, 21, 18) he should mount, and drive with the next (verse, II, 21, 19) towards the east or north, and should then drive off on his business.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 ततः **उत्तरेण यजुषा** "अध्वनामध्वपत्" इत्यनेन ।
 रथं स्वमधिरोहति ।
 ततः **उत्तरयर्चा** "अयं वामश्विना रथ" इत्येतया ।
@@ -16938,54 +14675,40 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 एतद्विधानं क्रयादिलब्धस्यापि रथस्य प्रथमारोहणे भवति ।
 द्वितीयादिषु तु न भवति ।
 लब्ध्वेति वचनात् ॥१५॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 तेन **उत्तरेण** "अध्वनामध्वपते" इत्यनेन **यजुषा** रथं स्वयम् **अधिरुह्य** ।
 दीर्घश्छान्दसः ।
 **उत्तरया** "अयं वामश्विना" इत्येतया ।
 **प्राचीमुदीचीं वा दिशमभिप्रयाय** प्रस्थायादृष्टार्थं, ततो **यथार्थं** प्रयोजनानुसारेण **यायान्** गच्छेत् ॥१५॥
 केचित्— लब्ध्वेति वचनात् क्रयादिलब्धस्यापि रथादेः प्रथमारोहणे विधिरयं भवतीति ।
 नैतत्; प्रकृतयाच्ञादिना लब्धरथादिविषयत्वेनैवास्य वाक्यस्यार्थवत्त्वोपपत्तेः, "याच्ञया रथादीनि लब्ध्वा" इति भाष्यविरोधाच्च ॥१५॥
-</details>
-
-उत्तरेण यजुषाऽधिरुह्योत्तरया प्राचीमुदीचीं वा दिशमभिप्रयाय यथार्थं यायात् ।
 
 ## २२ १६ अश्वमुत्तरैरारोहेत् 
 
+**वि॰प्र॰ - २२.१६**—
 अश्वमुत्तरैर् +++(ऽअश्वोऽसि हयोऽसिऽइत्यादिभिः)+++ आरोहेत् १६  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 16. Let him mount a horse with the next (formulas, II, 21, 20-30),
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 लब्ध्वेत्यनुवर्तते ।
 **उत्तरैर्** एकादशभिः "अश्वोऽसि हयोऽसि" इत्यादिभिः ।
 रथलाभवदश्वलाभो व्याख्यातः ॥१६॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **अश्वश्**चेद्याच्ञया लब्धः **तमुत्तरैर्** मन्त्रैः "अश्वोऽसि" इत्यादिभिर् **आरोहेत्** ॥१६॥
-</details>
-
-अश्वमुत्तरैरारोहेत् ।
 
 ## २२ १७ हस्तिनमुत्तरया 
 
+**वि॰प्र॰ - २२.१७**—
 हस्तिनमुत्तरया +++(ऽहस्तियशसमसीऽत्येतया)+++ १७  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 17. An elephant with the next (formula, II, 21, 31).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 लब्ध्वाऽऽरोहेदिति वर्तते ।
 **उत्तरया** "हस्तियशसमसी"त्येतया ।
 तत्रासाविति हस्तिनो नामग्रहणम् ।
@@ -16993,70 +14716,54 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 आरुह्य तूष्णीमङ्कुशाभिधानम् ।
 मन्त्रे चाभिनिदधामीति द्रष्टव्यः ।
 तेन मन्त्रे लिङ्गस्याविरोधः ॥१७॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 पूर्ववद्व्याख्यानम् ।
 **उत्तरया** "हस्तियशसं" इत्येतया ।
 असावित्यत्र च सम्बुद्ध्या ऐरावतेति गजनामग्रहणम् ।
 अत्र यद्यपि "वज्रेणाभिनिदधाम्यसौ" इतिलिङ्गादङ्कुशाभिधानार्थता मन्त्रस्य; तथापि "हस्तिनमुत्तरयाऽऽरोहेत्" इति वाचनिकविनियोगस्य बलवत्त्वात्तदनुसार्येव मन्त्रो व्याख्यातव्यः ॥१७॥
-</details>
-
-हस्तिनमुत्तरया ।
 
 ## २२ १८ ताभ्याँ रेषणे
 
+**वि॰प्र॰ - २२.१८**—
 ताभ्याँ +++(भूमौ पतितस्य)+++ रेषणे +++(=शरीरोपमर्दे)+++ पूर्ववत् +++("स्योना पृथिवी"इत्येताभ्यां)+++ पृथिवीम् अभिमृशेत् १८
 
-###### ०८ स्योना पृथिवि
+स्यो॒ना᳓+++(=सुखरूपा)+++ पृथिवि भव+  
+अनृक्ष॒रा᳓+++(=कण्टकादिरहिता)+++ नि॒वे᳓श᳜नी ।  
+य᳓च्छा᳜ न॒श् श᳓र्म᳜ स॒प्र᳓थाः᳜+++(=सकीर्तिः)+++ ।
 
-स्योना᳓+++(=सुखरूपा)+++ पृथिवि भव+  
-अनृक्षरा᳓+++(=कण्टकादिरहिता)+++ निवे᳓शनी ।  
-य᳓च्छा नश् श᳓र्म सप्र᳓थाः+++(=सकीर्तिः)+++ ।
-
-बड् इ॒त्था+++(त्थं)+++ पर्व॑तानाङ्+++(→मेघानाम्)+++  
-खि॒द्रम्+++(=छिद्रं →छेदनम्)+++ बि॑भर्षि पृथिवि ।  
-प्र या भू॑मि प्रवत्वति+++(=प्रवणवति)+++  
-म॒ह्ना+++(=महिम्ना)+++ +++(देवादीन्)+++ जि॒नोषि॑+++(=तर्पयसि)+++ म॒हि॒नि॒+++(=महति)+++ ।+++(र४)+++  
+ब᳓ड् इ॒त्था᳓+++(त्थं)+++ प᳓र्व᳜तानाङ्+++(→मेघानाम्)+++  
+खि॒द्र᳓म्+++(=छिद्रं →छेदनम्)+++ **बिभर्षि** पृथिवि ।  
+प्र᳓ या᳓ भू᳜मि प्रवत्वति+++(=प्रवणवति)+++  
+म॒ह्ना᳓+++(=महिम्ना)+++ +++(देवादीन्)+++ जि॒नो᳓षि᳜+++(=तर्पयसि)+++ महिनि+++(=महति)+++ ।+++(र४)+++  
 +++(अत्र देवप्रीत्या वृष्टिरिति चक्रम् उच्यते।)+++
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+18. [#4]  If any harm is done him by these two (beasts), let him touch the earth as indicated above.
 
-18. [f4]  If any harm is done him by these two (beasts), let him touch the earth as indicated above.
+- #4 :   See VII, 19, 11. On reṣaṇe, comp. below, 23, 9.
 
-[f4]:  See VII, 19, 11. On reṣaṇe, comp. below, 23, 9.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 ताभ्यां अश्वहस्तिभ्यां, **रेषणे** शरीरोपमर्दे जाते **पूर्ववत्** हेमन्तप्रत्यवरोहणवत् **पृथिवीमभिमृशेत्** ।
 "स्योना पृथिवि" "बडित्थे"त्येताभ्याम् ।
 पूर्ववदिति न जातकर्म गृह्यते, व्यवधानात् ॥१८॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **ताभ्यां** तयोरश्वहस्तिनोः ।
 **रेषणे** मरणे सति ।
 **पूर्ववत्** हेमन्तप्रत्यवरोहणवत् "स्योना पृथिवी" इत्येताभ्यां **पृथिवीमभिमृशेत्** ।
 केचित्—ताभ्यां अश्वहस्तिभ्याम् ।
 प्रमादाद्भूमौ पतितस्य रेषणे शरीरोपमर्दे जाते इति ॥१८॥
-</details>
-
-ताभ्याँ रेषणे पूर्ववत् पृथिवीमभिमृशेत्।
 
 ## २२ १९ संवादमेष्यन् सव्येन
 
+**वि॰प्र॰ - २२.१९**—
 संवादम्+++(=ऋणादानादिव्यवहारः)+++ एष्यन्सव्येन पाणिना छत्रं दण्डञ् चादत्ते १९  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 19. If he is going to a dispute, he takes the parasol and the staff in his left hand.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 यत्र स्थानेऽर्थादिनिमित्ते प्रत्यर्थिभिः सम्वदते स **सम्वादः ।
 तमेष्यन्** तत्रापराजयाय **सव्येन पाणिना छत्रं दण्डञ्चादत्ते** ।
 पाणिग्रहणमुत्तरार्थम् ।
@@ -17064,30 +14771,23 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 तेन फलीकरणहोमः पाणिनैव कर्तव्यः, न पात्रेण अन्यथा मुष्टिशब्दस्य परिमाणवाचित्वस्यापि दर्शनादस्याप्रसङ्गः ॥१९॥
 
 इति श्रीहरदत्तमिश्रविरचितायां गृह्यवृत्तावनाकुलायां द्वाविंशः खण्डः ॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **सम्वादः** ऋणादानादिव्यवहारः ।
 केचित्—यत्र स्थाने प्रत्यर्थिभिस्संवदत इति ।
 ऋणादानादिव्यवहारं कर्तुमेष्यन् व्यवहारे जयमिच्छन्नित्यर्थः । शेषं व्यक्तम् ॥१९॥
 इति श्रीसुदर्शनाचार्यविरचिते गृह्यतात्पर्यदर्शने द्वाविंशः खण्डस्समाप्तः ॥
-</details>
-
-संवादमेष्यन् सव्येन पाणिना छत्रं दण्डं चादत्ते ॥
 
 ## २३ ०१ दक्षिणेन फलीकरणमुष्टिमुत्तरया
 
+**वि॰प्र॰ - २३.०१**—
 दक्षिणेन फलीकरणमुष्टिमुत्तरया +++(ऽअव जिह्वकेऽत्येतया )+++ हुत्वा  
 गत्वोत्तरां +++("आ ते वाचमास्यां"इत्येताम्)+++ जपेत् १
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 1. Having sacrificed, with his right hand, a fist full of chaff with the next (verse, II, 21, 32), he should go away and murmur the next (verse, 33).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 छत्रदण्डौ सव्येन पाणिना धारयन्नेव **दक्षिणेन** पाणिना फलीकरणानां मुष्टिं जुहोति ।
 **उत्तरयर्च्चा** "अव जिह्वके"त्येतया ।
 तत्रासाविति प्रत्यर्थिनो नामनिर्देशः प्रथमया ।
@@ -17099,31 +14799,24 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 अवाचीनेन मुष्टिना होमः ।
 "अवयज इति" लिङ्गात् ।
 दक्षिणेनेति वचनं होमकाले छत्रदण्डयोः सव्येन धारणार्थम्  सव्यस्य व्यापृतत्वात् दक्षिणेनैव होमः इति ॥१॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 सव्यपाणिधृतच्छत्रदण्ड एव **दक्षिणेन** पाणिना **फलीकरणमुष्टिमुत्तरया** "अव जिह्वक" इत्येतया स्वाग्नौ जुहोति ।
 "असा"वित्यत्र सोमशर्मेति प्रथमया प्रत्यर्थिनो नामग्रहणम् ।
 यावदुक्तधर्मश्चायं होम इति पूर्वमेवोक्तम् ।
 केचित्—परिस्तरणमुभयतस्तूष्णीं पर्युक्षणं च कर्तव्यम्, मुष्टिना चावाचीनेन होम इति ।
 ततस्संवाददेशं **गत्वा** प्रत्यर्थिनं पश्यन्नुत्तरां "आ ते वाचं" इत्येतां जपेत् ।
 इह च सम्बुध्या नामनिर्देशः प्रत्यर्थिन एव ॥१॥
-</details>
-
-दक्षिणेन फलीकरणमुष्टिमुत्तरया हुत्वा गत्वोत्तरां जपेत् ।
 
 ## २३ ०२ क्रुद्धमुत्तराभ्यामभिमन्त्रयेत
 
+**वि॰प्र॰ - २३.०२**—
 क्रुद्धमुत्तराभ्याम् +++("या त एषा रराट्या"इत्येताभ्याम्)+++ अभिमन्त्रयेत विक्रोधो भवति २
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 2. Over an angry person let him recite the two next (formulas, II, 22, 1. 2); then his anger will be appeased.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **उत्तराभ्यां** "या त एषा रराट्या" इत्येताभ्याम् ।
 तत्र मन्त्रयोर्लिङ्गे विशेषाभावात् क्रुद्धमिति लिङ्गमविवक्षितम् ।
 तेन स्त्रियामपि भवति ।
@@ -17133,31 +14826,24 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 यस्य क्रोधविगमं चिकीर्षति तत्र कर्तव्यमित्यर्थः ।
 क्रोधश्चात्मविषयः ।
 परविषयो वा ॥२॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 यदि क्रुद्धः प्रत्यर्थी वा व्यवहारद्रष्टा वा, तत्क्रोधशान्तिं चासाविच्छति, तदा **उत्तराभ्यां** "या त एषा" इत्येताभ्यां **क्रुद्धम्** इतरं **वाभिमन्त्रयेत** ।
 अनेन चाभिमन्त्रणेन क्रुद्धो **विक्रोधो** विगतक्रोधो भवति ।
 फलविधिश्चायम् ।
 नार्थवादमात्रं, सूत्रकारेण बद्धत्वात् ॥२॥
-</details>
-
-क्रुद्धमुत्तराभ्यामभिमन्त्रयेत विक्रोधो भवति ।
 
 ## २३ ०३ असम्भवेप्सुः परेषाँ
 
+**वि॰प्र॰ - २३.०३**—
 असंभवेप्सुः+++(=मैथुनं विवारयिषुः)+++ परेषां+++(=परनराणाम्)+++ स्थूलाऽऽढारिका+++(=गौलिका सरीसृपविशेषः, या शतचरणा नाम)+++जीवचूर्णानि कारयित्वोत्तरया +++("अव ज्यामिव धन्वन"इत्येतया)+++ सुप्तायास् सम्बाध+++(=योनौ)+++ उपवपेत् ३  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+3. [#1]  One who wishes that his wife should not be touched by other men, should have big living centipedes ground to powder, and should insert (that powder) with the next (formula, II, 22, 3), while she is sleeping, into her secret parts.
 
-3. [f1]  One who wishes that his wife should not be touched by other men, should have big living centipedes ground to powder, and should insert (that powder) with the next (formula, II, 22, 3), while she is sleeping, into her secret parts.
+- #1 :   23, 3. Comp. Hiraṇyak. I, 4, 14, 7.
 
-[f1]:  23, 3. Comp. Hiraṇyak. I, 4, 14, 7.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 ( **असंभवेप्सुः**, अमैथुनेप्सुः) ।
 सम्भवो मैथुनम् ।
 श्रूयते च—"काममाविजनितोः सम्भवामेति (तै.सं.२-५-५) ।
@@ -17171,10 +14857,8 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 **उत्तरया** "अव ज्यामिव धन्वन" इत्येतया ।
 एवं कृते संबाध उपभोगयोग्यो न भवति व्यभिचारशङ्कायामिदम् ।
 वेश्याविषयं वा ॥३॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 यः प्रवत्स्यन् गृहे वा प्रजातन्तुं रक्षितुं स्वभार्यायां परपुरुषशुक्लस्यासम्भवमिच्छति स **परेषामसम्भवेप्सुः** ।
 तस्योपायोपदेशः—
 स्थूलाढारिकाया जीवन्त्याश्चूर्णान्यन्येन कारयति ।
@@ -17184,50 +14868,36 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 **जीवचूर्णानि** चाश्मादिना महता प्रहारेण मार्यमाणायां भवन्ति ।
 ततस्तानि चूर्णान्य् **उत्तरया** "अव ज्यामिव धन्वनः" इत्येतया **सुप्तायाः सम्बाधे** योनावुपवपेत् ।
 एवं कृते सम्बाध उपभोगयोग्यो न भवति ॥३॥
-</details>
-
-असम्भवेप्सुः परेषाँ स्थूलाढारिकाजीवचूर्णानि कारयित्वोत्तरया सुप्तायास्सम्बाध उपवपेत्।
 
 ## २३ ०४ सिद्ध्यर्थे बभ्रुमूत्रेण
 
+**वि॰प्र॰ - २३.०४**—
 +++(सम्भोगयोग्यता)+++सिद्ध्यर्थे बभ्रु+++(गो)+++मूत्रेण +++(योनिं)+++ प्रक्षालयीत ४
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 4. For success (in the generation of children) let him wash (his wife) with the urine of a red-brown cow.
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 अथ यदा परपुरुषशङ्काऽपैति तदा स्वशुक्लसम्भवसिध्यर्थे भैषज्यमुच्यते—
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **सिध्यर्थे** कार्यसिद्धेः प्रार्थनायां उपभोगयोग्यत्वे चिकीर्षित इत्यर्थः ।
 तदा **बभ्रुमूत्रेण** सम्बाधस्य **प्रक्षालनं** कर्तव्यम् ।
 इदमत्र भैषज्यमित्यर्थः ।
 बभ्रूः कपिलवर्णा गौः ॥४॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 कपिलायाः गोमूत्रेण प्रक्षालयीत सम्बाधम् ॥४॥
-</details>
-
-सिद्ध्यर्थे बभ्रुमूत्रेण प्रक्षालयीत ।
 
 ## २३ ०५ सिद्ध्यर्थे यदस्य
 
+**वि॰प्र॰ - २३.०५**—
 सिद्ध्यर्थे यदस्य गृहे पण्यं स्यात् तत उत्तरया +++(ऽयदहं धनेनेऽत्येतया)+++ जुहुयात् ५
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 5. For success (in trade) let him sacrifice with the next (verse - II, 22, 4 - some portion) from the articles of trade which he has in his house.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **अस्य** कुटुम्बिनो गृहे **यत्** द्रव्यं **पण्यं** क्रय्यं तस्य सिध्यर्थे अर्धापकर्षादिना सिद्धिस्स्यादित्येवमर्थम् ।
 तस्मात् द्रव्यात् किञ्चिदादाय **उत्तरयर्चा** "यदहं धनेने"त्येतया जुहुयात् ।
 सिद्धिर्भवति ।
@@ -17241,63 +14911,47 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 गृहे पण्यमिति वचनात् क्षेत्रादिविषये न भवति ।
 पुनः सिध्यर्थवचनं अस्य कर्मान्तरत्वज्ञापनार्थम् ।
 अन्यथा पूर्वस्यैव विकल्पविधिस्सम्भाव्येत ॥५॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 क्रय्यद्रव्यानुसारेणाज्यभागान्तमग्निमुखान्तं वा कृत्वा, तस्मात्पण्यादादायो**त्तरया** "यदहं धनेन" इत्येतया **जुहुयात्** ।
 अत्र तत इति वचनान्न प्राणिद्रव्याद्धोमः, ततोऽवदानेऽङ्गवैकल्यापत्तेः ।
 केचित्—अस्येति वचनादन्येन तद्धितैषिणा होतव्यम् ।
 मन्त्रे चाहमित्यस्य न विरोधः, स एव भूत्वा स जुहोतीति ॥५॥
-</details>
-
-सिद्ध्यर्थे यदस्य गृहे पण्यँ स्यात्तत उत्तरया जुहुयात् ।
 
 ## २३ ०६ यङ् कामयेत
 
+**वि॰प्र॰ - २३.०६**—
 यं कामयेत नायम् अविच्छिद्येतेति जीव+++(गो)+++विषाणे +++(पूरयितुम्)+++ स्वं मूत्रमानीय सुप्तमुत्तराभ्यां +++(ऽपरि त्वा गिरेरऽमित्येताभ्यां)+++ त्रिः प्रसव्यं परिषिञ्चेत् ६  
 
-<details open=><summary>Oldenberg</summary>
+**Oldenberg**—
+6. [#2]  If he wishes that somebody be not estranged from him, let him pour his own urine into the horn of a living animal, and sprinkle (it) with the next two (verses, II, 22, 5. 6) three times from right to left around (the person) while he is sleeping.
 
-6. [f2]  If he wishes that somebody be not estranged from him, let him pour his own urine into the horn of a living animal, and sprinkle (it) with the next two (verses, II, 22, 5. 6) three times from right to left around (the person) while he is sleeping.
+- #2 :   6, 7. Comp. Pāraskara III, 7; Hiraṇyak. I, 4, 13, 19 seqq.
 
-[f2]:  6, 7. Comp. Pāraskara III, 7; Hiraṇyak. I, 4, 13, 19 seqq.
-</details>
-
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **यं** भृत्यं मत्तोऽयं न छिद्येतोति **कामयेत** नापगच्छेदिति यावज्जीवं मदधीन एव स्यादिति तत्र तत्कामे जीवतो गोर्विषाणं स्वयं पतितमादाय स्वं मूत्रमानीय तेन तं भृत्यं सुप्तं **उत्तराभ्यां** "परि त्वा गिरेरम्" इत्येताभ्यां त्रिः प्रसव्यं परिषिञ्चेत् ।
 जीववचनं मृतस्य निवृत्यर्थम् ।
 गौरित्युपदेशः ।
 आनीयेति वचनात् पूर्वमन्यस्मिन् पात्रे मूत्रयित्वा शौचञ्च कृत्वा ततो विषाणोपनयनम् ।
 परिषीतोऽसि इति मन्त्रलिङ्गात् स्त्रीष्विदं न भवति ॥६॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **यं** भर्तारं सपत्न्यामन्यस्यां वा इन्द्रियदौर्बल्यादनुरक्तं या स्त्री **कामयेत** अयं भर्ता **मत्** मत्तो **न च्छिद्येत** अस्य मय्यविच्छेदेन स्नेहस्स्यादिति सा स्त्री **जीवविषाणे** जीवन्त्या गोर्विषाणे बलात्पातिते स्वं **मूत्रमानीय** तेन भर्तारं **सुप्तं उत्तराभ्यां** "परि त्वा गिरेरमहं" इत्येताभ्यां **त्रिः प्रसव्यं परिषिञ्चेत्** ।
 अत्र चानीयेति वचनात्पूर्वमन्यस्मिन्पात्रे मूत्रयित्वा शौचं च कृत्वा ततो विषाणेऽवनयनम् ॥६॥
 केचित्—भृत्यविषयमेतत् स्वामिनः कर्मेति ।
-</details>
-
-यं कामयेत नायं मच्छिद्येतेति जीवविषाणे स्वं मूत्रमानीय सुप्तमुत्तराभ्याँस्त्रिः प्रसव्यं परिषिञ्चेत् ।
 
 ## २३ ०७ येन पथा
 
+**वि॰प्र॰ - २३.०७**—
 येन पथा दासकर्मकराः पलायेरन् तस्मिन्न् इण्वान्य् +++(दारुमयानि निगलानि)+++ उपसमाधायोत्तरा +++(ऽआवर्तन वर्तयेऽत्येताः)+++ आहुतीर् जुहुयात् ।  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 7. In a path which servants or labourers use to run away, he should put plates (used for protecting the hands when holding a hot sacrificial pan) on (a fire), and should offer the oblations (indicated by the) next (Mantras, II, 22, 7-10).
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 अथ भृत्यादीनां पलायितानां पुनरागमनकामस्य कर्माह—
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ भृत्यानां पलायितानां निवृत्तिमिच्छतः कर्म ये कुर्वन्ति दासा अन्ये वा ते दासकर्मकराः **येन यथा पलायेरन्** तस्मिन् पथि **इण्वानि** दारुमयानि निगलानि **उपसमाधाय** प्रज्वाल्य तस्मिन्नग्नावुत्तराश्चतस्र आहुतीर्जुहुयात् "आवर्तन वर्तये"त्येताः ।
 तत्र चतुर्णामिण्वानां मार्गे, क्रमेण भेदेनोपसमाधानं मन्त्राश्च क्रमेणेति केचित् ।
 अन्ये सकृदेव बहूनामिण्वानामुपसमाधानं होमश्च तत्रैवेति ।
@@ -17308,30 +14962,23 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 मन्त्रेषु च "परिक्रोशो व" इत्यादिबहुवचनमविवक्षितम्, देवताभिधानपरत्वात् ।
 अयमप्यपूर्वो होमः ।
 सर्वेष्व् एतेषु यथा सम्भवम् अग्निर् औपासन एव ॥७॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 दासाश्च भृतिकर्मकराश्च **दासकर्मकराः** ।
 ते **येन पथा पलयेरन्** तस्मिन्पथि भूमावेव **इण्वानि** लोकप्रसिद्धानि दारुमयान्य् **उपसमाधाय** निधाय तेष्वेवानग्नौ "पदे जुहोति" इतिवत् उत्तराः "आवर्तन वर्तन"इत्याद्युत्तरमन्त्रकरणिकाश्चतस्र आज्याहुतीर्जुहुयात्
 अपूर्व चेदं कर्म ।
 अत्र यद्यपि दासकर्मकरा इति बहुवचनं, तथाप्येकस्य द्वयोर्वा पलायनेऽपि भवत्येवेदं कर्म ।
 केचित्—पथीण्वान्यग्नौ प्रज्वाल्य, तत्राग्नावेव होम इति ॥७॥
-</details>
-
-येन पथा दासकर्मकराः पलायेरन् तस्मिन्निण्वान्युपसमाधायोत्तरा आहुतीर्जुहुयात् ।
 
 ## २३ ०८ यद्येनं
 
+**वि॰प्र॰ - २३.०८**—
 यद्येनं वृक्षात् फलमभिनिपतेद् वयो +++(=पक्षी)+++ वा ऽभिविक्षिपेद् अवर्षतर्क्ये वा बिन्दुर् अभिनिपतेत् तदुत्तरैर् +++(ऽयदि वृक्षादिऽत्यादिभिः)+++ यथालिङ्गं प्रक्षालयीत ८
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 8. If a fruit falls on him from a tree, or a bird befouls him, or a drop of water falls on him when no rain is expected, he should wipe that off with the next (Mantras, II, 22, 11-13), according to the characteristics (contained in these Mantras).
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 **एनं** स्नातकं **वृक्षात्** प्रच्युतफलं **यद्यभिनिपतेत्** शिरसि प्रदेशान्तरे वा ।
 **वयः** पक्षी काकादिः एनमभिविक्षिपेत् शिरसि प्रदेशान्तरे वा ।
 यदि वा अवर्षतर्क्ये वर्षं यत्र न तर्क्येत तस्मिन् काले देशे वा **बिन्दुः** अपां स्तोकः अभिनिपतेत् तदङ्गं **उत्तरैः** "यदि वृक्षादि"त्यादिभिः यथालिङ्गं अद्भिः **प्रक्षालयेत्** ।
@@ -17340,37 +14987,28 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 "दिवो नु मा बृहत" इति बिन्दोः ।
 यथालिङ्गवचनं त्रयेऽपि मन्त्राः एकस्मिन्निमित्ते मा भूवन्निति ।
 तीर्थाद्यतिक्रमवत् स्यात् प्रसङ्गः, विधेर्वलीयस्त्वात् ॥८॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 **यद्येनं** द्विजं **वृक्षात्फलं अभि** उपरि नीचैरकस्मात् **पतेत्**, यदि **वा वयः** पक्षी पक्षाभ्यामेनम् **अभिविक्षिपेत्** उपरि पक्षवातेन धुनुयात्, यदि **वा अवर्षतर्क्ये** अभ्रशून्ये नभसि तस्माद् **बिन्दुर्**अपां स्तोकः अभिनिपतेत्, व्याख्यातम् ।
 तत्फलनिपातादिभिरुपहतं शरीराङ्गम् **उत्तरैर्**मन्त्रैर्यथालिङ्गं **प्रक्षालयीत** ।
 तत्र "यदि वृक्षात्" इति फलाभिपाते, "ये पक्षिणः" इति वयोऽभिविक्षेपे, "दिवो नु मा बृहतः" इति बिन्द्वभिनिपाते ।
 यथालिङ्गमिति तु वचनमेकैकस्मिन्निमित्ते त्रिभिस्त्रिभिः प्रक्षालनं मा भूदिति ॥९॥
-</details>
-
-यद्येनं वृक्षात्फलमभिनिपतेद्वयो वाऽभिविक्षिपेदवर्षतर्क्ये वा बिन्दुरभिनिपतेत्तदुत्तरैर्यथालिङ्गं प्रक्षालयीत ।
 
 ## २३ ०९ आगारस्थूणाविरोहणे मधुन
 
+**वि॰प्र॰ - २३.०९**—
 आगारस्थूणाविरोहणे+++(=अङ्कुरजनने)+++, +++(अगारे)+++ मधुन उपवेशने, कुप्त्वां+++(चुल्ल्यां, अम्बरीषे)+++ कपोतपददर्शने, ऽमात्यानां +++(अमा सह वसन्तीति पुत्रभ्रात्रादयः, तेषाम् बहूनाम्)+++
 शरीर-रेषणे+++(=व्याधौ मरणे वा)+++, ऽन्येषु चाद्भुतोत्पातेष्व्  
 अमावास्यायां निशायां +++(= चतुर्धाविभक्तायां रात्रेः द्वतीये भागे)+++ यत्रापां न शृणुयात्  
 तदग्नेरुपसमाधानाद्याज्यभागान्त उत्तरा +++("इमं मे वरुण, तत्वायामि"इत्येकादश)+++ आहुतीर् हुत्वा जयादि प्रतिपद्यते ९  
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 9. If a post of his house puts forth shoots, or if honey is made in his house (by bees), or if the footprint of a dove is seen on the hearth, or if diseases arise in his household, or in the case of other miracles or prodigies, let him perform in the new-moon night, at dead of night, at a place where he does not hear the noise of water, the rites from the putting (of wood) on the fire down to the Ājyabhāga oblations, and let him offer the oblations (indicated in the) next (Mantras, II, 22, 14-23), and enter upon the performance of the Jaya and following oblations.
-</details>
 
-<details open=><summary>हरदत्त-प्रस्तावः</summary>
-
+**हरदत्त-प्रस्तावः**—
 अथाद्भुतप्रायश्चित्तम्—
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथाद्भुतोत्पातप्रायश्चित्तम् ।
 **अद्भुतमपूर्वम्** अदृष्टचरम् ।
 तस्य (अद्भुतस्यादृष्टचरस्य) **उत्पात** उपजनः यद्वा ऊर्ध्वभवा
@@ -17405,10 +15043,8 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 .............तदपि प्रायश्चित्तं विकल्पेन भवति पृथक्तन्त्र इति ।
 तत्रापि शम्याः परिध्यर्थे ।
 अस्यापि प्रायश्चित्तस्यास्मिन्नेव शास्त्र उपदिष्टत्वात् ॥९॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 तत्रा**द्भुताः** स्वभावतः पूर्वमभूतास्सन्तो भवन्तीति ।
 **उत्पाता** इति तु ऊर्ध्वं भवन्ति अव्यक्तावस्थायां प्राप्नुनुवन्ति ।
 अद्भुताश्चोत्पाताश्चेति द्वन्द्वसमासः ।
@@ -17431,24 +15067,19 @@ With the next (formulas, II, 17, 9-26) he should worship (the serpents), should 
 तन्त्रविधानं चास्य आज्यहविष्ट्वात् । आज्यभागान्ते इति त्वर्थकृत्यप्रतिषेधार्थम् ।
 उत्तरा आहुतीः "इमं मे वरुण, तत्त्वा यामि" इत्येकादशाहुतीर्हुत्वा वचनबला**ज्जयादि प्रतिपद्यते ।**
 अत्र प्रजापतय इति प्रतीकेन "प्राजापत्या व्याहृतीः" इतिवत् "प्रजापते न त्वदेतानि" इत्येषैव गृह्यते ॥९॥
-</details>
-
-आगारस्थूणाविरोहणे मधुन उपवेशने कुप्त्वां कपोतपददर्शनेऽमात्यानां शरीररेषणेऽन्येषु चाद्भुतोत्पातेष्वमावास्यायां निशायां यत्रापां न शृणुयात्तदग्नेरुपसमाधानाद्याज्यभागान्त उत्तरा आहुतीर्हुत्वा जयादि प्रतिपद्यते ।
 
 ## २३ १० परिषेचनान्तङ् कृत्वाऽभिमृतेभ्य
 
+**वि॰प्र॰ - २३.१०**—
 परिषेचनान्तं कृत्वा  
 ऽभिमृतेभ्य उत्तरया +++(ऽइमं जीवेभ्यऽ इत्येतया)+++ दक्षिणतो ऽश्मानम् +++(मृत्युवारणार्थम्)+++ परिधिं दधाति १०
 
-<details open=><summary>Oldenberg</summary>
-
+**Oldenberg**—
 10. Having performed (the ceremonies) down to the sprinkling (of water) round (the fire), he puts up towards the south with the next (verse, II, 22, 24) a stone as a barrier for those among whom a death has occurred.
 
 End of the Āpastambīya-Gṛhya-sūtra.
-</details>
 
-<details open=><summary>हरदत्तः</summary>
-
+**हरदत्तः**—
 अथ अमात्यानां शरीररेषणे इत्यस्मिन्नद्भुते कश्चिद्विशेषः येषां पूर्वापरा अन्वञ्चः प्रमीयन्ते ते **अभिमृतास्**तेभ्यस्तदर्थं तेषां मृत्युशमनार्थं उत्तरं कर्म होममिमं कृत्वा परिषेचनान्तेऽश्मानं **परिधिं** अन्तर्धानं मृत्त्युनिवारणार्थं प्रतिष्ठापयति **उत्तरयर्चा** "इमं जीवेभ्य" इत्येतया ।
 अभ्यासः प्रश्नसमाप्तिद्योतकः ।
 परिधिमिति वचनात् तस्याश्मनः प्रच्यावनं न कार्यम्, तत्रैव प्रतिष्ठितो भवति ॥१०॥
@@ -17456,10 +15087,8 @@ End of the Āpastambīya-Gṛhya-sūtra.
 समाप्तश्चोत्तमोऽष्टमः पटलः ॥
 
 ॥ संपूर्णाऽनाकुला वृत्तिः ॥
-</details>
 
-<details open=><summary>सुदर्शनः</summary>
-
+**सुदर्शनः**—
 ततः **परिषेचनान्तं** तन्त्रशेषं करोति ।
 शम्याः परिध्यर्थे इति पूर्वमेवोक्तम् ।
 केचित्– आज्यभागान्त इत्यनेन तन्त्रप्राप्तौ सिद्धायामग्नेरुपसमाधानादिवचनमग्निमात्रस्योपसमाधानार्थम् ।
@@ -17480,23 +15109,20 @@ End of the Āpastambīya-Gṛhya-sūtra.
 अष्टमश्च पटलस्समाप्तः ॥
 
 ॥ समाप्तेयं गृह्यसूत्रव्याख्या ॥
-</details>
-
-परिषेचनान्तं कृत्वाऽभिमृतेभ्य उत्तरया दक्षिणतोऽश्मानं परिधिं दधाति ।
 
 
-[^lnk_1]: https://archive.org/details/APASTHAMBAGRUHYASUTRAMSUDARSHANAHARADATHA/APASTHAMBA%20GRUHYASUTRAM%20%28SUDARSHANA%2CHARADATHA%29?view=theater#page/n5/mode/2up
+- #lnk_1 :  https://archive.org/details/APASTHAMBAGRUHYASUTRAMSUDARSHANAHARADATHA/APASTHAMBA%20GRUHYASUTRAM%20%28SUDARSHANA%2CHARADATHA%29?view=theater#page/n5/mode/2up
 
-[^lnk_2]: ../../../../../../../../../vedAH_Rk/static/shAkalam/saMhitA/vishvAsa-prastutiH/10/AdityaH/Rk/raibhy_AsId_anudeyI
+- #lnk_2 :  https://vishvAsa.github.io/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/085_sUryA-sUktam/
 
-[^lnk_3]: ../../../../../../../../../vedAH_Rk/static/shAkalam/saMhitA/vishvAsa-prastutiH/10/AdityaH/Rk/raibhy_AsId_anudeyI
+- #lnk_3 :  https://vishvAsa.github.io/vedAH_Rk/shAkalam/saMhitA/vishvAsa-prastutiH/10/085_sUryA-sUktam/
 
-[^lnk_4]: https://archive.org/stream/EKAGNIKANDABHASHYAMSAMSKRUTHAM/EKAGNIKANDA%20BHASHYAM%20SAMSKRUTHAM#page/n89/mode/2up
+- #lnk_4 :  https://archive.org/stream/EKAGNIKANDABHASHYAMSAMSKRUTHAM/EKAGNIKANDA%20BHASHYAM%20SAMSKRUTHAM#page/n89/mode/2up
 
-[^lnk_5]: https://vishvAsa.github.io/devaH/lokAntaram/images/solar_eclipse_receeding.jpg
+- #lnk_5 :  https://vishvAsa.github.io/devaH/lokAntaram/images/solar_eclipse_receeding.jpg
 
-[^lnk_6]: https://archive.org/stream/EKAGNIKANDABHASHYAMSAMSKRUTHAM/EKAGNIKANDA%20BHASHYAM%20SAMSKRUTHAM#page/n153/mode/2up
+- #lnk_6 :  https://archive.org/stream/EKAGNIKANDABHASHYAMSAMSKRUTHAM/EKAGNIKANDA%20BHASHYAM%20SAMSKRUTHAM#page/n153/mode/2up
 
-[^lnk_7]: ../../../../../../static/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/sImantonnayanam
+- #lnk_7 :  ../sUtra-pAThaH/vishvAsa-prastutiH/sImantonnayanam
 
-[^lnk_8]: ../../../../../../static/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-pAThaH/vishvAsa-prastutiH/16_chaulam/chaulam
+- #lnk_8 :  ../sUtra-pAThaH/vishvAsa-prastutiH/chaulam

@@ -6,12 +6,12 @@ author = "ApastambaH"
 
 # +kriyāḥ
 
-<div class="js_include" includetitle="false" newlevelforh1="0" unfilled="" url="../"></div>
-## adhyayanam
+<div class="js_include" includetitle="false" newlevelforh1="0" unfilled="" url="../kriyAH"></div>
+# adhyayanam
 
-### aucitya-vivēkaḥ
+## aucitya-vivēkaḥ
 
-#### kvānadhyāyaḥ
+### kvānadhyāyaḥ
 **1/04/12/09**—
 vidyāṁ pratyanadhyāyaḥ śrūyatē na karmayōgē mantrāṇām 9
 
@@ -26,7 +26,7 @@ dōṣaphalasaṁśayē na tatkartavyam 19
 
   
 
-#### kāla-nimittakam anadhyayanam
+### kāla-nimittakam anadhyayanam
 **1/03/09/01**—
 śrāvaṇyāṁ paurṇamāsyāmadhyāyamupākr̥tya māsaṁ {anūktam ananūktañca} pradōṣē nādhīyīta 1
 
@@ -68,7 +68,7 @@ anadhyāyō niśāyām +++(=rātrēr madhyabhāgaḥ)+++ - anyatra dharmōpadē�
 
   
 
-#### ghaṭanānimittam anadhyayanam
+### ghaṭanānimittam anadhyayanam
 **1/03/09/18**—
 tadaharāgatēṣu ca grāmaṁ bāhyēṣu 18
 
@@ -98,7 +98,7 @@ tāvantaṁ kālaṁ nādhīyītādhyāpayēdvā 14
 
   
 
-##### mr̥tāśaucē
+#### mr̥tāśaucē
 **1/03/10/03**—
 tathā saṁbandhēṣu jñātiṣu +++(mr̥tēṣu tryaham anadhyāya iti brahmacāriniyamaḥ। itarēṣām āśaucavatāṁ tu yāvad āśaucamanadhyāyaḥ)+++3
 
@@ -116,7 +116,7 @@ sabrahmacāriṇīty ēkē 12 …
 
   
 
-##### annanimittam
+#### annanimittam
 **1/03/10/26**—
 pradōṣē ca bhuktvā 26
 
@@ -146,7 +146,7 @@ tathauṣadhivanaspatimūlaphalaiḥ 5
 
   
 
-##### upaplavē
+#### upaplavē
 **1/03/09/25**—
 gavāṁ cāvarōdhē 25
 
@@ -166,7 +166,7 @@ rōdana-gīta-sāmaśabdāś ca 19
 
   
 
-##### upaplavē naisargikē
+#### upaplavē naisargikē
 **1/03/09/20**—
 saṁdhāvanustanitē rātrim 20
 
@@ -235,7 +235,7 @@ adhyāyānadhyāyaṁ hyupadiśanti । tadanarthakaṁ syādvājasanēyibrāhma
 
   
 
-##### saparihāra-vyavadhānāni
+#### saparihāra-vyavadhānāni
 **1/03/10/22**—
 chardayitvā +++(=vamitvā)+++ svapnāntam +++(nādhīyīta)+++। 22
 
@@ -265,7 +265,7 @@ adhīyānēṣu vā yatrānyō vyavēyād +++(=madhyē gacchēt)+++, ētam ēva 
 
   
 
-#### sthānam
+### sthānam
 **1/03/09/04**—
 nigamēṣvadhyayanaṁ varjayēt 4
 
@@ -334,19 +334,19 @@ divā cāpihitē 19
 
   
 
-### kramaḥ
+## kramaḥ
 **1/03/10/17**—
 ubhayata upasaṁgrahaṇam adhijigāṁsamānasyādhītya ca 17+++(5)+++
 
    
 
 +++(anyatrōktaḥ - upanayanam, svādhyāyaḥ, adhyāpakaḥ, abhivādanam, samāvartanam।)+++
-## +arhaṇam
+# +arhaṇam
 
-<div class="js_include" includetitle="false" newlevelforh1="0" unfilled="" url="../"></div>
-### ātithyam
+<div class="js_include" includetitle="false" newlevelforh1="0" unfilled="" url="../kriyAH/arhaNam"></div>
+# ātithyam
 
-#### atithiḥ
+## atithiḥ
 **2/03/06/03**—
 agniriva jvalann atithirabhyāgacchati 3
 
@@ -394,7 +394,7 @@ iti hi brāhmaṇam 11
 
   
 
-#### vidhiḥ
+## vidhiḥ
 **2/04/08/01**—
 yēna kr̥tāvasathaḥ +++(=dattāśrayaḥ)+++ syādatithirna taṁ pratyuttiṣṭhētpratyavarōhēdvā purastāccēdabhivāditaḥ 1
 
@@ -472,7 +472,7 @@ yasyōddhr̥tēṣvahutēṣvagniṣvatithirabhyāgacchētsvayamēnamabhyudētya
 
   
 
-#### vidhau pātrabhēdāt satkārabhēdaḥ
+## vidhau pātrabhēdāt satkārabhēdaḥ
 **2/02/04/16**—
 brāhmaṇāyānadhīyānāyāsanamudakamannamiti dēyam । na pratyuttiṣṭhēt 16
 
@@ -509,7 +509,7 @@ gōmadhuparkārhō vēdādhyāyaḥ 5
 
   
 
-#### madhuparkaḥ
+## madhuparkaḥ
 **2/04/08/08**—
 dadhi madhusaṁsr̥ṣṭaṁ madhuparkaḥ payō vā madhusaṁsr̥ṣṭam 8
 
@@ -518,7 +518,7 @@ abhāva udakam 9
 
   
 
-#### lōpē prāyaścittam
+## lōpē prāyaścittam
 **2/04/08/14**—
 atithiṁ nirākr̥tya yatra gatē bhōjanē smarēttatō viramyōpōṣya 14
 
@@ -527,7 +527,7 @@ atithiṁ nirākr̥tya yatra gatē bhōjanē smarēttatō viramyōpōṣya 14
 
   
 
-#### anuvrajanam
+## anuvrajanam
 **2/04/09/02**—
 yānavantamā yānāt 2
 
@@ -539,7 +539,7 @@ apratībhāyāṁ +++(buddhau na jātāyām)+++ sīmnō nivartēta 4
 
   
 
-#### atithibhāvaḥ
+## atithibhāvaḥ
 **1/02/08/23**—
 mātaraṁ pitaram ācaryam agnīṁś ca gr̥hāṇi ca rikta-pāṇir nōpagachhēd, rājānaṁ cēn na śrutam iti 23
 
@@ -549,7 +549,7 @@ dviṣandviṣatō vā nānnamaśnīyāddōṣēṇa vā mīmāṁsamānasya mī
 **2/03/06/20**—
 pāpmānaṁ hi sa tasya bhakṣayatīti vijñāyatē 20
 
-### abhivādanam
+# abhivādanam
 
 **1/02/05/12**—
 sadā mahāntam apararātram utthāya  
@@ -663,9 +663,9 @@ nityamarhantamityēkē 14
 **1/04/13/15**—
 na gatir +++(=śuśrūṣā)+++ vidyatē 15
 
-### agnau caryā
+# agnau caryā
 
-#### havir-vivēkaḥ
+## havir-vivēkaḥ
 **2/06/15/14**—
 na kṣāralavaṇahōmō vidyatē 14
 
@@ -677,7 +677,7 @@ ahaviṣyasya hōma udīcīnamuṣṇaṁ bhasmāpōhya tasmiñjuhyāttaddhutama
 
   
 
-#### samidhi pōṣaṇē
+## samidhi pōṣaṇē
 **1/05/15/12**—
 nāprōkṣitamindhanamagnāvādadhyāt 12
 
@@ -686,13 +686,13 @@ na cainamupadhamēt 20
 
   
 
-#### agnēr haraṇam
+## agnēr haraṇam
 **2/05/12/09**—
 agnimapaśca na yugapaddhārayīta 9
 
   
 
-#### sthāpanam
+## sthāpanam
 **1/05/15/21**—
 khaṭvāyāṁ ca nōpadadhyāt 21
 
@@ -701,7 +701,7 @@ nānāgnīnāṁ ca saṁnivāpaṁ varjayēt 10
 
   
 
-##### sthālīpākatantra ullēkhanam
+### sthālīpākatantra ullēkhanam
 **2/01/01/12**—
 nityaṁ lōka upadiśanti 12
 
@@ -713,7 +713,7 @@ yatra kva cāgnimupasamādhāsyansyāttatra prācīrudīcīśca tisrastisrō lē
 
   
 
-#### pātra-vivēkaḥ
+## pātra-vivēkaḥ
 **1/05/15/18**—
 agniṁ nāprayata āsīdēt 18
 
@@ -728,7 +728,7 @@ nānupētaḥ 18
 
   
 
-#### gaurava-darśanam
+## gaurava-darśanam
 **2/05/12/11**—
 pratimukhamagnimāhriyamāṇam nāpratiṣṭhitaṁ bhūmau pradakṣiṇīkuryāt  +++(pratiṣṭhitē tu pradakṣiṇīkuryāt)+++11   
 
@@ -741,9 +741,9 @@ brāhmaṇāṁśca 7
 **2/05/12/08**—
 anujñāpya vātikrāmēt 8
 
-### dānam
+# dānam
 
-#### vidhiḥ
+## vidhiḥ
 **2/04/09/08**—
 sarvāṇyudakapūrvāṇi dānāni 8
 
@@ -758,13 +758,13 @@ pratipādayitā ca tīrthē 19
 
   
 
-#### dravyāṇi
+## dravyāṇi
  **2/06/13/10**—
 dānaṁ krayadharmaścāpatyasya na vidyatē 10
 
    
 
-#### patnī-pātram
+## patnī-pātram
 **2/06/14/16**—
 jāyā-patyōr na vibhāgō vidyatē 16
 
@@ -782,14 +782,14 @@ na hi bharturvipravāsē naimittikē dānē stēyamupadiśanti 20
 
   
 
-#### sandarbhaḥ
+## sandarbhaḥ
 **2/06/15/12**—
 dēśataḥ +++(→tīrthasthānēṣu)+++ kālataḥ +++(→grahaṇādau)+++  śaucataḥ +++(→kr̥cchrādēr antē)+++ samyak pratigrahītr̥ta iti dānāni pratipādayati 12
 
  
 …
 
-#### pratigraha-pātratā
+## pratigraha-pātratā
 **2/07/17/10**—
 tulya-guṇēṣu vayō-vr̥ddhaḥ śrēyān,  
 dravya-kr̥śaś cēpsan 10
@@ -805,16 +805,16 @@ pratipādayitā ca tīrthē 19
 
   
 
-#### brāhmaṇa-bhōjanam
+## brāhmaṇa-bhōjanam
 
 **2/06/15/11**—
 śucīn mantravataḥ sarva-kr̥tyēṣu bhōjayēt 11
 
   
 
-#### anyatrōktam
+## anyatrōktam
 bhikṣā-vicāraḥ, pratigraha-niṣēdhaḥ, mahāyajñō, vaiśvadēvam, bhōjanavidhiḥ …।
-### gaurava-darśanam
+# gaurava-darśanam
 
 [abhivādana-viṣayaḥ, śuśrūṣā, bhōjananiyamāś cā'nyatrōktaḥ]
 
@@ -841,7 +841,7 @@ nityā ca pūjā yathōpadēśam 10
 
   
 
-#### pathi avakāśa-dānam
+## pathi avakāśa-dānam
 **2/05/11/05**—
 rājñaḥ panthā brāhmaṇēnāsamētya 5
 
@@ -859,7 +859,7 @@ aśiṣṭapatitamattōnmattānāmātmasvastyayanārthēna sarvairēva dātavya�
 
   
 
-#### atikramaṇam
+## atikramaṇam
 **2/05/12/06**—
 agniṁ brāhmaṇaṁ cāntarēṇa nātikrāmēt 6
 
@@ -873,7 +873,7 @@ anujñāpya vātikrāmēt 8
 
 samuditē guruvadācaraṇam, taccānyatrōktam। pariyaṣṭādāv anyatra।
 
-#### bhāṣaṇē
+## bhāṣaṇē
 **1/02/06/05**—
 na cāsya sakāśē saṁviṣṭō bhāṣēt 5
 
@@ -891,7 +891,7 @@ dhāvantamanudhāvēt 9
 
    
 
-#### upasarpaṇē
+## upasarpaṇē
 **1/02/06/10**—
 na sōpānaḥvēṣṭitaśirā avahitapāṇirvāsīdēt 10
 
@@ -902,11 +902,12 @@ adhvāpannas tu karma-yuktō 'vāsīdēt 11
 na cēd upasīdēt 12
 
 **1/02/06/13**—
-dēvam ivācāryam upāsītāvikathayann avimanā vācaṁ śuśrūṣamāṇō'sya 13
+dēvam ivācāryam upāsītāvikathayann  
+avimanā vācaṁ śuśrūṣamāṇō'sya 13
 
    
 
-#### dēhasthitiḥ
+## dēhasthitiḥ
 **1/02/06/26**—
 tiṣṭhati ca nāsītānāsanayōgavihitē 26
 
@@ -921,12 +922,12 @@ nāpaparyāvartēta gurōḥ pradakṣiṇīkr̥tyāpēyāt 2
 
   
 
-#### upavēśanam
+## upavēśanam
 **1/02/06/14**—
-anupasthakr̥taḥ 14
+an-upastha-kr̥taḥ +++(→na sukhāsanēna darśitōpasthaḥ, pratyuta siddhāsana-svastikāsanārdhapadmāsanādiḥ)+++ 14
 
 **1/02/06/15**—
-anuvāti vītaḥ 15
++++(ācāryaṁ praty)+++ anuvāti vītaḥ+++(=vigataḥ)+++ 15
 
 **1/02/06/16**—
 apratiṣṭabdhaḥ pāṇinā 16
@@ -960,7 +961,7 @@ yathāvakāśaṁ bahavaḥ 25
 
    
 
-#### itarēṣu vyavahāraḥ
+## itarēṣu vyavahāraḥ
 **1/02/06/29**—
 na cāsya sakāśē'nvaksthāninamupasaṁgr̥hṇīyāt 29
 
@@ -1012,7 +1013,7 @@ nityamarhantamityēkē 14
 **1/02/08/26**—
 na cainamadhyayanavighnēnātmārthēṣūparundhyādanāpatsu 25
 
-#### samāvr̥ttasya gurau
+## samāvr̥ttasya gurau
 **1/02/07/27**—
 anyatrōpasaṁgrahaṇāducchiṣṭāśanāccācāryavadācāryadārē vr̥ttiḥ 27
 
@@ -1108,11 +1109,11 @@ yayā vidyayā na virōcēta punarācāryamupētya niyamēna sādhayēt 15
 
   
 
-#### yajñōpavītam
+## yajñōpavītam
 **1/05/15/01**—
 upāsanē gurūṇāṁ vr̥ddhānāmatithīnāṁ hōmē japyakarmaṇi bhōjana ācamanē svādhyāyē ca yajñōpavītī syāt 1
 
-### sandhyāvandanam
+# sandhyāvandanam
 
 **1/11/30/08**—
 saṁdhyōś ca bahirgrāmād āsanaṁ, vāg-yataś ca 8
@@ -1120,9 +1121,9 @@ saṁdhyōś ca bahirgrāmād āsanaṁ, vāg-yataś ca 8
 **1/11/30/09**—
 vipratiṣēdhē śrutilakṣaṇaṁ +++(sandhyāgnihōtrādicōdakam)+++ balīyaḥ 9
 
-### śrāddham
+# śrāddham
 
-#### phalam
+## phalam
 **2/07/16/01**—
 saha dēvamanuṣyā asmiṁl lōkē purā babhūvuḥ ।  
 atha dēvāḥ karmabhir divaṁ jagmur,  
@@ -1137,7 +1138,7 @@ prajāniḥśrēyasāya+++(~~ca~~)+++  2
   
 +++(kālabhēdēna phalabhēdō 'dha uktaḥ।)+++
 
-#### pātrāṇi
+## pātrāṇi
 **2/07/16/03**—
 tatra pitarō dēvatā  
 brāhmaṇās tvāhavanīyārthē 3
@@ -1188,7 +1189,7 @@ samudētāṁśca bhōjayēn, na cātadguṇāyōcchiṣṭaṁ dadyuḥ 2
 
   
 
-#### kālaḥ
+## kālaḥ
 **2/07/16/04**—
 māsi māsi kāryam +++(yāvajjīvam)+++ 4
 
@@ -1256,12 +1257,9 @@ na ca naktaṁ śrāddhaṁ kurvīta 23
 **2/07/17/25**—
 anyatra rāhu-darśanāt +++(yadā naktam api kurvīta)+++ 25
 
-**viśvāsa-ṭippanī**—
-"udīcyās tv ētat prāyēṇa na paṭhanti । tathā ca pūrvairna vyākhyātam ।" iti haradattaḥ। 
-
   
 
-#### dravyāṇi
+## dravyāṇi
 **2/07/16/23**—
 tatra dravyāṇi tila-māṣā vrīhi-yavā āpō mūla-phalāni 23
 
@@ -1310,7 +1308,7 @@ tēnōpayōjayēt 1
 
   
 
-#### vidhiḥ
+## vidhiḥ
 **2/07/17/11**—
 pūrvēdyur nivēdanam 11
 
@@ -1351,7 +1349,7 @@ uddharēd juhuyāc ca 19
 
   
 
-#### nitya-śrāddham, tēna śrāddhāntyam
+## nitya-śrāddham, tēna śrāddhāntyam
 **2/08/18/05**—
 nitya-śrāddham 5
 
@@ -1398,7 +1396,7 @@ kr̥tākr̥tam ata ūrdhvam 17
 
   
 
-#### gaurasarṣapa-śrāddham pauṣṭikam
+## gaurasarṣapa-śrāddham pauṣṭikam
 **2/08/18/19**—
 tiṣyēṇa puṣṭi-kāmaḥ 19
 
@@ -1459,7 +1457,7 @@ sōttarācchādanaś caiva yajñōpavītī +++(=uttarīyaṁ yajñōpavītavat k
 
   
 
-#### sthālīpāka-śrāddham pauṣṭikam
+## sthālīpāka-śrāddham pauṣṭikam
 **2/08/20/03**—
 udagayana āpūryamāṇa-pakṣasyaikarātram avarārdhyam upōṣya  
 tiṣyēṇa puṣṭikāmaḥ sthālīpākaṁ śrapayitvā  
@@ -1485,9 +1483,9 @@ mahāntaṁ pōṣaṁ puṣyati 8
 **2/08/20/09**—
 ādita ēvōpavāsaḥ 9
 
-### vaiśvadēvam
+# vaiśvadēvam
 
-#### cōdanam, phalam
+## cōdanam, phalam
 **1/04/12/13**—
 atha brāhmaṇōktā vidhayaḥ 13
 
@@ -1514,7 +1512,7 @@ yasyāgnau na kriyatē yasya cāgraṁ na dīyatē na tadbhōktavyam 13
 
   
 
-#### vratagrahaṇam
+## vratagrahaṇam
 **2/02/03/13**—
 tēṣāṁ mantrāṇāmupayōgē dvādaśāhamadhaḥśayyā brahmacaryaṁ kṣāralavaṇavarjanaṁ ca 13
 
@@ -1523,7 +1521,7 @@ uttamasyaikarātramupavāsaḥ 14
 
   
 
-#### vidhiḥ
+## vidhiḥ
 +++(sādhāraṇō 'nnasaṁskāravicārō'nyatrōktaḥ।)+++  
 
 **2/02/03/09**—
@@ -1541,31 +1539,31 @@ balīnāṁ tasya tasya dēśē saṁskārō hastēna parimr̥jyāvōkṣya nyup
 **2/02/03/16**—
 aupāsanē pacanē vā ṣaḍbhirādyaiḥ pratimantraṁ hastēna juhuyāt 16  
 
-ṓm+++(ityanujñākṣaraṁ)+++ agnáyē svā́hā+++(haviḥpradānārthaḥ)+++।    
+ṓm+++(ityanujñākṣaraṁ)+++ a̱gnáyē̱ svā́hā᳜+++(haviḥpradānārthaḥ)+++।    
 
-sṓmāya svā́hā।+++(kaiścinnōcyatē mantraḥ।)+++  
+sṓmā᳜ya̱ svā́hā᳜।+++(kaiścinnōcyatē mantraḥ।)+++  
 
-víśvēbhyō dēvḗbhyas svā́hā।  
+víśvē᳜bhyō dē̱vḗbhya̱ḥ svā́hā᳜
 
-+++(khē)+++ dhruvā́ya bhūmā́ya+++(=bhūmnē)+++ svā́hā।  
++++(khē)+++ dhru̱vā́ya᳜ bhū̱mā́ya᳜+++(=bhūmnē)+++ svā́hā᳜।  
 
-dhruva-kṣítayē+++(←svaraḥ??)+++ +++(khē)+++ svā́hā।  
+dhru̱vá-kṣi᳜tayē +++(khē)+++ svā́hā᳜।  
 +++(vivāhē dhruva-darśana-mantrē'py ayam prayōgaḥ)+++  
 
-acyuta-kṣítayē+++(←svaraḥ??)+++  svā́hā।  
+ácyu᳜ta-kṣitayē̱ svā́hā᳜।  
 
-agnáyē sviṣṭakŕ̥tē svā́hā।+++(=rudrō'gnissviṣṭakr̥t)+++    
+a̱gnáyē᳜ sviṣṭa̱kŕ̥tē̱ svā́hā᳜।+++(=rudrō'gnissviṣṭakr̥t)+++    
 
 **2/02/03/17**—
 ubhayataḥ pariṣēcanaṁ yathā purastāt 17  
 
-áditḗ'nvamam̐sthāḥ। +++(iti dakṣiṇataḥ, prācīnam)+++ 
+ádi̱tḗ'nva᳜mam̐sthāḥ। +++(iti dakṣiṇataḥ, prācīnam)+++ 
 
-ánumatḗ'nvamam̐sthāḥ।  +++(iti paścimād udīcīnam)+++
+ánu᳜ma̱tḗ'nva᳜mam̐sthāḥ।  +++(iti paścimād udīcīnam)+++
 
-sárasvatḗ 'nvamam̐sthāḥ।  +++(iti uttarataḥ prācīnam)+++
+sára᳜sva̱tḗ 'nva᳜mam̐sthāḥ।  +++(iti uttarataḥ prācīnam)+++
 
-dḗva savitaḥ prā́sāvīḥ।  +++(iti prāgārambhaṁ pradakṣiṇaṁ)+++
+dḗva᳜ savita̱ḥ prā́sā᳜vīḥ।  +++(iti prāgārambhaṁ pradakṣiṇaṁ)+++
 
 **2/02/03/18**—
 ēvaṁ balīnāṁ dēśē dēśē samavētānāṁ sakr̥tsakr̥dantē pariṣēcanam 18
@@ -1579,18 +1577,18 @@ aparēṇāgniṁ saptamāṣṭamābhyāmudagapavargam 20
 **2/02/03/21**—
 udadhānasaṁnidhau navamēna 21  
 
-dhármāyá svā́hā । ádharmā́yá svā́hā। +++(aparēṇāgniṁ saptamāṣṭamābhyāmudagapavargam 20)+++    
-adbhyás svā́hā । +++(udadhānasaṁnidhau navamēna 21)+++    
+dhármā᳜ya̱ svā́hā᳜ । ádha᳜rmāya̱ svā́hā᳜। +++(aparēṇāgniṁ saptamāṣṭamābhyāmudagapavargam 20)+++    
+a̱dbhyás svā́hā᳜ । +++(udadhānasaṁnidhau navamēna 21)+++    
 
 **2/02/03/22**—
 madhyē'gārasya daśamaikādaśābhyāṁ prāgapavargam 22  
 
-ōṣadhivanaspatíbhyas svā́hā। rakṣōdēvajanḗbhyas svā́hā । +++(madhyē'gārasya daśamaikādaśābhyāṁ prāgapavargam 22)+++    
+ōṣadhivanaspa̱tíbhya̱s svā́hā᳜। rakṣōdēvaja̱nḗbhya̱s svā́hā᳜ । +++(madhyē'gārasya daśamaikādaśābhyāṁ prāgapavargam 22)+++    
 
 **2/02/03/23**—
 uttarapūrvadēśē'gārasyōttaraiścaturbhiḥ 23  
 
-+++(vāstuvidyāprasiddhēbhyaḥ)+++ gŕ̥hyābhyas svā́hā। avasā́nēbhyás+++(=sīmābhyaḥ)+++ svā́hā । avasā́napatibhyas svā́hā । sarvabhūtḗbhyas svā́hā । +++(uttarapūrvadēśē'gārasyōttaraiścaturbhiḥ 23)+++    
++++(vāstuvidyāprasiddhēbhyaḥ)+++ gŕ̥hyā᳜bhya̱s svā́hā᳜। ava̱sā́nē᳜bhyas+++(=sīmābhyaḥ)+++ svā́hā᳜ । ava̱sā́na᳜patibhya̱s svā́hā᳜ । sarvabhū̱tḗbhya̱s svā́hā᳜ । +++(uttarapūrvadēśē'gārasyōttaraiścaturbhiḥ 23)+++    
 
 **2/02/04/01**—
 śayyādēśē kāmaliṅgēna 1
@@ -1598,31 +1596,31 @@ uttarapūrvadēśē'gārasyōttaraiścaturbhiḥ 23
 **2/02/04/02**—
 dēhalyāmantarikṣaliṅgēna 2
 
-kā́maya svā́hā । +++(śayyādēśē kāmaliṅgēna)+++    
-antárikṣāya svā́hā । +++(dēhalyāmantarikṣaliṅgēna 2)+++    
+kā́ma᳜ya̱ svā́hā᳜ । +++(śayyādēśē kāmaliṅgēna)+++    
+a̱ntári᳜kṣāya̱ svā́hā᳜ । +++(dēhalyāmantarikṣaliṅgēna 2)+++    
 
 **2/02/04/03**—
 uttarēṇāpidhānyām 3
 
-yád ḗjatí+++(=kampatē)+++ jágati yac ca cḗṣṭatí, nā́mnō bhāgṓ 'yáṁ, nā́mnē svā́hā। +++(uttarēṇāpidhānyām (argalē)3)+++    
+yád ḗja᳜ti+++(=kampatē)+++ jága᳜ti̱ yác ca̱ cḗṣṭa᳜ti, nā́mnō᳜ bhā̱gṓ 'yáṁ, nā́mnē̱ svā́hā᳜। +++(uttarēṇāpidhānyām (argalē)3)+++    
 
 **2/02/04/04**—
 uttarairbrahmasadanē 4  
 
 +++(uttarairbrahmasadanē)+++  
-pr̥thivyaí svā́hā। antárikṣāya svā́hā। divḗ svā́hā ।    
-sū́ryāya svā́hā । candrámasē svā́hā । nákṣatrēbhyas svā́hā ।    
-índrāya svā́hā । bŕ̥haspátayē svā́hā । prajā́patayē svā́hā । bráhmaṇē svā́hā।    
+pr̥thi̱vyaí svā́hā᳜। a̱ntári᳜kṣāya̱ svā́hā᳜। di̱vḗ svā́hā᳜ ।    
+sū́ryā᳜ya̱ svā́hā᳜ । ca̱ndráma᳜sē̱ svā́hā᳜ । nákṣa᳜trēbhya̱s svā́hā᳜ ।    
+índrā᳜ya̱ svā́hā᳜ । bŕ̥ha̱spáta᳜yē̱ svā́hā᳜ । pra̱jā́pa᳜tayē̱ svā́hā᳜ । bráhma᳜ṇē̱ svā́hā᳜।    
 
 **2/02/04/05**—
 dakṣiṇataḥ pitr̥liṅgēna prācīnāvītyavācīnapāṇiḥ kuryāt 5
 
-svadhā́ pitŕ̥bhyas svā́hā। +++( dakṣiṇataḥ pitr̥liṅgēna prācīnāvīty avācīna-pāṇiḥ kuryāt 5)+++    
+sva̱dhā́ pi̱tŕ̥bhya̱s svā́hā᳜। +++( dakṣiṇataḥ pitr̥liṅgēna prācīnāvīty avācīna-pāṇiḥ kuryāt 5)+++    
 
 **2/02/04/06**—
 raudra uttarō yathā dēvatābhyaḥ 6
 
-námō rudrā́ya paśupátayē svā́hā। +++(raudra uttarō yathā dēvatābhyaḥ 6 tayōr nānā pariṣēcanaṁ dharma-bhēdāt 7)+++    
+námō᳜ ru̱drā́ya᳜ paśu̱páta᳜yē̱ svā́hā᳜। +++(raudra uttarō yathā dēvatābhyaḥ 6 tayōr nānā pariṣēcanaṁ dharma-bhēdāt 7)+++    
 
 **2/02/04/07**—
 tayōrnānā pariṣēcanaṁ dharmabhēdāt 7
@@ -1630,17 +1628,17 @@ tayōrnānā pariṣēcanaṁ dharmabhēdāt 7
 **2/02/04/08**—
 naktamēvōttamēna vaihāyasam 8
 
-yḗ bhūtā́ḥ pracáranti divā /náktaṁ    
-bálim icchántō vitúdasya prḗṣyāḥ ।  
-tḗbhyō balíṁ puṣṭikā́mō harāmi  
-máyi púṣṭiṁ púṣṭipatir dadhātu svā́hā॥ +++(naktamēvōttamēna vaihāyasam 8)+++  
+yḗ bhū̱tā́ḥ pra̱cára᳜nti̱ dívā̱ /náktaṁ᳜    
+ba̱lím i̱cchántō᳜ vi̱túda᳜sya̱ prḗṣyāḥ᳜ ।  
+tḗbhyō᳜ ba̱líṁ púṣṭi᳜kāmō harāmi  
+máyi̱ púṣṭiṁ᳜ puṣṭi̱páti᳜r dadhātu̱ svā́hā᳜॥ +++(naktamēvōttamēna vaihāyasam 8)+++  
 
 **2/02/04/10**—
 agraṁ ca dēyam 10
 
   
 
-##### ātithyam
+### ātithyam
 **2/02/04/11**—
 atithīnēvāgrē bhōjayēt 11
 
@@ -1656,16 +1654,16 @@ nānarhadbhyō dadyād ity ēkē 6
   
 
 +++(atithibhōjanam anyatrōktam)+++
-### yajñaḥ
+# yajñaḥ
 
 viśēṣa-yajña-vicārā anyatra, yathā - brahmayajñaḥ, manuṣyayajñaḥ, pañca-mahā-yajñāḥ।
 
 **2/05/10/09**—
 nānanūcānamr̥tvijaṁ vr̥ṇītē na paṇamānam 8
 
-## bhikṣā
+# bhikṣā
 
-### bhikṣāgrahaṇam
+## bhikṣāgrahaṇam
 **1/01/03/25**—
 sarvaṁ lābhamāharanguravē sāyaṁ prātaramantrēṇa bhikṣācaryaṁ carēd bhikṣamāṇō'nyatrāpapātrēbhyō'bhiśastācca 25
 
@@ -1688,7 +1686,7 @@ bhavadantyayā vaiśyaḥ 30
 
   
 
-### bhikṣā-nivēdanam
+## bhikṣā-nivēdanam
 **1/01/03/31**—
 tatsamāhr̥tyōpanidhāyācāryāya prabrūyāt 31
 
@@ -1721,7 +1719,7 @@ dharmakr̥tyēṣu vōpayōjayēt 18
 
   
 
-### bhikṣā-kāraṇa-parīkṣā
+## bhikṣā-kāraṇa-parīkṣā
 **2/05/10/01**—
 bhikṣaṇē nimittamācāryō vivāhō yajñō mātāpitrōrbubhūrṣārhataśca niyamavilōpaḥ 1
 
@@ -1734,9 +1732,9 @@ indriyaprītyarthasya tu bhikṣaṇamanimittam । na tadādriyēta 3
   
 
 … bhikṣā-pratigrahaniṣēdhā dāna-sādhāraṇaviṣayaśca anyatrōktāḥ।
-## bhōjanavidhiḥ
+# bhōjanavidhiḥ
 
-### bhōjana-mātrā
+## bhōjana-mātrā
 **2/04/09/12**—
 tathā cātmanō'nuparōdhaṁ kuryādyathā karmasvasamarthaḥ syāt 12
 
@@ -1753,7 +1751,7 @@ aupavastam ēva kālāntarē bhōjanam 5
 
   
 
-### bhōjanasthānam
+## bhōjanasthānam
 **1/05/16/18**—
 yasya kulē mriyēta na tatrānirdaśē bhōktavyam 18
 
@@ -1774,7 +1772,7 @@ kr̥tabhūmau tu bhuñjīta 8
 
   
 
-### bhōjanapātram
+## bhōjanapātram
 **1/05/17/09**—
 anāprītē mr̥ṇmayē bhōktavyam 9
 
@@ -1792,7 +1790,7 @@ yathāgamaṁ yajñē 13
 
   
 
-### bhōjana-vēlā
+## bhōjana-vēlā
 **2/01/01/01**—
 pāṇigrahaṇādadhi gr̥hamēdhinōrvratam 1
 
@@ -1816,7 +1814,7 @@ yaccainayōḥ priyaṁ syāt tad ētasminn ahani bhuñjīyātām 7
 
   
 
-### vidhiḥ
+## vidhiḥ
 **2/06/15/13**—
 yasyāgnau na kriyatē yasya cāgraṁ na dīyatē na tadbhōktavyam 13
 
@@ -1836,13 +1834,13 @@ iti 1
 
   
 
-#### antē śōdhanam
+### antē śōdhanam
 **2/02/04/23**—
 yatra bhujyatē tatsamūhya nirhr̥tyāvōkṣya taṁ dēśam, amatrēbhyō +++(=pātrēbhyō)+++ lēpānsaṁkr̥ṣyādbhiḥ saṁsr̥jyōttarataḥ śucau dēśē rudrāya ninayēt । ēvaṁ vāstu śivaṁ bhavati 23
 
   
 
-### ucchiṣṭē
+## ucchiṣṭē
 **1/11/31/22**—
 nābrāhmaṇāyōcchiṣṭaṁ prayacchēt ।  
 yadi prayacchēd - dantān skuptvā, tasminn avadhāya prayacchēt 22
@@ -1851,8 +1849,8 @@ yadi prayacchēd - dantān skuptvā, tasminn avadhāya prayacchēt 22
 
 brahmacaryē bhōjanam, bhōjyābhōjya-vivēkaḥ, pāka-pratigrahādau vidhiniṣēdhāḥ ca+ anyatrōktāḥ।
 
-### bhōjyatā dravyajanyā
-#### uttamaḥ kalpaḥ
+## bhōjyatā dravyajanyā
+### uttamaḥ kalpaḥ
 **2/08/18/01**—
 vilayanaṁ +++(=navanīta-malam)+++, mathitaṁ, piṇyākaṁ, +++(=tailōtpādanāvaśēṣaḥ)+++ madhu, māṁsaṁ ca varjayēt 1
 
@@ -1866,7 +1864,7 @@ smr̥tim icchan yaśō mēdhāṁ svargaṁ puṣṭiṁ dvādaśaitāni +++(pr�
 
   
 
-#### abhōjyēṣu
+### abhōjyēṣu
 **1/05/16/16**—
 hiṁsārthēnāsinā māṁsaṁ chinnamabhōjyam 16
 
@@ -1959,7 +1957,7 @@ upētaḥ strīṇāmanupētasya cōcchiṣṭaṁ varjayēt 7
 
   
 
-#### vipadi
+### vipadi
 **1/06/18/05**—
 na subhikṣāḥ syuḥ 5
 
@@ -1980,19 +1978,10 @@ suvarṇaṁ datvā paśuṁ vā bhuñjīta nātyantamanvavasyēdvr̥ttiṁ prā
 
   
 
-### bhōjyatā parikarajanyā
-#### pācaka-parivēṣaka-paṅktyādau
+## bhōjyatā parikarajanyā
+### pācaka-parivēṣaka-paṅktyādau
 **1/05/16/21**—
 aprayatōpahatam annam aprayataṁ, na tv abhōjyam 21
-
-**viśvāsa-ṭippanī**—
-aprayatam annam  
-agnāv adhiśritam  
-adbhiḥ prōkṣitaṁ  
-bhasmanā mr̥dā vā saṁspr̥ṣṭaṁ  
-vācā ca praśastaṁ  
-prayataṁ bhavati  
-bhōjyaṁ ca ।
 
 **1/05/16/22**—
 aprayatēna tu śūdrēṇōpahr̥tam abhōjyam 22
@@ -2053,13 +2042,13 @@ api vāṣṭamīṣvēva parvasu vā vapēran 8
 
   
 
-#### pākē
+### pākē
 **2/06/15/13**—
 yasyāgnau na kriyatē yasya cāgraṁ na dīyatē na tadbhōktavyam 13
 
   
 
-#### dātari
+### dātari
 **1/05/17/14**—
 nā''paṇīyam +++(pakvaṁ)+++ annam aśnīyāt 14
 
@@ -2192,9 +2181,9 @@ cikitsakasya mr̥gayōḥ śalyakr̥ntasya pāśinaḥ । kulaṭāyāḥ ṣa�
 **1/06/19/15**—
 athāpyudāharanti । annādē bhrūṇahā mārṣṭi anēnā abhiśaṁsati । stēnaḥ pramuktō rājani yācannanr̥tasaṅkara iti 15
 
-## brahmayajñaḥ
+# brahmayajñaḥ
 
-### vidhānam
+## vidhānam
 **1/04/12/01**—
 tapaḥ svādhyāya iti brāhmaṇam 1
 
@@ -2203,7 +2192,7 @@ tatra śrūyatē । sa yadi tiṣṭhann āsīnaḥ śayānō vā svādhyāyama
 
   
 
-### kramaḥ
+## kramaḥ
 **1/03/11/21**—
 nityapraśnasya cāvidhinā 21
 
@@ -2224,7 +2213,7 @@ vidyuti cābhyagrāyāṁ stanayitnāv aprāyatyē prētānnē nīhārē ca mān
 
   
 
-#### rātrau
+### rātrau
 **1/11/32/12**—
 anadhyāyō niśāyām +++(=rātrēr madhyabhāgaḥ)+++ - anyatra dharmōpadēśāc chiṣyēbhyaḥ 12   
 
@@ -2246,7 +2235,7 @@ manasā vādhīyīta 17
   
 
 +++(anyatrōktaḥ - anadhyāya-viṣayaḥ)+++
-## dīvanam
+# dīvanam
 
 **2/09/25/12**—
 sabhāyā madhyē 'dhidēvanamuddhatyā ''vōkṣyā ''kṣān nivapēd yugmān vaibhītakānyathārthān 12
@@ -2254,14 +2243,14 @@ sabhāyā madhyē 'dhidēvanamuddhatyā ''vōkṣyā ''kṣān nivapēd yugmān 
 **2/09/25/13**—
 āryāḥ śucayaḥ satyaśīlā dīvitāraḥ syuḥ 13
 
-## lōkasaṅgrahaḥ
+# lōkasaṅgrahaḥ
 
 **2/08/20/21**—
 saṁgrahītā ca manuṣyān +++(hitavacanādibhiḥ)+++ 21
 
-## maithunam
+# maithunam
 
-### vidhiḥ
+## vidhiḥ
 **1/11/32/02**—
 mithunī-bhūya ca, na tayā saha sarvāṁ rātriṁ śayīta 2
 
@@ -2282,7 +2271,7 @@ strīvāsasaiva saṁnipātaḥ syāt 20
 
   
 
-### kālaniyamāḥ
+## kālaniyamāḥ
 **1/11/30/19**—
 tathā ṣṭhēvana-maithunayōḥ karmāpsu varjayēt 19
 
@@ -2295,7 +2284,7 @@ pravacana-yuktō varṣā-śaradaṁ maithunaṁ varjayēt 1
   
 +++(parvaniyamāḥ viśēṣavrataniyamāśca pr̥thag uktāḥ।)+++
 
-### nityakarmatvam
+## nityakarmatvam
 **1/11/32/06**—
 sadā niśāyāṁ dāraṁ praty alaṁkurvīta 6
 
@@ -2316,7 +2305,7 @@ brāhmaṇavacanācca saṁvēśanam 19
 
   
 
-### pātraniyamaḥ
+## pātraniyamaḥ
 **2/06/13/03**—
 pūrvavatyām, asaṁskr̥tāyāṁ, varṇāntarē ca maithunē dōṣaḥ 3
 
@@ -2325,7 +2314,7 @@ tatrāpi dōṣavānputra ēva 4
 
   
 
-### ūrdhvarētaḥ-praśaṁsā-nindanē
+## ūrdhvarētaḥ-praśaṁsā-nindanē
 **2/09/23/03**—
 atha purāṇē ślōkāv udāharanti 3
 
@@ -2374,7 +2363,7 @@ tataḥ param anantyaṁ phalaṁ svargya-śabdaṁ śrūyatē 12
 **2/09/24/14**—
 syāt tu karmāvayavēna tapasā vā kaścit saśarīrō 'nvantaṁ lōkaṁ jayati, saṅkalpasiddhiś ca syān - na tu taj jyaiṣṭhyam āśramāṇām 14
 
-## nidrā
+# nidrā
 
 **1/11/32/11**—
 ā +++(madhya)+++niśāyā jāgaraṇam +++(syāt)+++ 11
@@ -2390,7 +2379,7 @@ manasā vādhīyīta 17
 
   
 
-### sandhyā-nidrā-prāyaścittam
+## sandhyā-nidrā-prāyaścittam
 **2/05/12/13**—
 svapann abhinimruktō +++(=sūryāstasamayē nidrāluḥ)+++ nāśvān +++(=anaśnan)+++ vāgyatō rātrimāsīta । śvōbhūta udakamupaspr̥śya vācaṁ visr̥jēt 13
 
@@ -2402,29 +2391,29 @@ svapann abhyuditō +++(nāma sūryōdayē nidrāluḥ)+++ nāśvān+++(=anaśnan
 
   
 
-### duḥsvapnē
+## duḥsvapnē
 **2/05/12/15**—
 ātamitōḥ prāṇamāyacchēdityēkē +++(tāvad vā prāṇān āyamayēd yāvad aṅgaglānir na syāt)+++15  
 
 **2/05/12/16**—
 svapnaṁ vā pāpakaṁ dr̥ṣṭvā 16
 
-## prayāṇam
+# prayāṇam
 
-### vidhiḥ
+## vidhiḥ
 **1/11/31/21**—
 na kusr̥tyā grāmaṁ praviśēt ।  
 yadi praviśēn "namō rudrāya vāstōṣpataya" ityētām r̥caṁ japēd anyāṁ vā raudrīm 21
 
   
 
-### varjanīya-sthānāni
+## varjanīya-sthānāni
 **1/11/32/21**—
 nagara-pravēśanāni ca varjayēt 21
 
   
 
-### yānēṣu
+## yānēṣu
 **1/11/32/25**—
 gārdabhaṁ yānam ārōhaṇē,  
 viṣamārōhaṇāvarōhaṇāni ca varjayēt 25
@@ -2435,12 +2424,12 @@ bāhubhyāṁ ca nadī-taram 26
 **1/11/32/27**—
 nāvāṁ ca sāṁśayikīm +++(varjayēt)+++27
 
-## +śaucam
+# +śaucam
 
-<div class="js_include" includetitle="false" newlevelforh1="0" unfilled="" url="../"></div>
-### ātmā
+<div class="js_include" includetitle="false" newlevelforh1="0" unfilled="" url="../kriyAH/shaucham"></div>
+# ātmā
 
-#### cōdanam, phalam
+## cōdanam, phalam
 **1/08/22/01**—
 adhyātmikān yōgān anutiṣṭhēn nyāya-saṁhitān anaiścārikān 1
 
@@ -2465,7 +2454,7 @@ ihaiva na duḥkham upalabhēta 16
 
   
 
-#### ātmā
+## ātmā
 **1/08/22/03**—
 tatrātmalābhīyāñ ślōkān udāhariṣyāmaḥ 3
 
@@ -2493,7 +2482,7 @@ nipuṇō'ṇīyānbisōrṇāyā yaḥ sarvamāvr̥tya tiṣṭhati । varṣ�
 
   
 
-#### sannyāsa-niyamāḥ
+## sannyāsa-niyamāḥ
 **2/09/21/07**—
 atha parivrājaḥ 7
 
@@ -2518,7 +2507,7 @@ sarvataḥ +++(vidhitō niṣēdhataśca)+++ parimōkṣam ēkē 12
 
   
 
-#### yōga-vidhiḥ
+## yōga-vidhiḥ
 +++(sādhāraṇadharmāḥ āśrama-paṅktāv uktāḥ)+++ 
 
 **1/08/23/03**—
@@ -2527,9 +2516,9 @@ dōṣāṇāṁ tu vinirghātō yōgamūla iha jīvitē । nirhr̥tya bhūtad�
 **2/02/05/19**—
 manasā vācā prāṇēna cakṣuṣā śrōtrēṇa tvakśiśnōdarārambhanaṇānāsrāvānparivr̥ñjānō 'mr̥tatvāya kalpatē 19
 
-### daṇḍanam
+# daṇḍanam
 
-#### sādhāraṇa-daṇḍana-vidhiḥ
+## sādhāraṇa-daṇḍana-vidhiḥ
 **2/05/11/01**—
 itarēṣāṁ varṇānāmā prāṇaviprayōgātsamavēkṣya tēṣāṁ karmāṇi rājā daṇḍampraṇayēt 1
 
@@ -2562,7 +2551,7 @@ prāptanimittē daṇḍākarmaṇi rājānamēnaḥ spr̥śati 13
 
   
 
-#### brāhmaṇa-daṇḍanam
+## brāhmaṇa-daṇḍanam
 **2/05/10/12**—
 nyastāyudhaprakīrṇakēśaprāñjaliparāṅāvr̥ttānāmāryā vadhaṁ paricakṣatē 11
 
@@ -2580,7 +2569,7 @@ sa brāhmaṇānniyuñjyāt 15
 
   
 
-#### stēyē
+## stēyē
 +++(śūdraḥ)+++  
 **2/10/27/16**—
 puruṣavadhē stēyē bhūmyādāna iti svānyādāya vadhyaḥ 16
@@ -2596,7 +2585,7 @@ viduṣō vāsasaḥ parimōṣaṇam 11
 
   
 
-##### stēnaḥ +++(brahmasvāpahāraḥ)+++
+### stēnaḥ +++(brahmasvāpahāraḥ)+++
 **1/09/25/04**—
 stēnaḥ prakīrṇakēśō'ē musalamādāya rājānaṁ gatvā karmācakṣīta । tēnainaṁ hanyādvadhē mōkṣaḥ 4
 
@@ -2623,7 +2612,7 @@ strīṇāṁ caivam 5
 
   
 
-#### patanīyē daṇḍaḥ
+## patanīyē daṇḍaḥ
 **1/07/21/20**—
 dōṣaṁ buddhvā  
 na pūrvaḥ parēbhyaḥ patitasya samākhyānē syād,  
@@ -2671,20 +2660,20 @@ yō hi dadhidhānyāmaprayataṁ paya ātacya manthati na tēna dharmakr̥tyaṁ
 
   
 
-#### agaurava-darśanē
+## agaurava-darśanē
 **2/10/27/15**—
 vāci pathi śayyāyām āsana iti samībhavatō daṇḍatāḍanam +++(śūdrasya)+++15   
 
 puruṣavadhē stēyē bhūmyādāna iti svānyādāya vadhyaḥ 16
 
-### indriya-niyamanam
+# indriya-niyamanam
 
 **1/11/31/18**—
 udyantam astaṁ yantaṁ cādityaṁ darśanē varjayēt 18
 
   
 
-#### sparśē
+## sparśē
 **1/11/31/06**—
 brāhmaṇasya gōr iti padōpasparśanaṁ varjayēt 6
 
@@ -2693,7 +2682,7 @@ hastēna cākāraṇāt 7
 
   
 
-#### gamanē
+## gamanē
 **1/11/31/13**—
 vatsa-tantīṁ ca nōpari gacchēt 13
 
@@ -2704,7 +2693,7 @@ prēṅkhāv+++(=ḍōlāstambhau)+++ antarēṇa ca nātīyāt 14
 
 (… pathi + avakāśadānādikam "gauravadarśana"-paṅktāv uktam।)
 
-#### pādasthitau
+## pādasthitau
 **1/11/30/22**—
 agnim, apō, brāhmaṇaṁ, gā, dēvatā, dvāraṁ, pratīvātaṁ ca  
 śakti-viṣayē nābhiprasārayīta +++(pādau)+++22
@@ -2723,7 +2712,7 @@ jānuni cātyādhānaṁ jaṅghāyāḥ 14
 
   
 
-#### kriyāntarāṇi
+## kriyāntarāṇi
 **1/11/32/28**—
 tr̥ṇa-cchēdana-lōṣṭa-vimardanāṣṭhēvanāni cākāraṇāt 28
 
@@ -2742,7 +2731,7 @@ sphōṭanāni cākāraṇāt 16
 **2/08/20/17**—
 yac cānyat paricakṣatē 17
 
-### mūtra-niṣkāsanam
+# mūtra-niṣkāsanam
 
 **1/11/30/15**—
 śiras tu prāvr̥tya mūtra-purīṣē kuryād - bhūmyāṁ kiṁcid +++(tr̥ṇādi)+++ antardhāya 15
@@ -2785,16 +2774,16 @@ bahir grāmād,
 
   
 
-#### ṣṭhēvanam
+## ṣṭhēvanam
 **1/11/30/19**—
 tathā ṣṭhēvana-maithunayōḥ karmāpsu varjayēt 19
 
 **vi॰pra॰**—
 saṁnihitē mūtrāpurīṣavātakarmōccairbhāṣāhāsaṣṭhēvanadantaskavananiḥśr̥ṅkhaṇabhrukṣēpaṇatālananiṣṭhyānīti 9
 
-### niyamāḥ
+# niyamāḥ
 
-#### niyamāḥ
+## niyamāḥ
 **1/02/05/01**—
 niyamēṣu tapaḥśabdaḥ 1
 
@@ -2815,7 +2804,7 @@ yathā śvētakētuḥ 6
 
    
 
-#### vratāni
+## vratāni
 **2/08/18/04**—
 adhō-nābhy--upari-jānv-ācchādya tri-ṣavaṇam udakam upaspr̥śann  
 anagni-pakva-vr̥ttir acchāyōpagaḥ sthānāsanikaḥ saṁvatsaram ētad vrataṁ carēt ।  
@@ -2824,7 +2813,7 @@ anagni-pakva-vr̥ttir acchāyōpagaḥ sthānāsanikaḥ saṁvatsaram ētad vra
   
 
 ūrdhvarētō-viṣayō 'nyatrōktaḥ।
-### parva
+# parva
 
 **1/11/31/19**—
 divādityaḥ sattvāni gōpāyati,  
@@ -2837,7 +2826,7 @@ saha hy ētāṁ rātriṁ sūryācandramasau vasataḥ 20
 
   
 
-#### gr̥hasthēṣu
+## gr̥hasthēṣu
 **2/01/01/04**—
 parvasu cōbhayōr upavāsaḥ 4
 
@@ -2862,7 +2851,7 @@ maithunavarjanaṁ ca 9
 **2/01/01/11**—
 tasyōpacāraḥ pārvaṇēna vyākhyātaḥ 11
 
-### prāṇāyāmaḥ
+# prāṇāyāmaḥ
 
 **2/05/12/15**—
 ātamitōḥ prāṇamāyacchēdityēkē +++(tāvad vā prāṇān āyamayēd yāvad aṅgaglānir na syāt)+++15  
@@ -2870,17 +2859,17 @@ tasyōpacāraḥ pārvaṇēna vyākhyātaḥ 11
 **2/05/12/17**—
 arthaṁ vā siṣādhayiṣan 17
 
-### prāyaścittam
+# prāyaścittam
 
 patanīyēṣu, yabhanēṣu ca prāyaścittam anyatrōktam।
 
-#### sādhāraṇa-vidhiḥ
+## sādhāraṇa-vidhiḥ
 **2/06/15/12**—
 dēśataḥ +++(→tīrthasthānēṣu)+++ kālataḥ +++(→grahaṇādau)+++  śaucataḥ +++(→kr̥cchrādēr antē)+++ samyak pratigrahītr̥ta iti dānāni pratipādayati 12
 
   
 
-#### patanīyēṣu
+## patanīyēṣu
 **1/10/28/11**—
 adharmāhr̥tān bhōgān anujñāya  
 na vayaṁ cādharmaś cēty abhivyāhr̥tyā  
@@ -2900,7 +2889,7 @@ atha saṁprayōgaḥ syād āryaiḥ 13
 
   
 
-##### surā
+### surā
 **1/09/25/03**—
 surāpō'gnisparśāṁ +++(kvatithāṁ)+++ surāṁ pibēt 3
 
@@ -2909,7 +2898,7 @@ strīṇāṁ caivam 5
 
   
 
-#### vāgdōṣē
+## vāgdōṣē
 **1/09/26/03**—
 anākrōśyamākruśyānr̥taṁ vōktvā trirātramakṣīrākṣārālavaṇabhōjanaṁ 3
 
@@ -2924,7 +2913,7 @@ jihvācchēdanaṁ śūdra syāryaṁ dhārmikamākrōśataḥ 14
 
   
 
-#### mithyādhītau
+## mithyādhītau
 **1/09/26/10**—
 mithyā'dhīta-prāyaścittam 10
 
@@ -2942,7 +2931,7 @@ patanīyāviti hārītaḥ 16
 
   
 
-#### apapātra-saṁsargē
+## apapātra-saṁsargē
 **2/01/02/08**—
 yathā cāṇḍālōpasparśanē saṁbhāṣāyāṁ darśanē ca dōṣastatra prāyaścittam 8
 
@@ -2951,7 +2940,7 @@ avagāhanamapāmupasparśanē saṁbhāṣāyāṁ brāhmaṇasaṁbhāṣā dar
 
   
 
-##### śūdrasēvā
+### śūdrasēvā
 **1/09/27/11**—
 yad ēkarātrēṇa karōti pāpaṁ  
 kr̥ṣṇaṁ+++(→śūdraṁ)+++ varṇaṁ brāhmaṇaḥ sēvamānaḥ ।  
@@ -2960,7 +2949,7 @@ tribhir varṣais tad apahanti pāpam 11
 
   
 
-#### anyadōṣēṣu
+## anyadōṣēṣu
 **1/09/26/07**—
 anāryava-paiśuna-pratiṣiddhā'cārēṣv  
 abhakṣyā'bhōjyā'pēya-prāśanē  
@@ -3012,7 +3001,7 @@ tacca liṅgaṁ +++(=kunakhitvādikam)+++ caritvōddhāryamityēkē 23
 
   
 
-#### abhōjyabhakṣaṇē
+## abhōjyabhakṣaṇē
 **1/09/27/03**—
 abhōjyaṁ bhuktvā naiṣpurīṣyam +++(kadēti cēt -)+++3
 
@@ -3037,8 +3026,8 @@ kr̥cchra-dvādaśa-rātrasya vidhiḥ 7
 
    
 
-#### yabhanamūlēṣu
-##### dāmpatya-vyatikramaḥ
+## yabhanamūlēṣu
+### dāmpatya-vyatikramaḥ
 **1/10/28/19**—
 dāravyatikramī kharājinaṁ bahirlōma paridhāya dāravyatikramiṇē bhikṣāmiti saptāgārāṇi carēt । sā vr̥ttiḥ ṣaṇmāsān 19
 
@@ -3053,7 +3042,7 @@ tadvyatikramē khalu punarubhayōrnarakaḥ 6
 
   
 
-##### avakīrṇī brahmacārī
+### avakīrṇī brahmacārī
 **1/09/26/08**—
 gardabhēnāvakīrṇī nirr̥tiṁ pākayajñēna yajēta 8
 
@@ -3062,7 +3051,7 @@ tasya śūdraḥ prāśnīyāt 9
 
   
 
-##### anāryāgamanam / anāryagamanam
+### anāryāgamanam / anāryagamanam
 **1/09/26/07**—
 anāryava-paiśuna-pratiṣiddhā'cārēṣv  
 abhakṣyā'bhōjyā'pēya-prāśanē  
@@ -3088,7 +3077,7 @@ dāraṁ cāsya karśayēt 10
 
   
 
-##### paradārā-gamanam, kumārī-gamanam
+### paradārā-gamanam, kumārī-gamanam
 **1/10/28/01**—
 yathā kathā ca paraparigraham abhimanyatē - stēnō ha bhavatīti kautsa-hārītau, tathā kaṇva-puṣkarasādī 1
 
@@ -3130,7 +3119,7 @@ caturthē sarvam 13
 
    
 
-##### gurutalpagamanam
+### gurutalpagamanam
 **1/10/28/15**—
 gurutalpagāmī tu suṣirāṁ sūrmiṁ praviśyōbhayata ādīpyābhidahēdātmānam 15
 
@@ -3148,7 +3137,7 @@ strīṇāṁ caivam 5
 
   
 
-#### hatyāyām
+## hatyāyām
 **1/10/29/06**—
 parīkṣārthō'pi brāhmaṇa āyudhaṁ nādadīta 6
 
@@ -3157,7 +3146,7 @@ yō hiṁsārthamabhikrāntaṁ hanti manyurēva manyuṁ spr̥śati na tasmind�
 
   
 
-##### brahmahatyā-paiśunayōḥ
+### brahmahatyā-paiśunayōḥ
 **1/09/24/06**—
 pūrvayōrvarṇayōrvēdādhyāyaṁ hatvā savanagataṁ vābhiśastaḥ 6
 
@@ -3240,7 +3229,7 @@ strīṇāṁ caivam 5
 
   
 
-##### anya-hatyāyām
+### anya-hatyāyām
 **1/10/28/17**—
 yō hyātmānaṁ paraṁ vābhimanyatē +++(=hanti)+++ 'bhiśasta ēva sa bhavati 17
 
@@ -3249,7 +3238,7 @@ yō hyātmānaṁ paraṁ vābhimanyatē +++(=hanti)+++ 'bhiśasta ēva sa bhava
 
   
 
-##### bhrūṇahā
+### bhrūṇahā
 **1/10/28/21**—
 atha bhrūṇahā śvājinaṁ kharājinaṁ vā bahirlōma paridhāya puruṣaśiraḥ pratīpānārthamādāya 21
 
@@ -3265,7 +3254,7 @@ khaṭvāṅgaṁ daṇḍārthē karmanāmadhēyaṁ prabruvāṇaścaṅkramy�
 
   
 
-##### janavadhē
+### janavadhē
 **1/09/24/01**—
 kṣatriyaṁ hatvā gavāṁ sahasraṁ vairayātanārthaṁ dadyāt 1
 
@@ -3293,7 +3282,7 @@ puruṣavadhē stēyē bhūmyādāna iti svānyādāya vadhyaḥ 16
 **2/10/27/17**—
 cakṣunirōdhastvētēṣu brāhmaṇasya 17
 
-##### prāṇihatyāyām
+### prāṇihatyāyām
 **1/09/25/13**—
 vāyasapracalākabarhiṇacakravākahaṁsabhāsamaṇḍūkanakulaḍērikāśvahiṁsāyāṁ śūdra vatprāyaścittam 13
 
@@ -3306,9 +3295,9 @@ dhuryavāhapravr̥ttau cētarēṣāṁ prāṇinām 2
 **1/09/26/05**—
 strīṇāṁ caivam 5
 
-### prayatatā
+# prayatatā
 
-#### āvaśyakatā
+## āvaśyakatā
 **1/04/14/19**—
 tathāprayatāya 19
 
@@ -3333,7 +3322,7 @@ yaṁ vā prayata ācāmayēt 3
 
   
 
-#### ucitā āpaḥ
+## ucitā āpaḥ
 **1/05/15/04**—
 na varṣadhārāsvācāmēt 4
 
@@ -3345,7 +3334,7 @@ taptābhiścākāraṇāt 6
 
   
 
-#### śarīrasthitiḥ
+## śarīrasthitiḥ
 **1/05/15/10**—
 nāpsu sataḥ prayamaṇamvidyatē 10
 
@@ -3355,7 +3344,7 @@ uttīrya tvācāmēt 11
 **1/05/16/01**—
 tiṣṭhanna+ācāmētprahvō vā 1
 
-#### vidhiḥ
+## vidhiḥ
 **1/05/16/02**—
 āsīnastrirācāmēddhr̥dayaṅgamābhiradbhiḥ 2
 
@@ -3384,7 +3373,7 @@ bhōkṣyamāṇastu prayatō'pi dvirācāmēddviḥ parimr̥jētsakr̥dupaspr̥
 
 "aśaucam, aprayatatā, caukṣatā" iti viṣayēṣv anyatra
 
-## snānam
+# snānam
 
 **1/11/32/07**—
 +++(nitya-snānē snātakōcitē)+++ saśirā vamajjanam apsu varjayēt 7
@@ -3401,9 +3390,9 @@ udakam upaspr̥śēt +++(=snāyāt)+++ 13
 **2/09/22/14**—
 iti sarvatrōdakōpasparśana-vidhiḥ 14
 
-## vāṇijyam
+# vāṇijyam
 
-### vāṇijya-vastuṣu niyamāḥ
+## vāṇijya-vastuṣu niyamāḥ
 **1/07/20/12**—
 … manuṣyān,  
 rasān, rāgān, gandhān,  
@@ -3451,7 +3440,7 @@ tasyāṁ krayaśabdaḥ saṁstutimātram । dharmāddhi saṁbandhaḥ 11-2
 
   
 
-### kais saha vāṇijyam?
+## kais saha vāṇijyam?
 **1/07/21/05**—
 na patitaiḥ saṁvyavahārō vidyatē 5
 
@@ -3463,7 +3452,7 @@ kṣudrān, kṣudrācaritāṁś ca dēśān na sēvēta 18
 
   
 
-### kīnāśaḥ, paśupaḥ
+## kīnāśaḥ, paśupaḥ
 **2/11/28/01**—
 kṣētraṁ parigr̥hyōtthānābhāvātphalābhāvē yaḥ samr̥ddhaḥ sa bhāvi tadapahāryaḥ 1
 
@@ -3478,7 +3467,7 @@ avarōdhanaṁ cāsya paśūnām 4
 
   
 
-### paśu-daṇḍanam
+## paśu-daṇḍanam
 **2/11/28/05**—
 hitvā vrajamādinaḥ karśayētpaśūn। nātipātayēt। 5
 
@@ -3487,7 +3476,7 @@ avarudhya paśūnmāraṇē nāśanē vā svāmibhyō'vasr̥jēt 6
 
   
 
-### uñchavr̥ttiḥ
+## uñchavr̥ttiḥ
 **1/10/28/03**—
 śamyōṣā yugyaghāsō na svāminaḥ pratiṣēdhayanti 3
 
@@ -3497,7 +3486,7 @@ ativyapahārō vyr̥ddhō bhavati 4
 **1/10/28/05**—
 sarvatrānumatipūrvamiti hārītaḥ 5
 
-## vāsaḥ
+# vāsaḥ
 
 **1/05/15/22**—
 prabhūtaidhōdakē grāmē yatrātmādhīnaṁ prayamaṇaṁ tatra vāsō dhārmyō brāhmaṇasya 22
@@ -3505,16 +3494,16 @@ prabhūtaidhōdakē grāmē yatrātmādhīnaṁ prayamaṇaṁ tatra vāsō dhā
 **1/11/32/18**—
 kṣudrān, kṣudrācaritāṁś ca dēśān na sēvēta 18
 
-## vāk-niyamanam
+# vāk-niyamanam
 
-### pāvitryē
+## pāvitryē
 **1/11/31/04**—
 dēvatābhidhānaṁ cāprayataḥ 4
 
   
 +++(apapātrasambhāṣaṇē prāyaścittam anyatrōktam)+++
 
-### paruṣa-vacanē
+## paruṣa-vacanē
 **1/11/31/05**—
 paruṣaṁ +++(vacanaṁ)+++ cōbhayōr dēvatānāṁ rājñaś ca +++(varjayēt)+++ 5
 
@@ -3526,7 +3515,7 @@ na "+asau mē sapatna" brūyāt । yadyasau mē sapatna iti brūyād, dviṣant
 
   
 
-### vacana-śailyām
+## vacana-śailyām
 **1/11/31/09**—
 +++(sasyadhānyādikaṁ bhakṣayantīṁ←)+++ spr̥hatīṁ ca gāṁ nācakṣīta +++(tatsvāminē)+++ 9
 
@@ -3547,13 +3536,13 @@ na patataḥ +++(=pakṣiṇaḥ/ asteroids)+++ saṁcakṣītaḥ+++(=gaṇayē
 
   
 
-### praśaṁsāyām
+## praśaṁsāyām
 **1/11/32/10**—
 stutiṁ ca gurōḥ samakṣaṁ - yathā "susnātam" iti 10
 
   
 
-### sākṣivacanē
+## sākṣivacanē
 **1/11/32/22**—
 +++(durbōdhyārtha-)+++praśnaṁ+++(→praśnōttaraṁ)+++ ca na vibrūyāt 22
 
@@ -3574,7 +3563,7 @@ na saṁśayē pratyakṣavadbrūyāt 21
 
   
 
-### vādēṣu
+## vādēṣu
 **1/07/20/05**—
 an-asūyur, duṣ-pralambhaḥ syāt  
 kuhaka-śaṭha-nāstika-bāla-vādēṣu 5
@@ -3582,16 +3571,16 @@ kuhaka-śaṭha-nāstika-bāla-vādēṣu 5
   
 +++(sabhāniyamā anyatrōktāḥ।)+++
 
-### sabhāḥ
+## sabhāḥ
 **1/11/32/19**—
 sabhāḥ samājāṁś+++(=janayūthaṁ)+++ ca 19
 
 **1/11/32/20**—
 samājaṁ+++(=janayūthaṁ)+++ cēd gacchēt, +++(nirgacchan)+++ pradakṣiṇī-kr̥tyāpēyāt 20
 
-## vastrāṇi
+# vastrāṇi
 
-### dravyam
+## dravyam
 **1/05/15/08**—
 śaktiviṣayē na muhūrtamapyaprayataḥ syāt 8
 
@@ -3609,25 +3598,25 @@ api vā sūtramēvōpavītārthē 22
 
   
 
-### yajñōpavītam
+## yajñōpavītam
 **1/05/15/01**—
 upāsanē gurūṇāṁ vr̥ddhānāmatithīnāṁ hōmē japyakarmaṇi bhōjana ācamanē svādhyāyē ca yajñōpavītī syāt 1
 
   
 
-### vidhiḥ
+## vidhiḥ
 **1/05/15/15**—
 prōkṣya vāsa upayōjayēt 15
 
-## vivādaḥ
+# vivādaḥ
 
-### nirṇētāraḥ
+## nirṇētāraḥ
 **2/11/29/05**—
 vivādē vidyābhijanasaṁpannā vr̥ddhā mēdhāvinō dharmēṣvavinipātinaḥ 5
 
   
 
-### sākṣi-vacanam
+## sākṣi-vacanam
 **2/11/29/07**—
 puṇyāhē prātaragnāviddhē 'pāmantē rājavaty ubhayataḥ +++(ubhayapakṣābhyām)+++ samākhyāpya sarvānumatē mukhyaḥ satyaṁ praśnaṁ brūyāt 7
 
@@ -3644,11 +3633,11 @@ satyē svargaḥ sarvabhūtapraśaṁsā ca 10
 
 +++(sākṣivacanē vāṅ-niyamanam anyatra praśastam।)+++
 
-### nirṇaya-vidhānam
+## nirṇaya-vidhānam
 **2/11/29/06**—
 saṁdēhē liṅgatō +++(=anumānēna)+++ daivēnēti vicitya 6
 
-## yuddham
+# yuddham
 
 **2/05/10/10**—
 ayājyō'nadhīyānaḥ 9
@@ -3658,8 +3647,8 @@ yuddhē tadyōgā yathōpāyamupadiśanti tathā pratipattavyam 10
 
 # +pātrāṇi
 
-<div class="js_include" includetitle="false" newlevelforh1="0" unfilled="" url="../"></div>
-## ācāryaḥ
+<div class="js_include" includetitle="false" newlevelforh1="0" unfilled="" url="../pAtram"></div>
+# ācāryaḥ
 
 **1/01/01/11**—
 tamasō vā ēṣa +++(āgatya)+++ tamaḥ praviśati - yam avidvān upanayatē, yaś cāvidvān - iti hi brāhmaṇam 11
@@ -3687,7 +3676,7 @@ tac +chrēṣṭhaṁ janma 17
 
     
 
-### varṇaḥ
+## varṇaḥ
 **2/02/04/24**—
 brāhmaṇa ācāryaḥ smaryatē tu 24
 
@@ -3702,7 +3691,7 @@ tata ūrdhvaṁ brāhmaṇa ēvāgrē gatau syāt 27
 
    
 
-### parīkṣā
+## parīkṣā
 **2/03/06/01**—
 jātyācārasaṁśayē dharmārthamāgatamagnimupasamādhāya jātimācāraṁ ca pr̥cchēt 1
 
@@ -3747,7 +3736,7 @@ yathāgamaṁ śiṣyēbhyō vidyāsaṁpradānē niyamēṣu ca yuktaḥ syāt 
 
   
 
-### samāvartanē
+## samāvartanē
 **1/02/08/31**—
 nivr̥ttaṁ caritabrahmacaryamanyēbhyō dharmēbhyō'nantarō bhavētyatisr̥jēt 30
 
@@ -3761,7 +3750,7 @@ na samāvr̥ttē samādēśō vidyatē 5
 
 ... "gurau gaurava-darśanam" ityatra śiṣṭam
 
-### vrataviśēṣaḥ
+## vrataviśēṣaḥ
 **1/11/32/01**—
 pravacana-yuktō varṣā-śaradaṁ maithunaṁ varjayēt 1
 
@@ -3774,12 +3763,12 @@ na ca tasyāṁ śayyāyām adhyāpayēd yasyāṁ śayīta 4
 **1/11/32/05**—
 an-āviḥ+++(bhūta)+++-srag-anulēpaṇaḥ syāt 5
 
-## +āśramaḥ
+# +āśramaḥ
 
-<div class="js_include" includetitle="false" newlevelforh1="0" unfilled="" url="../"></div>
-### brahmacaryam
+<div class="js_include" includetitle="false" newlevelforh1="0" unfilled="" url="../pAtram/AshramaH"></div>
+# brahmacaryam
 
-#### gurukulē vāsaḥ, brahmacarya-kālaḥ
+## gurukulē vāsaḥ, brahmacarya-kālaḥ
 **1/01/02/11**—
 upētasyācāryakulē brahmacārivāsaḥ 11
 
@@ -3806,8 +3795,8 @@ atha brahmacaryavidhiḥ 18
 
   
 
-#### vēṣaḥ
-##### mēkhalā
+## vēṣaḥ
+### mēkhalā
 **1/01/02/33**—
 - mauñjī mēkhalā trivr̥d brāhmaṇasya, śaktiviṣayē dakṣiṇāvr̥ttānām 33
 
@@ -3822,7 +3811,7 @@ sairī tāmalī vētyēkē 37
 
   
 
-##### daṇḍaḥ  
+### daṇḍaḥ  
 **1/01/02/38**—
 pālāśō daṇḍō brāhmaṇasya,  
 naiyyagrōdha-skandhajō 'vāṅgrō rājanyasya,  
@@ -3831,7 +3820,7 @@ bādara audumbarō vā vaiśyasya।
 
   
 
-##### kaupīnam/ vēṣṭiḥ
+### kaupīnam/ vēṣṭiḥ
 **1/01/02/39**—
 vāsaḥ 39
 
@@ -3841,7 +3830,7 @@ vāsaḥ 39
 **1/01/02/41**—
 kaṣāyaṁ+++(=red Lodh/ kaavi)+++ caikē +++(kārpāsaṁ)+++ vastram upadiśanti 41
 
-#### uttarīyam, kambalaḥ
+## uttarīyam, kambalaḥ
 
 **1/01/03/01**—
 māñjiṣṭhaṁ+++(=madder-red-dyed)+++ rājanyasya 1
@@ -3877,7 +3866,7 @@ ajinaṁ tvēvōttaraṁ +++(→uttarīyarūpēṇa)+++ dhārayēt +++(ity āpas
 
    
 
-#### brahmacaryē niyamāḥ sādhāraṇāḥ
+## brahmacaryē niyamāḥ sādhāraṇāḥ
 **1/02/05/01**—
 niyamēṣu tapaḥśabdaḥ 1
 
@@ -3892,7 +3881,7 @@ tasmād r̥ṣayō 'varēṣu na jāyantē niyamāti-kramāt 4
 
   
 
-#### adhyayanē
+## adhyayanē
 **1/02/05/07**—
 yatkiṁ ca samāhitō 'brahmāpy ācāryād upayuṅktē brahmavad ēva tasmin phalaṁ bhavati 7
 
@@ -3922,7 +3911,7 @@ manasā cānadhyāyē 25
 
   
 
-#### vinōda-tyāgaḥ
+## vinōda-tyāgaḥ
 **1/01/02/24**—
 adivāsvāpī 24
 
@@ -4018,7 +4007,7 @@ rajasvalō raktadan satyavādī syād iti hi brāhmaṇam 11
 
   
 
-#### ācāryapramādē
+## ācāryapramādē
 **1/01/04/25**—
 pramādādācāryasya buddhipūrvaṁ vā niyamātikramaṁ rahasi bōdhayēt 25
 
@@ -4035,7 +4024,7 @@ sa ya ēvaṁ praṇihitātmā brahmacāryatraivāsya sarvāṇi karmāṇi phal
 
 +++(ācāryē patitē vyavahārō bahiṣkārapaṅktau dr̥śyatām।)+++   
 
-#### śuśrūṣā
+## śuśrūṣā
 **1/01/02/19**—
 ācāryādhīnaḥ syādanyatra patanīyēbhyaḥ 19
 
@@ -4092,7 +4081,7 @@ brahma vardhata ityupadiśanti 18
 
   
 
-#### nidrā
+## nidrā
 **1/02/06/01**—
 sadā niśāyāṁ guruṁ saṁvēśayēttasya pādau prakṣālya saṁvāhya 1
 
@@ -4123,7 +4112,7 @@ sa guptvā saṁviśanbrūyāddharmagōpāyamājūgupamahamiti 24
 **1/01/04/28**—
 atha yaḥ pūrvōtthāyī jaghanyasaṁvēśī tamāhurna svapitīti 28
 
-#### samidādhānam
+## samidādhānam
 **1/01/04/13**—
 sāyaṁ prātar udakumbham āharēt 13
 
@@ -4157,8 +4146,8 @@ pāṇi-saṁkṣubdhēnōdakēnaika-pāṇyā''varjitēna ca nācāmēt 21
 
    
 
-#### bhōjanam
-##### bhōjanāt param
+## bhōjanam
+### bhōjanāt param
 **1/01/03/36**—
 bhuktvā svayam amatraṁ prakṣālayīta 36
 
@@ -4191,7 +4180,7 @@ uttiṣṭhēt tūṣṇīṁ vā 1
 
    
 
-##### bhōjanāt prāk
+### bhōjanāt prāk
 **1/01/03/42**—
 prōṣitō bhaikṣād agnau kr̥tvā bhuñjīta 42
 
@@ -4218,7 +4207,7 @@ sa ēṣa brahmacāriṇō yajñō nityapratataḥ 4
 
    
 
-##### abhōjyam
+### abhōjyam
 **1/01/02/22**—
 nānudēśyaṁ bhuñjīta 22
 
@@ -4251,7 +4240,7 @@ dharma-vipratipattāv abhōjyam 12
 
    
 
-#### gurudakṣiṇā
+## gurudakṣiṇā
 **1/02/07/19**—
 kr̥tvā vidyāṁ yāvatīṁ śaknuyādvēdadakṣiṇāmāharēddharmatō yathāśakti 19
 
@@ -4270,9 +4259,9 @@ kr̥tvā ca nānusmarēt 23
 **1/02/07/24**—
 ātmapraśaṁsāṁ paragarhāmiti ca varjayēt 24
 
-### gr̥hastha-dharmaḥ
+# gr̥hastha-dharmaḥ
 
-#### bhōjanam
+## bhōjanam
 **2/01/01/01**—
 pāṇigrahaṇādadhi gr̥hamēdhinōrvratam 1
 
@@ -4284,13 +4273,13 @@ atr̥ptiścānnasya 3
 
   
 
-#### jalarakṣaṇam
+## jalarakṣaṇam
 **2/01/01/15**—
 nityamudadhānānyadbhirariktāni syurgr̥hamēdhinōrvratam 15
 
   
 
-#### adhyayana-gauṇatvē
+## adhyayana-gauṇatvē
 **1/04/13/19**—
 nivēśē vr̥ttē saṁvatsarē saṁvatsarē dvau dvau māsau samāhita ācāryakulē vasēdbhūyaḥ śrutamicchann iti śvētakētuḥ 19
 
@@ -4311,7 +4300,7 @@ yaccānyadēvaṁ yuktam 2
 
    
 
-#### bhr̥tyāḥ
+## bhr̥tyāḥ
 **2/04/09/10**—
 yē nityā bhāktikāstēṣāmanuparōdhēna saṁvibhāgō vihitaḥ 10
 
@@ -4320,7 +4309,7 @@ kāmamātmānaṁ bhāryāṁ putraṁ vōparundhyānna tvēva dāsakarmakaram 1
 
   
 
-#### niyōgaḥ
+## niyōgaḥ
 **2/10/27/02**—
 sagōtrasthānīyāṁ na parēbhyaḥ samācakṣīta 2
 
@@ -4341,11 +4330,11 @@ niyamārambhaṇō hi varṣīyān +++(=garīyān)+++ abhyudaya ēvamārambhaṇ
 
    
 
-#### parva-niyamā, maithuna-niyamā
+## parva-niyamā, maithuna-niyamā
 anyatrōktāḥ।
-### patnī
+# patnī
 
-#### patnītva-siddhiḥ
+## patnītva-siddhiḥ
 **2/05/11/12**—
 dharmaprajāsaṁpannē dārē nānyāṁ kurvīta 12
 
@@ -4366,7 +4355,7 @@ tatrāpi dōṣavānputra ēva 4
 
   
 
-#### sahatvam
+## sahatvam
 **2/06/14/16**—
 jāyā-patyōr na vibhāgō vidyatē 16
 
@@ -4390,27 +4379,34 @@ tayōranumatē'nyē'pi taddhitēṣu vartēran 4
 
   
 
-#### strī-vyabhicārē
+## strī-vyabhicārē
 **2/06/13/05**—
 utpādayituḥ putra iti hi brāhmaṇam 5
 
 **2/06/13/06**—
-athāpyudāharanti ।  
-idānīmēvāhaṁ janaka strīṇāmīrṣyāmi nō purā ।  
-yadā yamasya sādanē janayituḥ putramabruvan 6-1  
+athāpyudāharanti -  
 
-rētōdhāḥ putraṁ nayati parētya yamasādanē ।  
-tasmādbhāryāṁ rakṣanti bibhyantaḥ pararētasaḥ 6-2  
-
-apramattā rakṣatha tantumētaṁ  
-mā vaḥ kṣētrē parabījāni vāpsuḥ ।  
+> idānīm ēvāhaṁ janaka  
+strīṇām īrṣyāmi nō purā ।  
+yadā yamasya sādanē  
+janayituḥ putram abruvan 6-1  
+>
+> rētō-dhāḥ putraṁ nayati  
+parētya yama-sādanē ।  
+tasmād bhāryāṁ rakṣanti  
+bibhyantaḥ pararētasaḥ 6-2  
+> 
+> apramattā rakṣatha tantum ētaṁ  
+mā vaḥ kṣētrē para-bījāni vāpsuḥ ।  
 janayituḥ putrō bhavati sāṁparāyē  
-mōghaṁ vēttā kurutē tantumētam 6 iti।  
+mōghaṁ vēttā kurutē tantumētam 6 
+
+iti।  
 
   
 
 +++(vivāha-viṣayaḥ pr̥thag uktaḥ।)+++
-### samāvr̥ttaḥ
+# samāvr̥ttaḥ
 
 **1/11/30/01**—
 vidyayā snātītyēkē 1
@@ -4461,10 +4457,10 @@ divā ca śirasaḥ prāvaraṇaṁ varjayēn - mūtra-purīṣayōḥ karma par
 
 +++(mūtrapuriṣayōr vartanam anyatrōktam।)+++
 
-#### gurau gauravadarśanē
+## gurau gauravadarśanē
 anyatrōktam।
 
-#### vēṣaḥ
+## vēṣaḥ
 **1/02/08/02**—
 mālyāliptamukha upaliptakēśaśmaśruraktō'bhyaktō vēṣṭityupavēṣṭitī kāñcukyupānahī pādukī 2
 
@@ -4482,13 +4478,13 @@ snātastu kālē yathāvidhyabhihr̥tamāhūtō 'bhyētō vā na pratisaṁharē
 
   
 
-#### ācāryasya tasmin vr̥ttiḥ
+## ācāryasya tasmin vr̥ttiḥ
 **1/02/08/06**—
 taddravyāṇāṁ ca na kathayēdātmasaṁyōgēnācāryaḥ 6
 
-### upanayanam
+# upanayanam
 
-#### paricayaḥ
+## paricayaḥ
 **1/01/01/09**—
 **upanayanaṁ** vidyārthasya śrutitaḥ saṁskāraḥ 9
 
@@ -4503,7 +4499,7 @@ atra hy adhikāraḥ +++(karmasu)+++ śāstrair +++(dattā)+++ bhavati 23
 **2/06/15/24**—
 sā +++(=upanayanam)+++ niṣṭhā +++(=karmādhikāra-prārambhaḥ)+++24
 
-#### kālaḥ
+## kālaḥ
 **1/01/01/19**—
 **vasantē** brāhmaṇam upanayīta, **grīṣmē** rājanyaṁ śaradi vaiśyaṁ,  
 **garbhāṣṭamēṣu** brāhmaṇaṁ, **garbhaikādaśēṣu** rājanyaṁ, garbha-dvādaśēṣu vaiśyam 19
@@ -4534,7 +4530,7 @@ dvādaśē paśu-kāmam 26
 
   
 
-##### atikrāntē kālē
+### atikrāntē kālē
 **1/01/01/28**—
 atikrāntē sāvitryāḥ kāla+++(y)+++, r̥tuṁ +++(yāvat)+++ traividyakaṁ brahmacaryaṁ +++(agni-paricaryām adhyayanaṁ guru-śuśrūṣām iti parihāpya)+++ carēt 28
 
@@ -4549,7 +4545,7 @@ athādhyāpyaḥ 31
 
   
 
-##### anupanītakulasya
+### anupanītakulasya
 **1/01/01/33**—
 tēṣām abhyāgamanaṁ bhōjanaṁ vivāham iti ca varjayēt 33
 
@@ -4570,49 +4566,48 @@ saptabhiḥ pāvamānībhir "yadanti yac ca dūraka" iti ētābhir, yajuṣ-pavi
 
 **pāvamānyaḥ**
 
-pava̭māna̱s suva̱r-jana̭ḥ ।  
-pa̱vitrḙ̄ṇa̱ +++(nānā-viṣayēṣu)+++ vica̭rṣaṇiḥ ।  
-yaᳶ pōtā̱ sa **pṷnātu** mā ।  
+páva᳜māna̱s súva̱r-jánaḥ᳜ ।  
+pa̱vítrē᳜ṇa +++(nānā-viṣayēṣu)+++ víca᳜rṣaṇiḥ ।  
+yáᳶ pṓtā̱ sá **pu᳜nātu** mā ।  
 
-**pu̱nantṷ** mā **dēvaja̱nāḥ** ।  
-pu̱nantu̱ **mana̭vō** dhi̱yā ।  
-pu̱nantu̱ **viśva̭ ā̱yava̭ḥ**+++(=manuṣyāḥ)+++ ।  
+**pu̱nántu᳜** mā **dēvaja̱nā́ḥ** ।  
+pu̱nántu̱ **mána᳜vō** dhi̱yā́ ।  
+pu̱nántu̱ **víśva᳜ ā̱yávaḥ᳜**+++(=manuṣyāḥ)+++ ।  
 
-jāta̭vēdaᳶ pa̱vitra̭vat ।  
-pa̱vitrḙ̄ṇa **punāhi**+++(=punīhi)+++ mā ।  
-śu̱krēṇa̭ dēva̱ **dīdya̭t** ।  
-**agnē̱** kratvā̱+++(=prajñayā)+++ kratū̱m̐r anṷ ॥46॥  
+jā́ta᳜vēdaᳶ pa̱vítra᳜vat ।  
+pa̱vítrē᳜ṇa **punāhi**+++(=punīhi)+++ mā ।  
+śu̱krḗṇa᳜ dēva̱ **dī́dya᳜t** ।  
+**ágnē̱** krátvā᳜+++(=prajñayā)+++ krátū̱m̐r ánu᳜ ॥46॥  
 
-yat tḙ̄ **pa̱vitra̭m a̱rciṣi̭** ।  
-agnē̱ vita̭tam anta̱rā ।  
-brahma̱ tēna̭ **punīmahē** ।  
+yát tē᳜ **pa̱vítra᳜m a̱rcíṣi᳜** ।  
+ágnē̱ víta᳜tam anta̱rā́ ।  
+bráhma̱ tḗna᳜ **punīmahē** ।  
 
-u̱bhābhyā̭n dēva **savitaḥ** ।  
-pa̱vitrḙ̄ṇa sa̱vēna̭ ca ।  
-i̱dam brahma̭ **punīmahē** ।+++(5)+++  
+u̱bhā́bhyā᳜n dēva **savitaḥ** ।  
+pa̱vítrē᳜ṇa sa̱vḗna᳜ ca ।  
+i̱dám bráhma᳜ **punīmahē** ।+++(5)+++  
 
-vai̱śva̱dē̱vī **pṷna̱tī** dē̱vy **āgā̭t**+++(=āgacchatu)+++ ।  
-yasyai̭ ba̱hvīs ta̱nuvō̭ vī̱ta-pr̥̭ṣṭhāḥ+++(=kānta-stutayaḥ)+++ ।  
-tayā̱ **mada̭ntas** sadha̱-mādyḙ̄ṣu +++(=saha mādyanti yēṣu savanēṣu)+++ ।  
-va̱yam̐ **syā̭ma̱** pata̭yō rayī̱ṇām ॥47॥  
+vaiśvadē̱vī́ **pu᳜na̱tī́** dē̱vy **ā́gā᳜t**+++(=āgacchatu)+++ ।  
+yásyai᳜ ba̱hvī́s ta̱núvō᳜ vī̱tá-pr̥᳜ṣṭhāḥ+++(=kānta-stutayaḥ)+++ ।  
+táyā̱ **máda᳜ntas** sadha̱-mā́dyē᳜ṣu +++(=saha mādyanti yēṣu savanēṣu)+++ ।  
+va̱yám̐ **syā᳜ma̱** páta᳜yō rayī̱ṇā́m ॥47॥  
 
-**vai̱śvā̱na̱rō** ra̱śmibhi̭r mā **punātu** ।   
-**vāta̭ᳶ** prā̱ṇēnḙ̄ṣi̱rō+++(←iṣa gatau)+++ ma̭yō̱bhūḥ ।  
-**dyāvā̭pr̥thi̱vī** paya̭sā̱ payō̭bhiḥ +++(iti kramaśaḥ)+++ ।   
-r̥̱tāva̭rī+++(=r̥tavatyau)+++ ya̱jñiyḙ̄ mā **punītām** ।  
+**vaiśvāna̱rṓ** ra̱śmíbhi᳜r mā **punātu** ।   
+**vā́taᳶ᳜** prā̱ṇḗnē᳜ṣi̱rṓ+++(←iṣa gatau)+++ mayō̱bhū́ḥ ।  
+**dyā́vā᳜pr̥thi̱vī́** páya᳜sā̱ páyō᳜bhiḥ +++(iti kramaśaḥ)+++ ।   
+r̥̱tā́va᳜rī+++(=r̥tavatyau)+++ ya̱jñíyē᳜ mā **punītām** ।  
 
 **yadanti**
 
-yád ánti yác ca dūrakḗ  
-bhayáṁ vindáti mā́m ihá  
-pávamāna ví táj jahi
+yád ánti̱ yác ca᳜ dūra̱kḗ  
+bha̱yáṁ vi̱ndáti̱ mā́m i̱há  
+páva᳜māna̱ ví táj ja᳜hi
 
 **yajuṣ-pavitram**  
-**viśvāsa-prastutiḥ**—
-āpō̭ a̱smān mā̱tara̭ś śundhantu।+++(ra4)+++  
-ghr̥̱tēna̭ nō ghr̥ta̱-puva̭ᳶ+++(→ghr̥tapāvakāḥ)+++ punantu ।  
-viśva̭m a̱smat pra va̭hantu ri̱pram+++(=pāpam)+++ +++(ra5)+++  
-ud +++(adbhya)+++ ā̭bhya̱ś śuci̱r ā pū̱ta ḙ̄mi ।+++(ra5)+++
+ā́pō᳜ a̱smā́n mā̱tára᳜ś śundhantu।+++(ra4)+++  
+ghr̥̱tḗna᳜ nō ghr̥ta̱-púvaᳶ᳜+++(→ghr̥tapāvakāḥ)+++ punantu ।  
+víśva᳜m a̱smát prá va᳜hantu ri̱prám+++(=pāpam)+++ +++(ra5)+++  
+úd +++(adbhya)+++ ābhya̱ś śúci̱r ā́ pū̱tá ē᳜mi ।+++(ra5)+++
 
 **sāma-pavitram**
 
@@ -4621,23 +4616,23 @@ ud +++(adbhya)+++ ā̭bhya̱ś śuci̱r ā pū̱ta ḙ̄mi ।+++(ra5)+++
 ka¹yā² naści³tra¹ ā bhuva²ʳdū³tī² sa³dā²vr̥³dha²ḥ sa¹khā²। ka²yā³ śa¹ci²ṣṭhayā vr̥³tā² ॥ 12-1:0682 ॥
 
 **viśvāsa-śākala-prastutiḥ**—
-káyā naś citrá +++(→indraḥ)+++ **ā́ bhuvad**  
-**ūtī́** +++(=rakṣaṇam/ tarpaṇam [tēna])+++, sadā́-vr̥dhaḥ +++(=vardhamānaḥ)+++ sákhā ।  
-káyā śáciṣṭhayā +++(=prajñāvatā)+++ vr̥tā́ +++(=vartanēna)+++ 1
+káyā᳜ naś ci̱trá +++(→indraḥ)+++ **ā́ bhu᳜vad**  
+**ū̱tī́** +++(=rakṣaṇam/ tarpaṇam [tēna])+++, sa̱dā́-vr̥᳜dhaḥ +++(=vardhamānaḥ)+++ sákhā᳜ ।  
+káyā̱ śáci᳜ṣṭhayā +++(=prajñāvatā)+++ vr̥̱tā́ +++(=vartanēna)+++ 1
 
 ka¹stvā² sa³tyō¹ madā²ʳnā³ṁ ma¹ꣳhi²ṣṭhō matsa³da¹ndha²saḥ। dr̥³ḍhā¹ ci²dā³ru²jē³ va¹su² ॥ 12-2:0683 ॥
 
 **viśvāsa-śākala-prastutiḥ**—
-kás tvā satyṓ mádānāṁ  
-máṁhiṣṭhō +++(=pūjyaḥ)+++ **matsad** +++(=mādayēd)+++ ándhasaḥ+++(= bhōjyaḥ (→[sōmaḥ])+++) ।  
-dr̥ḷhā́ +++(=ḍham)+++ cid **ārújē** +++(=sambhaṅktum)+++ vásu 2
+kás tvā᳜ sa̱tyṓ mádā᳜nāṁ  
+máṁhi᳜ṣṭhō +++(=pūjyaḥ)+++ **matsad** +++(=mādayēd)+++ ándha᳜saḥ+++(= bhōjyaḥ (→[sōmaḥ])+++) ।  
+dr̥̱ḷhā́ +++(=ḍham)+++ cid **ā̱rújē᳜** +++(=sambhaṅktum)+++ vásu᳜ 2
 
 a³bhī²ᵘ ṣu ṇa³ḥ sa¹khī²nāmavi³tā¹ ja²ritr̥³ṇā²m। śa³ta¹ṁ bha²vāsyū³ta¹yē² ॥ 12-3:0684 ॥॥12(ṭā)॥
 
 **viśvāsa-śākala-prastutiḥ**—
-abhī́ ṣú ṇaḥ sákhīnām  
-**avitā́** jaritr̥̄ṇā́m +++(=stōtr̥̄ṇām)+++।  
-śatáṁ **bhavāsy** ūtíbhiḥ +++(=rakṣābhiḥ)+++3  
+a̱bhī́ ṣú ṇa̱ḥ sákhī᳜nām  
+**avi̱tā́** ja᳜ritr̥̱̄ṇā́m +++(=stōtr̥̄ṇām)+++।  
+śa̱táṁ **bha᳜vāsy** ū̱tíbhiḥ᳜ +++(=rakṣābhiḥ)+++3  
 +++(abhibhavasi = sammukhō bhavasi)+++
 
   
@@ -4669,10 +4664,10 @@ au+++([pē])+++hō+++("3)+++hāi।
 
 **āṅgīrasam**
 
-+++(ahaṁ)+++ ha̱m̐saś śṷci̱-ṣad, vasṷr antarikṣa̱-sad,  
-+hōtā̭ vēdi̱-ṣad, ati̭thir durōṇa̱-sat ।  
-nr̥̱-ṣad, va̭ra̱-sad, r̥̭ta̱-sad vyō̭ma̱-sad,  
-a̱b-jā, gō̱-jā, r̥̭ta̱-jā, a̭dri̱-jā, r̥̱taṁ br̥̱hat ॥
++++(ahaṁ)+++ ha̱m̐sáś śu᳜ci̱-ṣád, vásu᳜r antarikṣa̱-sád,  
+hṓtā᳜ vēdi̱-ṣád, áti᳜thir durōṇa̱-sát ।  
+nr̥̱-ṣád, vara̱-sád, r̥ta̱-sád vyō᳜ma̱-sád,  
+a̱b-jā́, gō̱-jā́, r̥ta̱-jā́, adri̱-jā́, r̥̱táṁ br̥̱hát ॥
 
 **1/01/02/03**—
 api vā vyāhr̥tībhir ēva 3
@@ -4699,14 +4694,14 @@ tatō yō nirvartatē tasya saṁskārō yathā prathamē'tikramē 9
 **1/01/02/10**—
 tata ūrdhvaṁ prakr̥tivat 10
 
-### vānaprasthaḥ
+# vānaprasthaḥ
 
 **2/09/21/18**—
 atha vānaprasthaḥ 18
 
   
 
-#### adhikāraḥ
+## adhikāraḥ
 **2/09/22/06**—
 atha vānaprasthasyaivānupūrvyam ēka upadiśanti 6
 
@@ -4723,7 +4718,7 @@ gr̥hān kr̥tvā sadāraḥ saprajaḥ sahāgnibhir bahirgrāmād vasēt 8
 
   
 
-#### pravrajanam
+## pravrajanam
 **2/09/22/15**—
 tasya dvandvaṁ dravyāṇām ēka upadiśanti -  
 pākārtha-bhōjanārtha-  
@@ -4734,7 +4729,7 @@ dvaṁdvānām ēkaikam ādāyētarāṇi +++(bhāryāyai)+++ datvā 'raṇyam a
 
   
 
-#### vidhiḥ
+## vidhiḥ
 **2/09/21/19**—
 ata ēva brahmacaryavānpravrajati 19
 
@@ -4779,7 +4774,7 @@ anupastīrṇē śayy-āsanē
 
   
 
-#### bhōjanam
+## bhōjanam
 **2/09/22/01**—
 tasyāraṇyam ācchādanaṁ vihitam 1
 
@@ -4809,9 +4804,9 @@ tatō'pō vāyum ākāśam
 ity abhiniśrayēt।  
 tēṣāmuttara uttaraḥ saṁyōgaḥ phalatō viśiṣṭaḥ 2
 
-### vivāhaḥ
+# vivāhaḥ
 
-#### kanyādānē niṣēdhāḥ
+## kanyādānē niṣēdhāḥ
 
 **2/05/11/15**—
 sagōtrāya duhitaraṁ na prayacchēt 15
@@ -4821,7 +4816,7 @@ mātuśca yōnisaṁbandhēbhyaḥ 16
 
   
 
-#### vivāhaprakārāḥ
+## vivāhaprakārāḥ
 
 **2/05/11/17**—
 brāhmē vivāhē bandhuśīlaśrutārōgyāṇi buddhvā prajāsahatvakarmabhyaḥ pratipādayēcchaktiviṣayēṇālaṁkr̥tya 17
@@ -4849,16 +4844,16 @@ yathā yuktō vivāhas - tathā yuktā prajā bhavati 4
 
   
 
-#### vivāha-vidhiḥ
+## vivāha-vidhiḥ
 
 **2/06/13/11**—
 vivāhē duhitr̥matē dānaṁ kāmyaṁ dharmārthaṁ śrūyatē tasmādduhitr̥matē'dhirathaṁ śataṁ dēyaṁ tanmithuyā kuryāditi 11-1  
 
 tasyāṁ krayaśabdaḥ saṁstutimātram । dharmāddhi saṁbandhaḥ 11-2  
 
-## putraḥ
+# putraḥ
 
-### prajā-praśaṁsā
+## prajā-praśaṁsā
 **2/09/24/01**—
 athāpyasya prajātim  
 amr̥tam āmnāya āha । prajāmanu prajāyasē tadu tē martyāmr̥tamiti 1
@@ -4886,7 +4881,7 @@ trayīṁ vidyāṁ brahmacaryaṁ prajātiṁ śraddhāṁ tapō yajñamanuprad
 
   
 
-### prajā-pāpa-phalam
+## prajā-pāpa-phalam
 **2/09/24/09**—
 tatra yē pāpakr̥tasta ēva dhvaṁsanti yathā parṇaṁ vanaspatērna parānhiṁsanti 9
 
@@ -4913,34 +4908,41 @@ tatrāpi dōṣavānputra ēva 4
 
   
 
-### strī-vyabhicārē
+## strī-vyabhicārē
 **2/06/13/05**—
 utpādayituḥ putra iti hi brāhmaṇam 5
 
 **2/06/13/06**—
-athāpyudāharanti ।  
-idānīmēvāhaṁ janaka strīṇāmīrṣyāmi nō purā ।  
-yadā yamasya sādanē janayituḥ putramabruvan 6-1  
+athāpyudāharanti -  
 
-rētōdhāḥ putraṁ nayati parētya yamasādanē ।  
-tasmādbhāryāṁ rakṣanti bibhyantaḥ pararētasaḥ 6-2  
-
-apramattā rakṣatha tantumētaṁ  
-mā vaḥ kṣētrē parabījāni vāpsuḥ ।  
+> idānīm ēvāhaṁ janaka  
+strīṇām īrṣyāmi nō purā ।  
+yadā yamasya sādanē  
+janayituḥ putram abruvan 6-1  
+>
+> rētō-dhāḥ putraṁ nayati  
+parētya yama-sādanē ।  
+tasmād bhāryāṁ rakṣanti  
+bibhyantaḥ pararētasaḥ 6-2  
+> 
+> apramattā rakṣatha tantum ētaṁ  
+mā vaḥ kṣētrē para-bījāni vāpsuḥ ।  
 janayituḥ putrō bhavati sāṁparāyē  
-mōghaṁ vēttā kurutē tantumētam 6 iti।  
+mōghaṁ vēttā kurutē tantumētam 6 
+
+iti।  
 
   
 
 +++(dāyabhāga-viṣayō'nyatra।)+++
-## rājā
+# rājā
 
 **2/09/25/01**—
 vyākhyātāḥ sarvavarṇānāṁ sādhāraṇavaiśēṣikā dharmāḥ । rājñastu viśēṣādvakṣyāmaḥ 1
 
   
 
-### pura-vyavasthā
+## pura-vyavasthā
 **2/09/25/02**—
 dakṣiṇādvāraṁ vēśma puraṁ ca māpayēt 2
 
@@ -4967,7 +4969,7 @@ tēṣāṁ yathāguṇamāvasathāḥ śayyānnapānaṁ ca vidēyam 9
 
   
 
-### dānam, pōṣaṇam
+## dānam, pōṣaṇam
 **2/09/25/08**—
 āvasathē śrōtriyāvarārdhyānatithīnvāsayēt 8
 
@@ -4980,13 +4982,13 @@ gurūnamātyāṁśca nātijīvēt 10
 **2/09/25/11**—
 na cāsya viṣayē kṣudhā rōgēṇa himātapābhyāṁ vāvasīdēdabhāvādbuddhipūrvaṁ vā kaścit 11
 
-### āyudha-manōrañjana-nirōdhaḥ
+## āyudha-manōrañjana-nirōdhaḥ
 **2/09/25/14**—
 āyudhagrahaṇaṁ nr̥ttagītavāditrāṇīti rājādhīnēbhyō'nyatra na vidyēran 14
 
   
 
-### rakṣā
+## rakṣā
 **2/09/25/15**—
 kṣēmakr̥drājā yasya viṣayē grāmē'raṇyē vā taskarabhayaṁ na vidyatē 15
 
@@ -5013,7 +5015,7 @@ tatra yanmuṣyatē taistatpratidāpyam 8
 
 daṇḍana-vicārō'nyatrōktaḥ।
 
-### karaḥ
+## karaḥ
 **2/10/26/09**—
 dhārmyaṁ śulkamavahārayēt 9
 
@@ -5043,7 +5045,7 @@ yē vyarthā +++(=muktāś śāstraiḥ)+++ dravyaparigrahaiḥ 17
 
   
 
-### paśu-rakṣaṇam
+## paśu-rakṣaṇam
 **2/11/28/06**—
 avarudhya paśūnmāraṇē nāśanē vā svāmibhyō'vasr̥jēt 6
 
@@ -5058,8 +5060,8 @@ tata ūrdhvaṁ na sūrkṣēt 9
 
 # +tattvāni
 
-<div class="js_include" includetitle="false" newlevelforh1="0" unfilled="" url="../"></div>
-## ōṁkāraḥ
+<div class="js_include" includetitle="false" newlevelforh1="0" unfilled="" url="../tattvAni"></div>
+# ōṁkāraḥ
 
 **1/04/13/06**—
 ōṁkāraḥ svargadvāraṁ tasmādbrahmādhyēṣyamāṇa ētadādi pratipadyēta 6
@@ -5073,9 +5075,9 @@ yajñēṣu caitadādayaḥ prasavāḥ 8
 **1/04/13/09**—
 lōkē ca bhūtikarmasvētadādīnyēva vākyāni syuryathā puṇyāhaṁ svastyr̥ddhimiti 9
 
-## aśaucam
+# aśaucam
 
-### bāla-prayatatā
+## bāla-prayatatā
 **2/06/15/19**—
 ā'nna-prāśanād garbhā nāprayatā bhavanti 19
 
@@ -5096,7 +5098,7 @@ smr̥tiśca +++(ēvaṁ vidyatē)+++ 25
 
   
 
-### aśauca-kāraṇāni
+## aśauca-kāraṇāni
 **1/05/15/07**—
 - riktapāṇir vayasa udyamyāpa upaspr̥śēt 7
 
@@ -5129,7 +5131,7 @@ yē bhūmau na tēṣvācāmēdityēkē 13
 
   
 
-### mr̥tāśaucam
+## mr̥tāśaucam
 **2/06/15/02**—
 mātuś ca yōni-saṁbandhēbhyaḥ pituś +++(svēna sākaṁ)+++ cāsaptamāt puruṣād  
 yāvatā vā saṁbandhō jñāyatē  
@@ -5163,7 +5165,7 @@ yat striya āhus tat kurvanti 9
 itarēṣu caitad ēvaika upadiśanti 10
 
   
-#### anadhyāyaḥ
+### anadhyāyaḥ
 **1/03/10/03**—
 tathā saṁbandhēṣu jñātiṣu +++(mr̥tēṣu tryaham anadhyāya iti brahmacāriniyamaḥ। itarēṣām āśaucavatāṁ tu yāvad āśaucamanadhyāyaḥ)+++3
 
@@ -5174,7 +5176,7 @@ mātari pitary ācārya iti dvādaśāhāḥ 4
 tēṣu cōdakōpasparśanaṁ tāvantaṁ kālam 5
 
   
-#### vapanam
+### vapanam
 **1/03/10/06**—
 anu-bhāvināṁ+++(=paścāj-jātānāṁ)+++ ca parivāpanam 6
 
@@ -5189,19 +5191,19 @@ satrēṣu tu vacanād vapanaṁ śikhāyāḥ 9
 
   
 
-### anyatrōktāni
+## anyatrōktāni
 prāyaścittam apapātra-saṁsargē।
 
-### caukṣatā
+## caukṣatā
 **1/05/15/13**—
 mūḍhasvastarē cāsaṁspr̥śann anyānaprayatānprayatō manyēta 13
 
 **1/05/15/14**—
 tathā tr̥ṇakāṣṭhēṣu nikhātēṣu 14
 
-## dāyabhāgaḥ
+# dāyabhāgaḥ
 
-### adhikāriṇaḥ
+## adhikāriṇaḥ
 **2/06/14/01**—
 jīvanputrēbhyō dāyaṁ vibhajētsamaṁ klībamunmattaṁ patitaṁ ca parihāpya 1
 
@@ -5250,7 +5252,7 @@ sarvē hi dharmayuktā bhāginaḥ 14
 
   
 
-### cōdanam
+## cōdanam
 **2/06/13/12**—
 ēkadhanēna jyēṣṭhaṁ tōṣayitvā 12
 
@@ -5269,7 +5271,7 @@ alaṁkārō bhāryāyā jñātidhanaṁ cētyēkē 9
 **2/06/14/16**—
 jāyā-patyōr na vibhāgō vidyatē 16
 
-## dharmaḥ
+# dharmaḥ
 
 **1/07/20/01**—
 nēmaṁ laukikam-arthaṁ puraskr̥tya  
@@ -5289,7 +5291,7 @@ na dharma-hānir bhavati 4
 
   
 
-### sādhāraṇa-dharmāḥ
+## sādhāraṇa-dharmāḥ
 **1/08/23/06**—
 akrōdhō'harṣō'rōṣō'lōbhō'mōhō'dambhō'drōhaḥ satyavacanamanatyāśō'paiśunamanasūyā saṁvibhāgastyāga ārjavaṁ mārdavaṁ śamō damaḥ sarvabhūtairavirōdhō yōga āryamānr̥śaṁsaṁ tuṣṭiriti sarvāśramāṇāṁ samayapadāni tānyanutiṣṭhanvidhinā sārvagāmī bhavati 6
 
@@ -5316,7 +5318,7 @@ trayīṁ vidyāṁ brahmacaryaṁ prajātiṁ śraddhāṁ tapō yajñamanuprad
 **2/09/24/13**—
 tatra yē puṇyakr̥tas tēṣāṁ prakr̥tayaḥ parā jvalantya +++(= tārārūpēṇa)+++ upalabhyantē 13
 
-### āśramāḥ
+## āśramāḥ
 **2/09/21/01**—
 catvāra āśramā gārhasthyam ācāryakulaṁ maunaṁ +++(=munitā/ sanyāsaḥ)+++ vānaprasthyam iti 1
 
@@ -5325,7 +5327,7 @@ tēṣu sarvēṣu yathōpadēśam avyagrō vartamānaḥ kṣēmaṁ gacchati 2
 
   
 
-### varṇaḥ
+## varṇaḥ
 **1/01/01/04**—
 catvārō **varṇā** brāhmaṇa-kṣatriya-vaiśya-śūdrāḥ  4
 
@@ -5344,7 +5346,7 @@ yathauṣadhivanaspatīnāṁ bījasya kṣētrakarmaviśēṣē phalaparivr̥dd
   
 +++(pāpa-puṇya-phalābhyāṁ varṇa-parivartanam anyatrōktam)+++
 
-#### brāhmaṇavr̥ttiḥ
+### brāhmaṇavr̥ttiḥ
 **2/05/10/04**—
 na tadādriyēta 
 
@@ -5366,7 +5368,7 @@ vr̥ttiṁ prāpya viramēt 4
 
   
 
-#### kṣatriya-vr̥ttiḥ
+### kṣatriya-vr̥ttiḥ
 **2/05/10/06**—
 anyaccāparigr̥hītam +++(yathā mūlaphalādiḥ)+++5
 
@@ -5375,7 +5377,7 @@ anyaccāparigr̥hītam +++(yathā mūlaphalādiḥ)+++5
 
   
 
-#### śūdradharmaḥ
+### śūdradharmaḥ
 **1/01/01/07**—
 **śuśrūṣā** śūdrasyētarēṣāṁ varṇānām +++(phalavat karma)+++7
 
@@ -5384,9 +5386,9 @@ anyaccāparigr̥hītam +++(yathā mūlaphalādiḥ)+++5
 
   
 
-### sambaddhaviṣayāḥ
+## sambaddhaviṣayāḥ
 "pāpam, puṇyam, dōṣāḥ" ityādayō 'nyatra। ēvaṁ viśēṣā api।
-## dharmē pramāṇam
+# dharmē pramāṇam
 
 **1/01/01/01**—
 athātaḥ sāmayācārikān dharmān vyākhyāsyāmaḥ 1
@@ -5402,7 +5404,7 @@ kr̥cchrā dharmasamāptiḥ samāmnātēna । lakṣaṇakarmaṇāttu samāpy
 
   
 
-### śiṣṭācārē smr̥tyantarē ca
+## śiṣṭācārē smr̥tyantarē ca
 **1/01/04/08**—
 śrutirhi balīyasyānumānikādācārāt 8
 
@@ -5458,7 +5460,7 @@ tadanvīkṣya prayuñjānaḥ sīdatyavaraḥ 9
 
   
 
-### dēśa-kulācārēṣu
+## dēśa-kulācārēṣu
 **2/06/15/01**—
 ētēna dēśakuladharmā +++(=śāstrā'viruddhā ēva)+++ vyākhyātāḥ 1
 
@@ -5470,7 +5472,7 @@ tatra lakṣaṇam । sarvajanapadēṣvēkāntasamāhitamāryāṇāṁ vr̥tt
 
   
 
-### strī-śūdrāśca
+## strī-śūdrāśca
 **2/11/29/11**—
 sā niṣṭhā yā vidyā strīṣu śūdrēṣu ca 11
 
@@ -5480,7 +5482,7 @@ sā niṣṭhā yā vidyā strīṣu śūdrēṣu ca 11
 **2/11/29/15**—
 strībhyaḥ sarvavarṇēbhyaśca dharmaśēṣānpratīyādityēka ityēkē 15
 
-## kāmaḥ
+# kāmaḥ
 
 kāmāsaktau pāpasambhavō 'nyatrōktaḥ।
 
@@ -5490,9 +5492,9 @@ bhōktā ca dharmāvipratiṣiddhān bhōgān +++(5)+++22
 **2/08/20/23**—
 ēvam ubhau lōkā vabhijayati 23
 
-## pāpam
+# pāpam
 
-### kāmasyāpāyaḥ
+## kāmasyāpāyaḥ
 **1/04/12/11**—
 yatra tu prītyupalabdhitaḥ pravr̥ttirna tatra śāstramasti 11
 
@@ -5504,7 +5506,7 @@ hr̥ṣṭō darpati dr̥ptō dharmamatikrāmati dharmātikramē khalu punarnara
 
   
 
-### aśucikarāṇi
+## aśucikarāṇi
 **1/07/21/12**—
 athāśucikarāṇi 12
 
@@ -5533,7 +5535,7 @@ atō'nyāni dōṣavanty aśucikarāṇi bhavanti 19
 
   
 
-### dōṣāḥ
+## dōṣāḥ
 **1/08/23/03**—
 dōṣāṇāṁ tu vinirghātō yōgamūla iha jīvitē । nirhr̥tya bhūtadāhīyān kṣēmaṁ gacchati paṇḍitaḥ 3
 
@@ -5562,7 +5564,7 @@ smr̥tim icchan yaśō mēdhāṁ svargaṁ puṣṭiṁ dvādaśaitāni +++(pr�
 
   
 
-#### sasaṅkalpatā
+### sasaṅkalpatā
 **1/10/29/02**—
 yaḥ pramattō hanti, prāptaṁ dōṣaphalam 2
 
@@ -5583,7 +5585,7 @@ yō bhūya ārabhatē tasminphalaviśēṣaḥ 2
 
   
 
-#### patanīyāni
+### patanīyāni
 **1/07/21/07**—
 atha patanīyāni+++(←dvijātikarmabhyō hāniḥ patanam)+++ 7
 
@@ -5612,7 +5614,7 @@ patanīyāviti hārītaḥ 16
 
    
 
-### phalam
+## phalam
 **2/01/02/03**—
 tataḥ parivr̥ttau karmaphalaśēṣēṇa jātiṁ rūpaṁ varṇaṁ balaṁ mēdhāṁ prajñāṁ dravyāṇi dharmānuṣṭhānamiti pratipadyatē । taccakravadubhayōrlōkayōḥ sukha ēva vartatē 3
 
@@ -5642,7 +5644,7 @@ tēṣāṁ yē tathā karmāṇy ārabhantē
 saha dēvair brahmaṇā cāmuṣmiṁl lōkē bhavanti ।  
 athaitan manuḥ śrāddha-śabdaṁ karma prōvāca 1
 
-## vēdaḥ
+# vēdaḥ
 
 **2/04/08/10**—
 ṣaḍaṅgō vēdaḥ 10
@@ -5658,91 +5660,9 @@ chandaḥ kalpō vyākaraṇaṁ jyōtiṣaṁ niruktaṁ śīkṣā chandōvici
 
   
 
-### vēdādhikāraḥ
+## vēdādhikāraḥ
 **1/01/01/06**—
 aśūdrāṇām aduṣṭakarmaṇām upāyanaṁ vēdādhyayanam agnyādhēyaṁ **phalavanti ca karmāṇi** 6
 
-# Appendix - +Dyugangā dyugaṅgā
-
-## Goals dhyēyāni
-Dyugangā is a work group dedicated to the promotion of ever-victorious Hindu ideals and arts. It's current focus is in presenting important texts for easy study. Long term goal (https://rebrand.ly/dg-archive) is to save texts to last for millennia into the coming post-electronic/ industrial age.
-
-The texts may be presented as 
-
-- audio files (eg: [MahAbhArata audio book project](https://sanskrit.github.io/groups/dyuganga/projects/audio/mbh-audio/) [#lnk_2]), 
-- as web pages (eg. [Apastamba-gRhya-sUtra](https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-TIkAH/) [#lnk_3], [Apastamba-dharma-sUtra](https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/sarva-prastutiH/) [#lnk_4], [EkAgnikANDa commentary](https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarva-prastutiH/) [#lnk_5], [manu-smRti](https://vishvasa.github.io/kalpAntaram/smRtiH/manuH/sarva-prastutiH/05/) [#lnk_6], [raghuvaMsha](https://vishvasa.github.io/kAvyam/laxyam/padyam/kAlidAsaH/raghuvaMsham/sarva-prastutiH/01/) [#lnk_7], more [kalpa-texts](https://sanskrit.github.io/groups/dyuganga//projects/text/proofreading/kalpa-texts/) [#lnk_8], [tattva-texts](https://sanskrit.github.io/groups/dyuganga//projects/text/proofreading/tattva-texts/) [#lnk_9], [universal subhAShita DB](https://subhashita.github.io/saMskRtam/padyam/random/) [#lnk_10]), 
-- as dictionaries (eg: [stardict](https://sanskrit-coders.github.io/dictionaries/offline/stardict) [#lnk_11])
-- ebooks distributed on various platforms - (eg: [vishvasa.github.io/book-pub](https://vishvasa.github.io/book-pub) [#lnk_12], amazon, google play - [SVK](https://play.google.com/store/books/series?id=EeyGHAAAABCW8M) [#lnk_13] [SVT](https://play.google.com/store/books/series?id=deyGHAAAABDy8M) [#lnk_14] [kā](https://play.google.com/store/books/series?id=EuyGHAAAABCV8M) [#lnk_15]). Formats include md, pdf (A4, A5), epub, azw3, html, etc. 
-
-We distribute these for free, and under a CC BY 4.0 license. (Platforms may levy their fees.) You may subscribe to mail-streams for past and future announcements ([dg](https://groups.google.com/g/dyuganga) [#lnk_16], [hv](https://groups.google.com/g/hindu-vidya/) [#lnk_17], [san](https://groups.google.com/g/samskrita) [#lnk_18]). 
-
-The choice of material heavily depends on the special interests of its current lead (vedas, kalpa, purANa-s).
-
-### saṁskr̥tānuvādaḥ
-dyugaṅgā nāma kāryasaṁsthā - ajēyānāṁ bhāratīyapuruṣārthaparikalpanānāñca, hindukakalānāñca prasāraṇāya vartatē।  
-tadīyas sthūlōddēśō'dhunā pramukhagranthānām adhyayanasaukaryāya prastutiḥ। tatō grantha-saṅkalana-kēndram iti vaktum alam। dūrōddēśas tu (https://rebrand.ly/dg-archive) ādhunika-śilā-taila-yugāt param api sahasrādhika-varṣāṇi yāvad grantha-rakṣā।
-
-granthānām prastutir dhvanisañcikābhis syāt (yathā [mahābhāratapārāyaṇaprasāraṇē](https://sanskrit.github.io/groups/dyuganga/projects/audio/mbh-audio/) [#lnk_19]), jāla-kṣētra-pr̥ṣṭhair vā (yathā [viśvāsasya mantraṭippanīṣu](https://vishvasa.github.io/vedAH_sAma/paravastu-saama/devaH/agniH/mahAvaishvAnara-vratam/) [#lnk_20], [ēkāgnikāṇḍaṭīkā](https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarva-prastutiH/1_01a/) [#lnk_21]), śabda-kōśair vā'pi ([stardict](https://sanskrit-coders.github.io/dictionaries/offline/stardict) [#lnk_22])। imē 'smat-pakṣatō mukta-rītyā prasāryantē। sadyaśca granthāḥ saṁsthāgraṇyā ruciviśēṣam anusr̥tya citāḥ - vēdāḥ, itihāsa-purāṇāni, kalpa-vēdāṅga-granthāś cēti।
-
-### Contribution, contact
-asmat-samparkaḥ - @gmail - vishvas.vasuki, 95912 68506 (http://rebrand.ly/dyuganga)। Serious volunteering, donations and sponsorship are welcome  - they help offset operating costs (eg. worker payments, book distribution) and plan further projects. Project-specific sponsorship opportunities are occasionally advertised on our social media accounts and on certain mailing lists.
-
-## vandanīya-vandanā
-(anēnōdyamēna naiṣāṁ mahatāṁ sākṣāt sambandha ūhyaḥ ।)
-
-<div class="js_include" includetitle="false" newlevelforh1="5" unfilled="" url="/rAmAnujIyam/vyakti-shlokAdi/paLHaveri-laxmI-nRsiMhaH.md"> 
-
-iñjimēḍu-yati-siṁha-**rakṣita-**  
-rājagōpa--budha-gōpa-**cāritaḥ**।  
-siṁha-lakṣma-nara-nāma-bhāg **babhau**  
-divya-sūkti-vana-mārga-**nāyakaḥ**॥
-
-yad-ācāra-svabhāvābhyāṁ  
-"jñēyam asty atra vaiṣṇavē"।  
-iti niṣkarṣa-jijñāsē,  
-**naumi** taṁ śrī-nr̥siṁhakam॥
-</div>
 
 - #lnk_1 :  https://vishvAsa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/karmANi/upanayanam
-
-- #lnk_2 :  https://sanskrit.github.io/groups/dyuganga/projects/audio/mbh-audio/
-
-- #lnk_3 :  https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/sUtra-TIkAH/
-
-- #lnk_4 :  https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/dharma-sUtram/sarva-prastutiH/
-
-- #lnk_5 :  https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarva-prastutiH/
-
-- #lnk_6 :  https://vishvasa.github.io/kalpAntaram/smRtiH/manuH/sarva-prastutiH/05/
-
-- #lnk_7 :  https://vishvasa.github.io/kAvyam/laxyam/padyam/kAlidAsaH/raghuvaMsham/sarva-prastutiH/01/
-
-- #lnk_8 :  https://sanskrit.github.io/groups/dyuganga//projects/text/proofreading/kalpa-texts/
-
-- #lnk_9 :  https://sanskrit.github.io/groups/dyuganga//projects/text/proofreading/tattva-texts/
-
-- #lnk_10 :  https://subhashita.github.io/saMskRtam/padyam/random/
-
-- #lnk_11 :  https://sanskrit-coders.github.io/dictionaries/offline/stardict
-
-- #lnk_12 :  https://vishvasa.github.io/book-pub
-
-- #lnk_13 :  https://play.google.com/store/books/series?id=EeyGHAAAABCW8M
-
-- #lnk_14 :  https://play.google.com/store/books/series?id=deyGHAAAABDy8M
-
-- #lnk_15 :  https://play.google.com/store/books/series?id=EuyGHAAAABCV8M
-
-- #lnk_16 :  https://groups.google.com/g/dyuganga
-
-- #lnk_17 :  https://groups.google.com/g/hindu-vidya/
-
-- #lnk_18 :  https://groups.google.com/g/samskrita
-
-- #lnk_19 :  https://sanskrit.github.io/groups/dyuganga/projects/audio/mbh-audio/
-
-- #lnk_20 :  https://vishvasa.github.io/vedAH_sAma/paravastu-saama/devaH/agniH/mahAvaishvAnara-vratam/
-
-- #lnk_21 :  https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/sarva-prastutiH/1_01a/
-
-- #lnk_22 :  https://sanskrit-coders.github.io/dictionaries/offline/stardict
