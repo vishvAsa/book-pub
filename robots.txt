@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vishvasa.github.io/book-pub/sitemap.xml

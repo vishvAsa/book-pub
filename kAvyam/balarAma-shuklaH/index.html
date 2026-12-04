@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>book-pub /kAvyam/balarAma-shuklaH/</title>
+  <style>
+  :root {
+    --vishvasa-gold: #ffd700;
+    --vishvasa-light-yellow: #fbf1a9;
+    --vishvasa-wheat: #f5deb3;
+    --vishvasa-near-white: #f4f4f4;
+    --vishvasa-light-gray: #eeeeee;
+    --vishvasa-accent: #2a82a5;
+    --vishvasa-link: #0056b3;
+    --vishvasa-border: #d8d8d8;
+    --vishvasa-text: #212529;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", sans-serif;
+    background-color: var(--vishvasa-near-white);
+    color: var(--vishvasa-text);
+    line-height: 1.55;
+  }
+  header.site-header {
+    background-color: var(--vishvasa-gold);
+    border-bottom: 1px solid #d4b200;
+    padding: 0.75rem 1.25rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
+  .brand-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+  }
+  .home-btn {
+    display: inline-block;
+    padding: 0.4rem 0.75rem;
+    background-color: var(--vishvasa-light-yellow);
+    border: 1px solid #b89b00;
+    border-radius: 4px;
+    color: var(--vishvasa-text);
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .home-btn:hover {
+    background-color: var(--vishvasa-wheat);
+    text-decoration: none;
+  }
+  .site-title {
+    margin: 0;
+    font-size: 1.25rem;
+    font-weight: 700;
+  }
+  .site-subtitle {
+    font-size: 0.9rem;
+    color: #4a3f00;
+  }
+  main {
+    max-width: 1100px;
+    margin: 1.25rem auto;
+    padding: 1rem 1.25rem;
+    background: #ffffff;
+    border: 1px solid var(--vishvasa-border);
+    border-radius: 6px;
+  }
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--vishvasa-border);
+  }
+  .controls input[type="search"] {
+    flex: 1 1 260px;
+    padding: 0.45rem 0.7rem;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    font-size: 0.95rem;
+  }
+  .controls button {
+    padding: 0.42rem 0.75rem;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    background: var(--vishvasa-light-gray);
+    color: var(--vishvasa-text);
+    cursor: pointer;
+    font-size: 0.9rem;
+  }
+  .controls button:hover {
+    background: var(--vishvasa-wheat);
+  }
+  .stats {
+    font-size: 0.88rem;
+    color: #555;
+    margin-left: auto;
+  }
+  details.dir-node {
+    margin: 0.35rem 0;
+    border-left: 2px solid var(--vishvasa-wheat);
+    padding-left: 0.65rem;
+  }
+  details.dir-node > summary {
+    cursor: pointer;
+    padding: 0.28rem 0.55rem;
+    background-color: var(--vishvasa-light-gray);
+    border-radius: 4px;
+    font-weight: 600;
+    list-style-position: inside;
+  }
+  details.dir-node > summary:hover {
+    background-color: var(--vishvasa-wheat);
+  }
+  details.dir-node[open] > summary {
+    background-color: var(--vishvasa-light-yellow);
+  }
+  .dir-meta {
+    font-weight: 400;
+    font-size: 0.85rem;
+    color: #555;
+    margin-left: 0.4rem;
+  }
+  .dir-link {
+    font-weight: 400;
+    font-size: 0.82rem;
+    margin-left: 0.45rem;
+    color: var(--vishvasa-accent);
+    text-decoration: none;
+  }
+  .dir-link:hover { text-decoration: underline; }
+  ul.file-list {
+    list-style: none;
+    margin: 0.35rem 0 0.4rem 0.4rem;
+    padding: 0;
+  }
+  li.file-item {
+    padding: 0.22rem 0.45rem;
+    border-radius: 3px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.4rem;
+  }
+  li.file-item:hover {
+    background-color: #fff8dc;
+  }
+  .ext-badge {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 0.05rem 0.35rem;
+    border-radius: 3px;
+    background: var(--vishvasa-light-gray);
+    color: #333;
+    border: 1px solid #ccc;
+    text-transform: uppercase;
+  }
+  .ext-pdf { background: #fde8e8; border-color: #f5b7b1; color: #922b21; }
+  .ext-epub, .ext-kepub { background: #e8f6f3; border-color: #a3e4d7; color: #0e6251; }
+  .ext-azw3, .ext-mobi { background: #ebf5fb; border-color: #aed6f1; color: #1b4f72; }
+  .file-size {
+    font-size: 0.84rem;
+    color: #555;
+  }
+  a { color: var(--vishvasa-link); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .hidden { display: none !important; }
+</style>
+</head>
+<body>
+  <header class="site-header">
+  <div class="brand-group">
+    <a class="home-btn" href="https://vishvasa.github.io/">&#x1F6D5; विश्वास-जालक्षेत्रम् (vishvAsa.github.io)</a>
+    <div>
+      <div class="site-title">vishvAsa / book-pub</div>
+      <div class="site-subtitle">Folder: /kAvyam/balarAma-shuklaH/</div>
+    </div>
+  </div>
+  <a class="home-btn" href="../../index.html">All books (collapsible tree)</a>
+</header>
+  <main>
+    <ul class="file-list">
+      <li class="file-item"><a href="../">../ (parent folder)</a></li>
+      <li class="file-item" data-search="kavyam/balarama-shuklah/parmanand jha.pdf"><span class="ext-badge ext-pdf">PDF</span> <span class="file-name">Parmanand Jha.pdf</span> <span class="file-size">(146.9 KB)</span> <span class="file-actions">[<a href="https://docs.google.com/viewer?url=https%3A%2F%2Fgithub.com%2FvishvAsa%2Fbook-pub%2Freleases%2Fdownload%2Fcurrent%2FkAvyam__balarAma-shuklaH__Parmanand_Jha.pdf">Preview</a>] [<a href="https://github.com/vishvAsa/book-pub/releases/download/current/kAvyam__balarAma-shuklaH__Parmanand_Jha.pdf">Download</a>]</span></li>
+    </ul>
+  </main>
+</body>
+</html>

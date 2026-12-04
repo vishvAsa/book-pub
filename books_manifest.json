@@ -1,0 +1,1976 @@
+{
+  "brochures/sri_vptv_brocure_2026.pdf": {
+    "asset_name": "brochures__sri_vptv_brocure_2026.pdf",
+    "size": 1579856,
+    "sha256": "7cd0fb0deb8cfd93fad1d10d4199a0a9c34161f52203200f42a8f3e2d06160af",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/brochures__sri_vptv_brocure_2026.pdf"
+  },
+  "covers/stitch_print_landscape.pdf": {
+    "asset_name": "covers__stitch_print_landscape.pdf",
+    "size": 19324,
+    "sha256": "28244e8cd6cc9cedff18a38ec860a1307347b66cbf884e45916b77530d7adea8",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/covers__stitch_print_landscape.pdf"
+  },
+  "experiment/tile/30x30/kn_iso_ml_dev_br_Tiro_4_6.pdf": {
+    "asset_name": "experiment__tile__30x30__kn_iso_ml_dev_br_Tiro_4_6.pdf",
+    "size": 185051,
+    "sha256": "36d0cf801eda9499625f945310644e72cf5f168dac07eba919a0483f9710588f",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/experiment__tile__30x30__kn_iso_ml_dev_br_Tiro_4_6.pdf"
+  },
+  "kAvyam/balarAma-shuklaH/Parmanand Jha.pdf": {
+    "asset_name": "kAvyam__balarAma-shuklaH__Parmanand_Jha.pdf",
+    "size": 150376,
+    "sha256": "1367268e4c3388ca8a0416bd72b9c23abe5325d10ce02c9e2a936dedfa253f5b",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/kAvyam__balarAma-shuklaH__Parmanand_Jha.pdf"
+  },
+  "kAvyam/bhartR-hariH/nItishatakam niitishtkm/nItishatakam niitishtkm - bhartRhari bhrtRhri.epub": {
+    "asset_name": "kAvyam__bhartR-hariH__nItishatakam_niitishtkm__nItishatakam_niitishtkm_-_bhartRhari_bhrtRhri.epub",
+    "size": 156452,
+    "sha256": "c84f5d9c425e26110987f54cf231757928e1055d2e0c701c47333c5d73924158",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/kAvyam__bhartR-hariH__nItishatakam_niitishtkm__nItishatakam_niitishtkm_-_bhartRhari_bhrtRhri.epub"
+  },
+  "kAvyam/bhartR-hariH/nItishatakam niitishtkm/nItishatakam niitishtkm - bhartRhari bhrtRhri.mobi": {
+    "asset_name": "kAvyam__bhartR-hariH__nItishatakam_niitishtkm__nItishatakam_niitishtkm_-_bhartRhari_bhrtRhri.mobi",
+    "size": 190011,
+    "sha256": "19f562cfca9c04e1bd9b2ecd7d3052335bdb28d8667ec1041a115347b6dd4286",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/kAvyam__bhartR-hariH__nItishatakam_niitishtkm__nItishatakam_niitishtkm_-_bhartRhari_bhrtRhri.mobi"
+  },
+  "kAvyam/bhartR-hariH/nItishatakam niitishtkm/nItishatakam niitishtkm - bhartRhari bhrtRhri.original_epub": {
+    "asset_name": "kAvyam__bhartR-hariH__nItishatakam_niitishtkm__nItishatakam_niitishtkm_-_bhartRhari_bhrtRhri.original_epub",
+    "size": 156666,
+    "sha256": "9832b6e94df9c59e4900e1db3b8839ae834d20e3dc5c73546544b42bb4a89163",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/kAvyam__bhartR-hariH__nItishatakam_niitishtkm__nItishatakam_niitishtkm_-_bhartRhari_bhrtRhri.original_epub"
+  },
+  "kAvyam/bhartR-hariH/nItishatakam niitishtkm/nItishatakam niitishtkm - bhartRhari bhrtRhri.pdf": {
+    "asset_name": "kAvyam__bhartR-hariH__nItishatakam_niitishtkm__nItishatakam_niitishtkm_-_bhartRhari_bhrtRhri.pdf",
+    "size": 426267,
+    "sha256": "763a09e5247d178a24d358f86e808a07dc65860860ef3ed47a02ab20427cd32a",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/kAvyam__bhartR-hariH__nItishatakam_niitishtkm__nItishatakam_niitishtkm_-_bhartRhari_bhrtRhri.pdf"
+  },
+  "kAvyam/rAjArAmaja-shankaraH/Bharavatarastava_without_vyakhyana/Bharavatarastava_without_vyakhyana.pdf": {
+    "asset_name": "kAvyam__rAjArAmaja-shankaraH__Bharavatarastava_without_vyakhyana__Bharavatarastava_without_vyakhyana.pdf",
+    "size": 60248,
+    "sha256": "49999382c3f51b73c646f27d87a4590b849062916dbfbba64417b87858bbcc42",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/kAvyam__rAjArAmaja-shankaraH__Bharavatarastava_without_vyakhyana__Bharavatarastava_without_vyakhyana.pdf"
+  },
+  "kAvyam/rAjArAmaja-shankaraH/bhuutdhaatri tv kutr s putrH Poem on MK Gandhi/bhuutdhaatri tv kutr s putrH Poem on MK Gandhi - shngkro raajaaraamsuunuH Shankar Rajaraman.epub": {
+    "asset_name": "kAvyam__rAjArAmaja-shankaraH__bhuutdhaatri_tv_kutr_s_putrH_Poem_on_MK_Gandhi__bhuutdhaatri_tv_kutr_s_putrH_Poem_on_MK_Gandhi_-_shngkro_raajaaraamsuunuH_Shankar_Rajaraman.epub",
+    "size": 104412,
+    "sha256": "49eaa98fed0d9d45d56fcbc9ff380a538d3f83c2365684ffedc854510209288d",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/kAvyam__rAjArAmaja-shankaraH__bhuutdhaatri_tv_kutr_s_putrH_Poem_on_MK_Gandhi__bhuutdhaatri_tv_kutr_s_putrH_Poem_on_MK_Gandhi_-_shngkro_raajaaraamsuunuH_Shankar_Rajaraman.epub"
+  },
+  "kAvyam/rAjArAmaja-shankaraH/bhuutdhaatri tv kutr s putrH Poem on MK Gandhi/bhuutdhaatri tv kutr s putrH Poem on MK Gandhi - shngkro raajaaraamsuunuH Shankar Rajaraman.pdf": {
+    "asset_name": "kAvyam__rAjArAmaja-shankaraH__bhuutdhaatri_tv_kutr_s_putrH_Poem_on_MK_Gandhi__bhuutdhaatri_tv_kutr_s_putrH_Poem_on_MK_Gandhi_-_shngkro_raajaaraamsuunuH_Shankar_Rajaraman.pdf",
+    "size": 412172,
+    "sha256": "967e6ff37b07021d1986fc67327d083785f241f272c84da8a2c613f8c1ddc855",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/kAvyam__rAjArAmaja-shankaraH__bhuutdhaatri_tv_kutr_s_putrH_Poem_on_MK_Gandhi__bhuutdhaatri_tv_kutr_s_putrH_Poem_on_MK_Gandhi_-_shngkro_raajaaraamsuunuH_Shankar_Rajaraman.pdf"
+  },
+  "kAvyam/rAjArAmaja-shankaraH/maartnndddnnddk_ - An ode to the Sun/maartnndddnnddk_ - An ode to the Sun - shngkro raajaaraamsuunuH Shankar Rajaraman.epub": {
+    "asset_name": "kAvyam__rAjArAmaja-shankaraH__maartnndddnnddk__-_An_ode_to_the_Sun__maartnndddnnddk__-_An_ode_to_the_Sun_-_shngkro_raajaaraamsuunuH_Shankar_Rajaraman.epub",
+    "size": 17802,
+    "sha256": "7287e333b72e8d4f7f559fb8c8c18d22424048bed85bdb4699c38124f62411ef",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/kAvyam__rAjArAmaja-shankaraH__maartnndddnnddk__-_An_ode_to_the_Sun__maartnndddnnddk__-_An_ode_to_the_Sun_-_shngkro_raajaaraamsuunuH_Shankar_Rajaraman.epub"
+  },
+  "kAvyam/rAjArAmaja-shankaraH/maartnndddnnddk_ - An ode to the Sun/maartnndddnnddk_ - An ode to the Sun - shngkro raajaaraamsuunuH Shankar Rajaraman.pdf": {
+    "asset_name": "kAvyam__rAjArAmaja-shankaraH__maartnndddnnddk__-_An_ode_to_the_Sun__maartnndddnnddk__-_An_ode_to_the_Sun_-_shngkro_raajaaraamsuunuH_Shankar_Rajaraman.pdf",
+    "size": 285531,
+    "sha256": "38976a8a3289af371be8de3b5a6a23d2bdeef0d0e9e59bea2da78ae47f75fae8",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/kAvyam__rAjArAmaja-shankaraH__maartnndddnnddk__-_An_ode_to_the_Sun__maartnndddnnddk__-_An_ode_to_the_Sun_-_shngkro_raajaaraamsuunuH_Shankar_Rajaraman.pdf"
+  },
+  "kAvyam/rAjArAmaja-shankaraH/nRsimha-stutiH nRsiNh-stutiH/nRsimha-stutiH nRsiNh-stutiH - shngkro raajaaraamsuunuH Shankar Rajaraman.epub": {
+    "asset_name": "kAvyam__rAjArAmaja-shankaraH__nRsimha-stutiH_nRsiNh-stutiH__nRsimha-stutiH_nRsiNh-stutiH_-_shngkro_raajaaraamsuunuH_Shankar_Rajaraman.epub",
+    "size": 28436,
+    "sha256": "224c2a54c3594af1ef5332dab63f6f2e7b0dd4f618c892614d5a8bc8338b55a2",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/kAvyam__rAjArAmaja-shankaraH__nRsimha-stutiH_nRsiNh-stutiH__nRsimha-stutiH_nRsiNh-stutiH_-_shngkro_raajaaraamsuunuH_Shankar_Rajaraman.epub"
+  },
+  "kAvyam/rAjArAmaja-shankaraH/naaraaynnii-suprbhaatm nArAyaNI-suprabhAtam/naaraaynnii-suprbhaatm nArAyaNI-suprabhAtam - shngkro raajaaraamsuunuH Shankar Rajaraman.epub": {
+    "asset_name": "kAvyam__rAjArAmaja-shankaraH__naaraaynnii-suprbhaatm_nArAyaNI-suprabhAtam__naaraaynnii-suprbhaatm_nArAyaNI-suprabhAtam_-_shngkro_raajaaraamsuunuH_Shankar_Rajaraman.epub",
+    "size": 20974,
+    "sha256": "c3bb776d4faa709acf943133ae0f18176d6a7fbb2e561e12f6af1ac539a1e6cc",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/kAvyam__rAjArAmaja-shankaraH__naaraaynnii-suprbhaatm_nArAyaNI-suprabhAtam__naaraaynnii-suprbhaatm_nArAyaNI-suprabhAtam_-_shngkro_raajaaraamsuunuH_Shankar_Rajaraman.epub"
+  },
+  "rAmAnujIyam/abhinava-ranganAthaH/347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA/347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA.epub": {
+    "asset_name": "rAmAnujIyam__abhinava-ranganAthaH__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA.epub",
+    "size": 381193,
+    "sha256": "06cbb4ca111515a2a19099629e3e040d9a4539311823059bef7ca6eb178203db",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__abhinava-ranganAthaH__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA.epub"
+  },
+  "rAmAnujIyam/abhinava-ranganAthaH/347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA/347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_a4.pdf": {
+    "asset_name": "rAmAnujIyam__abhinava-ranganAthaH__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_a4.pdf",
+    "size": 2944489,
+    "sha256": "5516492bf16b423faac312dfa8c6e99b0c3e2b766f8836d37130aeac9da9bf9c",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__abhinava-ranganAthaH__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_a4.pdf"
+  },
+  "rAmAnujIyam/abhinava-ranganAthaH/347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA/347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_a4_online.pdf": {
+    "asset_name": "rAmAnujIyam__abhinava-ranganAthaH__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_a4_online.pdf",
+    "size": 3696900,
+    "sha256": "a4cdf63a74edc4448d8cbeb90bb78af795f75d2f57d753206ede69bb1f53b0f3",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__abhinava-ranganAthaH__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_a4_online.pdf"
+  },
+  "rAmAnujIyam/abhinava-ranganAthaH/347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA/347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_a5.pdf": {
+    "asset_name": "rAmAnujIyam__abhinava-ranganAthaH__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_a5.pdf",
+    "size": 4027030,
+    "sha256": "4146f7f997d19f25b2ddaa9a13c48804b57934c5563fc224bbe9c32f798955bf",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__abhinava-ranganAthaH__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_a5.pdf"
+  },
+  "rAmAnujIyam/abhinava-ranganAthaH/347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA/347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_min.epub": {
+    "asset_name": "rAmAnujIyam__abhinava-ranganAthaH__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_min.epub",
+    "size": 382247,
+    "sha256": "0c7788b1bf58c5986c31c36730aebe3e7f42ca580c8e733be1bf1d31bc862d17",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__abhinava-ranganAthaH__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_min.epub"
+  },
+  "rAmAnujIyam/abhinava-ranganAthaH/347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA/347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_min_notoc.epub": {
+    "asset_name": "rAmAnujIyam__abhinava-ranganAthaH__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_min_notoc.epub",
+    "size": 382212,
+    "sha256": "2ed14b2a2e464088de2fe9ac5ecbf0772444447547e2cf65e8636e2d90b0b17b",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__abhinava-ranganAthaH__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_min_notoc.epub"
+  },
+  "rAmAnujIyam/abhinava-ranganAthaH/347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA/347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_min_notoc_2cols.epub": {
+    "asset_name": "rAmAnujIyam__abhinava-ranganAthaH__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_min_notoc_2cols.epub",
+    "size": 382219,
+    "sha256": "e645fd00e15d185c3dd3346edb272a6ab395eedd8dc0d5c8d1a704c9b3c71af9",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__abhinava-ranganAthaH__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_min_notoc_2cols.epub"
+  },
+  "rAmAnujIyam/abhinava-ranganAthaH/hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA/347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA/347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA.epub": {
+    "asset_name": "rAmAnujIyam__abhinava-ranganAthaH__hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA.epub",
+    "size": 381335,
+    "sha256": "0bdd798c293141251db32d0cc2d971b4750e8676bb2c71c26360b20ecfcae84e",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__abhinava-ranganAthaH__hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA.epub"
+  },
+  "rAmAnujIyam/abhinava-ranganAthaH/hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA/347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA/347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_a4.pdf": {
+    "asset_name": "rAmAnujIyam__abhinava-ranganAthaH__hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_a4.pdf",
+    "size": 2981230,
+    "sha256": "82405677634821ec96d1c7f4faae4ac7c2aac6e53de0eff39924eef7968cb374",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__abhinava-ranganAthaH__hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_a4.pdf"
+  },
+  "rAmAnujIyam/abhinava-ranganAthaH/hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA/347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA/347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_a4_online.pdf": {
+    "asset_name": "rAmAnujIyam__abhinava-ranganAthaH__hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_a4_online.pdf",
+    "size": 3645980,
+    "sha256": "6b0167b0a0a3a9b97ed04b4744c272ddaf654c504f8eee2a98b4601aac09e06f",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__abhinava-ranganAthaH__hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_a4_online.pdf"
+  },
+  "rAmAnujIyam/abhinava-ranganAthaH/hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA/347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA/347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_a5.pdf": {
+    "asset_name": "rAmAnujIyam__abhinava-ranganAthaH__hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_a5.pdf",
+    "size": 4012058,
+    "sha256": "fd62201bb519197a23d855843c0bc1ae8d1fd248d95b139b300148679dfe2097",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__abhinava-ranganAthaH__hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_a5.pdf"
+  },
+  "rAmAnujIyam/abhinava-ranganAthaH/hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA/347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA/347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_min.epub": {
+    "asset_name": "rAmAnujIyam__abhinava-ranganAthaH__hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_min.epub",
+    "size": 381492,
+    "sha256": "91cb7d4256de10db09be33681e99b8fa349d517a6367d4aa6206582c1d04cc28",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__abhinava-ranganAthaH__hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_min.epub"
+  },
+  "rAmAnujIyam/abhinava-ranganAthaH/hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA/347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA/347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_min_notoc.epub": {
+    "asset_name": "rAmAnujIyam__abhinava-ranganAthaH__hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_min_notoc.epub",
+    "size": 381461,
+    "sha256": "70dbf658e4760ea45f328571be78543461f932fc8e2383e6f91e93037d95e3f9",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__abhinava-ranganAthaH__hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_min_notoc.epub"
+  },
+  "rAmAnujIyam/abhinava-ranganAthaH/hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA/347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA/347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_min_notoc_2cols.epub": {
+    "asset_name": "rAmAnujIyam__abhinava-ranganAthaH__hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_min_notoc_2cols.epub",
+    "size": 2015174,
+    "sha256": "a87a79354c70c1fe25013fa694657dca5e83d69d67e91b6717b8abfc792ee6b7",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__abhinava-ranganAthaH__hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA__347_hayashira-upAkhyAnam_abhinava-ranganAtha-TIkA_min_notoc_2cols.epub"
+  },
+  "rAmAnujIyam/kRShNamAchAryaH/kRShNamAchAryoktA_mata-prakriyA/kRShNamAchAryoktA_mata-prakriyA.epub": {
+    "asset_name": "rAmAnujIyam__kRShNamAchAryaH__kRShNamAchAryoktA_mata-prakriyA__kRShNamAchAryoktA_mata-prakriyA.epub",
+    "size": 39474,
+    "sha256": "54385b67c41e36b86b26512ceca66296040ae04411153ad8d394809bffc87506",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__kRShNamAchAryaH__kRShNamAchAryoktA_mata-prakriyA__kRShNamAchAryoktA_mata-prakriyA.epub"
+  },
+  "rAmAnujIyam/kRShNamAchAryaH/kRShNamAchAryoktA_mata-prakriyA/kRShNamAchAryoktA_mata-prakriyA_a4.pdf": {
+    "asset_name": "rAmAnujIyam__kRShNamAchAryaH__kRShNamAchAryoktA_mata-prakriyA__kRShNamAchAryoktA_mata-prakriyA_a4.pdf",
+    "size": 514973,
+    "sha256": "d09f6fe65313b8e054430758fdae4473e19be3d97eee35a00bc9b73b71d7d3b6",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__kRShNamAchAryaH__kRShNamAchAryoktA_mata-prakriyA__kRShNamAchAryoktA_mata-prakriyA_a4.pdf"
+  },
+  "rAmAnujIyam/kRShNamAchAryaH/kRShNamAchAryoktA_mata-prakriyA/kRShNamAchAryoktA_mata-prakriyA_a4_online.pdf": {
+    "asset_name": "rAmAnujIyam__kRShNamAchAryaH__kRShNamAchAryoktA_mata-prakriyA__kRShNamAchAryoktA_mata-prakriyA_a4_online.pdf",
+    "size": 697281,
+    "sha256": "cb63029ded6321aee668eb5431851d394587096dce4403c6e086b8490499ed6c",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__kRShNamAchAryaH__kRShNamAchAryoktA_mata-prakriyA__kRShNamAchAryoktA_mata-prakriyA_a4_online.pdf"
+  },
+  "rAmAnujIyam/kRShNamAchAryaH/kRShNamAchAryoktA_mata-prakriyA/kRShNamAchAryoktA_mata-prakriyA_a5.pdf": {
+    "asset_name": "rAmAnujIyam__kRShNamAchAryaH__kRShNamAchAryoktA_mata-prakriyA__kRShNamAchAryoktA_mata-prakriyA_a5.pdf",
+    "size": 723968,
+    "sha256": "16b054fa348ea5f0a2eedb410b1aa1915fe09da0f841de7563890f3947ddabc4",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__kRShNamAchAryaH__kRShNamAchAryoktA_mata-prakriyA__kRShNamAchAryoktA_mata-prakriyA_a5.pdf"
+  },
+  "rAmAnujIyam/kRShNamAchAryaH/kRShNamAchAryoktA_mata-prakriyA/kRShNamAchAryoktA_mata-prakriyA_min.epub": {
+    "asset_name": "rAmAnujIyam__kRShNamAchAryaH__kRShNamAchAryoktA_mata-prakriyA__kRShNamAchAryoktA_mata-prakriyA_min.epub",
+    "size": 39844,
+    "sha256": "6e321bd6668a0ecfa0636617a7d0cf49e26076719e36fb19634b51c56230df88",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__kRShNamAchAryaH__kRShNamAchAryoktA_mata-prakriyA__kRShNamAchAryoktA_mata-prakriyA_min.epub"
+  },
+  "rAmAnujIyam/kRShNamAchAryaH/kRShNamAchAryoktA_mata-prakriyA/kRShNamAchAryoktA_mata-prakriyA_min_notoc.epub": {
+    "asset_name": "rAmAnujIyam__kRShNamAchAryaH__kRShNamAchAryoktA_mata-prakriyA__kRShNamAchAryoktA_mata-prakriyA_min_notoc.epub",
+    "size": 39818,
+    "sha256": "b6e47cb092f647fd30e8274c01b7356d171e6cc7356bafc4e814b118fbbb91de",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__kRShNamAchAryaH__kRShNamAchAryoktA_mata-prakriyA__kRShNamAchAryoktA_mata-prakriyA_min_notoc.epub"
+  },
+  "rAmAnujIyam/kRShNamAchAryaH/kRShNamAchAryoktA_mata-prakriyA/kRShNamAchAryoktA_mata-prakriyA_min_notoc_2cols.epub": {
+    "asset_name": "rAmAnujIyam__kRShNamAchAryaH__kRShNamAchAryoktA_mata-prakriyA__kRShNamAchAryoktA_mata-prakriyA_min_notoc_2cols.epub",
+    "size": 171572,
+    "sha256": "bd52a2b8780f29c743026646d0203a09422ca347f0c9b6a0e5509b224ed92738",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__kRShNamAchAryaH__kRShNamAchAryoktA_mata-prakriyA__kRShNamAchAryoktA_mata-prakriyA_min_notoc_2cols.epub"
+  },
+  "rAmAnujIyam/koLHiyAla-ranga-rAmAnujaH/heyopAdeyadarpaNaH/heyopAdeyadarpaNaH.azw3": {
+    "asset_name": "rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__heyopAdeyadarpaNaH__heyopAdeyadarpaNaH.azw3",
+    "size": 93933,
+    "sha256": "1fc7db423efb5fd603e8c8401b12cf72433ab83e5381d99c485efbe9e13c00f2",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__heyopAdeyadarpaNaH__heyopAdeyadarpaNaH.azw3"
+  },
+  "rAmAnujIyam/koLHiyAla-ranga-rAmAnujaH/heyopAdeyadarpaNaH/heyopAdeyadarpaNaH.epub": {
+    "asset_name": "rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__heyopAdeyadarpaNaH__heyopAdeyadarpaNaH.epub",
+    "size": 44480,
+    "sha256": "e2788248d083e0bbe6cba7a30e59b4fc53179eb8aa2916b577ac4902412b651f",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__heyopAdeyadarpaNaH__heyopAdeyadarpaNaH.epub"
+  },
+  "rAmAnujIyam/koLHiyAla-ranga-rAmAnujaH/heyopAdeyadarpaNaH/heyopAdeyadarpaNaH.kepub.epub": {
+    "asset_name": "rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__heyopAdeyadarpaNaH__heyopAdeyadarpaNaH.kepub.epub",
+    "size": 51414,
+    "sha256": "42687156ef86319a45682c33d65c85de247546d16f9e0647073b8369d0bbb600",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__heyopAdeyadarpaNaH__heyopAdeyadarpaNaH.kepub.epub"
+  },
+  "rAmAnujIyam/koLHiyAla-ranga-rAmAnujaH/heyopAdeyadarpaNaH/heyopAdeyadarpaNaH_a4.pdf": {
+    "asset_name": "rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__heyopAdeyadarpaNaH__heyopAdeyadarpaNaH_a4.pdf",
+    "size": 524309,
+    "sha256": "02dd0fdefd82e6d962e15978efc2f55a92b38e6bbddcf66d75e073d7a3870429",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__heyopAdeyadarpaNaH__heyopAdeyadarpaNaH_a4.pdf"
+  },
+  "rAmAnujIyam/koLHiyAla-ranga-rAmAnujaH/heyopAdeyadarpaNaH/heyopAdeyadarpaNaH_a4_online.pdf": {
+    "asset_name": "rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__heyopAdeyadarpaNaH__heyopAdeyadarpaNaH_a4_online.pdf",
+    "size": 760259,
+    "sha256": "ebe4c9c64a35bf024d2352728db5c6c4dfeadd6bd7b2bd0bfad8ae7ac7813cd2",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__heyopAdeyadarpaNaH__heyopAdeyadarpaNaH_a4_online.pdf"
+  },
+  "rAmAnujIyam/koLHiyAla-ranga-rAmAnujaH/heyopAdeyadarpaNaH/heyopAdeyadarpaNaH_a5.pdf": {
+    "asset_name": "rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__heyopAdeyadarpaNaH__heyopAdeyadarpaNaH_a5.pdf",
+    "size": 776896,
+    "sha256": "f316a8c30eb843c3f36942fc9798373c643dc2693fbce531dc273109d5c58f51",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__heyopAdeyadarpaNaH__heyopAdeyadarpaNaH_a5.pdf"
+  },
+  "rAmAnujIyam/koLHiyAla-ranga-rAmAnujaH/heyopAdeyadarpaNaH/heyopAdeyadarpaNaH_min.epub": {
+    "asset_name": "rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__heyopAdeyadarpaNaH__heyopAdeyadarpaNaH_min.epub",
+    "size": 45221,
+    "sha256": "b4f79ab71b86e555991391b837288284565f16f8f286960cebaab1d5b9f1ed23",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__heyopAdeyadarpaNaH__heyopAdeyadarpaNaH_min.epub"
+  },
+  "rAmAnujIyam/koLHiyAla-ranga-rAmAnujaH/heyopAdeyadarpaNaH/heyopAdeyadarpaNaH_min_notoc.epub": {
+    "asset_name": "rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__heyopAdeyadarpaNaH__heyopAdeyadarpaNaH_min_notoc.epub",
+    "size": 45192,
+    "sha256": "bc15105c9e57a8618c4579275b1b9e43277a9405ca39fa8953b932adbbd3000f",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__heyopAdeyadarpaNaH__heyopAdeyadarpaNaH_min_notoc.epub"
+  },
+  "rAmAnujIyam/koLHiyAla-ranga-rAmAnujaH/heyopAdeyadarpaNaH/heyopAdeyadarpaNaH_min_notoc_2cols.epub": {
+    "asset_name": "rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__heyopAdeyadarpaNaH__heyopAdeyadarpaNaH_min_notoc_2cols.epub",
+    "size": 184537,
+    "sha256": "b91cef9812632346e4a1eadd3fcd018be3fca3b23870329967708ccb4ea2001e",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__heyopAdeyadarpaNaH__heyopAdeyadarpaNaH_min_notoc_2cols.epub"
+  },
+  "rAmAnujIyam/koLHiyAla-ranga-rAmAnujaH/laghvAhnikam/laghvAhnikam.azw3": {
+    "asset_name": "rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__laghvAhnikam__laghvAhnikam.azw3",
+    "size": 93830,
+    "sha256": "eccfcd59a004d91fd9f305a2df99f62ee1cba99c96eb27d1c74db53a27ca228c",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__laghvAhnikam__laghvAhnikam.azw3"
+  },
+  "rAmAnujIyam/koLHiyAla-ranga-rAmAnujaH/laghvAhnikam/laghvAhnikam.epub": {
+    "asset_name": "rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__laghvAhnikam__laghvAhnikam.epub",
+    "size": 51504,
+    "sha256": "b0a9163c487459a5e36d69e932e3157d605403edf1fd825a1ad62ea7a88bec70",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__laghvAhnikam__laghvAhnikam.epub"
+  },
+  "rAmAnujIyam/koLHiyAla-ranga-rAmAnujaH/laghvAhnikam/laghvAhnikam.kepub.epub": {
+    "asset_name": "rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__laghvAhnikam__laghvAhnikam.kepub.epub",
+    "size": 58518,
+    "sha256": "91c55cee9a0aa0ac0c9c1b1b15ba71d59ed07ccba1b061612f234c59462808b2",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__laghvAhnikam__laghvAhnikam.kepub.epub"
+  },
+  "rAmAnujIyam/koLHiyAla-ranga-rAmAnujaH/laghvAhnikam/laghvAhnikam_a4.pdf": {
+    "asset_name": "rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__laghvAhnikam__laghvAhnikam_a4.pdf",
+    "size": 489998,
+    "sha256": "fa3fa3d7a73312858f44863ed2f5237c8d6eec4409cf5345caaaee8d49bc2b0f",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__laghvAhnikam__laghvAhnikam_a4.pdf"
+  },
+  "rAmAnujIyam/koLHiyAla-ranga-rAmAnujaH/laghvAhnikam/laghvAhnikam_a4_online.pdf": {
+    "asset_name": "rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__laghvAhnikam__laghvAhnikam_a4_online.pdf",
+    "size": 814800,
+    "sha256": "05ba8c5d9cafbe4c210059ec7fd69a195b6bc432abcad87ee75ae66ea869ab2c",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__laghvAhnikam__laghvAhnikam_a4_online.pdf"
+  },
+  "rAmAnujIyam/koLHiyAla-ranga-rAmAnujaH/laghvAhnikam/laghvAhnikam_a5.pdf": {
+    "asset_name": "rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__laghvAhnikam__laghvAhnikam_a5.pdf",
+    "size": 846739,
+    "sha256": "be0d6c04181051f39e407cf2083d74a4a84b9a9d4b2edc1ee572b83729b53ffd",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__laghvAhnikam__laghvAhnikam_a5.pdf"
+  },
+  "rAmAnujIyam/koLHiyAla-ranga-rAmAnujaH/laghvAhnikam/laghvAhnikam_min.epub": {
+    "asset_name": "rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__laghvAhnikam__laghvAhnikam_min.epub",
+    "size": 52325,
+    "sha256": "b032f92d8766d4bfc72ab94d8fb294afe5e4217d8d50ecf530261a7fb2367d99",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__laghvAhnikam__laghvAhnikam_min.epub"
+  },
+  "rAmAnujIyam/koLHiyAla-ranga-rAmAnujaH/laghvAhnikam/laghvAhnikam_min_notoc.epub": {
+    "asset_name": "rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__laghvAhnikam__laghvAhnikam_min_notoc.epub",
+    "size": 52293,
+    "sha256": "6f9a16a1eed11bb133583cc6f626f8cefaeeeaba3ec363518704d6ae32b6b475",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__laghvAhnikam__laghvAhnikam_min_notoc.epub"
+  },
+  "rAmAnujIyam/koLHiyAla-ranga-rAmAnujaH/laghvAhnikam/laghvAhnikam_min_notoc_2cols.epub": {
+    "asset_name": "rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__laghvAhnikam__laghvAhnikam_min_notoc_2cols.epub",
+    "size": 170207,
+    "sha256": "b22b0595aa61e40852eb2be6798363d5d367ca8d3523440e5aabaa2777563e2f",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__koLHiyAla-ranga-rAmAnujaH__laghvAhnikam__laghvAhnikam_min_notoc_2cols.epub"
+  },
+  "rAmAnujIyam/kumAra-varadaH/artha-sangrahaH/artha-sangrahaH.epub": {
+    "asset_name": "rAmAnujIyam__kumAra-varadaH__artha-sangrahaH__artha-sangrahaH.epub",
+    "size": 50381,
+    "sha256": "5b1d6f44f7b54e9e065f2a4362ee7de5459f875e78f2089a7ff652cef8a9638e",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__kumAra-varadaH__artha-sangrahaH__artha-sangrahaH.epub"
+  },
+  "rAmAnujIyam/kumAra-varadaH/artha-sangrahaH/artha-sangrahaH_a4.pdf": {
+    "asset_name": "rAmAnujIyam__kumAra-varadaH__artha-sangrahaH__artha-sangrahaH_a4.pdf",
+    "size": 756581,
+    "sha256": "02b561cffd85adb8f46284d5e278bc7c9459e149454adb5f01f408bd4ef5bdba",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__kumAra-varadaH__artha-sangrahaH__artha-sangrahaH_a4.pdf"
+  },
+  "rAmAnujIyam/kumAra-varadaH/artha-sangrahaH/artha-sangrahaH_a4_online.pdf": {
+    "asset_name": "rAmAnujIyam__kumAra-varadaH__artha-sangrahaH__artha-sangrahaH_a4_online.pdf",
+    "size": 952524,
+    "sha256": "b009803ae8565af2b125fc5aaf620c94e84f470fe83276f836a0437211cf5461",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__kumAra-varadaH__artha-sangrahaH__artha-sangrahaH_a4_online.pdf"
+  },
+  "rAmAnujIyam/kumAra-varadaH/artha-sangrahaH/artha-sangrahaH_a5.pdf": {
+    "asset_name": "rAmAnujIyam__kumAra-varadaH__artha-sangrahaH__artha-sangrahaH_a5.pdf",
+    "size": 944194,
+    "sha256": "e59df8541a70ce8b7176d4245dcf49582ed571ba0dd7a5ac806d4554747149fb",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__kumAra-varadaH__artha-sangrahaH__artha-sangrahaH_a5.pdf"
+  },
+  "rAmAnujIyam/kumAra-varadaH/artha-sangrahaH/artha-sangrahaH_min.epub": {
+    "asset_name": "rAmAnujIyam__kumAra-varadaH__artha-sangrahaH__artha-sangrahaH_min.epub",
+    "size": 51176,
+    "sha256": "d6640717c5ac7cfe0f6b125769b4ff78a0059575cec94379dcb04d049bf38c93",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__kumAra-varadaH__artha-sangrahaH__artha-sangrahaH_min.epub"
+  },
+  "rAmAnujIyam/kumAra-varadaH/artha-sangrahaH/artha-sangrahaH_min_notoc.epub": {
+    "asset_name": "rAmAnujIyam__kumAra-varadaH__artha-sangrahaH__artha-sangrahaH_min_notoc.epub",
+    "size": 51148,
+    "sha256": "13e0bde1b1981d22dbcfe0b780069fee4192708f56a3e992943e9eb4ab1dd5ba",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__kumAra-varadaH__artha-sangrahaH__artha-sangrahaH_min_notoc.epub"
+  },
+  "rAmAnujIyam/kumAra-varadaH/artha-sangrahaH/artha-sangrahaH_min_notoc_2cols.epub": {
+    "asset_name": "rAmAnujIyam__kumAra-varadaH__artha-sangrahaH__artha-sangrahaH_min_notoc_2cols.epub",
+    "size": 265491,
+    "sha256": "c44ab436d80aed4c46b329f5b483f68ac55765e8b37258576caa90e157f1d76e",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__kumAra-varadaH__artha-sangrahaH__artha-sangrahaH_min_notoc_2cols.epub"
+  },
+  "rAmAnujIyam/parakAla-yatiH/vijayIndra-parAjayaH/vijayIndra-parAjayaH.epub": {
+    "asset_name": "rAmAnujIyam__parakAla-yatiH__vijayIndra-parAjayaH__vijayIndra-parAjayaH.epub",
+    "size": 219372,
+    "sha256": "50881a39df9cac32086eb5b62c3c41a8e254f30ec5399221f1bc7f808f70d51c",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__parakAla-yatiH__vijayIndra-parAjayaH__vijayIndra-parAjayaH.epub"
+  },
+  "rAmAnujIyam/parakAla-yatiH/vijayIndra-parAjayaH/vijayIndra-parAjayaH_a4.pdf": {
+    "asset_name": "rAmAnujIyam__parakAla-yatiH__vijayIndra-parAjayaH__vijayIndra-parAjayaH_a4.pdf",
+    "size": 1548727,
+    "sha256": "5fbff4b3d449a9ee0b9311b78fb74cfa5e96e143564693b89a9bee55af1177ed",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__parakAla-yatiH__vijayIndra-parAjayaH__vijayIndra-parAjayaH_a4.pdf"
+  },
+  "rAmAnujIyam/parakAla-yatiH/vijayIndra-parAjayaH/vijayIndra-parAjayaH_a4_online.pdf": {
+    "asset_name": "rAmAnujIyam__parakAla-yatiH__vijayIndra-parAjayaH__vijayIndra-parAjayaH_a4_online.pdf",
+    "size": 2075099,
+    "sha256": "a186ccf3e4bbda84da6a32e3d3a782d82838c0ce4e97445f9fe0acdc4608601d",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__parakAla-yatiH__vijayIndra-parAjayaH__vijayIndra-parAjayaH_a4_online.pdf"
+  },
+  "rAmAnujIyam/parakAla-yatiH/vijayIndra-parAjayaH/vijayIndra-parAjayaH_a5.pdf": {
+    "asset_name": "rAmAnujIyam__parakAla-yatiH__vijayIndra-parAjayaH__vijayIndra-parAjayaH_a5.pdf",
+    "size": 2408509,
+    "sha256": "7ee7f108f32d869c105a4360ff39a230187665664a0ef4bf79e4c96fe7f896aa",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__parakAla-yatiH__vijayIndra-parAjayaH__vijayIndra-parAjayaH_a5.pdf"
+  },
+  "rAmAnujIyam/parakAla-yatiH/vijayIndra-parAjayaH/vijayIndra-parAjayaH_min.epub": {
+    "asset_name": "rAmAnujIyam__parakAla-yatiH__vijayIndra-parAjayaH__vijayIndra-parAjayaH_min.epub",
+    "size": 220280,
+    "sha256": "32a69480539d8fe439c028f07185b3baeba6aa34fb5da4066ec57368521bff7f",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__parakAla-yatiH__vijayIndra-parAjayaH__vijayIndra-parAjayaH_min.epub"
+  },
+  "rAmAnujIyam/parakAla-yatiH/vijayIndra-parAjayaH/vijayIndra-parAjayaH_min_notoc.epub": {
+    "asset_name": "rAmAnujIyam__parakAla-yatiH__vijayIndra-parAjayaH__vijayIndra-parAjayaH_min_notoc.epub",
+    "size": 220243,
+    "sha256": "a1dee727a7d0cae0c3a968f357e12788cd6c83e0bcc73eaa710e6771747072ae",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__parakAla-yatiH__vijayIndra-parAjayaH__vijayIndra-parAjayaH_min_notoc.epub"
+  },
+  "rAmAnujIyam/parakAla-yatiH/vijayIndra-parAjayaH/vijayIndra-parAjayaH_min_notoc_2cols.epub": {
+    "asset_name": "rAmAnujIyam__parakAla-yatiH__vijayIndra-parAjayaH__vijayIndra-parAjayaH_min_notoc_2cols.epub",
+    "size": 1055013,
+    "sha256": "9521dc2d54b5cae42f6b6e26bea71756945a71a62d937e3601c929fba6be52f3",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__parakAla-yatiH__vijayIndra-parAjayaH__vijayIndra-parAjayaH_min_notoc_2cols.epub"
+  },
+  "rAmAnujIyam/rAmAnujaH/shrI-bhAShyam/shrI-bhAShyam.epub": {
+    "asset_name": "rAmAnujIyam__rAmAnujaH__shrI-bhAShyam__shrI-bhAShyam.epub",
+    "size": 850837,
+    "sha256": "9b8b9fa36a6109a341a78ece6899669856b3c2bfce0c0a52a9affb4f3661091c",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__rAmAnujaH__shrI-bhAShyam__shrI-bhAShyam.epub"
+  },
+  "rAmAnujIyam/rAmAnujaH/shrI-bhAShyam/shrI-bhAShyam_a4.pdf": {
+    "asset_name": "rAmAnujIyam__rAmAnujaH__shrI-bhAShyam__shrI-bhAShyam_a4.pdf",
+    "size": 6347605,
+    "sha256": "a98a8b0b5e7851609c24c8c715cb60593119f81d93c97baa45ad6eb6f3fe41b6",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__rAmAnujaH__shrI-bhAShyam__shrI-bhAShyam_a4.pdf"
+  },
+  "rAmAnujIyam/rAmAnujaH/shrI-bhAShyam/shrI-bhAShyam_a4_online.pdf": {
+    "asset_name": "rAmAnujIyam__rAmAnujaH__shrI-bhAShyam__shrI-bhAShyam_a4_online.pdf",
+    "size": 8598120,
+    "sha256": "cbaee174ee8b2ce99c00b260b840db758dc3aa021d772c81efad68b1fca10791",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__rAmAnujaH__shrI-bhAShyam__shrI-bhAShyam_a4_online.pdf"
+  },
+  "rAmAnujIyam/rAmAnujaH/shrI-bhAShyam/shrI-bhAShyam_a5.pdf": {
+    "asset_name": "rAmAnujIyam__rAmAnujaH__shrI-bhAShyam__shrI-bhAShyam_a5.pdf",
+    "size": 8542196,
+    "sha256": "a9ff1a61b9fe7a7ad15f08f4ecf1e3a29a4bee062ae60c9c7cbc005cebc9d044",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__rAmAnujaH__shrI-bhAShyam__shrI-bhAShyam_a5.pdf"
+  },
+  "rAmAnujIyam/rAmAnujaH/shrI-bhAShyam/shrI-bhAShyam_min.epub": {
+    "asset_name": "rAmAnujIyam__rAmAnujaH__shrI-bhAShyam__shrI-bhAShyam_min.epub",
+    "size": 801118,
+    "sha256": "05155459bd54bbc18020527b1cb56fbcb7fd705706b4755cd563cfde19602b41",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__rAmAnujaH__shrI-bhAShyam__shrI-bhAShyam_min.epub"
+  },
+  "rAmAnujIyam/rAmAnujaH/shrI-bhAShyam/shrI-bhAShyam_min_notoc.epub": {
+    "asset_name": "rAmAnujIyam__rAmAnujaH__shrI-bhAShyam__shrI-bhAShyam_min_notoc.epub",
+    "size": 801080,
+    "sha256": "8c5f6dd3ff080509e02d2f48cffca61a8c5a08b0faf09f0fd5ef05bea1af625d",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__rAmAnujaH__shrI-bhAShyam__shrI-bhAShyam_min_notoc.epub"
+  },
+  "rAmAnujIyam/rAmAnujaH/shrI-bhAShyam/shrI-bhAShyam_min_notoc_2cols.epub": {
+    "asset_name": "rAmAnujIyam__rAmAnujaH__shrI-bhAShyam__shrI-bhAShyam_min_notoc_2cols.epub",
+    "size": 4971797,
+    "sha256": "e33b3b3d253cd3f45b95606659cd3ed24d8e97246b8509dd87a4a2d26efde105",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__rAmAnujaH__shrI-bhAShyam__shrI-bhAShyam_min_notoc_2cols.epub"
+  },
+  "rAmAnujIyam/shrI-nivAsa-tAtAryaH/pancha-kAla-kriyA-dIpaH/shrI-nivAsa-tAtAryaH_pancha-kAla-kriyA-dIpaH.azw3": {
+    "asset_name": "rAmAnujIyam__shrI-nivAsa-tAtAryaH__pancha-kAla-kriyA-dIpaH__shrI-nivAsa-tAtAryaH_pancha-kAla-kriyA-dIpaH.azw3",
+    "size": 324727,
+    "sha256": "ab6714d732d04aa635b542fd9fd1bcc7b29f24df05c7a05d6b81dbb54022ba72",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__shrI-nivAsa-tAtAryaH__pancha-kAla-kriyA-dIpaH__shrI-nivAsa-tAtAryaH_pancha-kAla-kriyA-dIpaH.azw3"
+  },
+  "rAmAnujIyam/shrI-nivAsa-tAtAryaH/pancha-kAla-kriyA-dIpaH/shrI-nivAsa-tAtAryaH_pancha-kAla-kriyA-dIpaH.epub": {
+    "asset_name": "rAmAnujIyam__shrI-nivAsa-tAtAryaH__pancha-kAla-kriyA-dIpaH__shrI-nivAsa-tAtAryaH_pancha-kAla-kriyA-dIpaH.epub",
+    "size": 130910,
+    "sha256": "b77b942b0c23701de5f756c0d182d0fd89bb1d3fdea50c416ab9bf3b5dbf2c81",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__shrI-nivAsa-tAtAryaH__pancha-kAla-kriyA-dIpaH__shrI-nivAsa-tAtAryaH_pancha-kAla-kriyA-dIpaH.epub"
+  },
+  "rAmAnujIyam/shrI-nivAsa-tAtAryaH/pancha-kAla-kriyA-dIpaH/shrI-nivAsa-tAtAryaH_pancha-kAla-kriyA-dIpaH.kepub.epub": {
+    "asset_name": "rAmAnujIyam__shrI-nivAsa-tAtAryaH__pancha-kAla-kriyA-dIpaH__shrI-nivAsa-tAtAryaH_pancha-kAla-kriyA-dIpaH.kepub.epub",
+    "size": 144480,
+    "sha256": "a9fbba423b0c2a03d29b5f21f7a5534e9eae21d46c1873c515c0517395f46ac2",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__shrI-nivAsa-tAtAryaH__pancha-kAla-kriyA-dIpaH__shrI-nivAsa-tAtAryaH_pancha-kAla-kriyA-dIpaH.kepub.epub"
+  },
+  "rAmAnujIyam/shrI-nivAsa-tAtAryaH/pancha-kAla-kriyA-dIpaH/shrI-nivAsa-tAtAryaH_pancha-kAla-kriyA-dIpaH_a4.pdf": {
+    "asset_name": "rAmAnujIyam__shrI-nivAsa-tAtAryaH__pancha-kAla-kriyA-dIpaH__shrI-nivAsa-tAtAryaH_pancha-kAla-kriyA-dIpaH_a4.pdf",
+    "size": 1227595,
+    "sha256": "ac257089c382dbeba5860350689e6d8a2cdf45282cbcd9935d85071f4222b007",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__shrI-nivAsa-tAtAryaH__pancha-kAla-kriyA-dIpaH__shrI-nivAsa-tAtAryaH_pancha-kAla-kriyA-dIpaH_a4.pdf"
+  },
+  "rAmAnujIyam/shrI-nivAsa-tAtAryaH/pancha-kAla-kriyA-dIpaH/shrI-nivAsa-tAtAryaH_pancha-kAla-kriyA-dIpaH_a4_online.pdf": {
+    "asset_name": "rAmAnujIyam__shrI-nivAsa-tAtAryaH__pancha-kAla-kriyA-dIpaH__shrI-nivAsa-tAtAryaH_pancha-kAla-kriyA-dIpaH_a4_online.pdf",
+    "size": 1546917,
+    "sha256": "cb76d1d5950e0a0cea410b27eb1f3367d7977eee10172982a20dc60f09d317c9",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__shrI-nivAsa-tAtAryaH__pancha-kAla-kriyA-dIpaH__shrI-nivAsa-tAtAryaH_pancha-kAla-kriyA-dIpaH_a4_online.pdf"
+  },
+  "rAmAnujIyam/shrI-nivAsa-tAtAryaH/pancha-kAla-kriyA-dIpaH/shrI-nivAsa-tAtAryaH_pancha-kAla-kriyA-dIpaH_a5.pdf": {
+    "asset_name": "rAmAnujIyam__shrI-nivAsa-tAtAryaH__pancha-kAla-kriyA-dIpaH__shrI-nivAsa-tAtAryaH_pancha-kAla-kriyA-dIpaH_a5.pdf",
+    "size": 1657635,
+    "sha256": "22ba8ce4fb701efe2d0f145da45f72fadd69c3cd89b45d7fdf44b801a5f0706f",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__shrI-nivAsa-tAtAryaH__pancha-kAla-kriyA-dIpaH__shrI-nivAsa-tAtAryaH_pancha-kAla-kriyA-dIpaH_a5.pdf"
+  },
+  "rAmAnujIyam/shrI-nivAsa-tAtAryaH/pancha-kAla-kriyA-dIpaH/shrI-nivAsa-tAtAryaH_pancha-kAla-kriyA-dIpaH_min.epub": {
+    "asset_name": "rAmAnujIyam__shrI-nivAsa-tAtAryaH__pancha-kAla-kriyA-dIpaH__shrI-nivAsa-tAtAryaH_pancha-kAla-kriyA-dIpaH_min.epub",
+    "size": 131814,
+    "sha256": "d33c194319d3815ff6083d5ed0aee80286716048d8dc2198f20d4ed23a661aea",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__shrI-nivAsa-tAtAryaH__pancha-kAla-kriyA-dIpaH__shrI-nivAsa-tAtAryaH_pancha-kAla-kriyA-dIpaH_min.epub"
+  },
+  "rAmAnujIyam/shrI-nivAsa-tAtAryaH/pancha-kAla-kriyA-dIpaH/shrI-nivAsa-tAtAryaH_pancha-kAla-kriyA-dIpaH_min_notoc.epub": {
+    "asset_name": "rAmAnujIyam__shrI-nivAsa-tAtAryaH__pancha-kAla-kriyA-dIpaH__shrI-nivAsa-tAtAryaH_pancha-kAla-kriyA-dIpaH_min_notoc.epub",
+    "size": 131787,
+    "sha256": "04aa478eec5f02aa07abe323b7617af5c34d61324f79ff611b909af44230eb22",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__shrI-nivAsa-tAtAryaH__pancha-kAla-kriyA-dIpaH__shrI-nivAsa-tAtAryaH_pancha-kAla-kriyA-dIpaH_min_notoc.epub"
+  },
+  "rAmAnujIyam/shrI-nivAsa-tAtAryaH/pancha-kAla-kriyA-dIpaH/shrI-nivAsa-tAtAryaH_pancha-kAla-kriyA-dIpaH_min_notoc_2cols.epub": {
+    "asset_name": "rAmAnujIyam__shrI-nivAsa-tAtAryaH__pancha-kAla-kriyA-dIpaH__shrI-nivAsa-tAtAryaH_pancha-kAla-kriyA-dIpaH_min_notoc_2cols.epub",
+    "size": 131791,
+    "sha256": "6b197f671a630f6c5a931dfcf36885b783dd639a94e6f021fa8faea225927119",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__shrI-nivAsa-tAtAryaH__pancha-kAla-kriyA-dIpaH__shrI-nivAsa-tAtAryaH_pancha-kAla-kriyA-dIpaH_min_notoc_2cols.epub"
+  },
+  "rAmAnujIyam/tirumalai-tAtAryaH_sampradAya-pradIpaH/tirumalai-tAtAryaH_sampradAya-pradIpaH.epub": {
+    "asset_name": "rAmAnujIyam__tirumalai-tAtAryaH_sampradAya-pradIpaH__tirumalai-tAtAryaH_sampradAya-pradIpaH.epub",
+    "size": 436273,
+    "sha256": "10233b32ca48d56593031aedf5be67f04b18d59c79179da57123fd9f025e7e88",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__tirumalai-tAtAryaH_sampradAya-pradIpaH__tirumalai-tAtAryaH_sampradAya-pradIpaH.epub"
+  },
+  "rAmAnujIyam/tirumalai-tAtAryaH_sampradAya-pradIpaH/tirumalai-tAtAryaH_sampradAya-pradIpaH_a4.pdf": {
+    "asset_name": "rAmAnujIyam__tirumalai-tAtAryaH_sampradAya-pradIpaH__tirumalai-tAtAryaH_sampradAya-pradIpaH_a4.pdf",
+    "size": 1266898,
+    "sha256": "eb11be728cd831b79c1f7586e7962bb01c59798501f531f380bfe7af717f814d",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__tirumalai-tAtAryaH_sampradAya-pradIpaH__tirumalai-tAtAryaH_sampradAya-pradIpaH_a4.pdf"
+  },
+  "rAmAnujIyam/tirumalai-tAtAryaH_sampradAya-pradIpaH/tirumalai-tAtAryaH_sampradAya-pradIpaH_a4_online.pdf": {
+    "asset_name": "rAmAnujIyam__tirumalai-tAtAryaH_sampradAya-pradIpaH__tirumalai-tAtAryaH_sampradAya-pradIpaH_a4_online.pdf",
+    "size": 1438332,
+    "sha256": "0ace7f79be2d2358331b309f5b9d26cddb1de8ca4301108abf8e0aea6932ef84",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__tirumalai-tAtAryaH_sampradAya-pradIpaH__tirumalai-tAtAryaH_sampradAya-pradIpaH_a4_online.pdf"
+  },
+  "rAmAnujIyam/tirumalai-tAtAryaH_sampradAya-pradIpaH/tirumalai-tAtAryaH_sampradAya-pradIpaH_a5.pdf": {
+    "asset_name": "rAmAnujIyam__tirumalai-tAtAryaH_sampradAya-pradIpaH__tirumalai-tAtAryaH_sampradAya-pradIpaH_a5.pdf",
+    "size": 1602637,
+    "sha256": "329028be478c7032640cb9caa42f8233585ea58e1c825ec89cf4035221c6d88d",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__tirumalai-tAtAryaH_sampradAya-pradIpaH__tirumalai-tAtAryaH_sampradAya-pradIpaH_a5.pdf"
+  },
+  "rAmAnujIyam/tirumalai-tAtAryaH_sampradAya-pradIpaH/tirumalai-tAtAryaH_sampradAya-pradIpaH_min.epub": {
+    "asset_name": "rAmAnujIyam__tirumalai-tAtAryaH_sampradAya-pradIpaH__tirumalai-tAtAryaH_sampradAya-pradIpaH_min.epub",
+    "size": 437540,
+    "sha256": "79b0dac5f1a400533a3b7c0135dc2cb0ab104b8f476ba93f085b2a76d406304b",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__tirumalai-tAtAryaH_sampradAya-pradIpaH__tirumalai-tAtAryaH_sampradAya-pradIpaH_min.epub"
+  },
+  "rAmAnujIyam/tirumalai-tAtAryaH_sampradAya-pradIpaH/tirumalai-tAtAryaH_sampradAya-pradIpaH_min_notoc.epub": {
+    "asset_name": "rAmAnujIyam__tirumalai-tAtAryaH_sampradAya-pradIpaH__tirumalai-tAtAryaH_sampradAya-pradIpaH_min_notoc.epub",
+    "size": 437514,
+    "sha256": "e4f34b5d6a39dbd545a0cfd7d58e07a908077e910b95811792af4b40defc57c9",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__tirumalai-tAtAryaH_sampradAya-pradIpaH__tirumalai-tAtAryaH_sampradAya-pradIpaH_min_notoc.epub"
+  },
+  "rAmAnujIyam/tirumalai-tAtAryaH_sampradAya-pradIpaH/tirumalai-tAtAryaH_sampradAya-pradIpaH_min_notoc_2cols.epub": {
+    "asset_name": "rAmAnujIyam__tirumalai-tAtAryaH_sampradAya-pradIpaH__tirumalai-tAtAryaH_sampradAya-pradIpaH_min_notoc_2cols.epub",
+    "size": 879240,
+    "sha256": "1f7d96f49a253cfe27f1a0195e41ec35abad691e59883964fdbb3e6c4904d058",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__tirumalai-tAtAryaH_sampradAya-pradIpaH__tirumalai-tAtAryaH_sampradAya-pradIpaH_min_notoc_2cols.epub"
+  },
+  "rAmAnujIyam/uttamUru-vIrarAghavAryaH/uttamUru-vIrarAghavArya-prayoga-mAlA/uttamUru-vIrarAghavArya-prayoga-mAlA.epub": {
+    "asset_name": "rAmAnujIyam__uttamUru-vIrarAghavAryaH__uttamUru-vIrarAghavArya-prayoga-mAlA__uttamUru-vIrarAghavArya-prayoga-mAlA.epub",
+    "size": 143123,
+    "sha256": "00e8144bf2063c65b67d35034a1c21afabe90bd5d89b794123a8d21eff3711f3",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__uttamUru-vIrarAghavAryaH__uttamUru-vIrarAghavArya-prayoga-mAlA__uttamUru-vIrarAghavArya-prayoga-mAlA.epub"
+  },
+  "rAmAnujIyam/uttamUru-vIrarAghavAryaH/uttamUru-vIrarAghavArya-prayoga-mAlA/uttamUru-vIrarAghavArya-prayoga-mAlA_a4.pdf": {
+    "asset_name": "rAmAnujIyam__uttamUru-vIrarAghavAryaH__uttamUru-vIrarAghavArya-prayoga-mAlA__uttamUru-vIrarAghavArya-prayoga-mAlA_a4.pdf",
+    "size": 1720610,
+    "sha256": "0ed06d102cb16b0655cbc617f01b8607351ce118b4c3460559c521eaa4037afe",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__uttamUru-vIrarAghavAryaH__uttamUru-vIrarAghavArya-prayoga-mAlA__uttamUru-vIrarAghavArya-prayoga-mAlA_a4.pdf"
+  },
+  "rAmAnujIyam/uttamUru-vIrarAghavAryaH/uttamUru-vIrarAghavArya-prayoga-mAlA/uttamUru-vIrarAghavArya-prayoga-mAlA_a4_online.pdf": {
+    "asset_name": "rAmAnujIyam__uttamUru-vIrarAghavAryaH__uttamUru-vIrarAghavArya-prayoga-mAlA__uttamUru-vIrarAghavArya-prayoga-mAlA_a4_online.pdf",
+    "size": 2144668,
+    "sha256": "bcdb6e284b9832132f9b99891aecb35ea4e843fa8ceb792f5c8bd09a1612e12d",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__uttamUru-vIrarAghavAryaH__uttamUru-vIrarAghavArya-prayoga-mAlA__uttamUru-vIrarAghavArya-prayoga-mAlA_a4_online.pdf"
+  },
+  "rAmAnujIyam/uttamUru-vIrarAghavAryaH/uttamUru-vIrarAghavArya-prayoga-mAlA/uttamUru-vIrarAghavArya-prayoga-mAlA_a5.pdf": {
+    "asset_name": "rAmAnujIyam__uttamUru-vIrarAghavAryaH__uttamUru-vIrarAghavArya-prayoga-mAlA__uttamUru-vIrarAghavArya-prayoga-mAlA_a5.pdf",
+    "size": 2395996,
+    "sha256": "5b34d503542fd9cc48054d24a50bf8d86dc05a9ae6a4eecf401eff7c27e5c099",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__uttamUru-vIrarAghavAryaH__uttamUru-vIrarAghavArya-prayoga-mAlA__uttamUru-vIrarAghavArya-prayoga-mAlA_a5.pdf"
+  },
+  "rAmAnujIyam/uttamUru-vIrarAghavAryaH/uttamUru-vIrarAghavArya-prayoga-mAlA/uttamUru-vIrarAghavArya-prayoga-mAlA_min.epub": {
+    "asset_name": "rAmAnujIyam__uttamUru-vIrarAghavAryaH__uttamUru-vIrarAghavArya-prayoga-mAlA__uttamUru-vIrarAghavArya-prayoga-mAlA_min.epub",
+    "size": 139832,
+    "sha256": "26421dee26d3ea79ceb4a64a7e92775524239f11ede3d8f4ba0f9b8cea044b78",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__uttamUru-vIrarAghavAryaH__uttamUru-vIrarAghavArya-prayoga-mAlA__uttamUru-vIrarAghavArya-prayoga-mAlA_min.epub"
+  },
+  "rAmAnujIyam/uttamUru-vIrarAghavAryaH/uttamUru-vIrarAghavArya-prayoga-mAlA/uttamUru-vIrarAghavArya-prayoga-mAlA_min_notoc.epub": {
+    "asset_name": "rAmAnujIyam__uttamUru-vIrarAghavAryaH__uttamUru-vIrarAghavArya-prayoga-mAlA__uttamUru-vIrarAghavArya-prayoga-mAlA_min_notoc.epub",
+    "size": 139805,
+    "sha256": "ce4cd1c9bfe01e9e2297080702b8932326428ecc1a0554b28535d0ad6c23737c",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__uttamUru-vIrarAghavAryaH__uttamUru-vIrarAghavArya-prayoga-mAlA__uttamUru-vIrarAghavArya-prayoga-mAlA_min_notoc.epub"
+  },
+  "rAmAnujIyam/uttamUru-vIrarAghavAryaH/uttamUru-vIrarAghavArya-prayoga-mAlA/uttamUru-vIrarAghavArya-prayoga-mAlA_min_notoc_2cols.epub": {
+    "asset_name": "rAmAnujIyam__uttamUru-vIrarAghavAryaH__uttamUru-vIrarAghavArya-prayoga-mAlA__uttamUru-vIrarAghavArya-prayoga-mAlA_min_notoc_2cols.epub",
+    "size": 639256,
+    "sha256": "9f185075228031d20314aa926705e0290d93d5be2f3a6cf768d7048f6fd1ed13",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__uttamUru-vIrarAghavAryaH__uttamUru-vIrarAghavArya-prayoga-mAlA__uttamUru-vIrarAghavArya-prayoga-mAlA_min_notoc_2cols.epub"
+  },
+  "rAmAnujIyam/uttamUru-vIrarAghavaH/vaikhAnasa-vijayaH/vaikhAnasa-vijayaH.epub": {
+    "asset_name": "rAmAnujIyam__uttamUru-vIrarAghavaH__vaikhAnasa-vijayaH__vaikhAnasa-vijayaH.epub",
+    "size": 103855,
+    "sha256": "a56c57aafdb04e9e9abdf35267fe8a4d471f90c70323acc446d7126991f9b334",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__uttamUru-vIrarAghavaH__vaikhAnasa-vijayaH__vaikhAnasa-vijayaH.epub"
+  },
+  "rAmAnujIyam/uttamUru-vIrarAghavaH/vaikhAnasa-vijayaH/vaikhAnasa-vijayaH_a4.pdf": {
+    "asset_name": "rAmAnujIyam__uttamUru-vIrarAghavaH__vaikhAnasa-vijayaH__vaikhAnasa-vijayaH_a4.pdf",
+    "size": 1127628,
+    "sha256": "92dbed9e11c7af48523b6a557552f0bb43172313af62bbc6d8a3926111cae250",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__uttamUru-vIrarAghavaH__vaikhAnasa-vijayaH__vaikhAnasa-vijayaH_a4.pdf"
+  },
+  "rAmAnujIyam/uttamUru-vIrarAghavaH/vaikhAnasa-vijayaH/vaikhAnasa-vijayaH_a4_online.pdf": {
+    "asset_name": "rAmAnujIyam__uttamUru-vIrarAghavaH__vaikhAnasa-vijayaH__vaikhAnasa-vijayaH_a4_online.pdf",
+    "size": 1590909,
+    "sha256": "e3a5c4a3c6e3651afcc2c404e1a3a83341f705321e726e141f438443847f4622",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__uttamUru-vIrarAghavaH__vaikhAnasa-vijayaH__vaikhAnasa-vijayaH_a4_online.pdf"
+  },
+  "rAmAnujIyam/uttamUru-vIrarAghavaH/vaikhAnasa-vijayaH/vaikhAnasa-vijayaH_a5.pdf": {
+    "asset_name": "rAmAnujIyam__uttamUru-vIrarAghavaH__vaikhAnasa-vijayaH__vaikhAnasa-vijayaH_a5.pdf",
+    "size": 1629167,
+    "sha256": "f2fb4f1875f13aa7ba9f1a01430fb5287b653650da5ca9fbad02dd4c2e4c506c",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__uttamUru-vIrarAghavaH__vaikhAnasa-vijayaH__vaikhAnasa-vijayaH_a5.pdf"
+  },
+  "rAmAnujIyam/uttamUru-vIrarAghavaH/vaikhAnasa-vijayaH/vaikhAnasa-vijayaH_min.epub": {
+    "asset_name": "rAmAnujIyam__uttamUru-vIrarAghavaH__vaikhAnasa-vijayaH__vaikhAnasa-vijayaH_min.epub",
+    "size": 104252,
+    "sha256": "8ffaf7d6fc06fbfca01fbcbb5ab4855c523c93449c4fb59adb55b4ca80929af3",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__uttamUru-vIrarAghavaH__vaikhAnasa-vijayaH__vaikhAnasa-vijayaH_min.epub"
+  },
+  "rAmAnujIyam/uttamUru-vIrarAghavaH/vaikhAnasa-vijayaH/vaikhAnasa-vijayaH_min_notoc.epub": {
+    "asset_name": "rAmAnujIyam__uttamUru-vIrarAghavaH__vaikhAnasa-vijayaH__vaikhAnasa-vijayaH_min_notoc.epub",
+    "size": 104220,
+    "sha256": "ce4e9b55292a35ef6eb26f4f657d6339df4e7204f1de1e1ad70589359eda940d",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__uttamUru-vIrarAghavaH__vaikhAnasa-vijayaH__vaikhAnasa-vijayaH_min_notoc.epub"
+  },
+  "rAmAnujIyam/uttamUru-vIrarAghavaH/vaikhAnasa-vijayaH/vaikhAnasa-vijayaH_min_notoc_2cols.epub": {
+    "asset_name": "rAmAnujIyam__uttamUru-vIrarAghavaH__vaikhAnasa-vijayaH__vaikhAnasa-vijayaH_min_notoc_2cols.epub",
+    "size": 460445,
+    "sha256": "3c8a1862c975af35859e6d87026e9eac1101065daa6064aa03b6cfdad7c22eeb",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__uttamUru-vIrarAghavaH__vaikhAnasa-vijayaH__vaikhAnasa-vijayaH_min_notoc_2cols.epub"
+  },
+  "rAmAnujIyam/vaikuNTha-dIxitaH/prapanna-dharma-sAra-samuchchayaH/vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH/vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH.epub": {
+    "asset_name": "rAmAnujIyam__vaikuNTha-dIxitaH__prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH.epub",
+    "size": 300681,
+    "sha256": "99844d37714d3c6ce29ab5bcb9d95bcf97b1dd17af1e706618d307523bf4e091",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__vaikuNTha-dIxitaH__prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH.epub"
+  },
+  "rAmAnujIyam/vaikuNTha-dIxitaH/prapanna-dharma-sAra-samuchchayaH/vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH/vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_a4.pdf": {
+    "asset_name": "rAmAnujIyam__vaikuNTha-dIxitaH__prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_a4.pdf",
+    "size": 2766392,
+    "sha256": "dc1509289e886410e687e740666baf2eca486b16a0aaaea53ac8435cdfa69f1a",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__vaikuNTha-dIxitaH__prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_a4.pdf"
+  },
+  "rAmAnujIyam/vaikuNTha-dIxitaH/prapanna-dharma-sAra-samuchchayaH/vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH/vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_a4_online.pdf": {
+    "asset_name": "rAmAnujIyam__vaikuNTha-dIxitaH__prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_a4_online.pdf",
+    "size": 3422291,
+    "sha256": "0a3dfb8da397b065b0e9cde2b7d6b82cc7764978128a9b66a6b7890f81a8fa75",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__vaikuNTha-dIxitaH__prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_a4_online.pdf"
+  },
+  "rAmAnujIyam/vaikuNTha-dIxitaH/prapanna-dharma-sAra-samuchchayaH/vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH/vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_a5.pdf": {
+    "asset_name": "rAmAnujIyam__vaikuNTha-dIxitaH__prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_a5.pdf",
+    "size": 3767026,
+    "sha256": "9aa80b13b2bc151f4763cb0b41b404bfb974f9207cfbc440e73bcbb0060755e4",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__vaikuNTha-dIxitaH__prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_a5.pdf"
+  },
+  "rAmAnujIyam/vaikuNTha-dIxitaH/prapanna-dharma-sAra-samuchchayaH/vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH/vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_min.epub": {
+    "asset_name": "rAmAnujIyam__vaikuNTha-dIxitaH__prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_min.epub",
+    "size": 300652,
+    "sha256": "4bc9f7c6307ef0ad90134e5d4614ac5a3d33469208812e31bd35c18e394bbb92",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__vaikuNTha-dIxitaH__prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_min.epub"
+  },
+  "rAmAnujIyam/vaikuNTha-dIxitaH/prapanna-dharma-sAra-samuchchayaH/vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH/vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_min_notoc.epub": {
+    "asset_name": "rAmAnujIyam__vaikuNTha-dIxitaH__prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_min_notoc.epub",
+    "size": 300623,
+    "sha256": "aa4ecf5457f7a830db6c866113da6696317ef2a31bb302e1f5b33af6465925b8",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__vaikuNTha-dIxitaH__prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_min_notoc.epub"
+  },
+  "rAmAnujIyam/vaikuNTha-dIxitaH/prapanna-dharma-sAra-samuchchayaH/vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH/vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_min_notoc_2cols.epub": {
+    "asset_name": "rAmAnujIyam__vaikuNTha-dIxitaH__prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_min_notoc_2cols.epub",
+    "size": 1723311,
+    "sha256": "9a186f78ae40bf78eca1681550d3cd1bc0bdd969f8577027c4a822e629914efd",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__vaikuNTha-dIxitaH__prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_min_notoc_2cols.epub"
+  },
+  "rAmAnujIyam/vaikuNTha-dIxitaH/vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH/vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH.epub": {
+    "asset_name": "rAmAnujIyam__vaikuNTha-dIxitaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH.epub",
+    "size": 300305,
+    "sha256": "836d24e9f9f44e47d67fc381090a46b984115729576e10771ca1378348e42d87",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__vaikuNTha-dIxitaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH.epub"
+  },
+  "rAmAnujIyam/vaikuNTha-dIxitaH/vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH/vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_a4.pdf": {
+    "asset_name": "rAmAnujIyam__vaikuNTha-dIxitaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_a4.pdf",
+    "size": 2601835,
+    "sha256": "5c5d8c170defcd7f0175088d81a9227f7df9ba1d1f8209285dbdba8392786e84",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__vaikuNTha-dIxitaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_a4.pdf"
+  },
+  "rAmAnujIyam/vaikuNTha-dIxitaH/vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH/vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_a4_online.pdf": {
+    "asset_name": "rAmAnujIyam__vaikuNTha-dIxitaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_a4_online.pdf",
+    "size": 3486872,
+    "sha256": "c8241c0db58f79eaae3a33e148e42f5398c1a9153c38ae36e3bc129717afbe73",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__vaikuNTha-dIxitaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_a4_online.pdf"
+  },
+  "rAmAnujIyam/vaikuNTha-dIxitaH/vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH/vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_a5.pdf": {
+    "asset_name": "rAmAnujIyam__vaikuNTha-dIxitaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_a5.pdf",
+    "size": 3763363,
+    "sha256": "eb1369ec70fc3813078d624c4d69444e9b7616c131572716a45bb2fe21de419a",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__vaikuNTha-dIxitaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_a5.pdf"
+  },
+  "rAmAnujIyam/vaikuNTha-dIxitaH/vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH/vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_min.epub": {
+    "asset_name": "rAmAnujIyam__vaikuNTha-dIxitaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_min.epub",
+    "size": 301064,
+    "sha256": "a0237321dc3f1ec8e180334cc197ce68a38c5574e14958c45918ab645e2c590f",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__vaikuNTha-dIxitaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_min.epub"
+  },
+  "rAmAnujIyam/vaikuNTha-dIxitaH/vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH/vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_min_notoc.epub": {
+    "asset_name": "rAmAnujIyam__vaikuNTha-dIxitaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_min_notoc.epub",
+    "size": 301032,
+    "sha256": "b89f50dcd7f7ecf7869c5d32285c189bc646166b5900faf69cceb40bceb4182c",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__vaikuNTha-dIxitaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_min_notoc.epub"
+  },
+  "rAmAnujIyam/vaikuNTha-dIxitaH/vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH/vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_min_notoc_2cols.epub": {
+    "asset_name": "rAmAnujIyam__vaikuNTha-dIxitaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_min_notoc_2cols.epub",
+    "size": 301034,
+    "sha256": "629b6ecc0538dfd94ad7f2f89467e77cf39b5d86783bccf4d1fc56440fc80a58",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__vaikuNTha-dIxitaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH__vaikuNTha-dIxita-prapanna-dharma-sAra-samuchchayaH_min_notoc_2cols.epub"
+  },
+  "rAmAnujIyam/venkaTAryaH/vedAnta-kArikAvalI/vedAnta-kArikAvalI.epub": {
+    "asset_name": "rAmAnujIyam__venkaTAryaH__vedAnta-kArikAvalI__vedAnta-kArikAvalI.epub",
+    "size": 132459,
+    "sha256": "377c0fefb4f0ef3e86cc54e3eda1fbae44cdbcebffb60f459361fec7dafd278d",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTAryaH__vedAnta-kArikAvalI__vedAnta-kArikAvalI.epub"
+  },
+  "rAmAnujIyam/venkaTAryaH/vedAnta-kArikAvalI/vedAnta-kArikAvalI_a4.pdf": {
+    "asset_name": "rAmAnujIyam__venkaTAryaH__vedAnta-kArikAvalI__vedAnta-kArikAvalI_a4.pdf",
+    "size": 699906,
+    "sha256": "117daf3d2d2e8fe12179d8b747e2e32a3ed05236b4127fdc39a2ac3f729a5dcd",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTAryaH__vedAnta-kArikAvalI__vedAnta-kArikAvalI_a4.pdf"
+  },
+  "rAmAnujIyam/venkaTAryaH/vedAnta-kArikAvalI/vedAnta-kArikAvalI_a4_online.pdf": {
+    "asset_name": "rAmAnujIyam__venkaTAryaH__vedAnta-kArikAvalI__vedAnta-kArikAvalI_a4_online.pdf",
+    "size": 903623,
+    "sha256": "cb71ec461a0f1905a23c93bca093e04b590f2075febdb291d4f2ed8225981e22",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTAryaH__vedAnta-kArikAvalI__vedAnta-kArikAvalI_a4_online.pdf"
+  },
+  "rAmAnujIyam/venkaTAryaH/vedAnta-kArikAvalI/vedAnta-kArikAvalI_a5.pdf": {
+    "asset_name": "rAmAnujIyam__venkaTAryaH__vedAnta-kArikAvalI__vedAnta-kArikAvalI_a5.pdf",
+    "size": 1024071,
+    "sha256": "6dab544a57242f57089152dea0d2ad5f257015434e2f0fb964b40298be3bddda",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTAryaH__vedAnta-kArikAvalI__vedAnta-kArikAvalI_a5.pdf"
+  },
+  "rAmAnujIyam/venkaTAryaH/vedAnta-kArikAvalI/vedAnta-kArikAvalI_min.epub": {
+    "asset_name": "rAmAnujIyam__venkaTAryaH__vedAnta-kArikAvalI__vedAnta-kArikAvalI_min.epub",
+    "size": 55481,
+    "sha256": "8845023c37316ee175c7142ddbacbb35eec5250f1a71e864be89d780fc3b3e5c",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTAryaH__vedAnta-kArikAvalI__vedAnta-kArikAvalI_min.epub"
+  },
+  "rAmAnujIyam/venkaTAryaH/vedAnta-kArikAvalI/vedAnta-kArikAvalI_min_notoc.epub": {
+    "asset_name": "rAmAnujIyam__venkaTAryaH__vedAnta-kArikAvalI__vedAnta-kArikAvalI_min_notoc.epub",
+    "size": 55452,
+    "sha256": "22cd092d473e8f6f83f88f8913be6d240698cfb184c348e99d3985d75d3abbcf",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTAryaH__vedAnta-kArikAvalI__vedAnta-kArikAvalI_min_notoc.epub"
+  },
+  "rAmAnujIyam/venkaTAryaH/vedAnta-kArikAvalI/vedAnta-kArikAvalI_min_notoc_2cols.epub": {
+    "asset_name": "rAmAnujIyam__venkaTAryaH__vedAnta-kArikAvalI__vedAnta-kArikAvalI_min_notoc_2cols.epub",
+    "size": 210719,
+    "sha256": "607b6d811bbb4dc091b3732f3211c25fcc3fee577584e7485d6c089614af41eb",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTAryaH__vedAnta-kArikAvalI__vedAnta-kArikAvalI_min_notoc_2cols.epub"
+  },
+  "rAmAnujIyam/venkaTAryaH/venkaTArya-vedAnta-kArikAvalI/venkaTArya-vedAnta-kArikAvalI.epub": {
+    "asset_name": "rAmAnujIyam__venkaTAryaH__venkaTArya-vedAnta-kArikAvalI__venkaTArya-vedAnta-kArikAvalI.epub",
+    "size": 132868,
+    "sha256": "ec19ed14c22136aa4bf04c193cbaf3517885c12e7744546cb150473674112900",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTAryaH__venkaTArya-vedAnta-kArikAvalI__venkaTArya-vedAnta-kArikAvalI.epub"
+  },
+  "rAmAnujIyam/venkaTAryaH/venkaTArya-vedAnta-kArikAvalI/venkaTArya-vedAnta-kArikAvalI_a4.pdf": {
+    "asset_name": "rAmAnujIyam__venkaTAryaH__venkaTArya-vedAnta-kArikAvalI__venkaTArya-vedAnta-kArikAvalI_a4.pdf",
+    "size": 754812,
+    "sha256": "6859d67c06a5f2fbf980c05aed6d678b20d4ad7236d6bf753f83beee7adf4718",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTAryaH__venkaTArya-vedAnta-kArikAvalI__venkaTArya-vedAnta-kArikAvalI_a4.pdf"
+  },
+  "rAmAnujIyam/venkaTAryaH/venkaTArya-vedAnta-kArikAvalI/venkaTArya-vedAnta-kArikAvalI_a4_online.pdf": {
+    "asset_name": "rAmAnujIyam__venkaTAryaH__venkaTArya-vedAnta-kArikAvalI__venkaTArya-vedAnta-kArikAvalI_a4_online.pdf",
+    "size": 925965,
+    "sha256": "7320c0a52577a2cd78cd9f4908fe0828b0bde648de4f62b5c72279fdfdc1a754",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTAryaH__venkaTArya-vedAnta-kArikAvalI__venkaTArya-vedAnta-kArikAvalI_a4_online.pdf"
+  },
+  "rAmAnujIyam/venkaTAryaH/venkaTArya-vedAnta-kArikAvalI/venkaTArya-vedAnta-kArikAvalI_a5.pdf": {
+    "asset_name": "rAmAnujIyam__venkaTAryaH__venkaTArya-vedAnta-kArikAvalI__venkaTArya-vedAnta-kArikAvalI_a5.pdf",
+    "size": 1010066,
+    "sha256": "5c95164e332eb526659a848b3a534555c0eadc03e6130e363e1915e8f801d5f8",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTAryaH__venkaTArya-vedAnta-kArikAvalI__venkaTArya-vedAnta-kArikAvalI_a5.pdf"
+  },
+  "rAmAnujIyam/venkaTAryaH/venkaTArya-vedAnta-kArikAvalI/venkaTArya-vedAnta-kArikAvalI_min.epub": {
+    "asset_name": "rAmAnujIyam__venkaTAryaH__venkaTArya-vedAnta-kArikAvalI__venkaTArya-vedAnta-kArikAvalI_min.epub",
+    "size": 56427,
+    "sha256": "cf2e3ed7185c77122b743e33994d906a24e66bc5b36aa2d3a4248f4e72780c43",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTAryaH__venkaTArya-vedAnta-kArikAvalI__venkaTArya-vedAnta-kArikAvalI_min.epub"
+  },
+  "rAmAnujIyam/venkaTAryaH/venkaTArya-vedAnta-kArikAvalI/venkaTArya-vedAnta-kArikAvalI_min_notoc.epub": {
+    "asset_name": "rAmAnujIyam__venkaTAryaH__venkaTArya-vedAnta-kArikAvalI__venkaTArya-vedAnta-kArikAvalI_min_notoc.epub",
+    "size": 56401,
+    "sha256": "bc32f6b67ddf0b74012894b866c78265284e6a1add4fd34fc2e1f8028241dfcc",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTAryaH__venkaTArya-vedAnta-kArikAvalI__venkaTArya-vedAnta-kArikAvalI_min_notoc.epub"
+  },
+  "rAmAnujIyam/venkaTAryaH/venkaTArya-vedAnta-kArikAvalI/venkaTArya-vedAnta-kArikAvalI_min_notoc_2cols.epub": {
+    "asset_name": "rAmAnujIyam__venkaTAryaH__venkaTArya-vedAnta-kArikAvalI__venkaTArya-vedAnta-kArikAvalI_min_notoc_2cols.epub",
+    "size": 56400,
+    "sha256": "f33a950d4e91b4c42771e74550eb5eb63fc8c9e4a09b83426a6881e1b57dd93c",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTAryaH__venkaTArya-vedAnta-kArikAvalI__venkaTArya-vedAnta-kArikAvalI_min_notoc_2cols.epub"
+  },
+  "rAmAnujIyam/venkaTanAthaH/rahasya-traya-sAraH/1_arthAnushAsana-vibhAgaH/05_tattvatrayachintanAdhikAraH/05_tattvatrayachintanAdhikAraH.epub": {
+    "asset_name": "rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__1_arthAnushAsana-vibhAgaH__05_tattvatrayachintanAdhikAraH__05_tattvatrayachintanAdhikAraH.epub",
+    "size": 207865,
+    "sha256": "30b097461ccd05bff86c43f807fd7bfc2549ef771cc64af01b2625dce173ba80",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__1_arthAnushAsana-vibhAgaH__05_tattvatrayachintanAdhikAraH__05_tattvatrayachintanAdhikAraH.epub"
+  },
+  "rAmAnujIyam/venkaTanAthaH/rahasya-traya-sAraH/1_arthAnushAsana-vibhAgaH/05_tattvatrayachintanAdhikAraH/05_tattvatrayachintanAdhikAraH.kepub.epub": {
+    "asset_name": "rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__1_arthAnushAsana-vibhAgaH__05_tattvatrayachintanAdhikAraH__05_tattvatrayachintanAdhikAraH.kepub.epub",
+    "size": 267957,
+    "sha256": "8df80aa4d06330dd769256f508dd1df7f24203f078e78168bb678cb5f923981f",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__1_arthAnushAsana-vibhAgaH__05_tattvatrayachintanAdhikAraH__05_tattvatrayachintanAdhikAraH.kepub.epub"
+  },
+  "rAmAnujIyam/venkaTanAthaH/rahasya-traya-sAraH/1_arthAnushAsana-vibhAgaH/06_paradevatApAramArthyAdhikAraH/06_paradevatApAramArthyAdhikAraH.epub": {
+    "asset_name": "rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__1_arthAnushAsana-vibhAgaH__06_paradevatApAramArthyAdhikAraH__06_paradevatApAramArthyAdhikAraH.epub",
+    "size": 181520,
+    "sha256": "16599c3befa9b36817dfc06d6388ba810586875915ef267daab6f75dc007d886",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__1_arthAnushAsana-vibhAgaH__06_paradevatApAramArthyAdhikAraH__06_paradevatApAramArthyAdhikAraH.epub"
+  },
+  "rAmAnujIyam/venkaTanAthaH/rahasya-traya-sAraH/1_arthAnushAsana-vibhAgaH/06_paradevatApAramArthyAdhikAraH/06_paradevatApAramArthyAdhikAraH.kepub.epub": {
+    "asset_name": "rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__1_arthAnushAsana-vibhAgaH__06_paradevatApAramArthyAdhikAraH__06_paradevatApAramArthyAdhikAraH.kepub.epub",
+    "size": 251765,
+    "sha256": "61f8dba7bd42a820ed7fe14e231ad4aae288c6e059d0babee02a5d9ab282ef96",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__1_arthAnushAsana-vibhAgaH__06_paradevatApAramArthyAdhikAraH__06_paradevatApAramArthyAdhikAraH.kepub.epub"
+  },
+  "rAmAnujIyam/venkaTanAthaH/rahasya-traya-sAraH/1_arthAnushAsana-vibhAgaH/08_adhikArivibhAgAdhikAraH/08_adhikArivibhAgAdhikAraH.epub": {
+    "asset_name": "rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__1_arthAnushAsana-vibhAgaH__08_adhikArivibhAgAdhikAraH__08_adhikArivibhAgAdhikAraH.epub",
+    "size": 117562,
+    "sha256": "ca08870f431954ec1f612e4aa9650be72deb6c8d18a4dd30097b2038f3f9dd39",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__1_arthAnushAsana-vibhAgaH__08_adhikArivibhAgAdhikAraH__08_adhikArivibhAgAdhikAraH.epub"
+  },
+  "rAmAnujIyam/venkaTanAthaH/rahasya-traya-sAraH/1_arthAnushAsana-vibhAgaH/08_adhikArivibhAgAdhikAraH/08_adhikArivibhAgAdhikAraH.kepub.epub": {
+    "asset_name": "rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__1_arthAnushAsana-vibhAgaH__08_adhikArivibhAgAdhikAraH__08_adhikArivibhAgAdhikAraH.kepub.epub",
+    "size": 154126,
+    "sha256": "a039fd0a4a9a216d7276092e3518f47d78493455c5ade523b7f58b1202d8f52a",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__1_arthAnushAsana-vibhAgaH__08_adhikArivibhAgAdhikAraH__08_adhikArivibhAgAdhikAraH.kepub.epub"
+  },
+  "rAmAnujIyam/venkaTanAthaH/rahasya-traya-sAraH/1_arthAnushAsana-vibhAgaH/14_svaniShThAbhijnAnAdhikAraH/14_svaniShThAbhijnAnAdhikAraH.epub": {
+    "asset_name": "rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__1_arthAnushAsana-vibhAgaH__14_svaniShThAbhijnAnAdhikAraH__14_svaniShThAbhijnAnAdhikAraH.epub",
+    "size": 90000,
+    "sha256": "ef463a4595691c1ec2cf6559cbbfd39e7ec2ebccadd8dea1a6a1c622656fbb81",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__1_arthAnushAsana-vibhAgaH__14_svaniShThAbhijnAnAdhikAraH__14_svaniShThAbhijnAnAdhikAraH.epub"
+  },
+  "rAmAnujIyam/venkaTanAthaH/rahasya-traya-sAraH/1_arthAnushAsana-vibhAgaH/14_svaniShThAbhijnAnAdhikAraH/14_svaniShThAbhijnAnAdhikAraH.kepub.epub": {
+    "asset_name": "rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__1_arthAnushAsana-vibhAgaH__14_svaniShThAbhijnAnAdhikAraH__14_svaniShThAbhijnAnAdhikAraH.kepub.epub",
+    "size": 115332,
+    "sha256": "1f74091281a249e5d83a663e1722dfd71443a013766425bb2c59e3d8b0d74e11",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__1_arthAnushAsana-vibhAgaH__14_svaniShThAbhijnAnAdhikAraH__14_svaniShThAbhijnAnAdhikAraH.kepub.epub"
+  },
+  "rAmAnujIyam/venkaTanAthaH/rahasya-traya-sAraH/1_arthAnushAsana-vibhAgaH/15_uttarakRtyAdhikAraH/15_uttarakRtyAdhikAraH.epub": {
+    "asset_name": "rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__1_arthAnushAsana-vibhAgaH__15_uttarakRtyAdhikAraH__15_uttarakRtyAdhikAraH.epub",
+    "size": 173634,
+    "sha256": "93e8403654b32d03dd13acd021ebb497357f4430918343300bb47702808ec9d2",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__1_arthAnushAsana-vibhAgaH__15_uttarakRtyAdhikAraH__15_uttarakRtyAdhikAraH.epub"
+  },
+  "rAmAnujIyam/venkaTanAthaH/rahasya-traya-sAraH/1_arthAnushAsana-vibhAgaH/15_uttarakRtyAdhikAraH/15_uttarakRtyAdhikAraH.kepub.epub": {
+    "asset_name": "rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__1_arthAnushAsana-vibhAgaH__15_uttarakRtyAdhikAraH__15_uttarakRtyAdhikAraH.kepub.epub",
+    "size": 238027,
+    "sha256": "67ed3776f63d4b5ca1b6cb8fb2ef65742d7064c0a7d4cfbfa18f7d3a838dde80",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__1_arthAnushAsana-vibhAgaH__15_uttarakRtyAdhikAraH__15_uttarakRtyAdhikAraH.kepub.epub"
+  },
+  "rAmAnujIyam/venkaTanAthaH/rahasya-traya-sAraH/1_arthAnushAsana-vibhAgaH/1_arthAnushAsana-vibhAgaH.epub": {
+    "asset_name": "rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__1_arthAnushAsana-vibhAgaH__1_arthAnushAsana-vibhAgaH.epub",
+    "size": 2258616,
+    "sha256": "065833619005cbcd451e5a68a44d7c685698b67543e35523f0f76a0607b5100a",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__1_arthAnushAsana-vibhAgaH__1_arthAnushAsana-vibhAgaH.epub"
+  },
+  "rAmAnujIyam/venkaTanAthaH/rahasya-traya-sAraH/1_arthAnushAsana-vibhAgaH/1_arthAnushAsana-vibhAgaH.kepub.epub": {
+    "asset_name": "rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__1_arthAnushAsana-vibhAgaH__1_arthAnushAsana-vibhAgaH.kepub.epub",
+    "size": 3096544,
+    "sha256": "0e23e8bfef37bcf9ecba86ed5b0e1e24620cffcb71cd0a567ccc956bd7783ddd",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__1_arthAnushAsana-vibhAgaH__1_arthAnushAsana-vibhAgaH.kepub.epub"
+  },
+  "rAmAnujIyam/venkaTanAthaH/rahasya-traya-sAraH/2_sthirI-karaNa-vibhAgaH/23_siddhopAyashodhanAdhikAraH/23_siddhopAyashodhanAdhikAraH.epub": {
+    "asset_name": "rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__2_sthirI-karaNa-vibhAgaH__23_siddhopAyashodhanAdhikAraH__23_siddhopAyashodhanAdhikAraH.epub",
+    "size": 312613,
+    "sha256": "4f14e0a6be9493e6f9ced3afd7c975901b9b364e5d0304ebe8d6893145e1642d",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__2_sthirI-karaNa-vibhAgaH__23_siddhopAyashodhanAdhikAraH__23_siddhopAyashodhanAdhikAraH.epub"
+  },
+  "rAmAnujIyam/venkaTanAthaH/rahasya-traya-sAraH/2_sthirI-karaNa-vibhAgaH/23_siddhopAyashodhanAdhikAraH/23_siddhopAyashodhanAdhikAraH.kepub.epub": {
+    "asset_name": "rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__2_sthirI-karaNa-vibhAgaH__23_siddhopAyashodhanAdhikAraH__23_siddhopAyashodhanAdhikAraH.kepub.epub",
+    "size": 447927,
+    "sha256": "de9f56e4a67b998e945c5584fb055f87f84a412af10321dc5fa0f9a10ee61095",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__2_sthirI-karaNa-vibhAgaH__23_siddhopAyashodhanAdhikAraH__23_siddhopAyashodhanAdhikAraH.kepub.epub"
+  },
+  "rAmAnujIyam/venkaTanAthaH/rahasya-traya-sAraH/2_sthirI-karaNa-vibhAgaH/24_sAdhyopAya-shodhanAdhikAraH/24_sAdhyopAya-shodhanAdhikAraH.epub": {
+    "asset_name": "rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__2_sthirI-karaNa-vibhAgaH__24_sAdhyopAya-shodhanAdhikAraH__24_sAdhyopAya-shodhanAdhikAraH.epub",
+    "size": 327459,
+    "sha256": "bb507dc5d4afc2937a71e94b14c03b2e21b0550a79631529cb38eb38d68b0d44",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__2_sthirI-karaNa-vibhAgaH__24_sAdhyopAya-shodhanAdhikAraH__24_sAdhyopAya-shodhanAdhikAraH.epub"
+  },
+  "rAmAnujIyam/venkaTanAthaH/rahasya-traya-sAraH/2_sthirI-karaNa-vibhAgaH/24_sAdhyopAya-shodhanAdhikAraH/24_sAdhyopAya-shodhanAdhikAraH.kepub.epub": {
+    "asset_name": "rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__2_sthirI-karaNa-vibhAgaH__24_sAdhyopAya-shodhanAdhikAraH__24_sAdhyopAya-shodhanAdhikAraH.kepub.epub",
+    "size": 454113,
+    "sha256": "099beed3f8df3af8b1b075bcd2b5fdeca76138fac812cf5c4ad55949ba46d88e",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__2_sthirI-karaNa-vibhAgaH__24_sAdhyopAya-shodhanAdhikAraH__24_sAdhyopAya-shodhanAdhikAraH.kepub.epub"
+  },
+  "rAmAnujIyam/venkaTanAthaH/rahasya-traya-sAraH/2_sthirI-karaNa-vibhAgaH/25_prabhAva-vyavasthAdhikAraH/25_prabhAva-vyavasthAdhikAraH.epub": {
+    "asset_name": "rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__2_sthirI-karaNa-vibhAgaH__25_prabhAva-vyavasthAdhikAraH__25_prabhAva-vyavasthAdhikAraH.epub",
+    "size": 275497,
+    "sha256": "551724fd0d47207cf1dcb6804f43d85a2e3351c21d289b49b2a655162052d757",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__2_sthirI-karaNa-vibhAgaH__25_prabhAva-vyavasthAdhikAraH__25_prabhAva-vyavasthAdhikAraH.epub"
+  },
+  "rAmAnujIyam/venkaTanAthaH/rahasya-traya-sAraH/2_sthirI-karaNa-vibhAgaH/25_prabhAva-vyavasthAdhikAraH/25_prabhAva-vyavasthAdhikAraH.kepub.epub": {
+    "asset_name": "rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__2_sthirI-karaNa-vibhAgaH__25_prabhAva-vyavasthAdhikAraH__25_prabhAva-vyavasthAdhikAraH.kepub.epub",
+    "size": 389434,
+    "sha256": "0ec139ef6891fb9f8a98cfffa95fa0c13b42584f04153d9fbddd6a6b0c44337e",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__2_sthirI-karaNa-vibhAgaH__25_prabhAva-vyavasthAdhikAraH__25_prabhAva-vyavasthAdhikAraH.kepub.epub"
+  },
+  "rAmAnujIyam/venkaTanAthaH/rahasya-traya-sAraH/2_sthirI-karaNa-vibhAgaH/26_prabhAva-raxAdhikAraH/26_prabhAva-raxAdhikAraH.epub": {
+    "asset_name": "rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__2_sthirI-karaNa-vibhAgaH__26_prabhAva-raxAdhikAraH__26_prabhAva-raxAdhikAraH.epub",
+    "size": 160086,
+    "sha256": "128838e4f2e3d8218e6bbe288a57ff26d273965442ae368a2b8aa1202641a7d9",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__2_sthirI-karaNa-vibhAgaH__26_prabhAva-raxAdhikAraH__26_prabhAva-raxAdhikAraH.epub"
+  },
+  "rAmAnujIyam/venkaTanAthaH/rahasya-traya-sAraH/2_sthirI-karaNa-vibhAgaH/26_prabhAva-raxAdhikAraH/26_prabhAva-raxAdhikAraH.kepub.epub": {
+    "asset_name": "rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__2_sthirI-karaNa-vibhAgaH__26_prabhAva-raxAdhikAraH__26_prabhAva-raxAdhikAraH.kepub.epub",
+    "size": 229160,
+    "sha256": "24a9640b892c6c25fc2ae100dd8ea769696b649b28a4f43a742017f542a69af8",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__2_sthirI-karaNa-vibhAgaH__26_prabhAva-raxAdhikAraH__26_prabhAva-raxAdhikAraH.kepub.epub"
+  },
+  "rAmAnujIyam/venkaTanAthaH/rahasya-traya-sAraH/2_sthirI-karaNa-vibhAgaH/2_sthirI-karaNa-vibhAgaH.epub": {
+    "asset_name": "rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__2_sthirI-karaNa-vibhAgaH__2_sthirI-karaNa-vibhAgaH.epub",
+    "size": 1059229,
+    "sha256": "7239f43868fdc8779d502ec4750e3e948a8f23322640652b3b95062364fe80ba",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__2_sthirI-karaNa-vibhAgaH__2_sthirI-karaNa-vibhAgaH.epub"
+  },
+  "rAmAnujIyam/venkaTanAthaH/rahasya-traya-sAraH/2_sthirI-karaNa-vibhAgaH/2_sthirI-karaNa-vibhAgaH.kepub.epub": {
+    "asset_name": "rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__2_sthirI-karaNa-vibhAgaH__2_sthirI-karaNa-vibhAgaH.kepub.epub",
+    "size": 1509365,
+    "sha256": "a4db3ab9999d77c4681fa413cc9b460824e8e3d9df06cb966a29d57618aa7890",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__2_sthirI-karaNa-vibhAgaH__2_sthirI-karaNa-vibhAgaH.kepub.epub"
+  },
+  "rAmAnujIyam/venkaTanAthaH/rahasya-traya-sAraH/3_pada-vAkya-yojanA-vibhAgaH/3_pada-vAkya-yojanA-vibhAgaH.epub": {
+    "asset_name": "rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__3_pada-vAkya-yojanA-vibhAgaH__3_pada-vAkya-yojanA-vibhAgaH.epub",
+    "size": 416185,
+    "sha256": "4e5b8b885f360431b192aa63e5ab5d2de64ca859500f6c7194e5c2fd54931e68",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__3_pada-vAkya-yojanA-vibhAgaH__3_pada-vAkya-yojanA-vibhAgaH.epub"
+  },
+  "rAmAnujIyam/venkaTanAthaH/rahasya-traya-sAraH/3_pada-vAkya-yojanA-vibhAgaH/3_pada-vAkya-yojanA-vibhAgaH.kepub.epub": {
+    "asset_name": "rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__3_pada-vAkya-yojanA-vibhAgaH__3_pada-vAkya-yojanA-vibhAgaH.kepub.epub",
+    "size": 533209,
+    "sha256": "cd03f278170b11ba9a1ac8e07d452bcbc2d271053abbe847c95e6f3d9957cfc6",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__3_pada-vAkya-yojanA-vibhAgaH__3_pada-vAkya-yojanA-vibhAgaH.kepub.epub"
+  },
+  "rAmAnujIyam/venkaTanAthaH/rahasya-traya-sAraH/4_saMpradAya-prakriyA-bhAgaH/4_saMpradAya-prakriyA-bhAgaH.epub": {
+    "asset_name": "rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__4_saMpradAya-prakriyA-bhAgaH__4_saMpradAya-prakriyA-bhAgaH.epub",
+    "size": 35570,
+    "sha256": "a2976404fee6b19373fe2388c8e0e3b02cb18dfe4d2c412b789550561d076b65",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__4_saMpradAya-prakriyA-bhAgaH__4_saMpradAya-prakriyA-bhAgaH.epub"
+  },
+  "rAmAnujIyam/venkaTanAthaH/rahasya-traya-sAraH/4_saMpradAya-prakriyA-bhAgaH/4_saMpradAya-prakriyA-bhAgaH.kepub.epub": {
+    "asset_name": "rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__4_saMpradAya-prakriyA-bhAgaH__4_saMpradAya-prakriyA-bhAgaH.kepub.epub",
+    "size": 40635,
+    "sha256": "26b5cbf163c9e25cf2f5864f4596b37241b8e24e4811a969541db11c1fdfa21f",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__4_saMpradAya-prakriyA-bhAgaH__4_saMpradAya-prakriyA-bhAgaH.kepub.epub"
+  },
+  "rAmAnujIyam/venkaTanAthaH/rahasya-traya-sAraH/rahasya-traya-sAraH.azw3": {
+    "asset_name": "rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__rahasya-traya-sAraH.azw3",
+    "size": 7992291,
+    "sha256": "53ba4c432522820d1c42a7cb0f41f85cd318b21bfab8bf2a4ea9b2f8346dae2b",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__rahasya-traya-sAraH.azw3"
+  },
+  "rAmAnujIyam/venkaTanAthaH/rahasya-traya-sAraH/rahasya-traya-sAraH.epub": {
+    "asset_name": "rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__rahasya-traya-sAraH.epub",
+    "size": 3088115,
+    "sha256": "9e30d654a3340881f25aa9b83e2d253818516d359d1b83b15077ede60fb7182b",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__rahasya-traya-sAraH.epub"
+  },
+  "rAmAnujIyam/venkaTanAthaH/rahasya-traya-sAraH/rahasya-traya-sAraH.kepub.epub": {
+    "asset_name": "rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__rahasya-traya-sAraH.kepub.epub",
+    "size": 4005180,
+    "sha256": "1d25756f58f53423cbb9c426a9ad4b040f6e1bb9059105a25d65c61f1c196a9d",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__rahasya-traya-sAraH.kepub.epub"
+  },
+  "rAmAnujIyam/venkaTanAthaH/rahasya-traya-sAraH/rahasya-traya-sAraH_min.epub": {
+    "asset_name": "rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__rahasya-traya-sAraH_min.epub",
+    "size": 1888907,
+    "sha256": "4cb8a6353ff41dfabf1f3983d67698732ae1e6a63698321b49fff244fedaa431",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__rahasya-traya-sAraH_min.epub"
+  },
+  "rAmAnujIyam/venkaTanAthaH/rahasya-traya-sAraH/rahasya-traya-sAraH_min_notoc.epub": {
+    "asset_name": "rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__rahasya-traya-sAraH_min_notoc.epub",
+    "size": 1888874,
+    "sha256": "540050dbc6655dea3327e11c8cf1d406a7dce9276b4c7c0cc6593e4d9059ea4b",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__venkaTanAthaH__rahasya-traya-sAraH__rahasya-traya-sAraH_min_notoc.epub"
+  },
+  "rAmAnujIyam/vishvAsaH/prAyashchitta-prapatty-arhatA/prAyashchitta-prapatty-arhatA.epub": {
+    "asset_name": "rAmAnujIyam__vishvAsaH__prAyashchitta-prapatty-arhatA__prAyashchitta-prapatty-arhatA.epub",
+    "size": 6813,
+    "sha256": "2f95617742c2c98d7b5ca827e850a2ef7fe9c0af2a5f4816c1f749756239f696",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__vishvAsaH__prAyashchitta-prapatty-arhatA__prAyashchitta-prapatty-arhatA.epub"
+  },
+  "rAmAnujIyam/yAmunaH/Agama-prAmANyam/Agama-prAmANyam.azw3": {
+    "asset_name": "rAmAnujIyam__yAmunaH__Agama-prAmANyam__Agama-prAmANyam.azw3",
+    "size": 1194340,
+    "sha256": "592d8218b774e501c89a0a62f105982b30ca65e358492101075bb707c3b32673",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__yAmunaH__Agama-prAmANyam__Agama-prAmANyam.azw3"
+  },
+  "rAmAnujIyam/yAmunaH/Agama-prAmANyam/Agama-prAmANyam.epub": {
+    "asset_name": "rAmAnujIyam__yAmunaH__Agama-prAmANyam__Agama-prAmANyam.epub",
+    "size": 342033,
+    "sha256": "3380f7d8081e31168a0b8a242c1a5529424d3658a471634d590b075a40ed8d5d",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__yAmunaH__Agama-prAmANyam__Agama-prAmANyam.epub"
+  },
+  "rAmAnujIyam/yAmunaH/Agama-prAmANyam/Agama-prAmANyam.kepub.epub": {
+    "asset_name": "rAmAnujIyam__yAmunaH__Agama-prAmANyam__Agama-prAmANyam.kepub.epub",
+    "size": 559136,
+    "sha256": "309b89c40971424ddd12e6852d9f609391c827139d5dda85aecd3415d2bfa205",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__yAmunaH__Agama-prAmANyam__Agama-prAmANyam.kepub.epub"
+  },
+  "rAmAnujIyam/yAmunaH/Agama-prAmANyam/Agama-prAmANyam_a4.pdf": {
+    "asset_name": "rAmAnujIyam__yAmunaH__Agama-prAmANyam__Agama-prAmANyam_a4.pdf",
+    "size": 2264279,
+    "sha256": "471c0dfb38120512b489d5be510c7371d93f65576a1f5d7ca49149f5609249d3",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__yAmunaH__Agama-prAmANyam__Agama-prAmANyam_a4.pdf"
+  },
+  "rAmAnujIyam/yAmunaH/Agama-prAmANyam/Agama-prAmANyam_a4_online.pdf": {
+    "asset_name": "rAmAnujIyam__yAmunaH__Agama-prAmANyam__Agama-prAmANyam_a4_online.pdf",
+    "size": 2837095,
+    "sha256": "1206066fa63a8937151584b7505df9cb1a57025a8953517c220a4232c3d546a7",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__yAmunaH__Agama-prAmANyam__Agama-prAmANyam_a4_online.pdf"
+  },
+  "rAmAnujIyam/yAmunaH/Agama-prAmANyam/Agama-prAmANyam_a5.pdf": {
+    "asset_name": "rAmAnujIyam__yAmunaH__Agama-prAmANyam__Agama-prAmANyam_a5.pdf",
+    "size": 3317772,
+    "sha256": "821c7fbd4e9ad847781d970c8a7a23b80b382f0fd7b7b513be9b73b8f97b69b2",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__yAmunaH__Agama-prAmANyam__Agama-prAmANyam_a5.pdf"
+  },
+  "rAmAnujIyam/yAmunaH/Agama-prAmANyam/Agama-prAmANyam_min.epub": {
+    "asset_name": "rAmAnujIyam__yAmunaH__Agama-prAmANyam__Agama-prAmANyam_min.epub",
+    "size": 268419,
+    "sha256": "90cc1465ac4f707afe2fede7d2de1274a24f36089dc94bfb14ef5376209e8e3c",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__yAmunaH__Agama-prAmANyam__Agama-prAmANyam_min.epub"
+  },
+  "rAmAnujIyam/yAmunaH/Agama-prAmANyam/Agama-prAmANyam_min_notoc.epub": {
+    "asset_name": "rAmAnujIyam__yAmunaH__Agama-prAmANyam__Agama-prAmANyam_min_notoc.epub",
+    "size": 268385,
+    "sha256": "8ced207ed64505c85128cf17e8841aa9a07f351546f026ae8a03591079b27d0d",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__yAmunaH__Agama-prAmANyam__Agama-prAmANyam_min_notoc.epub"
+  },
+  "rAmAnujIyam/yAmunaH/Agama-prAmANyam/Agama-prAmANyam_min_notoc_2cols.epub": {
+    "asset_name": "rAmAnujIyam__yAmunaH__Agama-prAmANyam__Agama-prAmANyam_min_notoc_2cols.epub",
+    "size": 268385,
+    "sha256": "1f6d29c5ad1c49734ca85819bee9e12c7415f5b1db8db8dd0bb18279c3c92f6b",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/rAmAnujIyam__yAmunaH__Agama-prAmANyam__Agama-prAmANyam_min_notoc_2cols.epub"
+  },
+  "vedAH_Rk/AshvalAyanaH/gRhyam/gRhyam.epub": {
+    "asset_name": "vedAH_Rk__AshvalAyanaH__gRhyam__gRhyam.epub",
+    "size": 121256,
+    "sha256": "2a5fe5ad79242a6a5ef61660fa2f8a27e88856096d155c56e32d976924fe6f78",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_Rk__AshvalAyanaH__gRhyam__gRhyam.epub"
+  },
+  "vedAH_Rk/AshvalAyanaH/gRhyam/gRhyam_a4.pdf": {
+    "asset_name": "vedAH_Rk__AshvalAyanaH__gRhyam__gRhyam_a4.pdf",
+    "size": 964855,
+    "sha256": "4edd97a280ae1c52763274c85ef80107a35e0e8ecd4eda417524873afa3f4183",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_Rk__AshvalAyanaH__gRhyam__gRhyam_a4.pdf"
+  },
+  "vedAH_Rk/AshvalAyanaH/gRhyam/gRhyam_a4_online.pdf": {
+    "asset_name": "vedAH_Rk__AshvalAyanaH__gRhyam__gRhyam_a4_online.pdf",
+    "size": 1221786,
+    "sha256": "19bc8e0a8e64232487aee61d236c3a4710aa5990bd3f85296684efc546f84e60",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_Rk__AshvalAyanaH__gRhyam__gRhyam_a4_online.pdf"
+  },
+  "vedAH_Rk/AshvalAyanaH/gRhyam/gRhyam_a5.pdf": {
+    "asset_name": "vedAH_Rk__AshvalAyanaH__gRhyam__gRhyam_a5.pdf",
+    "size": 1422220,
+    "sha256": "297d0445dfbe71738de96f37348b03db27fa8a85ba0dc1009ba2323dffd2a8f4",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_Rk__AshvalAyanaH__gRhyam__gRhyam_a5.pdf"
+  },
+  "vedAH_Rk/AshvalAyanaH/gRhyam/gRhyam_min.epub": {
+    "asset_name": "vedAH_Rk__AshvalAyanaH__gRhyam__gRhyam_min.epub",
+    "size": 111993,
+    "sha256": "619080f003fa84689a6fc065ccf266f26ff20a1de056f3fcf7440c7655efada9",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_Rk__AshvalAyanaH__gRhyam__gRhyam_min.epub"
+  },
+  "vedAH_Rk/AshvalAyanaH/gRhyam/gRhyam_min_notoc.epub": {
+    "asset_name": "vedAH_Rk__AshvalAyanaH__gRhyam__gRhyam_min_notoc.epub",
+    "size": 111956,
+    "sha256": "fdcf47d3901d7236af58ad358dcf894ce4cfb3805c1607f89cfb990d92f1afa8",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_Rk__AshvalAyanaH__gRhyam__gRhyam_min_notoc.epub"
+  },
+  "vedAH_Rk/AshvalAyanaH/gRhyam/gRhyam_min_notoc_2cols.epub": {
+    "asset_name": "vedAH_Rk__AshvalAyanaH__gRhyam__gRhyam_min_notoc_2cols.epub",
+    "size": 423480,
+    "sha256": "b9646f65fd50b443e2ee410ab22de5b0b83941061f6fac969489673436ec9555",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_Rk__AshvalAyanaH__gRhyam__gRhyam_min_notoc_2cols.epub"
+  },
+  "vedAH_yajuH/ApastambaH/DenkaNi-koTTai-shrInivAsaH/DenkaNi-koTTai-shrInivAsaH.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__DenkaNi-koTTai-shrInivAsaH__DenkaNi-koTTai-shrInivAsaH.epub",
+    "size": 84330,
+    "sha256": "0805aca22f875899e1ca58ba745bd1c172e48d4410c1cd2a14824bedba7b7842",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__DenkaNi-koTTai-shrInivAsaH__DenkaNi-koTTai-shrInivAsaH.epub"
+  },
+  "vedAH_yajuH/ApastambaH/DenkaNi-koTTai-shrInivAsaH/DenkaNi-koTTai-shrInivAsaH_a4.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__DenkaNi-koTTai-shrInivAsaH__DenkaNi-koTTai-shrInivAsaH_a4.pdf",
+    "size": 1001916,
+    "sha256": "fa68e158da15be13133a64382a0b8b0421662261e66f8f6df61bbe69b9f4d33e",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__DenkaNi-koTTai-shrInivAsaH__DenkaNi-koTTai-shrInivAsaH_a4.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/DenkaNi-koTTai-shrInivAsaH/DenkaNi-koTTai-shrInivAsaH_a4_online.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__DenkaNi-koTTai-shrInivAsaH__DenkaNi-koTTai-shrInivAsaH_a4_online.pdf",
+    "size": 1118371,
+    "sha256": "de2f684ada63bce92927bbfe641596996d4145535d29271de911d9ccb4bf979f",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__DenkaNi-koTTai-shrInivAsaH__DenkaNi-koTTai-shrInivAsaH_a4_online.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/DenkaNi-koTTai-shrInivAsaH/DenkaNi-koTTai-shrInivAsaH_a5.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__DenkaNi-koTTai-shrInivAsaH__DenkaNi-koTTai-shrInivAsaH_a5.pdf",
+    "size": 1231362,
+    "sha256": "b196b566b35740ab8bdead6f2a118bfc0bb50ebe3e40fc743683390cf87a753c",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__DenkaNi-koTTai-shrInivAsaH__DenkaNi-koTTai-shrInivAsaH_a5.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/DenkaNi-koTTai-shrInivAsaH/DenkaNi-koTTai-shrInivAsaH_min.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__DenkaNi-koTTai-shrInivAsaH__DenkaNi-koTTai-shrInivAsaH_min.epub",
+    "size": 86027,
+    "sha256": "ec76d84fbd7ee27608a3bcbafd7fb8f906e981a9d18fb1fb169b15168e6c9730",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__DenkaNi-koTTai-shrInivAsaH__DenkaNi-koTTai-shrInivAsaH_min.epub"
+  },
+  "vedAH_yajuH/ApastambaH/DenkaNi-koTTai-shrInivAsaH/DenkaNi-koTTai-shrInivAsaH_min_notoc.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__DenkaNi-koTTai-shrInivAsaH__DenkaNi-koTTai-shrInivAsaH_min_notoc.epub",
+    "size": 86003,
+    "sha256": "f3dc81c3948c85d3debc370894102aa19faa85ebe9739c0ec216042032bb7e67",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__DenkaNi-koTTai-shrInivAsaH__DenkaNi-koTTai-shrInivAsaH_min_notoc.epub"
+  },
+  "vedAH_yajuH/ApastambaH/DenkaNi-koTTai-shrInivAsaH/DenkaNi-koTTai-shrInivAsaH_min_notoc_2cols.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__DenkaNi-koTTai-shrInivAsaH__DenkaNi-koTTai-shrInivAsaH_min_notoc_2cols.epub",
+    "size": 86003,
+    "sha256": "f95fa97cb7bc2a404b9d1d98206b9d1b0fe2420e31255ccc53238750a3c6ed20",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__DenkaNi-koTTai-shrInivAsaH__DenkaNi-koTTai-shrInivAsaH_min_notoc_2cols.epub"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtra-viShaya-vibhAgaH/dharma-sUtra-viShaya-vibhAgaH.azw3": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtra-viShaya-vibhAgaH__dharma-sUtra-viShaya-vibhAgaH.azw3",
+    "size": 184236,
+    "sha256": "5a72aa0c69b9296d697114281a7ea5bb009df608939ba4f8dafe9f16deb1b4cd",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtra-viShaya-vibhAgaH__dharma-sUtra-viShaya-vibhAgaH.azw3"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtra-viShaya-vibhAgaH/dharma-sUtra-viShaya-vibhAgaH.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtra-viShaya-vibhAgaH__dharma-sUtra-viShaya-vibhAgaH.epub",
+    "size": 94603,
+    "sha256": "798a02e22c412dfe40ca5f75bebc0d8506de582e8b6d7226208475e6272dba4b",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtra-viShaya-vibhAgaH__dharma-sUtra-viShaya-vibhAgaH.epub"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtra-viShaya-vibhAgaH/dharma-sUtra-viShaya-vibhAgaH.kepub.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtra-viShaya-vibhAgaH__dharma-sUtra-viShaya-vibhAgaH.kepub.epub",
+    "size": 85297,
+    "sha256": "595531ccaf93a2f01d9f515776ae3db5fb7864f38cd1a9bf0ddf44b7daeea199",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtra-viShaya-vibhAgaH__dharma-sUtra-viShaya-vibhAgaH.kepub.epub"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtra-viShaya-vibhAgaH/dharma-sUtra-viShaya-vibhAgaH_a4.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtra-viShaya-vibhAgaH__dharma-sUtra-viShaya-vibhAgaH_a4.pdf",
+    "size": 1573491,
+    "sha256": "2b4dba3ddbca646ab8685f7b43ccac0fdaf296a60b8a664f26b114b0d039d3e2",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtra-viShaya-vibhAgaH__dharma-sUtra-viShaya-vibhAgaH_a4.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtra-viShaya-vibhAgaH/dharma-sUtra-viShaya-vibhAgaH_a4_online.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtra-viShaya-vibhAgaH__dharma-sUtra-viShaya-vibhAgaH_a4_online.pdf",
+    "size": 1833753,
+    "sha256": "628182fae50d926e8ff555753f538de60f7cd1e380a367bd2f45912b8d7ab3d1",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtra-viShaya-vibhAgaH__dharma-sUtra-viShaya-vibhAgaH_a4_online.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtra-viShaya-vibhAgaH/dharma-sUtra-viShaya-vibhAgaH_a5.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtra-viShaya-vibhAgaH__dharma-sUtra-viShaya-vibhAgaH_a5.pdf",
+    "size": 1821362,
+    "sha256": "cdf80bcee3aef9a5a846bcd7a6212b3cb3fbdac02351625decd82f78b9b20b77",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtra-viShaya-vibhAgaH__dharma-sUtra-viShaya-vibhAgaH_a5.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtra-viShaya-vibhAgaH/dharma-sUtra-viShaya-vibhAgaH_min.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtra-viShaya-vibhAgaH__dharma-sUtra-viShaya-vibhAgaH_min.epub",
+    "size": 118508,
+    "sha256": "10f00d82f236a81345a4d342faeaea5d5960fa72088730435e4c70863a62b8c8",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtra-viShaya-vibhAgaH__dharma-sUtra-viShaya-vibhAgaH_min.epub"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtra-viShaya-vibhAgaH/dharma-sUtra-viShaya-vibhAgaH_min_notoc.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtra-viShaya-vibhAgaH__dharma-sUtra-viShaya-vibhAgaH_min_notoc.epub",
+    "size": 118474,
+    "sha256": "863d6dfd6a97d0320ee533b0d442d63426c357c771e584f869033bdac9cca5dc",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtra-viShaya-vibhAgaH__dharma-sUtra-viShaya-vibhAgaH_min_notoc.epub"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtra-viShaya-vibhAgaH/dharma-sUtra-viShaya-vibhAgaH_min_notoc_2cols.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtra-viShaya-vibhAgaH__dharma-sUtra-viShaya-vibhAgaH_min_notoc_2cols.epub",
+    "size": 118480,
+    "sha256": "6800b85b9b88354c6cd8fd094a820dd3d44461638b50dcee86b1fa5a41eb0d9a",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtra-viShaya-vibhAgaH__dharma-sUtra-viShaya-vibhAgaH_min_notoc_2cols.epub"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtra-viShaya-vibhAgaH/dharma-sUtra-viShaya-vibhAgaH_notoc.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtra-viShaya-vibhAgaH__dharma-sUtra-viShaya-vibhAgaH_notoc.epub",
+    "size": 77009,
+    "sha256": "28d72095cb08dd6ac157e340c662038cdb7861f0f136de8724d54f53dc0e81f8",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtra-viShaya-vibhAgaH__dharma-sUtra-viShaya-vibhAgaH_notoc.epub"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtra-viShaya-vibhAgaH/iso/dharma-sUtra-viShaya-vibhAgaH.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtra-viShaya-vibhAgaH__iso__dharma-sUtra-viShaya-vibhAgaH.epub",
+    "size": 75121,
+    "sha256": "469d278f0a221e37fbabc168da4f43b9e31ce1d91f86eb10d0964d80748a2067",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtra-viShaya-vibhAgaH__iso__dharma-sUtra-viShaya-vibhAgaH.epub"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtra-viShaya-vibhAgaH/iso/dharma-sUtra-viShaya-vibhAgaH_min.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtra-viShaya-vibhAgaH__iso__dharma-sUtra-viShaya-vibhAgaH_min.epub",
+    "size": 75571,
+    "sha256": "b63caaae182a093ae7ea148e6bf40334fab4efbca996f748c8f317ce9ff974ce",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtra-viShaya-vibhAgaH__iso__dharma-sUtra-viShaya-vibhAgaH_min.epub"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtra-viShaya-vibhAgaH/iso/dharma-sUtra-viShaya-vibhAgaH_min_notoc.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtra-viShaya-vibhAgaH__iso__dharma-sUtra-viShaya-vibhAgaH_min_notoc.epub",
+    "size": 75544,
+    "sha256": "d02e8c59d3d225035a23821f8997c01bea1f3a18105ed26a3b8564d7e0a14c7c",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtra-viShaya-vibhAgaH__iso__dharma-sUtra-viShaya-vibhAgaH_min_notoc.epub"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtra-viShaya-vibhAgaH/iso/dharma-sUtra-viShaya-vibhAgaH_min_notoc_2cols.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtra-viShaya-vibhAgaH__iso__dharma-sUtra-viShaya-vibhAgaH_min_notoc_2cols.epub",
+    "size": 75543,
+    "sha256": "1e338e5618d080dc428d735d6380fd6f35d315f0e36d72a4e661ef7058e02173",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtra-viShaya-vibhAgaH__iso__dharma-sUtra-viShaya-vibhAgaH_min_notoc_2cols.epub"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtram-en/dharma-sUtram-en.azw3": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtram-en__dharma-sUtram-en.azw3",
+    "size": 1610581,
+    "sha256": "1799095c2cecceed65c6e656e7dca25544b6db3ec39194b1d711b14a2eeaa2ce",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtram-en__dharma-sUtram-en.azw3"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtram-en/dharma-sUtram-en.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtram-en__dharma-sUtram-en.epub",
+    "size": 532937,
+    "sha256": "fdd1fe86ced2c72d79e231680c28ef96140cb93d8c4e8c9f5c8b64bc4424b61c",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtram-en__dharma-sUtram-en.epub"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtram-en/dharma-sUtram-en.kepub.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtram-en__dharma-sUtram-en.kepub.epub",
+    "size": 690880,
+    "sha256": "725d93830f99c4e16c6bb0c3d8d1138848dcc5eab7b6a3d8b83bcaed8c411768",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtram-en__dharma-sUtram-en.kepub.epub"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtram-en/dharma-sUtram-en_a4.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtram-en__dharma-sUtram-en_a4.pdf",
+    "size": 3073524,
+    "sha256": "90b33a386ebf8791696373aa6f64a3b80f8d2b618d1d58961d7d4356f4b61b57",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtram-en__dharma-sUtram-en_a4.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtram-en/dharma-sUtram-en_a4_online.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtram-en__dharma-sUtram-en_a4_online.pdf",
+    "size": 3320737,
+    "sha256": "e877b0d7ff2bb267c874a21e2f242083e00707bdc3023285007166f22ae5da12",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtram-en__dharma-sUtram-en_a4_online.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtram-en/dharma-sUtram-en_a5.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtram-en__dharma-sUtram-en_a5.pdf",
+    "size": 3798961,
+    "sha256": "0f39a7bec837652fce15e8173a402d8c10ef25beb82dbd0ff7608efad7a6f36e",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtram-en__dharma-sUtram-en_a5.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtram-en/dharma-sUtram-en_min.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtram-en__dharma-sUtram-en_min.epub",
+    "size": 263266,
+    "sha256": "ecaea8b2ad6df94e30702d922ff0fc8d36ae6f1ffcf01512e9b65e71fbc11ea9",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtram-en__dharma-sUtram-en_min.epub"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtram-en/dharma-sUtram-en_min_notoc.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtram-en__dharma-sUtram-en_min_notoc.epub",
+    "size": 263233,
+    "sha256": "dc1b05d94002ac841f8804e62939912bd6eb01ca2cf2a31128b7364cd9e58688",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtram-en__dharma-sUtram-en_min_notoc.epub"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtram-en/dharma-sUtram-en_min_notoc_2cols.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtram-en__dharma-sUtram-en_min_notoc_2cols.epub",
+    "size": 263237,
+    "sha256": "d9adff58bba439cb4fb66a8efe74c40c0df6dd6771bbe0078d844ffc183cccea",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtram-en__dharma-sUtram-en_min_notoc_2cols.epub"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtram-en/iso/dharma-sUtram-en.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtram-en__iso__dharma-sUtram-en.epub",
+    "size": 472944,
+    "sha256": "5338a9207e61a6faf898e84ef670da4e6b3042ff76f243d8a9c0577fa3231845",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtram-en__iso__dharma-sUtram-en.epub"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtram-en/iso/dharma-sUtram-en_a4.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtram-en__iso__dharma-sUtram-en_a4.pdf",
+    "size": 2328643,
+    "sha256": "9406bf453973b03312f430f341b7685f673610ee3450e7b104e15a59819c90d9",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtram-en__iso__dharma-sUtram-en_a4.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtram-en/iso/dharma-sUtram-en_a4_online.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtram-en__iso__dharma-sUtram-en_a4_online.pdf",
+    "size": 2592399,
+    "sha256": "2c3a5fa9002e2c8ab6de7b6162fd1d4b12d4802b3229208ce74d7c17b3e93bcb",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtram-en__iso__dharma-sUtram-en_a4_online.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtram-en/iso/dharma-sUtram-en_a5.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtram-en__iso__dharma-sUtram-en_a5.pdf",
+    "size": 3038181,
+    "sha256": "901fb25273e72d9e91aaf137003faba8959a770c14a3c3809bfe69073d05b33d",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtram-en__iso__dharma-sUtram-en_a5.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtram-en/iso/dharma-sUtram-en_min.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtram-en__iso__dharma-sUtram-en_min.epub",
+    "size": 242921,
+    "sha256": "5cf2ad357670f1575a68ba41ec668f0309975e9023d9faae8a65d6e35d746ea3",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtram-en__iso__dharma-sUtram-en_min.epub"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtram-en/iso/dharma-sUtram-en_min_notoc.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtram-en__iso__dharma-sUtram-en_min_notoc.epub",
+    "size": 242893,
+    "sha256": "12de8ee47dffaf5a0a23195ef58cc9c91e4c210b396726f6b3b91c7b3de799a7",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtram-en__iso__dharma-sUtram-en_min_notoc.epub"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtram-en/iso/dharma-sUtram-en_min_notoc_2cols.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtram-en__iso__dharma-sUtram-en_min_notoc_2cols.epub",
+    "size": 242894,
+    "sha256": "139095451bd57182aa7834a2768639f005d63b92c0cd7c277ac2d187d676da83",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtram-en__iso__dharma-sUtram-en_min_notoc_2cols.epub"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtram/dharma-sUtram.azw3": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtram__dharma-sUtram.azw3",
+    "size": 1616945,
+    "sha256": "f43ad19769cee31148ed308f047eb6331cb55a97ad6b069d503264a223dd642d",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtram__dharma-sUtram.azw3"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtram/dharma-sUtram.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtram__dharma-sUtram.epub",
+    "size": 532911,
+    "sha256": "0a6ac90bd1f1fa88eac11a79acaee32a03e0b043569f44d2c2e8ea7ee1809b2f",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtram__dharma-sUtram.epub"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtram/dharma-sUtram.kepub.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtram__dharma-sUtram.kepub.epub",
+    "size": 693998,
+    "sha256": "b21fc5fde128ccfec72978bf62319dde489f69f72641375aa09b8d2f8c66cc94",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtram__dharma-sUtram.kepub.epub"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtram/dharma-sUtram_a4.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtram__dharma-sUtram_a4.pdf",
+    "size": 5424941,
+    "sha256": "d3afa311069747d56e02108ac61f2d4b57997c208aaca2fc85031bba2cad1ba2",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtram__dharma-sUtram_a4.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtram/dharma-sUtram_a4_online.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtram__dharma-sUtram_a4_online.pdf",
+    "size": 6169836,
+    "sha256": "7bafdc0c1b0b2de88aaf0aa1a36b898cba80b0f119b97d3905c943fdea815b25",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtram__dharma-sUtram_a4_online.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtram/dharma-sUtram_a5.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtram__dharma-sUtram_a5.pdf",
+    "size": 7231887,
+    "sha256": "f2a47697cb84c007390f3151509ca4631b0e49efa2083164346f505acbde6c28",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtram__dharma-sUtram_a5.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtram/dharma-sUtram_min.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtram__dharma-sUtram_min.epub",
+    "size": 524505,
+    "sha256": "bf045d779be27c1899f49939a4ff5da3afcb9f5006552d9b3e7f44e53c73ee4b",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtram__dharma-sUtram_min.epub"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtram/dharma-sUtram_min_notoc.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtram__dharma-sUtram_min_notoc.epub",
+    "size": 524476,
+    "sha256": "c06d7913bff476986ec89722283627ceae091e6cc77aa03c05dd97c068951994",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtram__dharma-sUtram_min_notoc.epub"
+  },
+  "vedAH_yajuH/ApastambaH/dharma-sUtram/dharma-sUtram_min_notoc_2cols.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__dharma-sUtram__dharma-sUtram_min_notoc_2cols.epub",
+    "size": 524480,
+    "sha256": "3c58211598c133fa552d6402383c5e0ce97540e3952ef20dde05c69c58dc8e3e",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__dharma-sUtram__dharma-sUtram_min_notoc_2cols.epub"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam-en/ekAgnikANDam-en.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam-en__ekAgnikANDam-en.epub",
+    "size": 98415,
+    "sha256": "209ea9b2daba4ae4493ae40fbfe8d66ff3ad28b076c15f5f87ac71bc699a8f17",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam-en__ekAgnikANDam-en.epub"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam-en/ekAgnikANDam-en_a4.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam-en__ekAgnikANDam-en_a4.pdf",
+    "size": 1142779,
+    "sha256": "e4a8d0d0ce68ca92904f0bdb94d4f985ac39ba0247c1bea12cb0d29719aee6c3",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam-en__ekAgnikANDam-en_a4.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam-en/ekAgnikANDam-en_a4_online.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam-en__ekAgnikANDam-en_a4_online.pdf",
+    "size": 1390211,
+    "sha256": "52518963964efb38aa6c65160863f8b3998bed80c3cd993bfb32f8b384651391",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam-en__ekAgnikANDam-en_a4_online.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam-en/ekAgnikANDam-en_a5.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam-en__ekAgnikANDam-en_a5.pdf",
+    "size": 1431761,
+    "sha256": "a3feeb459a1167ab5b0da832e4dad3bccd8fc5e72f7c7e66304ca4a75aef2b4e",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam-en__ekAgnikANDam-en_a5.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam-en/ekAgnikANDam-en_min.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam-en__ekAgnikANDam-en_min.epub",
+    "size": 564051,
+    "sha256": "293b535db573c53ce8245844cead6b510bb76ebdffe05c4195831689b24f6e7f",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam-en__ekAgnikANDam-en_min.epub"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam-en/ekAgnikANDam-en_min_notoc.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam-en__ekAgnikANDam-en_min_notoc.epub",
+    "size": 563941,
+    "sha256": "0f0823e6f63b30944c0afa9aacb02f83454fde955d64f24fc4bb31e4524a6121",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam-en__ekAgnikANDam-en_min_notoc.epub"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam-en/ekAgnikANDam-en_min_notoc_2cols.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam-en__ekAgnikANDam-en_min_notoc_2cols.epub",
+    "size": 563994,
+    "sha256": "0687e9378e1a6a5f17438a7be67f4a22a89c331a92c32a08383555398c3f72e6",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam-en__ekAgnikANDam-en_min_notoc_2cols.epub"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam-en/iso/ekAgnikANDam-en.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam-en__iso__ekAgnikANDam-en.epub",
+    "size": 87098,
+    "sha256": "424fbc14741b2f517b25d9d61dbc3b2042a2db0689fb9fd4da7fb2286d58fb7e",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam-en__iso__ekAgnikANDam-en.epub"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam-en/iso/ekAgnikANDam-en_a4.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam-en__iso__ekAgnikANDam-en_a4.pdf",
+    "size": 702340,
+    "sha256": "760561039c9d80cc82869b0f8906bc08c689919eee1ffba9a966b13e4f13de92",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam-en__iso__ekAgnikANDam-en_a4.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam-en/iso/ekAgnikANDam-en_a4_online.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam-en__iso__ekAgnikANDam-en_a4_online.pdf",
+    "size": 936471,
+    "sha256": "8ec74af5e78d69a2f8aabf14a8b030eb95fb420d05b8e26a4030e2c7a65077ba",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam-en__iso__ekAgnikANDam-en_a4_online.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam-en/iso/ekAgnikANDam-en_a5.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam-en__iso__ekAgnikANDam-en_a5.pdf",
+    "size": 987751,
+    "sha256": "3d12c52af7e0a5d6bf760ed237757c28a9e47046174159f2060d7a667d03b807",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam-en__iso__ekAgnikANDam-en_a5.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam-en/iso/ekAgnikANDam-en_min.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam-en__iso__ekAgnikANDam-en_min.epub",
+    "size": 385513,
+    "sha256": "6af9e88e0b45c6009749655bb00be858db8cc52b68227643c22ee4316e63040c",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam-en__iso__ekAgnikANDam-en_min.epub"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam-en/iso/ekAgnikANDam-en_min_notoc.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam-en__iso__ekAgnikANDam-en_min_notoc.epub",
+    "size": 385403,
+    "sha256": "5c60c6d48164919808d35784a451b4ee23235253d29a69fc27bba122d1320f16",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam-en__iso__ekAgnikANDam-en_min_notoc.epub"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam-en/iso/ekAgnikANDam-en_min_notoc_2cols.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam-en__iso__ekAgnikANDam-en_min_notoc_2cols.epub",
+    "size": 385456,
+    "sha256": "afa2cda3b71f5ba5d0b0155f12ae3d1ed497b5c3a35b6cf65fb3a883a676cbea",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam-en__iso__ekAgnikANDam-en_min_notoc_2cols.epub"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam/ekAgnikANDam.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam__ekAgnikANDam.epub",
+    "size": 98385,
+    "sha256": "e1dd7ce0aac58cbb60e72d9476a521dbf1617564ade126aca8bbd91e2bfb774d",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam__ekAgnikANDam.epub"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam/ekAgnikANDam_a4.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam__ekAgnikANDam_a4.pdf",
+    "size": 1131263,
+    "sha256": "f9e11b6ece64833ed36fe0386b4cef5b4d5197436585674002cf839c44a210e1",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam__ekAgnikANDam_a4.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam/ekAgnikANDam_a4_online.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam__ekAgnikANDam_a4_online.pdf",
+    "size": 1370216,
+    "sha256": "7623a16f32530fd94efe9d406c2d39ae050b0ddeb7d164dbef081c2e9479c97c",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam__ekAgnikANDam_a4_online.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam/ekAgnikANDam_a5.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam__ekAgnikANDam_a5.pdf",
+    "size": 1409533,
+    "sha256": "21b4b7fac1049705ae34c78ef78f488b65e025b2c3bd7dcc4f15763b903c59b3",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam__ekAgnikANDam_a5.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam/ekAgnikANDam_min.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam__ekAgnikANDam_min.epub",
+    "size": 563778,
+    "sha256": "74b112b72d17af5881cac4e786d16426d8265c4871297c67d23062bf3d9842b8",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam__ekAgnikANDam_min.epub"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam/ekAgnikANDam_min_notoc.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam__ekAgnikANDam_min_notoc.epub",
+    "size": 563668,
+    "sha256": "2d2622a22a3335e2104f10107f00f7cbeec7491935c46e9f2f741b4be282494c",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam__ekAgnikANDam_min_notoc.epub"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam/ekAgnikANDam_min_notoc_2cols.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam__ekAgnikANDam_min_notoc_2cols.epub",
+    "size": 563721,
+    "sha256": "b0acfa7467480fa6464b7db53013ba1256b2404e788cb6a7dad7dec5bfca877d",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam__ekAgnikANDam_min_notoc_2cols.epub"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam/iso/ekAgnikANDam.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam__iso__ekAgnikANDam.epub",
+    "size": 87069,
+    "sha256": "7800af551d1e9e412d3c4de5e8b6ee186fdc2a556a844dccec8db688a4e05e60",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam__iso__ekAgnikANDam.epub"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam/iso/ekAgnikANDam_a4.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam__iso__ekAgnikANDam_a4.pdf",
+    "size": 692954,
+    "sha256": "c6eeabd6c459d6ad7104095214b3bb8c853ff3ea0ec6810c65f80cc3754bd14f",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam__iso__ekAgnikANDam_a4.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam/iso/ekAgnikANDam_a4_online.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam__iso__ekAgnikANDam_a4_online.pdf",
+    "size": 917709,
+    "sha256": "e571245587fb52b594f9510663f70ad2386a556eafdad8421f7d1b1887afe480",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam__iso__ekAgnikANDam_a4_online.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam/iso/ekAgnikANDam_a5.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam__iso__ekAgnikANDam_a5.pdf",
+    "size": 965065,
+    "sha256": "5bd87d1e018e90216ab2c54f6ad9f4a657197dfe3d1e1751524a9c60aee9f1f4",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam__iso__ekAgnikANDam_a5.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam/iso/ekAgnikANDam_min.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam__iso__ekAgnikANDam_min.epub",
+    "size": 385240,
+    "sha256": "270e220a63469e4da72afab8a00136feae10d224946d841bd87850e88025ec5e",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam__iso__ekAgnikANDam_min.epub"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam/iso/ekAgnikANDam_min_notoc.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam__iso__ekAgnikANDam_min_notoc.epub",
+    "size": 385130,
+    "sha256": "d3d59fddac8b383834f09daa849373c3e05cb1d1414f77ed64355ed3fd165b7a",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam__iso__ekAgnikANDam_min_notoc.epub"
+  },
+  "vedAH_yajuH/ApastambaH/ekAgnikANDam/iso/ekAgnikANDam_min_notoc_2cols.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__ekAgnikANDam__iso__ekAgnikANDam_min_notoc_2cols.epub",
+    "size": 385183,
+    "sha256": "4925d059b2bc79cf6f2f4ad544d99601673e6be96ec1197bb6a8e538dd93a740",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__ekAgnikANDam__iso__ekAgnikANDam_min_notoc_2cols.epub"
+  },
+  "vedAH_yajuH/ApastambaH/gRhyam-en/gRhyam-en.azw3": {
+    "asset_name": "vedAH_yajuH__ApastambaH__gRhyam-en__gRhyam-en.azw3",
+    "size": 1215319,
+    "sha256": "d200a6c4fd9d182328d07882d23c0da4620e997ff40b1be48c67179a359c374e",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__gRhyam-en__gRhyam-en.azw3"
+  },
+  "vedAH_yajuH/ApastambaH/gRhyam-en/gRhyam-en.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__gRhyam-en__gRhyam-en.epub",
+    "size": 429190,
+    "sha256": "0ee45cfe7905f314b0170f1aeb4ca75d49d0611a5420c6ccc1afeba46f518f70",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__gRhyam-en__gRhyam-en.epub"
+  },
+  "vedAH_yajuH/ApastambaH/gRhyam-en/gRhyam-en.kepub.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__gRhyam-en__gRhyam-en.kepub.epub",
+    "size": 562517,
+    "sha256": "2521b23e3d0bf15a342bb75c08ae7f310deafde4dd2b5190f9c72dece26e6f89",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__gRhyam-en__gRhyam-en.kepub.epub"
+  },
+  "vedAH_yajuH/ApastambaH/gRhyam-en/gRhyam-en_a4.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__gRhyam-en__gRhyam-en_a4.pdf",
+    "size": 2102247,
+    "sha256": "d2d89a736bce93196c19bd4146eaa63cbe4f03afe915b3636d1839dc801cb838",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__gRhyam-en__gRhyam-en_a4.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/gRhyam-en/gRhyam-en_a4_online.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__gRhyam-en__gRhyam-en_a4_online.pdf",
+    "size": 2585171,
+    "sha256": "220da1020f8a79ca46a19e444c4b74e376ac0a0ccc5a257cc95a92b85e2835eb",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__gRhyam-en__gRhyam-en_a4_online.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/gRhyam-en/gRhyam-en_a5.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__gRhyam-en__gRhyam-en_a5.pdf",
+    "size": 2575627,
+    "sha256": "8b7a3f0c848a0b41b802ee5c29884de7b5b381c1a959acac29f87e33efe8662a",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__gRhyam-en__gRhyam-en_a5.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/gRhyam-en/gRhyam-en_min.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__gRhyam-en__gRhyam-en_min.epub",
+    "size": 182867,
+    "sha256": "bab7f7809d5c4fb34bb66a873d040c32c03b315e2014a5979a26c86ec8fe7f2d",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__gRhyam-en__gRhyam-en_min.epub"
+  },
+  "vedAH_yajuH/ApastambaH/gRhyam-en/gRhyam-en_min_notoc.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__gRhyam-en__gRhyam-en_min_notoc.epub",
+    "size": 182834,
+    "sha256": "dc78dcd6af74b7177f6634c48a2a207780f4305f46c63464080e814bb69c50d1",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__gRhyam-en__gRhyam-en_min_notoc.epub"
+  },
+  "vedAH_yajuH/ApastambaH/gRhyam-en/gRhyam-en_min_notoc_2cols.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__gRhyam-en__gRhyam-en_min_notoc_2cols.epub",
+    "size": 182841,
+    "sha256": "d25ea6e4ffe390997de15f758b0063652cda5516ca0b08898c83158e6f7dbf97",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__gRhyam-en__gRhyam-en_min_notoc_2cols.epub"
+  },
+  "vedAH_yajuH/ApastambaH/gRhyam/gRhyam.azw3": {
+    "asset_name": "vedAH_yajuH__ApastambaH__gRhyam__gRhyam.azw3",
+    "size": 1214913,
+    "sha256": "14d928d9e67234aae219c08a374c7198c804bc5b805c9cdc901a5168bf426404",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__gRhyam__gRhyam.azw3"
+  },
+  "vedAH_yajuH/ApastambaH/gRhyam/gRhyam.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__gRhyam__gRhyam.epub",
+    "size": 429169,
+    "sha256": "0610e096219e1961b0b69b73909b3907839d7adf242a3ed12ab377eac15d4f23",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__gRhyam__gRhyam.epub"
+  },
+  "vedAH_yajuH/ApastambaH/gRhyam/gRhyam.kepub.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__gRhyam__gRhyam.kepub.epub",
+    "size": 562523,
+    "sha256": "700e0ee5890c8ad08c9ba2c9c3a44bce9ad543f843b9abcbd0017a8365732612",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__gRhyam__gRhyam.kepub.epub"
+  },
+  "vedAH_yajuH/ApastambaH/gRhyam/gRhyam_a4.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__gRhyam__gRhyam_a4.pdf",
+    "size": 3904239,
+    "sha256": "ac8cb65de2abaa8c03a714c25325b8917fc217c55815c848ada70483e03ef7d0",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__gRhyam__gRhyam_a4.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/gRhyam/gRhyam_a4_online.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__gRhyam__gRhyam_a4_online.pdf",
+    "size": 4623450,
+    "sha256": "5c4426cd0485f50dd561af4df9a3a341b9f8df8ab86ccb0a8e4871a744ec809b",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__gRhyam__gRhyam_a4_online.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/gRhyam/gRhyam_a5.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__gRhyam__gRhyam_a5.pdf",
+    "size": 4943604,
+    "sha256": "a981cdf4762f442d92c4922d406d34c13c69a0908ca19ff1e54c066c316ed3df",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__gRhyam__gRhyam_a5.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/gRhyam/gRhyam_min.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__gRhyam__gRhyam_min.epub",
+    "size": 423954,
+    "sha256": "650ee3e9787559d11e002163485281c3fe515bd2d2f12ee44249cdd8ecded722",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__gRhyam__gRhyam_min.epub"
+  },
+  "vedAH_yajuH/ApastambaH/gRhyam/gRhyam_min_notoc.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__gRhyam__gRhyam_min_notoc.epub",
+    "size": 423922,
+    "sha256": "ef690718f259de04fadf50181d35a0886b56fa449a3c4bd6cb49f64df4d37a1a",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__gRhyam__gRhyam_min_notoc.epub"
+  },
+  "vedAH_yajuH/ApastambaH/gRhyam/gRhyam_min_notoc_2cols.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__gRhyam__gRhyam_min_notoc_2cols.epub",
+    "size": 423928,
+    "sha256": "4120c3c35eecfc8d2820174f0aad1f9dedaa3eafdb806fade1aa9efbd010b9da",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__gRhyam__gRhyam_min_notoc_2cols.epub"
+  },
+  "vedAH_yajuH/ApastambaH/gRhyam_karma-sangrahaH/karmANi/karmANi.azw3": {
+    "asset_name": "vedAH_yajuH__ApastambaH__gRhyam_karma-sangrahaH__karmANi__karmANi.azw3",
+    "size": 319701,
+    "sha256": "0eaadf16406a9940ed45f1fac76714c7a45257bf2eaa42d64d662e846ddb60e7",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__gRhyam_karma-sangrahaH__karmANi__karmANi.azw3"
+  },
+  "vedAH_yajuH/ApastambaH/gRhyam_karma-sangrahaH/karmANi/karmANi.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__gRhyam_karma-sangrahaH__karmANi__karmANi.epub",
+    "size": 130984,
+    "sha256": "bcc0d5b933fd6a36bd4025c24ece3bcaf43a2bf353413401f7cd4101c8d232c4",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__gRhyam_karma-sangrahaH__karmANi__karmANi.epub"
+  },
+  "vedAH_yajuH/ApastambaH/gRhyam_karma-sangrahaH/karmANi/karmANi.kepub.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__gRhyam_karma-sangrahaH__karmANi__karmANi.kepub.epub",
+    "size": 176866,
+    "sha256": "ff763e5541244bf8ef5b38b7f58600761190bc5b70e1fd051eea7a6faa5689e9",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__gRhyam_karma-sangrahaH__karmANi__karmANi.kepub.epub"
+  },
+  "vedAH_yajuH/ApastambaH/gRhyam_karma-sangrahaH/karmANi/karmANi_a4.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__gRhyam_karma-sangrahaH__karmANi__karmANi_a4.pdf",
+    "size": 1763335,
+    "sha256": "f018beb010e251b813a1cba036b84ac30d21c1bd1ac743f36bc515e7999cb145",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__gRhyam_karma-sangrahaH__karmANi__karmANi_a4.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/gRhyam_karma-sangrahaH/karmANi/karmANi_a4_online.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__gRhyam_karma-sangrahaH__karmANi__karmANi_a4_online.pdf",
+    "size": 2041723,
+    "sha256": "28b02d789f3ff91958c15aa1f7c9c172b45d8c21c4f7d767aa8ef1eb7ea357b2",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__gRhyam_karma-sangrahaH__karmANi__karmANi_a4_online.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/gRhyam_karma-sangrahaH/karmANi/karmANi_a5.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__gRhyam_karma-sangrahaH__karmANi__karmANi_a5.pdf",
+    "size": 2070006,
+    "sha256": "a20f25f1d28ed913818a1df566ab306da3bf6d71cd06373a3ba3e923ea1dd365",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__gRhyam_karma-sangrahaH__karmANi__karmANi_a5.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/gRhyam_karma-sangrahaH/karmANi/karmANi_min.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__gRhyam_karma-sangrahaH__karmANi__karmANi_min.epub",
+    "size": 138090,
+    "sha256": "b3c055add04ec20043c36be3fb78e7e6125132e9b8692b6fd0b57654f327f1be",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__gRhyam_karma-sangrahaH__karmANi__karmANi_min.epub"
+  },
+  "vedAH_yajuH/ApastambaH/gRhyam_karma-sangrahaH/karmANi/karmANi_min_notoc.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__gRhyam_karma-sangrahaH__karmANi__karmANi_min_notoc.epub",
+    "size": 138061,
+    "sha256": "bfb6f09d21e87e9151ac38de8ceaddb53596a45a4a9c89a720895ad297df767c",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__gRhyam_karma-sangrahaH__karmANi__karmANi_min_notoc.epub"
+  },
+  "vedAH_yajuH/ApastambaH/gRhyam_karma-sangrahaH/karmANi/karmANi_min_notoc_2cols.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__gRhyam_karma-sangrahaH__karmANi__karmANi_min_notoc_2cols.epub",
+    "size": 138066,
+    "sha256": "f87a3c7d1567cfb6bdc60d5506f887a25c98b1e45d18cd7e80ac645664c39ea7",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__gRhyam_karma-sangrahaH__karmANi__karmANi_min_notoc_2cols.epub"
+  },
+  "vedAH_yajuH/ApastambaH/gopAla-deshika-shrAddha-prayogaH/gopAla-deshika-shrAddha-prayogaH.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__gopAla-deshika-shrAddha-prayogaH__gopAla-deshika-shrAddha-prayogaH.epub",
+    "size": 285649,
+    "sha256": "a78af4eed8dea072fa8f3a8780e6f4aa75bd4439242ebe47a7d8b7e0a79fe185",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__gopAla-deshika-shrAddha-prayogaH__gopAla-deshika-shrAddha-prayogaH.epub"
+  },
+  "vedAH_yajuH/ApastambaH/gopAla-deshika-shrAddha-prayogaH/gopAla-deshika-shrAddha-prayogaH_a4.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__gopAla-deshika-shrAddha-prayogaH__gopAla-deshika-shrAddha-prayogaH_a4.pdf",
+    "size": 3130563,
+    "sha256": "e105a66514123d9bda27c3406e6c85349735af2ec92aae3ea5dfd57fc0bbef52",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__gopAla-deshika-shrAddha-prayogaH__gopAla-deshika-shrAddha-prayogaH_a4.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/gopAla-deshika-shrAddha-prayogaH/gopAla-deshika-shrAddha-prayogaH_a4_online.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__gopAla-deshika-shrAddha-prayogaH__gopAla-deshika-shrAddha-prayogaH_a4_online.pdf",
+    "size": 3790046,
+    "sha256": "4a1b9e6a606bb21e966da0ebec48e714867b5f79cf9855c3f6a7e216d358d6be",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__gopAla-deshika-shrAddha-prayogaH__gopAla-deshika-shrAddha-prayogaH_a4_online.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/gopAla-deshika-shrAddha-prayogaH/gopAla-deshika-shrAddha-prayogaH_a5.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__gopAla-deshika-shrAddha-prayogaH__gopAla-deshika-shrAddha-prayogaH_a5.pdf",
+    "size": 4332783,
+    "sha256": "eb8fff9ee3c932df7ffc68146ef78005fcb3a309d8943757f770d34dffb2170d",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__gopAla-deshika-shrAddha-prayogaH__gopAla-deshika-shrAddha-prayogaH_a5.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/gopAla-deshika-shrAddha-prayogaH/gopAla-deshika-shrAddha-prayogaH_min.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__gopAla-deshika-shrAddha-prayogaH__gopAla-deshika-shrAddha-prayogaH_min.epub",
+    "size": 277159,
+    "sha256": "99966b37370e34e752c17af7f301927b660e20d3e6177fb241eddc3fe44cdb15",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__gopAla-deshika-shrAddha-prayogaH__gopAla-deshika-shrAddha-prayogaH_min.epub"
+  },
+  "vedAH_yajuH/ApastambaH/gopAla-deshika-shrAddha-prayogaH/gopAla-deshika-shrAddha-prayogaH_min_notoc.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__gopAla-deshika-shrAddha-prayogaH__gopAla-deshika-shrAddha-prayogaH_min_notoc.epub",
+    "size": 277127,
+    "sha256": "11c215df38c9dd6ec065ae947edef6a86f38c2c808cbc2001c11ae1f9bc536cc",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__gopAla-deshika-shrAddha-prayogaH__gopAla-deshika-shrAddha-prayogaH_min_notoc.epub"
+  },
+  "vedAH_yajuH/ApastambaH/gopAla-deshika-shrAddha-prayogaH/gopAla-deshika-shrAddha-prayogaH_min_notoc_2cols.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__gopAla-deshika-shrAddha-prayogaH__gopAla-deshika-shrAddha-prayogaH_min_notoc_2cols.epub",
+    "size": 1311952,
+    "sha256": "f64439e1dd0f4df3e119c8bc0e7ca6c0cc499f1a42e61aaa2f1536d2867c7e09",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__gopAla-deshika-shrAddha-prayogaH__gopAla-deshika-shrAddha-prayogaH_min_notoc_2cols.epub"
+  },
+  "vedAH_yajuH/ApastambaH/paddhatiH/DenkaNi-koTTai-shrInivAsaH/DenkaNi-koTTai-shrInivAsaH.azw3": {
+    "asset_name": "vedAH_yajuH__ApastambaH__paddhatiH__DenkaNi-koTTai-shrInivAsaH__DenkaNi-koTTai-shrInivAsaH.azw3",
+    "size": 183901,
+    "sha256": "9ab84853f691fa5b80bacae8d4140ca1e2973fd87e6f0cb0f3c10bfecf358dfe",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__paddhatiH__DenkaNi-koTTai-shrInivAsaH__DenkaNi-koTTai-shrInivAsaH.azw3"
+  },
+  "vedAH_yajuH/ApastambaH/paddhatiH/DenkaNi-koTTai-shrInivAsaH/DenkaNi-koTTai-shrInivAsaH.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__paddhatiH__DenkaNi-koTTai-shrInivAsaH__DenkaNi-koTTai-shrInivAsaH.epub",
+    "size": 81061,
+    "sha256": "a04ba17fb8833f7ce9f6f9fa1e2881958134c7d3d22ba7aedffecf55e87565ef",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__paddhatiH__DenkaNi-koTTai-shrInivAsaH__DenkaNi-koTTai-shrInivAsaH.epub"
+  },
+  "vedAH_yajuH/ApastambaH/paddhatiH/DenkaNi-koTTai-shrInivAsaH/DenkaNi-koTTai-shrInivAsaH.kepub.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__paddhatiH__DenkaNi-koTTai-shrInivAsaH__DenkaNi-koTTai-shrInivAsaH.kepub.epub",
+    "size": 90943,
+    "sha256": "aa915ef843765f58fec9b1d1d3bb2429fab4b956ef69f2fdc64b27d580f41b13",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__paddhatiH__DenkaNi-koTTai-shrInivAsaH__DenkaNi-koTTai-shrInivAsaH.kepub.epub"
+  },
+  "vedAH_yajuH/ApastambaH/paddhatiH/DenkaNi-koTTai-shrInivAsaH/DenkaNi-koTTai-shrInivAsaH_a4.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__paddhatiH__DenkaNi-koTTai-shrInivAsaH__DenkaNi-koTTai-shrInivAsaH_a4.pdf",
+    "size": 829678,
+    "sha256": "44f488c8e53ef248e0884ace09d140dcda9a0e169442cfb8f4b53421c3373dc7",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__paddhatiH__DenkaNi-koTTai-shrInivAsaH__DenkaNi-koTTai-shrInivAsaH_a4.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/paddhatiH/DenkaNi-koTTai-shrInivAsaH/DenkaNi-koTTai-shrInivAsaH_a5.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__paddhatiH__DenkaNi-koTTai-shrInivAsaH__DenkaNi-koTTai-shrInivAsaH_a5.pdf",
+    "size": 794271,
+    "sha256": "6e768ef76d1ef1b9769d20e515cae3f2cd87e32ae792b025c35b96007a1bde51",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__paddhatiH__DenkaNi-koTTai-shrInivAsaH__DenkaNi-koTTai-shrInivAsaH_a5.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/paddhatiH/DenkaNi-koTTai-shrInivAsaH/DenkaNi-koTTai-shrInivAsaH_min.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__paddhatiH__DenkaNi-koTTai-shrInivAsaH__DenkaNi-koTTai-shrInivAsaH_min.epub",
+    "size": 81269,
+    "sha256": "2d52f70b9924e8994940db28b95a59cfbc8c5cbe7cabe46c8c91a39e9863a9b3",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__paddhatiH__DenkaNi-koTTai-shrInivAsaH__DenkaNi-koTTai-shrInivAsaH_min.epub"
+  },
+  "vedAH_yajuH/ApastambaH/paddhatiH/DenkaNi-koTTai-shrInivAsaH/DenkaNi-koTTai-shrInivAsaH_min_notoc.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__paddhatiH__DenkaNi-koTTai-shrInivAsaH__DenkaNi-koTTai-shrInivAsaH_min_notoc.epub",
+    "size": 81233,
+    "sha256": "537677ccfc9c092ccbcbc30aae3588b882c4bd3048480725468919ce5e6cf314",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__paddhatiH__DenkaNi-koTTai-shrInivAsaH__DenkaNi-koTTai-shrInivAsaH_min_notoc.epub"
+  },
+  "vedAH_yajuH/ApastambaH/paddhatiH/gopAla-deshika-shrAddha-prayogaH/gopAla-deshika-shrAddha-prayogaH.azw3": {
+    "asset_name": "vedAH_yajuH__ApastambaH__paddhatiH__gopAla-deshika-shrAddha-prayogaH__gopAla-deshika-shrAddha-prayogaH.azw3",
+    "size": 985721,
+    "sha256": "768c81faa6e6fc8772ffeafdc979ed4646601495d63f1240eeef02bd50959989",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__paddhatiH__gopAla-deshika-shrAddha-prayogaH__gopAla-deshika-shrAddha-prayogaH.azw3"
+  },
+  "vedAH_yajuH/ApastambaH/paddhatiH/gopAla-deshika-shrAddha-prayogaH/gopAla-deshika-shrAddha-prayogaH.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__paddhatiH__gopAla-deshika-shrAddha-prayogaH__gopAla-deshika-shrAddha-prayogaH.epub",
+    "size": 329377,
+    "sha256": "9c946ea7c7fd4ccea8df1be97cb077c2de2c6499f3306c805744286c935bb011",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__paddhatiH__gopAla-deshika-shrAddha-prayogaH__gopAla-deshika-shrAddha-prayogaH.epub"
+  },
+  "vedAH_yajuH/ApastambaH/paddhatiH/gopAla-deshika-shrAddha-prayogaH/gopAla-deshika-shrAddha-prayogaH.kepub.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__paddhatiH__gopAla-deshika-shrAddha-prayogaH__gopAla-deshika-shrAddha-prayogaH.kepub.epub",
+    "size": 455866,
+    "sha256": "3723a5426856fd164daf3e52e788c7b474c8ea5342457cdba740bd8b710428c9",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__paddhatiH__gopAla-deshika-shrAddha-prayogaH__gopAla-deshika-shrAddha-prayogaH.kepub.epub"
+  },
+  "vedAH_yajuH/ApastambaH/paddhatiH/gopAla-deshika-shrAddha-prayogaH/gopAla-deshika-shrAddha-prayogaH_a4.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__paddhatiH__gopAla-deshika-shrAddha-prayogaH__gopAla-deshika-shrAddha-prayogaH_a4.pdf",
+    "size": 55577983,
+    "sha256": "941d6a5dfb6cb45e8a96e9fa821953f128b19a9318f8e243ec86a4a286cab8f0",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__paddhatiH__gopAla-deshika-shrAddha-prayogaH__gopAla-deshika-shrAddha-prayogaH_a4.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/paddhatiH/gopAla-deshika-shrAddha-prayogaH/gopAla-deshika-shrAddha-prayogaH_a5.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__paddhatiH__gopAla-deshika-shrAddha-prayogaH__gopAla-deshika-shrAddha-prayogaH_a5.pdf",
+    "size": 50151579,
+    "sha256": "567f7799ad940b0b1b7d8ebe6b5b5b66e886cacd62b9411ff22863a288799010",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__paddhatiH__gopAla-deshika-shrAddha-prayogaH__gopAla-deshika-shrAddha-prayogaH_a5.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/paddhatiH/gopAla-deshika-shrAddha-prayogaH/gopAla-deshika-shrAddha-prayogaH_min.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__paddhatiH__gopAla-deshika-shrAddha-prayogaH__gopAla-deshika-shrAddha-prayogaH_min.epub",
+    "size": 279781,
+    "sha256": "65218ac0b8eee3a46497dfdf8db9e2fbfc1373eceea0bed0d17bdf16b9d68aa6",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__paddhatiH__gopAla-deshika-shrAddha-prayogaH__gopAla-deshika-shrAddha-prayogaH_min.epub"
+  },
+  "vedAH_yajuH/ApastambaH/paddhatiH/gopAla-deshika-shrAddha-prayogaH/gopAla-deshika-shrAddha-prayogaH_min_notoc.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__paddhatiH__gopAla-deshika-shrAddha-prayogaH__gopAla-deshika-shrAddha-prayogaH_min_notoc.epub",
+    "size": 279754,
+    "sha256": "d4c22e5997c12cff5a753b468627f888c136eb11999a5ee4a58c92284364688a",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__paddhatiH__gopAla-deshika-shrAddha-prayogaH__gopAla-deshika-shrAddha-prayogaH_min_notoc.epub"
+  },
+  "vedAH_yajuH/ApastambaH/paddhatiH/vishvAsa/kalpa-pattrikAH/ankurArpaNam.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__ankurArpaNam.pdf",
+    "size": 1138128,
+    "sha256": "05b55c2fa68ff85c37db762d97fd3bf5e04c512016d7cf5231211d85d350f50c",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__ankurArpaNam.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/paddhatiH/vishvAsa/kalpa-pattrikAH/aupAsanam_baudhAyanam.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__aupAsanam_baudhAyanam.pdf",
+    "size": 454743,
+    "sha256": "1e57152c8e5869855eaa882291321bc5eb4b99d027e875a95e108dcd0e4b62a2",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__aupAsanam_baudhAyanam.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/paddhatiH/vishvAsa/kalpa-pattrikAH/homAdi.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__homAdi.pdf",
+    "size": 611689,
+    "sha256": "d0fb265e72649e98f0bf0bd41a37ef540ce63d43875a8f84ddf39e1005103948",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__homAdi.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/paddhatiH/vishvAsa/kalpa-pattrikAH/sandhyAvandanAdi-mantra-sangrahaH.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__sandhyAvandanAdi-mantra-sangrahaH.pdf",
+    "size": 452117,
+    "sha256": "1c026bc705347bdf1ca24ef1ab60632221c9a4448d341ee412fcb1267427f9e2",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__sandhyAvandanAdi-mantra-sangrahaH.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/paddhatiH/vishvAsa/kalpa-pattrikAH/sankalpaH.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__sankalpaH.pdf",
+    "size": 964996,
+    "sha256": "663b010c3bd3d4978a4c2739034756cd3b23d7ed12054f8d31b032ab81d03d48",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__sankalpaH.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/paddhatiH/vishvAsa/kalpa-pattrikAH/sankalpaH_pic.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__sankalpaH_pic.pdf",
+    "size": 2503612,
+    "sha256": "0c92423c46a65337b0a4012d59a611bc0a54bca7ce4763d0205bcc6c1fb495fc",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__sankalpaH_pic.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/paddhatiH/vishvAsa/kalpa-pattrikAH/sankalpaH_pic_txt.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__sankalpaH_pic_txt.pdf",
+    "size": 1585966,
+    "sha256": "64268397a40e2614015db87c478ec26d58b02ee4e435ca3e3994494272e78740",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__sankalpaH_pic_txt.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/paddhatiH/vishvAsa/kalpa-pattrikAH/snAnam.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__snAnam.pdf",
+    "size": 135285,
+    "sha256": "6d8ebf3eac3f19e070e933fbc7c809f611275365730cf03e8a5763d5fd5b925b",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__snAnam.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/paddhatiH/vishvAsa/kalpa-pattrikAH/udakashAntiH.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__udakashAntiH.pdf",
+    "size": 25680818,
+    "sha256": "7a6f9374f80e3d09c7d74e2289a399e697ef3efa505f3b320eca60eeca555cf1",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__udakashAntiH.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/paddhatiH/vishvAsa/kalpa-pattrikAH/upanayanam/05_pradhAna-homaH.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__upanayanam__05_pradhAna-homaH.pdf",
+    "size": 269090,
+    "sha256": "3a5a2e6c8182a7a20bc236cb06fed0259c34dd4b8830ae3c3dfb7a63b6766b09",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__upanayanam__05_pradhAna-homaH.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/paddhatiH/vishvAsa/kalpa-pattrikAH/upanayanam/06_brahmopadeshaH.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__upanayanam__06_brahmopadeshaH.pdf",
+    "size": 153181,
+    "sha256": "b10539e8f099319b81201f46debdbfa1dcd2f0648177ef5891ade6afa0325851",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__upanayanam__06_brahmopadeshaH.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/paddhatiH/vishvAsa/kalpa-pattrikAH/upanayanam/07_upasthAnam.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__upanayanam__07_upasthAnam.pdf",
+    "size": 142237,
+    "sha256": "4664d56138134fe53daae59625a4ac468dadc76e073b20c0aea05299a313a4db",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__upanayanam__07_upasthAnam.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/paddhatiH/vishvAsa/kalpa-pattrikAH/upanayanam/08_samidAdhAnam.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__upanayanam__08_samidAdhAnam.pdf",
+    "size": 155698,
+    "sha256": "233d1b215918e3802c32f8f20c59bd782e6581726ee489ce81411a1b0e3fb939",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__upanayanam__08_samidAdhAnam.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/paddhatiH/vishvAsa/kalpa-pattrikAH/upanayanam/08_samidAdhAnam_kn.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__upanayanam__08_samidAdhAnam_kn.pdf",
+    "size": 447038,
+    "sha256": "3dcb1975e8a78e7416b036974ec9fff9703dafcebce8f0c4560d0ab5d0126b1c",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__upanayanam__08_samidAdhAnam_kn.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/paddhatiH/vishvAsa/kalpa-pattrikAH/upavIta-vidhiH.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__upavIta-vidhiH.pdf",
+    "size": 917498,
+    "sha256": "803f60046681ce5d9ecc182bcf592e4980e33e28129f7e9dba4a8963f330beb7",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__upavIta-vidhiH.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/paddhatiH/vishvAsa/kalpa-pattrikAH/veda-vratAni/prAjApatya-vrata-grahaNam.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__veda-vratAni__prAjApatya-vrata-grahaNam.pdf",
+    "size": 340328,
+    "sha256": "c186678a265dc97929a9f8a3b01777b690f1e4e1982a30c880f2fca77c07da03",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__veda-vratAni__prAjApatya-vrata-grahaNam.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/paddhatiH/vishvAsa/kalpa-pattrikAH/veda-vratAni/prAjApatya-vratotsargaH.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__veda-vratAni__prAjApatya-vratotsargaH.pdf",
+    "size": 330927,
+    "sha256": "b7da4a012f49ba6bf3366eae12416f48e1f16ffc83ec618a48d27c53d8125ff4",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__veda-vratAni__prAjApatya-vratotsargaH.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/paddhatiH/vishvAsa/kalpa-pattrikAH/veda-vratAni/vaishvadeva-vrata-grahaNam.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__veda-vratAni__vaishvadeva-vrata-grahaNam.pdf",
+    "size": 337571,
+    "sha256": "1575b4359b16ddc2865d0642d0933baa9f4dbf80cc8a45933e65e76a59eb060a",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__paddhatiH__vishvAsa__kalpa-pattrikAH__veda-vratAni__vaishvadeva-vrata-grahaNam.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/shrautam/shrautam.azw3": {
+    "asset_name": "vedAH_yajuH__ApastambaH__shrautam__shrautam.azw3",
+    "size": 6903585,
+    "sha256": "5d35cb91b8d5dbf7d95cc1071d942b3e4c66a5326da247e83d73511964ed24ce",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__shrautam__shrautam.azw3"
+  },
+  "vedAH_yajuH/ApastambaH/shrautam/shrautam.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__shrautam__shrautam.epub",
+    "size": 2144869,
+    "sha256": "e0351e0a52c83a73dbc7d455152476a7209dcc5a749e54439605e36c8c13edc5",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__shrautam__shrautam.epub"
+  },
+  "vedAH_yajuH/ApastambaH/shrautam/shrautam.kepub.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__shrautam__shrautam.kepub.epub",
+    "size": 2573071,
+    "sha256": "aa5665b1ed56233cdb8bdae71b6692c0ca2681467392b102772574537211a6cf",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__shrautam__shrautam.kepub.epub"
+  },
+  "vedAH_yajuH/ApastambaH/shrautam/shrautam_a4_online.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__shrautam__shrautam_a4_online.pdf",
+    "size": 267341459,
+    "sha256": "18e48703524442852e03a994594fee742f8ed47a9fc4253f281189b2c3399e78",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__shrautam__shrautam_a4_online.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/shrautam/shrautam_a5.pdf": {
+    "asset_name": "vedAH_yajuH__ApastambaH__shrautam__shrautam_a5.pdf",
+    "size": 219959213,
+    "sha256": "c1c9a8a356185cc5e99a4df92f9c508f128b821be870e9c72bd4453024d1513c",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__shrautam__shrautam_a5.pdf"
+  },
+  "vedAH_yajuH/ApastambaH/shrautam/shrautam_min.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__shrautam__shrautam_min.epub",
+    "size": 2259199,
+    "sha256": "d639084a430cc1be90b85e3975f1cfad13420b648ada042a71f2f13b08a69df9",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__shrautam__shrautam_min.epub"
+  },
+  "vedAH_yajuH/ApastambaH/shrautam/shrautam_min_notoc.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__shrautam__shrautam_min_notoc.epub",
+    "size": 2255894,
+    "sha256": "6e6f20b1c32ae3338977a022f6e11b18f54d04738148de80535bdc8ca7b90494",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__shrautam__shrautam_min_notoc.epub"
+  },
+  "vedAH_yajuH/ApastambaH/shrautam/shrautam_min_notoc_2cols.epub": {
+    "asset_name": "vedAH_yajuH__ApastambaH__shrautam__shrautam_min_notoc_2cols.epub",
+    "size": 17990298,
+    "sha256": "b1a5a7d98ea14fc98b1d304bb72bead280307f1c0f2dab88a73c17298ddd4f8a",
+    "download_url": "https://github.com/vishvAsa/book-pub/releases/download/current/vedAH_yajuH__ApastambaH__shrautam__shrautam_min_notoc_2cols.epub"
+  }
+}
